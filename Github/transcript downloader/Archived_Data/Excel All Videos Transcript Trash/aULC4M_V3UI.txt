@@ -1,0 +1,1231 @@
+0:00 Hello students, today's revision video may have CF foundation January 2026 attempt
+0:09 to give chapter 5 ICI study module permutation and combination of combination portion
+1:49 NPR is equal to factorial N upon factorial N minus R. This was permutation formula.
+1:56 When the combination is being made, the combination formula is your NCR is equal to factorial
+2:05 N upon factorial R into factorial of N minus R. This is your combination formula.
+2:13 So, in both the formula, you can see a little difference. P for permutation is C for combination.
+2:20 Like NPR, N always is equal to R. N can never be small.
+2:26 Similarly, N greater than equal to R. And N and R always have positive, these are TZs.
+2:33 The permutation is also here. If you compare the formula, you can see that the formula is just extra.
+2:40 Here is the addition of permutation. If I write this formula as NCR is equal to factorial R,
+2:50 I will do a little different. 1 by factorial R. This is the factorial N upon factorial N minus R.
+2:58 N factorial divided by N minus R factorial. Let us do this.
+3:03 I can write NPR in this way. So, this is a relation in which permutation and combination are combined.
+3:10 This is a combination and combination in relation. If I write this as factorial R,
+3:15 if I shift this as factorial R, then this is the factorial R into NCR.
+3:23 This is equal to NPR. So, here you will become factorial R into NCR equal to NPR.
+3:35 This is going to be. If we talk here, relation between permutation and combination is done.
+3:48 If we multiply the factorial R into the combination, then the permutation is equivalent.
+3:56 Next note, here I am telling you, the combination formula is created by some special case.
+4:03 So, NCR is formula, which is factorial N upon factorial R into factorial N minus R.
+4:10 If I write this as a special case, permutation is also given in this case.
+4:17 If N equal to R, if N equal to R, if N or R is equal to N, then what will happen?
+4:29 Then NCR will become NCR.
+4:36 Here, factorial N will be called factorial R into factorial N minus R into factorial N.
+4:49 If NCR is called factorial N, then where R would be written, N will be written.
+4:55 So, this NCR formula is called factorial NCR, NCR is called NCR.
+5:03 This NCR is equal to N, NCR is equal to NCR.
+5:08 See, how it will be in the right side.
+5:11 This NCR will be called factorial N, NCR is equal to N and NCR is equal to N.
+5:31 What was the number of NCR in permutation?
+5:37 If NCR was in permutation, then it would be called factorial N.
+5:40 This is basically called NCR and NCR.
+5:45 NCR is called factorial N, but NCR is equal to N.
+5:50 NCR is equal to N.
+5:53 Let us move ahead.
+5:54 If N is applied to another special, then again I will start with NCR formula.
+6:02 So, NCR formula is called NCR.
+6:05 What is NCR formula?
+6:07 NCR is equal to factorial N upon factorial R into factorial N minus R.
+6:13 Let us take another special case.
+6:15 We have taken this special case and we have taken N equal to R.
+6:18 If R equal to 0 is equal to this, then what will be the number of N?
+6:25 If N is equal to factorial N upon factorial 0 into factorial N minus 0, then this will be N.
+6:39 Now, here NCR will be equal to factorial N.
+6:45 The number of N is equal to factorial N.
+6:47 And factorial N minus 0 means factorial N.
+6:50 Here, if the number of N is equal to factorial N, then this will be NCR and NCR is equal to N.
+6:57 Then NCR is equal to N.
+7:00 Similarly, Np 0 would also remember that you used to make Np 0.
+7:06 Np 0 would also remember that you used to make Np 0.
+7:09 Np 0 and Nc 0 would remember that you used to make Np 0 and Nc 0.
+7:12 This is the case.
+7:13 This is the case.
+7:14 This is the case.
+7:15 But this is the case.
+7:16 Nc N and Np are both different.
+7:19 This is a very basic formula.
+7:22 In a small calculation, I will put you in the mind of a small simple before a combination.
+7:26 Then we will do another question.
+7:28 If we have a very small simple question, 7c2.
+7:32 This means that this is the basic meaning of this.
+7:35 We have a total overall object of 7.
+7:38 We have to give two combinations of these two.
+7:42 You can think like this.
+7:43 If you can understand this very simple thing, then suppose you have 7 different colors.
+7:51 This is the shirt pen.
+7:56 You also want to have two combinations of 7.
+8:00 You have a white shirt pen with blue color pen.
+8:06 This is the black color pen with blue color.
+8:11 Similarly, you have some different colors.
+8:15 You have to make a pair of 7c2.
+8:18 You have to take a shirt pen.
+8:20 You have 7 total choices.
+8:23 You have to make a pair of 7c2.
+8:25 You have 7c2.
+8:27 You can select two pairs of 7c2.
+8:30 A shirt pen.
+8:32 Or whatever the story is, we have to ask questions.
+8:35 Or if you have 7c2.
+8:38 You have to choose two students.
+8:41 You have to choose 2 students.
+8:44 You can take a combination of 7c2.
+8:47 You can understand this.
+8:50 If you make a formula, then this is n.
+8:53 And this is 2, which is r.
+8:55 This will be factorial n upon factorial r into factorial n minus r.
+9:00 This will be your 7c2.
+9:03 This will be your factorial 7 upon factorial 2 into factorial of 7 minus 2.
+9:11 This will be the same.
+9:14 This will be your 8c2.
+9:18 You have to select 5c2.
+9:21 You have to open 7c2.
+9:26 This will be your 7c2.
+9:30 You have to open 6c2 into factorial 5.
+9:36 This will be the factorial 5.
+9:40 So this will be 7c2, which will be 7 into 6 divided by 2 into 1.
+9:46 And here it will be 2 or 3, 20 to the right.
+9:50 In this way you can solve any question, but I will tell you in a short form,
+9:54 it is not necessary to write formula.
+9:56 This is the short form in the end.
+10:00 What does it mean? If you write 7c2,
+10:03 then you always have to solve it, what do you do?
+10:07 If you multiply 7 by 2 times, then it starts from 7.
+10:13 So 1 is 7, then it will be equal to 1.
+10:16 If you multiply 1 number, then it will be 6.
+10:19 So this is 2, then it will be 2 into 1.
+10:23 It is 2 in the permutation, but it does not work below.
+10:26 7p2, then what do you do?
+10:29 7 into 6.
+10:31 But if 7c2 is 7 into 6, then it will be divided by 2 into 1.
+10:35 I will explain in another example.
+10:38 Suppose you see 15c3, then you can write formula,
+10:44 but you are very direct direct because of CF-Formation Exam,
+10:48 you can do it like this, direct direct.
+10:51 15 into 14 into 13, then you start 15c3, then you start 3 times,
+11:00 so you do this, then you start 15c14 into 13c3.
+11:04 If it is permutation, then it becomes simple.
+11:06 If 15p3 is, then 15 into 14 into 13c3 is finished.
+11:11 But 15c3 is, then it is 3, then it will be 3, then it will be 3, then it will be 3 into 2 into 1.
+11:17 And 3 into 2 into 1, then when you multiply, then you will get 15 into 14 into 13,
+11:23 then it will be divided by 3 into 2 into 1.
+11:25 I have no filter, I want to get more time to get it.
+11:31 Okay, now it will be done by 3, here it will be 5 times,
+11:33 2 times, here it will be 7 times, then it will be saved,
+11:36 then it will be saved, it will be saved, your 5, 7 or 13,
+11:42 you have to multiply all 3, okay?
+11:45 So you can multiply it.
+11:47 Next question, if you come, you will make a question.
+11:50 I am a bit IC, I am a study material,
+11:54 I will take some more examples here,
+11:57 and some exercise questions,
+12:00 whatever is there, I will cover a revision,
+12:03 I will cover a topic in a long time,
+12:05 I will try to make it.
+12:07 So this question is seen by me,
+12:08 I see that there is a question in the example of the study material,
+12:11 I will write a company, listen to this question,
+12:14 you can listen and write your own copy,
+12:16 if you want to make a note,
+12:18 I will write a company wishes to simultaneously promote
+12:22 two of its six departments head to assistant manager,
+12:26 there is a company, there is a 6 department,
+12:29 and the 6 department head,
+12:32 they want to promote the assistant manager,
+12:37 but there is a 6 department head,
+12:40 there is a 2 department head,
+12:42 in how many ways these promotions can take place?
+12:45 There is a 2 department head,
+12:48 okay?
+12:49 This is not saying that this person has to sit here,
+12:52 sit here, sit here, sit here,
+12:54 no no no ,
+12:55 it is not the promise.
+12:56 No, no, no.
+12:57 It is going to take place.
+12:58 The。
+12:59 Tenentive thing plz,
+13:00 two people who crow to promote it,
+13:03 and six arrive.
+13:05 It is very simple to comment,
+13:07 if they want to offer the thanked Fillet
+13:09 to each company and influencer ком
+13:14 to també fix it.
+13:16 Summary of £6 take some plan and buy other
+13:18 payments,
+13:19 and they choose from their huge S branding,
+13:21 I am promoting them and I am promoting them.
+13:25 So, the two of them will give them a good opportunity to select a few of them.
+13:30 The director of the company.
+13:33 But, what is the reason for that?
+13:34 The four of them will be a little upset.
+13:36 They will be in their hearts.
+13:37 They will not want to come out like this.
+13:39 They will come out like this.
+13:40 Our selection is not done.
+13:42 The director has been very busy.
+13:44 He has selected the director.
+13:45 Yes, he is the director's director.
+13:47 The approach is going to be.
+13:49 Yes, he has promoted the director.
+13:52 Because he is not like that.
+13:55 I am not saying that this type of work can be done.
+13:58 But, the promotion that he will not get,
+14:00 he can come out like this.
+14:02 Or, he can come out like this.
+14:04 He is a great person.
+14:05 The big thing is that the director will say,
+14:07 I will also select a few of them.
+14:09 I will also promote a few of them.
+14:12 If the promotion is done, it is fine.
+14:14 But, the one who will not be the one who will not select,
+14:16 I will not select.
+14:17 He will not know because of any reason.
+14:19 He will be upset.
+14:20 I will put a mistake in them.
+14:22 The biggest difference is that,
+14:23 the work is done.
+14:24 The six people have made six chees in different ways.
+14:28 They put six chees in a pot.
+14:30 And, we will say that we will not get any two chees from any neutral.
+14:34 The one who will not get the name,
+14:36 the lucky person will be the promotion.
+14:38 The one who will not get the name,
+14:40 the one who will not get the promotion.
+14:43 So, if we select this way,
+14:47 we will not get the name of the four chees from 6 to 6.
+14:50 The four chees,
+14:51 the one who will not get the name,
+14:52 they will not get the name of the king.
+14:54 They will not complain.
+14:55 They will not tell me the chees.
+14:57 I have done partiality for this.
+14:59 I will put a lot of pressure on them.
+15:01 So, this is the selection from 6 to 6.
+15:04 So, here,
+15:05 the six chees will be the answer to this question.
+15:08 The six chees will be the answer to this question.
+15:40 I have been reading the translation combination topic.
+15:42 I have prepared some examples.
+15:44 And, today, I am watching my video.
+15:46 So, I am explaining them to you.
+15:48 This is why I have told them this for a fundamental concept.
+15:52 So, there is another question.
+15:54 Let us see what is the question.
+15:57 What is it?
+15:58 A building contractor needs three helpers.
+16:02 There is a building contractor who needs three helpers.
+16:06 He has given me three helpers who need me.
+16:10 And, he applied 10 men's.
+16:13 10 people applied.
+16:14 If 10 people applied, then they will not keep 10.
+16:17 He will keep 3 from 10.
+16:19 And, there is the same thing here.
+16:21 If 3 of them select from their own age.
+16:24 So, the selection of them will not be there.
+16:26 They will say that this building contractor
+16:29 who has been selected from 3 people from the same age.
+16:32 Today, the world has become like this.
+16:34 There is no mistake in completing the work.
+16:38 And, there is no way a building contractor can be a real man.
+16:42 So, the biggest way is that there is no dispute in it.
+16:46 There is a number of people who are not able to make a cheat in 10 different ways.
+16:52 They are making cheat in 10.
+16:53 They are making a cheat in 10.
+16:55 They are making cheat in 10.
+16:56 They are making cheat in 10.
+16:58 They are making cheat in 10.
+16:59 If all candidates are deserving,
+17:01 this is the reason why this is the choice of neutral selection.
+17:04 If you will not take 3 of them out, then you will have to take 10.
+17:07 It will be necessary.
+17:08 All the candidates are going to calculate 10.
+17:10 It means that
+17:14 10 will be reduced and then written 3.
+17:16 10 into 9 into 8.
+17:18 Divide by 3 into 2 into 1.
+17:20 And, you will do the calculation.
+17:22 Okay.
+17:24 Another simple question.
+17:27 This is the same question in your ICI study material.
+17:30 This is also in my book.
+17:32 Look, there is a question written in Nc2.
+17:34 It is a direct direct equation.
+17:36 Nc2 is equal to N plus 2c3.
+17:39 And, now you will find the value of N.
+17:41 Again, children,
+17:43 As you will see,
+17:45 you will feel that you will not want to solve this.
+17:49 You will get a false-cordity equation.
+17:51 Whatever will be not going to be the case,
+17:53 when you solve 10,
+17:55 you will get the option.
+17:57 You will get the option.
+17:58 You will get the option in an example.
+17:59 Obviously, you will get the option of 4 options.
+18:01 You will get the value of N.
+18:03 You can solve it.
+18:05 I have not agreed with you.
+18:07 But, if I tell you that,
+18:08 the value of N is given.
+18:10 1 is N equal to 2.
+18:12 1 is N equal to 7.
+18:14 1 is N equal to 8.
+18:18 And, 1 is both 2 and 7.
+18:23 So, is both 2 and 7 not the same?
+18:26 No.
+18:27 2 options, let's see.
+18:29 1 is 7 and 7 is the same.
+18:31 And, because you will get the option of 6.
+18:33 6.
+18:34 2 is the same.
+18:35 And, both 2 and 7 is the same.
+18:37 Because, 2 is not possible.
+18:39 You can tell it.
+18:40 I am not able to see the 2c2 in my video.
+18:44 If we keep 2 here, then this will be 2c2.
+18:47 2c2 is the first value.
+18:50 But, if you know that this will be the 2, then you can keep it.
+18:53 Yes.
+18:54 This can be the same.
+18:56 This is the 2 plus 2 plus 4c3.
+18:59 Both are equal.
+19:00 Let's see the 2 and 2.
+19:02 If both are equal, then you will be the same.
+19:05 2c2.
+19:06 Let's see 2c2.
+19:07 2c2.
+19:08 2c2.
+19:09 Keep it in 2.
+19:10 2c2 will be the 2.
+19:12 Now, let's first tell you how much is the value of NcN?
+19:15 1 is the value of NcN.
+19:16 So, 2c2 will be 1.
+19:18 4c3 is the value of NcN.
+19:20 4c3 is the value of NcN.
+19:22 I mean, I have to multiply 4 and multiply it 3 times.
+19:25 2 is the value of NcN.
+19:27 So, here, 3, 2, 3, 2, 3, 2, 3, 2, 4 is the value of NcN.
+19:31 So, 2 is the value of NcN.
+19:33 2 is the value of NcN.
+19:35 So, this is the value of NcN.
+19:37 What should we do?
+19:40 Let's do a work.
+19:42 Let's keep it in 7.
+19:43 If it is 7, then we will answer it.
+19:45 If it is 9, then the value of NcN is the value of NcN.
+19:47 So, let's see.
+19:48 So, now again, you can write the value of NcN.
+19:52 2 is equal to N plus 2c3.
+19:55 N plus 2c3.
+19:57 If I check the value of NcN, then I will check 7.
+20:01 I will find 7c2.
+20:03 7c2 is equal to 7 plus 2c3.
+20:07 7 plus 2c3.
+20:09 So, 7c2, see, you have to reduce 7 and get 2.
+20:14 7 into 6 divided by 2 into 1.
+20:17 And it will become 9c3.
+20:19 9c3 will become 2 at 7 and it will become 9.
+20:22 And if we solve this 9c3, then we will find 7 into 6 divided by 2 into 1.
+20:29 We will find 7 into 6 divided by 2 into 1.
+20:32 Now, let's see the right side.
+20:35 So, the right side will become like this.
+20:37 9c3 means 9 into 8 into 7 divided by 3 into 2 into 1.
+20:42 Let's check the value of Nc2.
+20:45 See, how it will go here.
+20:47 If we cut it from 2, this will go here.
+20:49 6 will go here at 3 times.
+20:52 This will go here at 21.
+20:53 Here, we cut it from 3 to 3.
+20:55 3 to 3.
+20:56 2 to 4.
+20:58 So, now, what we will see is, this will become your 84.
+21:03 Brother, this is not the value of Nc2.
+21:05 What is it?
+21:06 It is not a problem.
+21:07 It is a problem.
+21:08 Nc2 is a problem.
+21:09 It is a problem.
+21:10 It is a problem.
+21:11 It is a problem.
+21:12 It is a problem.
+21:13 It is a problem.
+21:14 It is a problem.
+21:15 Okay?
+21:16 So, we are not making the fill out.
+21:18 If you stick it like this, then you can stick it to the nana.
+21:21 This nana is not an option.
+21:23 This nana is not an option.
+21:25 Let's make an option.
+21:26 If you stick it like this, then it is nana.
+21:28 It is not an infecution.
+21:29 Let me correct it.
+21:30 Let me see what we will see.
+21:32 Let me see.
+21:33 Actually, this is a problem.
+21:34 It should be 4 times of Nc2.
+21:36 But if 4 times of Nc2 is here, then here 4 times of Nc2 will be 4.
+21:42 And here LHZ is equal to RHZ is equal to 2.
+21:46 So, 2.25 is 5.
+21:47 Then 2.25 is 5.
+21:49 And if I identify 7, then I said 4 times I should come.
+21:54 If I stick it to the nana, then 4 times I should come.
+21:57 Or 4 times I should come.
+21:59 Or 4 times I should come.
+22:01 Or 4 times I should come.
+22:02 And if 4 comes, then LHZ is equal to RHZ.
+22:05 In this case, 2 is satisfied.
+22:07 And 7 is satisfied.
+22:09 If 2 and 7 are satisfied, then you can make an answer.
+22:12 Both are satisfied.
+22:14 Both are satisfied.
+22:15 So, 2 and 7 are satisfied.
+22:17 Let me check.
+22:18 Let's make another question.
+22:20 Let's make another question.
+22:22 Let's see.
+22:23 There is a similar question.
+22:27 There is a similar question to me.
+22:29 If I have a question, n plus 2 is equal to 4.
+22:41 Then find value of n.
+22:43 So, I will confirm this at this time.
+22:45 There is no printing stick.
+22:46 Option A, B, C, D, N will be given.
+22:49 So, you can check the value of n quickly.
+22:54 Someone is making a wish.
+22:55 He can solve it.
+22:57 But I will suggest you all to check the option.
+23:01 It will be easy to work with it.
+23:04 If you are going to save the quality of the question,
+23:07 Then there is an answer like 8.
+23:10 11 is equal to 11.
+23:12 7 and 1 is 5.
+23:17 If you see this answer, you can reject it.
+23:20 n value is negative.
+23:22 So, if you have a negative answer, then check it.
+23:25 It is not possible.
+23:27 The situation you are facing is that you are not satisfied with 8.
+23:32 If you see this, it will be 8 plus 2 C 8 is equal to 45.
+23:39 8 plus 2 C 8 is equal to 45.
+23:44 This means 8 plus 2 is 10.
+23:47 10 C 8 is equal to 45.
+23:50 What is 10 C 8 value 45?
+23:53 I will tell you one thing.
+23:54 I can write 10 C 8 as 10 C 2.
+23:57 Why can I write?
+23:59 I will confirm it once and tell you what it is.
+24:02 So, this is 45.
+24:04 Like this.
+24:05 10 C 2 is equal to 10 into 9 divided by 2 into 1.
+24:09 You can calculate it and see that it will be 45.
+24:12 So, 8 is satisfied.
+24:14 So, 8 is the answer.
+24:16 If you check the answer, then it will be 75.
+24:19 It is not possible.
+24:21 If someone is sitting in the brain, then you have given 10 C 8 to 10 C 2.
+24:30 I will explain this to you.
+24:32 Note it.
+24:34 Remember this property.
+24:37 I have written 10 C 8 as 10 C 2.
+24:41 How do I tell you?
+24:43 10 C 8 is factorial 10 upon factorial 8 into factorial 10 minus 8.
+24:50 Let us look at 10 C 2 as a formula.
+24:53 This is the factorial 10 upon factorial 2 into factorial 10 minus 2.
+25:00 Okay.
+25:01 So, if you look at the big picture, then in the left side, factorial 10 is equal to factorial 8 and factorial 2.
+25:08 And above, the factorial 10 is equal to factorial 2 and factorial 8.
+25:13 So, if you understand the point, then you will understand that both of you now see that the numerator is factorial 10.
+25:19 It is divided.
+25:20 In the denominator, there are two factorials.
+25:22 There are two factorials.
+25:23 There are two factorials.
+25:24 There are two factorials.
+25:25 So, you will know that 10 C 2 is equal to 10 C 8.
+25:28 So, sir, how do we know that which value is equal to 10?
+25:31 So, remember the fundamental combination of the fundamental combination.
+25:37 This is a very important note for combination.
+25:40 It is very important for combination.
+25:42 That NCR is always equal to NCR minus R.
+25:46 This is the point.
+25:47 That is, if you have, I said that 15 C 3 is equal to 15 C and this is equal to 15 C.
+25:57 And this is equal to 15, then what is the difference between 15 and 12?
+26:04 And 12 is equal to 15 C 12.
+26:07 So, if you want to calculate 15 C 3, then it is very easy to calculate 15 C 3.
+26:14 Means, you will see 3 times and then you will see factorial.
+26:18 But if you want to calculate 15 C 12, then we will get time to calculate 15 C 12.
+26:25 So, the point is that we will get 15 C 12 first.
+26:28 We will get 15 C 3 from this fund.
+26:31 Because we should know that 100% should be known.
+26:34 We should not be confused.
+26:36 If we will manage 12 to 15, then 3 will be saved.
+26:43 Okay?
+26:44 One more example, I am giving you, you give this to the fund.
+26:47 If you will be 52 C 50, then what is this?
+26:49 You have to calculate it.
+26:50 No.
+26:51 If you will write 50 to less and then you will write 50 to 50, then you will divide it from 50 to 50.
+26:56 We should know that it is not good.
+26:59 The calculator is given.
+27:00 Again, we should not do this calculation.
+27:02 Short form should be given.
+27:04 We should know 100% that everything should be given.
+27:06 It is not a choice.
+27:07 I will explain it to everyone.
+27:09 If we can write 52 C 2 by less than 52, then we will get 2.
+27:19 Okay?
+27:20 And you can see that you have to calculate this calculation.
+27:22 You have to calculate 52 by less than 2 times.
+27:25 You will get 2 into 1.
+27:27 Whatever is coming will be given.
+27:29 Okay?
+27:30 You think this fund will be cleared?
+27:32 One more thing.
+27:34 It is a very simple logic of a complementary combination.
+27:39 If you write 1, then nc r and nc n minus r, then definitely,
+27:46 If you add the value below and below the value below, then r is made.
+27:51 And if you add n minus r below, then it is common sense that r r is cut and what will be the top n.
+27:58 What is the question of the top n?
+28:00 The left side is the right side.
+28:02 The left side is the same as the left side.
+28:05 Okay?
+28:06 So this is the way you can understand it.
+28:08 This logic is also a combination of a complementary combination.
+28:11 It is a way to write it.
+28:13 So this question is an ICI study material, a solid example,
+28:20 which I am covering again.
+28:22 So, what has happened to me?
+28:24 A person has 12 friends.
+28:28 A person has 12 friends.
+28:32 Often, 8 are relative.
+28:34 I mean, 8 is relative friend.
+28:37 So, 12 friends are 4.
+28:40 What is the non-relative friend?
+28:42 It means, it is a normal friend.
+28:45 Okay?
+28:46 So, 12 friends are made.
+28:48 Okay.
+28:49 Now, if in how many ways,
+28:55 can he invite 7 guests to the total 7 people.
+28:59 Let's go to his house or somewhere around this 15-year-old party.
+29:04 But he wants that 7 people are made.
+29:07 Or, is it his budget or is it okay?
+29:10 Is it his job?
+29:11 He is giving that party.
+29:12 What do we do with that?
+29:13 7 people want to call it 7 people.
+29:15 But I suggest that 5 of them are relative.
+29:17 That is, 5 relative friends should be 5.
+29:20 So, 7 people want to call it 7 people.
+29:22 So, if 5 relative friends should be 5,
+29:25 then it is common sense that 2 non-relative friends will choose.
+29:28 Now, what happened?
+29:30 Look, a little before, what I was talking about,
+29:32 it is here again.
+29:33 If 8 relative friends invite 5 people to you.
+29:37 You have to come.
+29:40 So, 3 more relative friends who will not invite them.
+29:46 Maybe, they will come to their house.
+29:49 We have not invited them.
+29:54 What do we do with that?
+29:56 I have not invited them.
+29:58 I have not invited them.
+30:00 I have not invited them.
+30:02 Why have they invited them?
+30:04 Why have they not invited me?
+30:06 So, what is the best way?
+30:08 If 4 non-relative friends invite 2 non-relative friends,
+30:12 then 2 of them will not invite them.
+30:14 They will come to their house.
+30:16 I have invited them.
+30:18 I have not invited them.
+30:20 I have not invited them.
+30:22 I do not know.
+30:24 So, the world will not be happy to you.
+30:26 You give them such parties.
+30:28 You do not have a party.
+30:30 People will say, they did not give the party.
+30:32 They will say, they gave a small party.
+30:35 If they give a big party,
+30:37 then the party was the party.
+30:39 But, they did not have the item to fill the house.
+30:42 You are welcome.
+30:44 You are welcome.
+30:46 Give the invitation.
+30:50 Love is love.
+30:51 You are happy to meet your friends.
+30:53 You are running away from here.
+30:57 The best way is that in a dub,
+31:00 we will write 8 relative friends names.
+31:03 We will make 8 cheats.
+31:05 We will make 5 cheats.
+31:07 And, we will make 8 messages.
+31:09 The 5 names will be written.
+31:11 We will write them down.
+31:13 You are welcome.
+31:15 The name of the person who did not get the name,
+31:17 he cannot complain to you.
+31:19 I did not get the name.
+31:21 Why are they?
+31:23 The child is saying,
+31:25 when the whole soul is not there,
+31:27 the body is half-solved.
+31:29 If I call a relative friend
+31:32 or a relative friend
+31:34 without any positive attitude,
+31:37 the 4 relative friends
+31:40 will make 4 cheats.
+31:43 And, put them in a dub.
+31:45 And, put them in a 2 cheats.
+31:47 So, I am taking 4 cheats.
+31:49 You are taking 4 cheats.
+31:51 The name of the person who did not get the name,
+31:54 if you are a calculation,
+31:56 the child is doing it.
+31:58 What is the 5th shot?
+32:00 What is the 8th shot?
+32:02 The 8th shot will be the 8th.
+32:05 You understand?
+32:07 The 8th shot will be the 8th shot.
+32:10 If you are a 8th shot,
+32:13 you will be able to calculate the 8th shot.
+32:16 The 4th shot is already small.
+32:19 There is no need to put any compliment.
+32:22 If you calculate it,
+32:24 you will get the calculation of 36.
+32:27 So, this is a very popular variety.
+32:33 This is the question.
+32:35 This is the pattern exam of this type of question.
+32:38 Ok?
+32:41 And, next question,
+32:42 next question,
+32:44 a similar question is in this study material.
+32:49 There is a question.
+32:52 A box contains 7 red balls.
+32:54 Imagine that I put 7 red balls in a box.
+32:58 6 white balls.
+33:01 6 white balls.
+33:03 And 4 blue balls.
+33:05 And, this question is,
+33:07 how many selections of the box are you going to choose?
+33:10 You have to select total 17 balls.
+33:14 How many balls?
+33:15 How many selections of 3 balls can be made?
+33:18 Total 3 balls are the number of balls.
+33:21 So, if I put 3 balls in the bag and put them in the bag,
+33:25 I will put 3 balls in the bag.
+33:27 And, I will tell you,
+33:29 what can be the case,
+33:31 3 red balls.
+33:33 You can think that you have 3 types of category.
+33:36 7 red balls means that you have 7 relative friends.
+33:40 6 white balls means that you have 6 relative friends.
+33:44 And, 4 black balls means that you have 4 office staff.
+33:50 The friend that is not in the category of your employees.
+33:54 And, you want to invite some people to some work.
+34:00 And, first of all, you should not have 3 red balls.
+34:03 I mean, you should have 3 relative friends.
+34:07 Look, you have a theme like the name of the brain.
+34:11 So, the total is 17 balls.
+34:15 17.
+34:16 I mean, what you have done is,
+34:18 you have made a 7-cheede and put them in a bag.
+34:21 7 red balls means that you have 7 relative friends.
+34:24 I have put them in a box.
+34:26 6 white balls means that you have 6 relative friends.
+34:29 You have to remove 3 cheats.
+34:31 And, what 3 cheats should be removed?
+34:33 You should remove 3 red balls.
+34:35 You tell me, if you remove 3 cheats,
+34:38 then you can remove 3 red balls.
+34:40 You can also remove 2 white balls.
+34:42 You can remove 1 white, 2 white, 1 white, 3 white, 2 white.
+34:46 You can also remove 2 white balls.
+34:48 We have a question,
+34:50 the first part is that you have 3 of 3.
+34:52 Look, I am reading the first part.
+34:54 The first part is that all 3 are red.
+34:57 I mean, 7 red balls means that you have 7 relative friends.
+35:07 I have put them in a bag.
+35:09 I have put 3 of them in a bag.
+35:12 3 of them in a bag.
+35:14 I am reading the 3 of them in a bag.
+35:16 I will remove 3 cheats.
+35:18 I will remove 3 cheats.
+35:19 Because I don't want this one.
+35:21 So, this one will be 7-cheede.
+35:25 Now, what happens in the second part?
+35:27 None of them is red.
+35:29 None of them is red means that you don't need to remove the red.
+35:31 You don't need to remove the red.
+35:32 Now, remove this one.
+35:33 So, the remaining 3 white balls can be removed.
+35:38 You can remove 3 white balls.
+35:39 You can remove 2 white balls.
+35:42 You can remove 3 cheats.
+35:44 You don't need to remove 3 cheats.
+35:46 You should remove the remaining one.
+35:49 You have put 6 white balls in a bag.
+35:51 You have put 7 red balls in a bag.
+35:54 You have to remove it because you don't need red.
+35:57 You will have to remove 3 cheats.
+35:59 So, 10-C-3.
+36:00 This will happen.
+36:01 The third case is that you can remove 3 cheats.
+36:04 1 of each color.
+36:08 1 of each color means that you have to remove 3 cheats.
+36:12 You have to remove 1 cheats.
+36:14 You have to remove 1 cheats.
+36:16 You have to remove 1 cheats.
+36:18 You have to remove 1 cheats.
+36:20 You have to remove 1 cheats.
+36:22 7-C-1.
+36:23 You have removed 1 cheats.
+36:24 You have removed 1 cheats.
+36:27 You have removed 1 cheats from a relative friend.
+36:29 1 of each color.
+36:30 The color of this color will be in the team.
+36:33 6-C-1.
+36:35 You have removed 1 cheats.
+36:37 4-C-1.
+36:39 You have removed 1 cheats.
+36:41 You have to select this one.
+36:44 Okay.
+36:45 This is a question.
+36:47 Let me give you an example.
+36:49 One of the specials of the fund.
+36:51 I will tell you that I will select this one.
+36:53 Let me give you an example.
+36:55 I have asked you about the complementary material.
+36:58 I have asked you about the complementary material.
+37:00 I have asked you about the complementary material.
+37:02 I have written this.
+37:03 18-C-R is equal to 18-C-R plus 2.
+37:10 You can find the combination of complementary material.
+37:13 You can find the combination of complementary material.
+37:15 You can find the combination of complementary material.
+37:19 You can find the combination of complementary material.
+37:23 The combination of complementary material,
+37:26 Whereas the combination should be added by any member of the choice.
+37:27 3-C-2.
+37:28 It is placed on whether there is a row and a row can be added.
+37:30 If I press the four such patterns to weight you may wonder,
+37:33 after I press the three patterns,
+37:36 I press it.
+37:38 If I press the fourêtre patterns and Sugay clouds,
+37:41 I will add two to two.
+37:45 So, I will get the top value, that is 18.
+37:49 The top value is 18, I will get 18.
+37:53 I will get 18.
+37:54 Okay.
+37:56 Now, add R and R here, 2R is equal to 16, 2R is equal to 8.
+38:02 R is equal to 8.
+38:04 This is the answer.
+38:06 Very good.
+38:07 You say, sir, I was trying to check my options.
+38:09 You can't say anything to me.
+38:10 You can say, I can't say anything to you.
+38:13 You can say, I can't say anything to you.
+38:16 You can say, I can't say anything to you.
+38:18 Let's see.
+38:19 Another question.
+38:20 I am telling you in a further form,
+38:22 A combination is a good combination.
+38:24 For a popular example,
+38:26 keep in mind,
+38:27 a more logical concept.
+38:31 A logic is that,
+38:32 a combination is for
+38:34 if you have NCR
+38:37 and a NCR minus is equal to B.
+38:40 That means, if there is a question in this format,
+38:43 you should have N in both the sides.
+38:47 You should have R in both the sides and R in the opposite direction.
+38:50 Now, R in the first one is equal to R in the second one.
+38:54 You will not be able to read it because of B in the opposite direction.
+38:58 You should have two values,
+39:00 one is equal to R and one is equal to R in the opposite direction.
+39:03 If you have 10,
+39:05 you will not be able to read it.
+39:07 It will become less.
+39:09 Now, you should understand that
+39:12 above N and N
+39:16 will become a combination.
+39:18 I don't mean to remember that
+39:21 N and N in the right side,
+39:23 N plus 1,
+39:24 I mean, give a bigger number.
+39:26 C.
+39:27 Obviously, R and R in the opposite direction,
+39:29 which is big, R,
+39:30 then the bigger one will be the same.
+39:32 I am giving you an example.
+39:34 You can also write a number.
+39:36 15C.
+39:37 7.
+39:38 Plus.
+39:39 15C.
+39:40 6.
+39:41 So, if you want to see,
+39:43 both the sides should be the same.
+39:46 So, above both the sides,
+39:48 15 and 15,
+39:50 it will become a combination.
+39:52 I mean, the formula is 16.
+39:54 Let's increase it.
+39:55 C.
+39:56 7 and 6 have a bigger value of which.
+39:59 7.
+40:00 So, this will be the formula.
+40:02 And in this way,
+40:04 you can write a number.
+40:06 I see this related to a number.
+40:08 Yes, let's see the number.
+40:10 But, let's do this.
+40:12 So, look, this is a number.
+40:14 This is a number.
+40:16 N minus 2.
+40:26 C.
+40:29 R minus 2.
+40:31 N minus 2 C.
+40:33 R minus 2.
+40:35 Plus.
+40:36 2 times of.
+40:38 N minus 2 C.
+40:40 R minus 1.
+40:42 And plus.
+40:44 Again, N minus 2 C.
+40:46 R.
+40:47 These three things are going to happen.
+40:49 N minus 2 C.
+40:51 These three things.
+40:53 If we do this,
+40:55 if we do this,
+40:58 we will solve it.
+41:00 We will simplify it.
+41:02 Finally, what will be the class?
+41:04 We will simplify it.
+41:06 It is up.
+41:08 I will not give you 4 options.
+41:10 See, we will simplify it.
+41:12 And I will show you the answer.
+41:14 So, you have to do this.
+41:16 This is written.
+41:17 N minus 2 C.
+41:18 R minus 2.
+41:19 Write it.
+41:20 Copy paste.
+41:21 N minus C2.
+41:23 R minus 2.
+41:24 Plus.
+41:25 This is written 2 times of.
+41:27 N minus 2 C.
+41:29 R minus 1.
+41:31 This is written 2 times of.
+41:33 N minus 2 C.
+41:34 R minus 1.
+41:35 And once again,
+41:36 N minus 2 C.
+41:38 R minus 1.
+41:39 Plus.
+41:40 And this is called N minus 2 C.
+41:42 This is the last one.
+41:43 Let me copy.
+41:44 See, I copied this.
+41:46 This is 2 times of this.
+41:48 So, 2 times of this.
+41:50 This means,
+41:51 you have taken 2 times of this.
+41:53 Okay, I will write it again.
+41:55 Now, let us move on.
+41:59 Take the information here.
+42:01 If we take these two jodes.
+42:05 So, I have also written a funder.
+42:07 The thing above is,
+42:09 the thing above is,
+42:10 it should be with it.
+42:11 Okay,
+42:12 N minus 2.
+42:13 And one is N minus 2.
+42:16 Sorry, R minus 2 is R minus 1.
+42:19 So, you have to know that
+42:21 R minus 2 is R minus 1.
+42:23 Who is in big trouble?
+42:25 If you do not know that
+42:27 R minus 2 is R minus 1,
+42:29 who is in big trouble?
+42:31 So, it is the same.
+42:33 N minus 2.
+42:35 N minus 2.
+42:37 So, both of them will be good.
+42:39 One is equal to 1.
+42:41 And one is equal to 1.
+42:43 I wrote this.
+42:45 If one is R,
+42:47 then the other is R minus 1.
+42:49 So, R minus 1 is also less than R minus 2.
+42:51 So, R minus 1 and R minus 2 is
+42:53 a big trouble.
+42:55 If you do not know,
+42:57 then assume someone from your age.
+42:59 N minus R is 10.
+43:01 So, this is 10 minus 2.
+43:03 And this is 10 minus 1.
+43:05 So, it is visible.
+43:07 Now, tell me, what was the format of this?
+43:09 The size of the top is also a big problem.
+43:11 So, N minus 2 is a big problem.
+43:13 plus 1.
+43:15 C.
+43:17 And now, I have told you.
+43:18 If R minus 2 and R minus 1 are big,
+43:20 then who is R minus 2 and R minus 1?
+43:22 Who is R minus 1?
+43:24 R minus 1 is a big problem.
+43:26 Plus.
+43:28 Similarly, let us see here.
+43:30 Let us see here.
+43:32 This is N minus 2.
+43:34 And this is N minus 2.
+43:36 In both N minus 2,
+43:38 these two are N minus 2 and N minus 2.
+43:40 And one is R minus 1 and one is R.
+43:44 Now, you can tell here that R minus 1 and R minus 1
+43:46 are big.
+43:47 So, what will happen on top?
+43:49 N minus 2 will increase one by one.
+43:51 N minus 2 plus 1 will increase.
+43:53 C.
+43:55 If one is R minus 1 and one is R,
+43:57 then who is R minus 1 and R is R in R?
+43:59 Who is R in R?
+44:01 So, R is R in R.
+44:03 So, R is R.
+44:05 So, from doing this,
+44:07 these two joints are made of green.
+44:09 Now, let us move on to these two.
+44:13 What are the differences?
+44:15 N minus 2 plus 1.
+44:17 What happens to N minus 1?
+44:19 C.
+44:21 R minus 1.
+44:23 Plus.
+44:25 This is N minus 2 plus 1.
+44:27 What does N minus 2 plus 1 mean?
+44:29 What is N minus 1?
+44:31 C.
+44:33 R.
+44:35 Now, we have to understand here.
+44:37 That one N minus 1 is up.
+44:41 This N minus 1 is up.
+44:44 Both are the same again.
+44:46 One R minus 1 is up and one R is up.
+44:50 So, obviously, R is up.
+44:52 Then, we have to apply the same property,
+44:54 which is up to now.
+44:56 So, the N minus 1 is up to two.
+44:58 If one is up to two, then it will increase.
+45:00 So, N minus 1 plus 1 will increase.
+45:02 C.
+45:04 If R minus 1 and R is up to two,
+45:06 then R will increase.
+45:08 Finally,
+45:10 N minus 1 plus 1 will increase.
+45:14 So, what will be the difference?
+45:16 N.
+45:18 C.
+45:20 So, in 4 options,
+45:22 finally, you will get an NCR written.
+45:24 What is the difference in the answer?
+45:26 In the second option,
+45:28 there are three differences.
+45:30 N minus 1CR will be written.
+45:32 Here, there will be a difference in the answer.
+45:34 NCR minus 1 will be written.
+45:36 There is a difference in the answer.
+45:38 So, in this way, you can understand
+45:42 that there is a very simple application.
+45:46 We have told you about this.
+45:48 There are some other questions about this.
+45:52 I am giving you a cover.
+45:54 As a simple question,
+45:57 in the form of number,
+45:59 the ICI study material is also there.
+46:01 Look, here,
+46:03 12C5 plus 2 times of
+46:06 12C4 plus
+46:10 12C3
+46:14 is equal to,
+46:15 look,
+46:16 DDI is equal to 14CX.
+46:18 And, you have to find the value of X.
+46:20 This time, you have to find the value of X.
+46:24 So, this time, the equation is given.
+46:26 There is something left side.
+46:28 There is something right side.
+46:30 You have to check the option again.
+46:32 You can do it, but
+46:34 I will suggest that you do not check the option.
+46:37 You can do it,
+46:39 you can focus on solving it.
+46:41 Because solving is very easy.
+46:43 You can solve it in less time.
+46:45 As I have told you,
+46:47 12C5 is equal to,
+46:49 12C5 plus 2 times of 12C4.
+46:53 You can write it in 12C4,
+46:58 12C4, 2 times of 12C4.
+47:01 I have written it twice.
+47:03 Plus,
+47:05 12C3 will be,
+47:07 is equal to,
+47:09 you can copy, paste the right side of the copy.
+47:12 Now, what is it?
+47:15 In two,
+47:16 you can write it in two.
+47:19 Okay?
+47:20 First, you have to write it twice of 12C4
+47:23 or twice of 12C4 twice.
+47:26 You have to write it twice.
+47:28 You can write it twice here,
+47:30 just like you do.
+47:32 If you want to write this 12 how would you write it?
+47:34 1 is equal to,
+47:36 then you will write itIGH at 1,
+47:38 and 16.
+47:40 5 and 4玔wave 5
+47:44 Suppose 1 was equal to,
+47:48 1%, if someone's serving has an equal time for 2C4
+47:52 orprin deficit treats the same as,
+47:55 yes,
+47:56 But here there is no confusion, it is not that 5 big, 5 will be given plus.
+48:01 Let us understand once again.
+48:03 12c 4 or 12c 3, definitely a big value, sorry, first 12 12 is the same,
+48:10 then 12 12, which will be 1 big, will be 13.
+48:13 And 4 or 3 which is written, this 4 or 3, 4 or 3, big value is 4.
+48:22 And if the big value is 4, then this 4 will be 4.
+48:25 What is equal to? 14c x.
+48:29 14c x will be.
+48:33 Now after this, you will see how both of these joints will be formed.
+48:39 Here there is 13, here is 13.
+48:42 If this 13 and 13 are formed, then 13 and 13 are formed.
+48:50 So what will be the 14, will be.
+48:53 C, C, 5 or 4, 5 or 4, which is a big value, 5 or 4 is a big value, 5 is the 5.
+49:03 And on the right side, your 14c x will be on the right side, 14c x.
+49:11 So 14c 5 or 14c x, if you compare the direct, then x value of the value 5,
+49:16 if you write x equal to 5 in today's option, then it is not right.
+49:20 But many times, x equal to 5 does not write in the option.
+49:23 Just to confuse you, and a non-optical one is added, so that more people
+49:29 x equal to 5 and if you stick to the non-optical one, then it is not given in 5 option.
+49:34 But if you do small things, then it can change its name a little, answer can change.
+49:39 But it will be added in the right option.
+49:42 Now, this compliment combination was taught, so if I write 14c 5 in compliment combination,
+49:48 then what happens to minus 5 from 14 to 9?
+49:51 And on the right side, it is a 14c x.
+49:54 If you compare, then x equal to 9 will be on the right side.
+49:57 So this answer is found in 4 options.
+49:59 You see, in the beginning, 5, as you have seen, the answer is 5.
+50:03 In 4 options, 5 does not show, then it is not given in the right option.
+50:06 If you do not see 5, then 9 will be on the right side.
+50:08 If you do not see 9, then 5 will be on the right side.
+50:10 Now, if you do not see, then 2 will be on the right side.
+50:13 2 will be on the right side, then it is very visible, very possible.
+50:16 And you do not see 2 will be on the right side.
+50:18 So, this question, you think that 2 will be on the right side, and 2 will be on the right side.
+50:26 So, in this way, you can understand one solution.
+50:33 After that, I will tell you two more questions about some permutation, combination, combination.
+50:41 A simple variety of combinations is that there is a question.
+50:48 It is very popular in a short example, I am covering it.
+50:52 A man has 5 friends.
+50:54 How many are a man's friends? 5.
+50:56 Okay, so, we have to count 5 friends.
+50:59 And he is the one who is the person who is not to count them.
+51:02 For that, he is making his own question, that he has 5 friends.
+51:06 How many ways can he invite one or more of his friends to dinner?
+51:12 And he is saying that he can make 5 or less less.
+51:17 One or more means that he can invite one or more to dinner.
+51:21 He can't say that he will organize dinner program, he will not invite anyone from 5.
+51:29 And then, he will invite someone from 5 to 5.
+51:36 At least, he will invite someone from 5 to 2.
+51:40 He can invite someone from 5 to 3.
+51:42 He can invite someone from 5 to 4.
+51:44 He can invite someone from 5 to 5.
+51:46 As a budget, as soon as possible.
+51:51 If there are 5 friends and there is zero invitation, he will invite someone from 5 to 2.
+51:58 If there are less parties, he will invite someone from 5.
+52:03 So, one way or another, he can invite 5 friends to dinner.
+52:09 He will invite someone from 5.
+52:13 So, not doing kitchen plays.
+52:16 He will invite someone from 5.
+52:18 He will invite someone from 5.
+52:20 He will invite someone from 5.
+52:21 他是 eat breakfast.
+52:23 He eat breakfast.
+52:26 He will invite everyone back to dinner.
+52:27 He will invite someone from 5 to 2.
+52:28 He will invite anyone from 5.
+52:29 He will invite everyone back to dinner.
+52:30 He will invite everyone back to dinner.
+52:33 And he will invite someone from 5.
+52:34 69.
+52:35 He will invite anyone from 5.
+52:38 activ lightweight element directly to partner milk.
+53:09 So, if you get 5, you can't call 6 people.
+53:12 So, if you get 5-6 people, you can't call 6 people.
+53:16 5-C-0 is not going to be able to reach 5-C.
+53:19 It's not possible that you are keeping the party in your home.
+53:23 Everyone is calling you.
+53:25 I have kept the party in my home.
+53:27 So, this is the foundation.
+53:29 But don't come here.
+53:31 When I was in the last 2 times,
+53:34 I was in the same team.
+53:36 You can say that you are the one who can keep the party in your home.
+53:41 But, I have written a question in my mind.
+53:48 One or more.
+53:49 I mean, I have to call the same friends.
+53:52 Now, you should calculate.
+53:54 5-C-1's value is 5.
+53:56 5-C-2's value is 10.
+53:59 5-C-3 is 10.
+54:02 I can wait and see.
+54:03 5-C-4 is 5.
+54:05 5-C-5 is 1.
+54:07 I can call the friends in 31 ways.
+54:11 I can party.
+54:12 This question is a short form of making a question.
+54:15 Whenever you have such a question,
+54:17 that you are not invited to every friend's mind.
+54:24 Or you will invite him or not.
+54:27 Now, you see, there is a lot of interesting things here.
+54:30 The first time I was inviting a politician to the party,
+54:34 I was invited to the party.
+54:36 I am going to the party here.
+54:38 You don't have to invite him.
+54:40 You are invited to the party.
+54:42 I mean, I have to ask you a question.
+54:44 If you have any questions,
+54:46 you can ask him.
+54:48 You have your first friend.
+54:51 You have already read his name.
+54:54 You will have two thoughts.
+54:56 Or you will call him or not.
+54:58 Now, you will call him and say that he is coming to the party.
+55:02 And you will not call him or not.
+55:04 You will call him and say that he is coming to the party.
+55:08 So, what party is going on?
+55:10 What is the friendship?
+55:12 What is the party going on?
+55:14 No, no.
+55:15 Now, you have already thought about your first friend's name.
+55:18 Now, you have to think about the four other friends's name.
+55:21 So, as soon as your second friend's name is called,
+55:24 you will have a friend in your mind.
+55:26 You will have two friends.
+55:28 You will have two friends.
+55:30 You will have two friends.
+55:32 I will ask you a question.
+55:34 You will have a total of three.
+55:36 He is a five-choice.
+55:38 I will not call him or not.
+55:40 You will have a thirty-choice.
+55:42 But, you will have a very dangerous choice in the thirty-choice.
+55:46 Which one?
+55:47 Invalid.
+55:48 I will not call anyone.
+55:50 In the thirty-choice case,
+55:52 I will not call anyone when you think that you are coming to the party.
+55:54 No, no.
+55:55 Why do you have to do this?
+55:57 I don't know anyone who thinks that I am not going to call anyone
+56:01 This question is not applicable to you.
+56:04 You can write in this question, you will have to call one or more of this friend.
+56:09 So, this is one, which case is it for?
+56:12 When you thought that you didn't even call it before,
+56:15 you didn't call it before and then you didn't call it before.
+56:17 I didn't even call it for four or five.
+56:20 Then, it will come.
+56:21 31.
+56:23 31.
+56:24 31.
+56:25 The answer is also from this.
+56:26 It is also from this.
+56:27 In one shot, when you have a question in one shot,
+56:31 then you can do two to the power n minus 1.
+56:34 If there is five friends, then two to the power 5 minus 1.
+56:38 If there are ten friends,
+56:40 tell me, if I am going to make all this for ten friends,
+56:43 I will call someone in ten.
+56:45 You mean ten, one.
+56:46 Then you call someone in ten.
+56:47 Then you call someone in ten.
+56:48 I will call you in ten.
+56:49 I will call you in ten.
+56:50 This is one ten.
+57:00 Then, you give нам in this way,
+57:02 two to the power 10 minus 1.
+57:04 If you give a two to the power 10,
+57:06 it is the one you want to do as a minus view.
+57:10 Then, you will be shot for this calculation.
+57:12 OK, three friends?
+57:13 You've got a lot of variety over.
+57:16 Keep those in mind.
+57:17 You can offer a surprise to this type of story.
+57:19 to make a story. So, this will take care of this way, you get a question like this.
+57:23 As I am reading a question, it is similar, the story has changed a bit, it is in the concept.
+57:28 It is written, the number of ways in which a person can choose one or more, one or more
+57:36 means, this word can be remembered one or more, that means, you have to remember one or
+57:39 one more. That means, less or less, you have to take one, you cannot do zero.
+57:45 It is written, the number of ways in which a person can choose one or more of the four electrical
+57:51 appliances, TV, refrigerator, washing machine, mobile.
+57:54 This is our friend, today's world, mobile is our best friend, television is also our
+58:01 best friend, AC is our best friend, refrigerator, refrigerator, washing machine, brother, all
+58:08 our friends. So, in four friends, we should invite someone, same sound, that four
+58:14 electrical appliances, four electrical appliances, you have to take less or less, one or more,
+58:19 you have to take less or two or three or four, to select.
+58:24 You have to select electrical appliances, same sound, that four friends, at least
+58:29 you have to invite someone, one or two. So, here four electrical appliances, then the short
+58:34 form will go to 2 to the power 4, then we have to invite someone, why are you doing the
+59:07 first electrical appliances, we have to invite someone, two or three electrical
+59:14 appliances, for the second one, we have to invite someone, three or four electrical appliances,
+59:21 four can not leave us, we have to take one or more electrical appliances, one or more
+59:26 or more electrical appliances. Let's go, kids, let's cover one more
+59:30 one more, I cover another one, last few minutes, in one hour, in one hour, in one hour,
+59:35 in one hour, like we have a geomotical shape, a polygon, in which there are n sides,
+59:42 there are three sides in triangle, there are four sides in the quadrilateral, you have a quadrilateral
+59:47 in which the quadrilateral is square, rectangle, all the quadrilateral, two diagonal
+59:53 can be diagonal, one, two, three, four, five, I take five sides, the other is the
+60:00 other side, how many polygonal, how many diagonal can be diagonal, one diagonal, you
+60:05 can take, you can take, two, three, four, five, so when number of sides, number of
+60:13 sides four, so number of diagonal, number of diagonal is also two, but when number of
+60:22 sides, the five is gone, so number of diagonal is gone, the five is gone, so
+60:29 sometimes I ask the exam, if there is one geomotical shape, in which there are so many
+60:34 sides, how many diagonal will I take, so right away, a friend of mine, remember, number of
+60:39 diagonal, number of diagonal in a polygon, how many are called polygon, triangle, quadrilateral,
+60:50 polygon, polygon, polygon, having n sides, having n sides, so if n sides say, n sides say,
+60:57 this will be the number of diagonal formula, n c 2 minus n, this is the
+61:06 idea, n c 2, I will not cover this video in the proof of formula, this is a little
+61:11 simplified, n into n minus 3 divided by 2, now you can see the number of diagonal,
+61:17 like I told you, in a quadrilateral, there are four sides, look in triangle and
+61:24 diagonal is there, you get the minimum diagonal, in a quadrilateral, so 4, then 4 minus
+61:31 3, 1 will be, so 4 will be, and 4 divided by 2 will be, you can check for pentagon,
+61:39 pentagon, you can check for pentagon, if I keep them, then 5 into 5 minus 3, so 5 into
+61:46 2 divided by 2, 2 to 2 will be, then 5 will be, now if the exam is done, find the number
+61:52 of diagonal in a decagon, having a decagon on the 10 side, so 10, keep here 10 minus 3
+61:58 and divide by 2, so 10 into 10 minus 3 means 7, 70 by 2, you get 35 diagonal,
+62:05 like this, you sometimes, number of diagonal, number of sides, you can see in the polygon,
+62:11 you can see the angle, the number of diagonal is so much, then tell me how many sides are in the polygon,
+62:16 so if you are a funder, then you can do this too, so friends, in this video, in a
+62:22 hour's revision video, I have tried to cover a lot of questions,
+62:30 many questions, many questions, many questions, many questions, many questions, many questions,
+62:32 you can make a video very good, you get them, in the next video, any other topic,
+62:36 any other new chapter, thanks.

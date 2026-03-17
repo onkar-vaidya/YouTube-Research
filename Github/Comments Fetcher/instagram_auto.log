@@ -1,0 +1,2295 @@
+2026-02-03 00:35:59,630 - Opening Instagram...
+2026-02-03 00:36:05,267 - ⚠ Not logged in. Please login now...
+2026-02-03 00:37:17,186 - 
+############################################################
+2026-02-03 00:37:17,186 - STARTING EXTRACTION: 43 profiles
+2026-02-03 00:37:17,186 - ############################################################
+
+2026-02-03 00:37:17,186 - 
+[1/43] houseofinteriors.co
+2026-02-03 00:37:17,186 - 
+============================================================
+2026-02-03 00:37:17,186 - Processing: @houseofinteriors.co
+2026-02-03 00:37:17,186 - ============================================================
+2026-02-03 00:37:23,097 -   Scrolling... (1/4)
+2026-02-03 00:37:25,107 -   Scrolling... (2/4)
+2026-02-03 00:37:27,116 -   Scrolling... (3/4)
+2026-02-03 00:37:29,123 -   Scrolling... (4/4)
+2026-02-03 00:37:29,129 -   ⚠ No reels found for @houseofinteriors.co
+2026-02-03 00:37:31,130 - 
+[2/43] rk_farnichar_latur_
+2026-02-03 00:37:31,130 - 
+============================================================
+2026-02-03 00:37:31,130 - Processing: @rk_farnichar_latur_
+2026-02-03 00:37:31,130 - ============================================================
+2026-02-03 00:37:36,790 -   Scrolling... (1/4)
+2026-02-03 00:37:38,799 -   Scrolling... (2/4)
+2026-02-03 00:37:40,806 -   Scrolling... (3/4)
+2026-02-03 00:37:42,816 -   Scrolling... (4/4)
+2026-02-03 00:37:42,818 -   ⚠ No reels found for @rk_farnichar_latur_
+2026-02-03 00:37:44,823 - 
+[3/43] _anshika.creations
+2026-02-03 00:37:44,824 - 
+============================================================
+2026-02-03 00:37:44,824 - Processing: @_anshika.creations
+2026-02-03 00:37:44,824 - ============================================================
+2026-02-03 00:37:50,416 -   Scrolling... (1/4)
+2026-02-03 00:37:52,422 -   Scrolling... (2/4)
+2026-02-03 00:37:54,433 -   Scrolling... (3/4)
+2026-02-03 00:37:54,438 -   ✗ Error processing @_anshika.creations: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,439 - 
+[4/43] crafty_flower__
+2026-02-03 00:37:54,439 - 
+============================================================
+2026-02-03 00:37:54,439 - Processing: @crafty_flower__
+2026-02-03 00:37:54,439 - ============================================================
+2026-02-03 00:37:54,440 -   ✗ Error processing @crafty_flower__: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,441 - 
+[5/43] gujjuartandcraft
+2026-02-03 00:37:54,441 - 
+============================================================
+2026-02-03 00:37:54,441 - Processing: @gujjuartandcraft
+2026-02-03 00:37:54,442 - ============================================================
+2026-02-03 00:37:54,443 -   ✗ Error processing @gujjuartandcraft: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,443 - 
+[6/43] softblush_noor
+2026-02-03 00:37:54,443 - 
+============================================================
+2026-02-03 00:37:54,443 - Processing: @softblush_noor
+2026-02-03 00:37:54,443 - ============================================================
+2026-02-03 00:37:54,444 -   ✗ Error processing @softblush_noor: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,444 - 
+[7/43] ugcbynidhi11
+2026-02-03 00:37:54,444 - 
+============================================================
+2026-02-03 00:37:54,444 - Processing: @ugcbynidhi11
+2026-02-03 00:37:54,444 - ============================================================
+2026-02-03 00:37:54,445 -   ✗ Error processing @ugcbynidhi11: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,445 - 
+[8/43] randi_richter
+2026-02-03 00:37:54,445 - 
+============================================================
+2026-02-03 00:37:54,445 - Processing: @randi_richter
+2026-02-03 00:37:54,445 - ============================================================
+2026-02-03 00:37:54,446 -   ✗ Error processing @randi_richter: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,446 - 
+[9/43] decorating__mi_casa
+2026-02-03 00:37:54,446 - 
+============================================================
+2026-02-03 00:37:54,446 - Processing: @decorating__mi_casa
+2026-02-03 00:37:54,447 - ============================================================
+2026-02-03 00:37:54,449 -   ✗ Error processing @decorating__mi_casa: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,449 - 
+[10/43] creativeshinn
+2026-02-03 00:37:54,449 - 
+============================================================
+2026-02-03 00:37:54,449 - Processing: @creativeshinn
+2026-02-03 00:37:54,449 - ============================================================
+2026-02-03 00:37:54,450 -   ✗ Error processing @creativeshinn: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,451 - 
+[11/43] _.radhikatiwari._
+2026-02-03 00:37:54,451 - 
+============================================================
+2026-02-03 00:37:54,451 - Processing: @_.radhikatiwari._
+2026-02-03 00:37:54,451 - ============================================================
+2026-02-03 00:37:54,452 -   ✗ Error processing @_.radhikatiwari._: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,452 - 
+[12/43] jasinyavanputten
+2026-02-03 00:37:54,452 - 
+============================================================
+2026-02-03 00:37:54,452 - Processing: @jasinyavanputten
+2026-02-03 00:37:54,452 - ============================================================
+2026-02-03 00:37:54,454 -   ✗ Error processing @jasinyavanputten: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,454 - 
+[13/43] surekhinteriorbyshubham_patil
+2026-02-03 00:37:54,454 - 
+============================================================
+2026-02-03 00:37:54,454 - Processing: @surekhinteriorbyshubham_patil
+2026-02-03 00:37:54,454 - ============================================================
+2026-02-03 00:37:54,455 -   ✗ Error processing @surekhinteriorbyshubham_patil: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,455 - 
+[14/43] omairdesigner
+2026-02-03 00:37:54,455 - 
+============================================================
+2026-02-03 00:37:54,455 - Processing: @omairdesigner
+2026-02-03 00:37:54,455 - ============================================================
+2026-02-03 00:37:54,456 -   ✗ Error processing @omairdesigner: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,456 - 
+[15/43] luxuriateworld
+2026-02-03 00:37:54,456 - 
+============================================================
+2026-02-03 00:37:54,456 - Processing: @luxuriateworld
+2026-02-03 00:37:54,456 - ============================================================
+2026-02-03 00:37:54,457 -   ✗ Error processing @luxuriateworld: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,457 - 
+[16/43] vk_passiondeco_officiel
+2026-02-03 00:37:54,457 - 
+============================================================
+2026-02-03 00:37:54,457 - Processing: @vk_passiondeco_officiel
+2026-02-03 00:37:54,457 - ============================================================
+2026-02-03 00:37:54,457 -   ✗ Error processing @vk_passiondeco_officiel: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,457 - 
+[17/43] chetna_r_corner
+2026-02-03 00:37:54,457 - 
+============================================================
+2026-02-03 00:37:54,457 - Processing: @chetna_r_corner
+2026-02-03 00:37:54,458 - ============================================================
+2026-02-03 00:37:54,459 -   ✗ Error processing @chetna_r_corner: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,459 - 
+[18/43] lipsadcraft
+2026-02-03 00:37:54,459 - 
+============================================================
+2026-02-03 00:37:54,459 - Processing: @lipsadcraft
+2026-02-03 00:37:54,459 - ============================================================
+2026-02-03 00:37:54,460 -   ✗ Error processing @lipsadcraft: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,460 - 
+[19/43] brickbrownofficial
+2026-02-03 00:37:54,460 - 
+============================================================
+2026-02-03 00:37:54,460 - Processing: @brickbrownofficial
+2026-02-03 00:37:54,460 - ============================================================
+2026-02-03 00:37:54,461 -   ✗ Error processing @brickbrownofficial: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,461 - 
+[20/43] youngnagisa
+2026-02-03 00:37:54,461 - 
+============================================================
+2026-02-03 00:37:54,461 - Processing: @youngnagisa
+2026-02-03 00:37:54,461 - ============================================================
+2026-02-03 00:37:54,461 -   ✗ Error processing @youngnagisa: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,461 - 
+[21/43] klk.interiors
+2026-02-03 00:37:54,461 - 
+============================================================
+2026-02-03 00:37:54,462 - Processing: @klk.interiors
+2026-02-03 00:37:54,462 - ============================================================
+2026-02-03 00:37:54,462 -   ✗ Error processing @klk.interiors: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,462 - 
+[22/43] lacasadiclaudia2022
+2026-02-03 00:37:54,462 - 
+============================================================
+2026-02-03 00:37:54,462 - Processing: @lacasadiclaudia2022
+2026-02-03 00:37:54,462 - ============================================================
+2026-02-03 00:37:54,463 -   ✗ Error processing @lacasadiclaudia2022: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,463 - 
+[23/43] stylewithanku
+2026-02-03 00:37:54,463 - 
+============================================================
+2026-02-03 00:37:54,463 - Processing: @stylewithanku
+2026-02-03 00:37:54,463 - ============================================================
+2026-02-03 00:37:54,463 -   ✗ Error processing @stylewithanku: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,463 - 
+[24/43] peaches.and.glow
+2026-02-03 00:37:54,463 - 
+============================================================
+2026-02-03 00:37:54,463 - Processing: @peaches.and.glow
+2026-02-03 00:37:54,464 - ============================================================
+2026-02-03 00:37:54,464 -   ✗ Error processing @peaches.and.glow: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,464 - 
+[25/43] interiorswithbecky
+2026-02-03 00:37:54,464 - 
+============================================================
+2026-02-03 00:37:54,464 - Processing: @interiorswithbecky
+2026-02-03 00:37:54,465 - ============================================================
+2026-02-03 00:37:54,465 -   ✗ Error processing @interiorswithbecky: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,466 - 
+[26/43] deeps_craft
+2026-02-03 00:37:54,466 - 
+============================================================
+2026-02-03 00:37:54,466 - Processing: @deeps_craft
+2026-02-03 00:37:54,466 - ============================================================
+2026-02-03 00:37:54,466 -   ✗ Error processing @deeps_craft: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,466 - 
+[27/43] cameliadiycraft
+2026-02-03 00:37:54,466 - 
+============================================================
+2026-02-03 00:37:54,466 - Processing: @cameliadiycraft
+2026-02-03 00:37:54,466 - ============================================================
+2026-02-03 00:37:54,467 -   ✗ Error processing @cameliadiycraft: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,467 - 
+[28/43] memories_insite
+2026-02-03 00:37:54,467 - 
+============================================================
+2026-02-03 00:37:54,467 - Processing: @memories_insite
+2026-02-03 00:37:54,467 - ============================================================
+2026-02-03 00:37:54,468 -   ✗ Error processing @memories_insite: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,468 - 
+[29/43] riyascreativecorner
+2026-02-03 00:37:54,468 - 
+============================================================
+2026-02-03 00:37:54,468 - Processing: @riyascreativecorner
+2026-02-03 00:37:54,468 - ============================================================
+2026-02-03 00:37:54,468 -   ✗ Error processing @riyascreativecorner: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,468 - 
+[30/43] gulnoorhomes
+2026-02-03 00:37:54,468 - 
+============================================================
+2026-02-03 00:37:54,468 - Processing: @gulnoorhomes
+2026-02-03 00:37:54,468 - ============================================================
+2026-02-03 00:37:54,469 -   ✗ Error processing @gulnoorhomes: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,469 - 
+[31/43] thecraftcardio
+2026-02-03 00:37:54,469 - 
+============================================================
+2026-02-03 00:37:54,469 - Processing: @thecraftcardio
+2026-02-03 00:37:54,469 - ============================================================
+2026-02-03 00:37:54,470 -   ✗ Error processing @thecraftcardio: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,470 - 
+[32/43] ourlittlepieceofidahome
+2026-02-03 00:37:54,470 - 
+============================================================
+2026-02-03 00:37:54,470 - Processing: @ourlittlepieceofidahome
+2026-02-03 00:37:54,470 - ============================================================
+2026-02-03 00:37:54,470 -   ✗ Error processing @ourlittlepieceofidahome: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,470 - 
+[33/43] dailyoriginalvids
+2026-02-03 00:37:54,470 - 
+============================================================
+2026-02-03 00:37:54,470 - Processing: @dailyoriginalvids
+2026-02-03 00:37:54,470 - ============================================================
+2026-02-03 00:37:54,471 -   ✗ Error processing @dailyoriginalvids: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,471 - 
+[34/43] navid_metal_wood
+2026-02-03 00:37:54,471 - 
+============================================================
+2026-02-03 00:37:54,471 - Processing: @navid_metal_wood
+2026-02-03 00:37:54,471 - ============================================================
+2026-02-03 00:37:54,471 -   ✗ Error processing @navid_metal_wood: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,472 - 
+[35/43] want.zamora
+2026-02-03 00:37:54,472 - 
+============================================================
+2026-02-03 00:37:54,472 - Processing: @want.zamora
+2026-02-03 00:37:54,472 - ============================================================
+2026-02-03 00:37:54,472 -   ✗ Error processing @want.zamora: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,472 - 
+[36/43] green_decorzone
+2026-02-03 00:37:54,472 - 
+============================================================
+2026-02-03 00:37:54,472 - Processing: @green_decorzone
+2026-02-03 00:37:54,472 - ============================================================
+2026-02-03 00:37:54,473 -   ✗ Error processing @green_decorzone: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,473 - 
+[37/43] interior_xpressions
+2026-02-03 00:37:54,473 - 
+============================================================
+2026-02-03 00:37:54,473 - Processing: @interior_xpressions
+2026-02-03 00:37:54,473 - ============================================================
+2026-02-03 00:37:54,473 -   ✗ Error processing @interior_xpressions: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,473 - 
+[38/43] homesajawat
+2026-02-03 00:37:54,473 - 
+============================================================
+2026-02-03 00:37:54,473 - Processing: @homesajawat
+2026-02-03 00:37:54,473 - ============================================================
+2026-02-03 00:37:54,473 -   ✗ Error processing @homesajawat: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,475 - 
+[39/43] ahouse_to_myhome
+2026-02-03 00:37:54,475 - 
+============================================================
+2026-02-03 00:37:54,475 - Processing: @ahouse_to_myhome
+2026-02-03 00:37:54,475 - ============================================================
+2026-02-03 00:37:54,476 -   ✗ Error processing @ahouse_to_myhome: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,476 - 
+[40/43] the.quirkartforhome
+2026-02-03 00:37:54,476 - 
+============================================================
+2026-02-03 00:37:54,476 - Processing: @the.quirkartforhome
+2026-02-03 00:37:54,476 - ============================================================
+2026-02-03 00:37:54,476 -   ✗ Error processing @the.quirkartforhome: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,476 - 
+[41/43] kayla.amme
+2026-02-03 00:37:54,476 - 
+============================================================
+2026-02-03 00:37:54,476 - Processing: @kayla.amme
+2026-02-03 00:37:54,476 - ============================================================
+2026-02-03 00:37:54,477 -   ✗ Error processing @kayla.amme: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,477 - 
+[42/43] explore_home_inspo
+2026-02-03 00:37:54,477 - 
+============================================================
+2026-02-03 00:37:54,477 - Processing: @explore_home_inspo
+2026-02-03 00:37:54,477 - ============================================================
+2026-02-03 00:37:54,477 -   ✗ Error processing @explore_home_inspo: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,477 - 
+[43/43] pallavi.sonowal
+2026-02-03 00:37:54,477 - 
+============================================================
+2026-02-03 00:37:54,477 - Processing: @pallavi.sonowal
+2026-02-03 00:37:54,477 - ============================================================
+2026-02-03 00:37:54,478 -   ✗ Error processing @pallavi.sonowal: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.110)
+Stacktrace:
+0   chromedriver                        0x00000001048f6fd4 cxxbridge1$str$ptr + 3095476
+1   chromedriver                        0x00000001048ef3ec cxxbridge1$str$ptr + 3063756
+2   chromedriver                        0x00000001043d283c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75008
+3   chromedriver                        0x00000001043ab334 chromedriver + 160564
+4   chromedriver                        0x0000000104444c34 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 542968
+5   chromedriver                        0x000000010445ab24 _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 632808
+6   chromedriver                        0x000000010441006c _RNvCs5DBLTqoOdVp_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 326960
+7   chromedriver                        0x00000001048b55dc cxxbridge1$str$ptr + 2826684
+8   chromedriver                        0x00000001048b8d1c cxxbridge1$str$ptr + 2840828
+9   chromedriver                        0x000000010489abec cxxbridge1$str$ptr + 2717644
+10  chromedriver                        0x00000001048b95a0 cxxbridge1$str$ptr + 2843008
+11  chromedriver                        0x000000010488acc4 cxxbridge1$str$ptr + 2652324
+12  chromedriver                        0x00000001048dda9c cxxbridge1$str$ptr + 2991740
+13  chromedriver                        0x00000001048ddc18 cxxbridge1$str$ptr + 2992120
+14  chromedriver                        0x00000001048ef044 cxxbridge1$str$ptr + 3062820
+15  libsystem_pthread.dylib             0x000000019fed9c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019fed4ba8 thread_start + 8
+
+2026-02-03 00:37:54,478 - 
+############################################################
+2026-02-03 00:37:54,478 - EXTRACTION COMPLETE!
+2026-02-03 00:37:54,478 - Total videos collected: 0
+2026-02-03 00:37:54,478 - ############################################################
+
+2026-02-03 00:37:54,478 - No results to save!
+2026-02-03 00:38:07,718 - Opening Instagram...
+2026-02-03 00:38:12,828 - ⚠ Not logged in. Please login now...
+2026-02-03 00:38:32,793 - 
+############################################################
+2026-02-03 00:38:32,794 - STARTING EXTRACTION: 43 profiles
+2026-02-03 00:38:32,794 - ############################################################
+
+2026-02-03 00:38:32,794 - 
+[1/43] houseofinteriors.co
+2026-02-03 00:38:32,794 - 
+============================================================
+2026-02-03 00:38:32,794 - Processing: @houseofinteriors.co
+2026-02-03 00:38:32,794 - ============================================================
+2026-02-03 00:38:38,841 -   Scrolling... (1/4)
+2026-02-03 00:38:40,866 -   Scrolling... (2/4)
+2026-02-03 00:38:42,872 -   Scrolling... (3/4)
+2026-02-03 00:38:44,886 -   Scrolling... (4/4)
+2026-02-03 00:38:44,893 -   ⚠ No reels found for @houseofinteriors.co
+2026-02-03 00:38:46,895 - 
+[2/43] rk_farnichar_latur_
+2026-02-03 00:38:46,895 - 
+============================================================
+2026-02-03 00:38:46,896 - Processing: @rk_farnichar_latur_
+2026-02-03 00:38:46,896 - ============================================================
+2026-02-03 00:38:53,052 -   Scrolling... (1/4)
+2026-02-03 00:38:55,061 -   Scrolling... (2/4)
+2026-02-03 00:38:57,068 -   Scrolling... (3/4)
+2026-02-03 00:38:59,078 -   Scrolling... (4/4)
+2026-02-03 00:38:59,083 -   ⚠ No reels found for @rk_farnichar_latur_
+2026-02-03 00:39:01,083 - 
+[3/43] _anshika.creations
+2026-02-03 00:39:01,084 - 
+============================================================
+2026-02-03 00:39:01,084 - Processing: @_anshika.creations
+2026-02-03 00:39:01,084 - ============================================================
+2026-02-03 00:39:07,019 -   Scrolling... (1/4)
+2026-02-03 00:39:09,043 -   Scrolling... (2/4)
+2026-02-03 00:39:11,056 -   Scrolling... (3/4)
+2026-02-03 00:39:13,069 -   Scrolling... (4/4)
+2026-02-03 00:39:13,072 -   ⚠ No reels found for @_anshika.creations
+2026-02-03 00:39:15,072 - 
+[4/43] crafty_flower__
+2026-02-03 00:39:15,072 - 
+============================================================
+2026-02-03 00:39:15,072 - Processing: @crafty_flower__
+2026-02-03 00:39:15,072 - ============================================================
+2026-02-03 00:39:20,999 -   Scrolling... (1/4)
+2026-02-03 00:39:23,007 -   Scrolling... (2/4)
+2026-02-03 00:39:25,009 -   Scrolling... (3/4)
+2026-02-03 00:39:27,019 -   Scrolling... (4/4)
+2026-02-03 00:39:27,026 -   ⚠ No reels found for @crafty_flower__
+2026-02-03 00:39:29,028 - 
+[5/43] gujjuartandcraft
+2026-02-03 00:39:29,028 - 
+============================================================
+2026-02-03 00:39:29,028 - Processing: @gujjuartandcraft
+2026-02-03 00:39:29,028 - ============================================================
+2026-02-03 00:39:34,744 -   Scrolling... (1/4)
+2026-02-03 00:39:36,754 -   Scrolling... (2/4)
+2026-02-03 00:39:38,761 -   Scrolling... (3/4)
+2026-02-03 00:39:40,783 -   Scrolling... (4/4)
+2026-02-03 00:39:40,788 -   ⚠ No reels found for @gujjuartandcraft
+2026-02-03 00:39:42,794 - 
+[6/43] softblush_noor
+2026-02-03 00:39:42,794 - 
+============================================================
+2026-02-03 00:39:42,794 - Processing: @softblush_noor
+2026-02-03 00:39:42,794 - ============================================================
+2026-02-03 00:39:48,755 -   Scrolling... (1/4)
+2026-02-03 00:39:50,766 -   Scrolling... (2/4)
+2026-02-03 00:39:52,772 -   Scrolling... (3/4)
+2026-02-03 00:39:54,784 -   Scrolling... (4/4)
+2026-02-03 00:39:54,788 -   ⚠ No reels found for @softblush_noor
+2026-02-03 00:39:56,793 - 
+[7/43] ugcbynidhi11
+2026-02-03 00:39:56,794 - 
+============================================================
+2026-02-03 00:39:56,794 - Processing: @ugcbynidhi11
+2026-02-03 00:39:56,794 - ============================================================
+2026-02-03 00:40:02,516 -   Scrolling... (1/4)
+2026-02-03 00:40:04,525 -   Scrolling... (2/4)
+2026-02-03 00:40:04,790 - 
+
+Stopped by user
+2026-02-03 00:40:04,790 - No results to save!
+2026-02-03 00:40:14,303 - Opening Instagram...
+2026-02-03 00:40:19,437 - ⚠ Not logged in. Please login now...
+2026-02-03 00:40:19,438 - 
+############################################################
+2026-02-03 00:40:19,438 - STARTING EXTRACTION: 43 profiles
+2026-02-03 00:40:19,438 - ############################################################
+
+2026-02-03 00:40:19,438 - 
+[1/43] houseofinteriors.co
+2026-02-03 00:40:19,438 - 
+============================================================
+2026-02-03 00:40:19,438 - Processing: @houseofinteriors.co
+2026-02-03 00:40:19,438 - ============================================================
+2026-02-03 00:40:25,137 -   Scrolling... (1) - Height: 858
+2026-02-03 00:40:27,147 -   Scrolling... (2) - Height: 858
+2026-02-03 00:40:27,147 -   ✓ Reached bottom after 2 scrolls
+2026-02-03 00:40:27,150 -   ⚠ No reels found for @houseofinteriors.co
+2026-02-03 00:40:29,155 - 
+[2/43] rk_farnichar_latur_
+2026-02-03 00:40:29,155 - 
+============================================================
+2026-02-03 00:40:29,155 - Processing: @rk_farnichar_latur_
+2026-02-03 00:40:29,155 - ============================================================
+2026-02-03 00:40:33,020 - 
+
+Stopped by user
+2026-02-03 00:40:33,020 - No results to save!
+2026-02-03 00:40:34,876 - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x106496900>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/211299dd3c205952504aa448cc9033fa
+2026-02-03 00:40:34,877 - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x106554190>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/211299dd3c205952504aa448cc9033fa
+2026-02-03 00:40:34,878 - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x106554410>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/211299dd3c205952504aa448cc9033fa
+2026-02-03 00:40:41,348 - Opening Instagram...
+2026-02-03 00:40:46,483 - ⚠ Not logged in. Please login now...
+2026-02-03 00:41:11,287 - 
+############################################################
+2026-02-03 00:41:11,287 - STARTING EXTRACTION: 43 profiles
+2026-02-03 00:41:11,287 - ############################################################
+
+2026-02-03 00:41:11,287 - 
+[1/43] houseofinteriors.co
+2026-02-03 00:41:11,287 - 
+============================================================
+2026-02-03 00:41:11,287 - Processing: @houseofinteriors.co
+2026-02-03 00:41:11,287 - ============================================================
+2026-02-03 00:41:17,108 -   Scrolling... (1) - Height: 4371
+2026-02-03 00:41:19,119 -   Scrolling... (2) - Height: 6214
+2026-02-03 00:41:21,124 -   Scrolling... (3) - Height: 8058
+2026-02-03 00:41:23,128 -   Scrolling... (4) - Height: 8058
+2026-02-03 00:41:23,128 -   ✓ Reached bottom after 4 scrolls
+2026-02-03 00:41:23,130 -   ⚠ No reels found for @houseofinteriors.co
+2026-02-03 00:41:25,135 - 
+[2/43] rk_farnichar_latur_
+2026-02-03 00:41:25,135 - 
+============================================================
+2026-02-03 00:41:25,135 - Processing: @rk_farnichar_latur_
+2026-02-03 00:41:25,135 - ============================================================
+2026-02-03 00:41:30,916 -   Scrolling... (1) - Height: 3907
+2026-02-03 00:41:32,928 -   Scrolling... (2) - Height: 3907
+2026-02-03 00:41:32,929 -   ✓ Reached bottom after 2 scrolls
+2026-02-03 00:41:32,933 -   ⚠ No reels found for @rk_farnichar_latur_
+2026-02-03 00:41:34,934 - 
+[3/43] _anshika.creations
+2026-02-03 00:41:34,934 - 
+============================================================
+2026-02-03 00:41:34,934 - Processing: @_anshika.creations
+2026-02-03 00:41:34,934 - ============================================================
+2026-02-03 00:41:40,674 -   Scrolling... (1) - Height: 4357
+2026-02-03 00:41:42,680 -   Scrolling... (2) - Height: 6200
+2026-02-03 00:41:44,690 -   Scrolling... (3) - Height: 8043
+2026-02-03 00:41:46,696 -   Scrolling... (4) - Height: 9074
+2026-02-03 00:41:48,705 -   Scrolling... (5) - Height: 9886
+2026-02-03 00:41:50,711 -   Scrolling... (6) - Height: 11729
+2026-02-03 00:41:52,721 -   Scrolling... (7) - Height: 13572
+2026-02-03 00:41:54,731 -   Scrolling... (8) - Height: 15415
+2026-02-03 00:41:56,740 -   Scrolling... (9) - Height: 17257
+2026-02-03 00:41:58,749 -   Scrolling... (10) - Height: 18179
+2026-02-03 00:42:00,756 -   Scrolling... (11) - Height: 18179
+2026-02-03 00:42:00,756 -   ✓ Reached bottom after 11 scrolls
+2026-02-03 00:42:00,758 -   ⚠ No reels found for @_anshika.creations
+2026-02-03 00:42:02,758 - 
+[4/43] crafty_flower__
+2026-02-03 00:42:02,758 - 
+============================================================
+2026-02-03 00:42:02,758 - Processing: @crafty_flower__
+2026-02-03 00:42:02,758 - ============================================================
+2026-02-03 00:42:08,570 -   Scrolling... (1) - Height: 4206
+2026-02-03 00:42:10,580 -   Scrolling... (2) - Height: 6049
+2026-02-03 00:42:12,591 -   Scrolling... (3) - Height: 7892
+2026-02-03 00:42:14,602 -   Scrolling... (4) - Height: 8353
+2026-02-03 00:42:16,615 -   Scrolling... (5) - Height: 8353
+2026-02-03 00:42:16,615 -   ✓ Reached bottom after 5 scrolls
+2026-02-03 00:42:16,619 -   ⚠ No reels found for @crafty_flower__
+2026-02-03 00:42:18,621 - 
+[5/43] gujjuartandcraft
+2026-02-03 00:42:18,621 - 
+============================================================
+2026-02-03 00:42:18,621 - Processing: @gujjuartandcraft
+2026-02-03 00:42:18,621 - ============================================================
+2026-02-03 00:42:24,426 -   Scrolling... (1) - Height: 4206
+2026-02-03 00:42:26,436 -   Scrolling... (2) - Height: 6049
+2026-02-03 00:42:28,448 -   Scrolling... (3) - Height: 7892
+2026-02-03 00:42:30,460 -   Scrolling... (4) - Height: 9735
+2026-02-03 00:42:32,466 -   Scrolling... (5) - Height: 11578
+2026-02-03 00:42:34,472 -   Scrolling... (6) - Height: 13421
+2026-02-03 00:42:36,480 -   Scrolling... (7) - Height: 16294
+2026-02-03 00:42:38,487 -   Scrolling... (8) - Height: 17106
+2026-02-03 00:42:40,496 -   Scrolling... (9) - Height: 18949
+2026-02-03 00:42:42,505 -   Scrolling... (10) - Height: 20792
+2026-02-03 00:42:44,515 -   Scrolling... (11) - Height: 16383
+2026-02-03 00:42:46,522 -   Scrolling... (12) - Height: 16383
+2026-02-03 00:42:46,522 -   ✓ Reached bottom after 12 scrolls
+2026-02-03 00:42:46,524 -   ⚠ No reels found for @gujjuartandcraft
+2026-02-03 00:42:48,527 - 
+[6/43] softblush_noor
+2026-02-03 00:42:48,527 - 
+============================================================
+2026-02-03 00:42:48,527 - Processing: @softblush_noor
+2026-02-03 00:42:48,527 - ============================================================
+2026-02-03 00:42:54,344 -   Scrolling... (1) - Height: 3224
+2026-02-03 00:42:56,353 -   Scrolling... (2) - Height: 4494
+2026-02-03 00:42:58,375 -   Scrolling... (3) - Height: 5764
+2026-02-03 00:43:00,384 -   Scrolling... (4) - Height: 5764
+2026-02-03 00:43:00,384 -   ✓ Reached bottom after 4 scrolls
+2026-02-03 00:43:00,388 -   ⚠ No reels found for @softblush_noor
+2026-02-03 00:43:02,390 - 
+[7/43] ugcbynidhi11
+2026-02-03 00:43:02,390 - 
+============================================================
+2026-02-03 00:43:02,390 - Processing: @ugcbynidhi11
+2026-02-03 00:43:02,390 - ============================================================
+2026-02-03 00:43:08,201 -   Scrolling... (1) - Height: 3224
+2026-02-03 00:43:10,221 -   Scrolling... (2) - Height: 4494
+2026-02-03 00:43:12,233 -   Scrolling... (3) - Height: 5763
+2026-02-03 00:43:14,243 -   Scrolling... (4) - Height: 7033
+2026-02-03 00:43:16,268 -   Scrolling... (5) - Height: 8302
+2026-02-03 00:43:18,281 -   Scrolling... (6) - Height: 9572
+2026-02-03 00:43:20,291 -   Scrolling... (7) - Height: 9572
+2026-02-03 00:43:20,291 -   ✓ Reached bottom after 7 scrolls
+2026-02-03 00:43:20,295 -   ⚠ No reels found for @ugcbynidhi11
+2026-02-03 00:43:22,296 - 
+[8/43] randi_richter
+2026-02-03 00:43:22,296 - 
+============================================================
+2026-02-03 00:43:22,296 - Processing: @randi_richter
+2026-02-03 00:43:22,297 - ============================================================
+2026-02-03 00:43:28,159 -   Scrolling... (1) - Height: 3206
+2026-02-03 00:43:30,176 -   Scrolling... (2) - Height: 4476
+2026-02-03 00:43:32,188 -   Scrolling... (3) - Height: 5745
+2026-02-03 00:43:34,199 -   Scrolling... (4) - Height: 7015
+2026-02-03 00:43:36,209 -   Scrolling... (5) - Height: 8284
+2026-02-03 00:43:38,225 -   Scrolling... (6) - Height: 9554
+2026-02-03 00:43:40,238 -   Scrolling... (7) - Height: 10823
+2026-02-03 00:43:42,249 -   Scrolling... (8) - Height: 12093
+2026-02-03 00:43:44,265 -   Scrolling... (9) - Height: 13362
+2026-02-03 00:43:46,275 -   Scrolling... (10) - Height: 14631
+2026-02-03 00:43:48,282 -   Scrolling... (11) - Height: 15901
+2026-02-03 00:43:50,290 -   Scrolling... (12) - Height: 17170
+2026-02-03 00:43:52,301 -   Scrolling... (13) - Height: 18440
+2026-02-03 00:43:54,314 -   Scrolling... (14) - Height: 19709
+2026-02-03 00:43:56,324 -   Scrolling... (15) - Height: 20979
+2026-02-03 00:43:58,333 -   Scrolling... (16) - Height: 22248
+2026-02-03 00:44:00,346 -   Scrolling... (17) - Height: 23518
+2026-02-03 00:44:02,358 -   Scrolling... (18) - Height: 24787
+2026-02-03 00:44:04,367 -   Scrolling... (19) - Height: 26056
+2026-02-03 00:44:06,374 -   Scrolling... (20) - Height: 27326
+2026-02-03 00:44:06,378 -   ⚠ No reels found for @randi_richter
+2026-02-03 00:44:08,383 - 
+[9/43] decorating__mi_casa
+2026-02-03 00:44:08,384 - 
+============================================================
+2026-02-03 00:44:08,384 - Processing: @decorating__mi_casa
+2026-02-03 00:44:08,384 - ============================================================
+2026-02-03 00:44:14,170 -   Scrolling... (1) - Height: 2873
+2026-02-03 00:44:16,190 -   Scrolling... (2) - Height: 4143
+2026-02-03 00:44:18,198 -   Scrolling... (3) - Height: 5412
+2026-02-03 00:44:20,209 -   Scrolling... (4) - Height: 6682
+2026-02-03 00:44:22,217 -   Scrolling... (5) - Height: 7951
+2026-02-03 00:44:24,232 -   Scrolling... (6) - Height: 9215
+2026-02-03 00:44:26,243 -   Scrolling... (7) - Height: 9220
+2026-02-03 00:44:28,250 -   Scrolling... (8) - Height: 10490
+2026-02-03 00:44:30,258 -   Scrolling... (9) - Height: 11759
+2026-02-03 00:44:32,270 -   Scrolling... (10) - Height: 13023
+2026-02-03 00:44:34,284 -   Scrolling... (11) - Height: 13029
+2026-02-03 00:44:36,301 -   Scrolling... (12) - Height: 14298
+2026-02-03 00:44:38,318 -   Scrolling... (13) - Height: 15568
+2026-02-03 00:44:40,331 -   Scrolling... (14) - Height: 16837
+2026-02-03 00:44:42,341 -   Scrolling... (15) - Height: 18107
+2026-02-03 00:44:44,350 -   Scrolling... (16) - Height: 19376
+2026-02-03 00:44:46,361 -   Scrolling... (17) - Height: 20645
+2026-02-03 00:44:48,374 -   Scrolling... (18) - Height: 21915
+2026-02-03 00:44:50,384 -   Scrolling... (19) - Height: 23184
+2026-02-03 00:44:52,396 -   Scrolling... (20) - Height: 24454
+2026-02-03 00:44:52,400 -   ⚠ No reels found for @decorating__mi_casa
+2026-02-03 00:44:54,405 - 
+[10/43] creativeshinn
+2026-02-03 00:44:54,405 - 
+============================================================
+2026-02-03 00:44:54,406 - Processing: @creativeshinn
+2026-02-03 00:44:54,406 - ============================================================
+2026-02-03 00:45:00,244 -   Scrolling... (1) - Height: 3252
+2026-02-03 00:45:02,251 -   Scrolling... (2) - Height: 4522
+2026-02-03 00:45:04,274 -   Scrolling... (3) - Height: 5791
+2026-02-03 00:45:06,316 -   Scrolling... (4) - Height: 7061
+2026-02-03 00:45:08,338 -   Scrolling... (5) - Height: 8330
+2026-02-03 00:45:10,355 -   Scrolling... (6) - Height: 9600
+2026-02-03 00:45:12,373 -   Scrolling... (7) - Height: 10869
+2026-02-03 00:45:14,381 -   Scrolling... (8) - Height: 12139
+2026-02-03 00:45:16,393 -   Scrolling... (9) - Height: 13408
+2026-02-03 00:45:18,407 -   Scrolling... (10) - Height: 14677
+2026-02-03 00:45:20,416 -   Scrolling... (11) - Height: 15947
+2026-02-03 00:45:22,433 -   Scrolling... (12) - Height: 17216
+2026-02-03 00:45:24,450 -   Scrolling... (13) - Height: 18486
+2026-02-03 00:45:26,473 -   Scrolling... (14) - Height: 19755
+2026-02-03 00:45:28,483 -   Scrolling... (15) - Height: 21025
+2026-02-03 00:45:30,494 -   Scrolling... (16) - Height: 22294
+2026-02-03 00:45:32,501 -   Scrolling... (17) - Height: 23564
+2026-02-03 00:45:34,514 -   Scrolling... (18) - Height: 24827
+2026-02-03 00:45:36,523 -   Scrolling... (19) - Height: 24833
+2026-02-03 00:45:38,537 -   Scrolling... (20) - Height: 26102
+2026-02-03 00:45:38,541 -   ⚠ No reels found for @creativeshinn
+2026-02-03 00:45:40,546 - 
+[11/43] _.radhikatiwari._
+2026-02-03 00:45:40,546 - 
+============================================================
+2026-02-03 00:45:40,547 - Processing: @_.radhikatiwari._
+2026-02-03 00:45:40,547 - ============================================================
+2026-02-03 00:45:46,902 -   Scrolling... (1) - Height: 3228
+2026-02-03 00:45:48,920 -   Scrolling... (2) - Height: 4498
+2026-02-03 00:45:50,939 -   Scrolling... (3) - Height: 5767
+2026-02-03 00:45:52,945 -   Scrolling... (4) - Height: 7037
+2026-02-03 00:45:54,957 -   Scrolling... (5) - Height: 8306
+2026-02-03 00:45:56,968 -   Scrolling... (6) - Height: 9576
+2026-02-03 00:45:58,990 -   Scrolling... (7) - Height: 10845
+2026-02-03 00:46:01,005 -   Scrolling... (8) - Height: 12115
+2026-02-03 00:46:03,019 -   Scrolling... (9) - Height: 13384
+2026-02-03 00:46:05,032 -   Scrolling... (10) - Height: 14653
+2026-02-03 00:46:07,052 -   Scrolling... (11) - Height: 15923
+2026-02-03 00:46:09,063 -   Scrolling... (12) - Height: 17192
+2026-02-03 00:46:11,075 -   Scrolling... (13) - Height: 18462
+2026-02-03 00:46:13,082 -   Scrolling... (14) - Height: 19731
+2026-02-03 00:46:15,095 -   Scrolling... (15) - Height: 21001
+2026-02-03 00:46:17,104 -   Scrolling... (16) - Height: 22270
+2026-02-03 00:46:19,122 -   Scrolling... (17) - Height: 23540
+2026-02-03 00:46:21,139 -   Scrolling... (18) - Height: 24809
+2026-02-03 00:46:23,149 -   Scrolling... (19) - Height: 26078
+2026-02-03 00:46:25,158 -   Scrolling... (20) - Height: 27348
+2026-02-03 00:46:25,163 -   ⚠ No reels found for @_.radhikatiwari._
+2026-02-03 00:46:27,163 - 
+[12/43] jasinyavanputten
+2026-02-03 00:46:27,164 - 
+============================================================
+2026-02-03 00:46:27,164 - Processing: @jasinyavanputten
+2026-02-03 00:46:27,164 - ============================================================
+2026-02-03 00:46:33,452 -   Scrolling... (1) - Height: 3210
+2026-02-03 00:46:35,472 -   Scrolling... (2) - Height: 4480
+2026-02-03 00:46:37,490 -   Scrolling... (3) - Height: 5749
+2026-02-03 00:46:39,502 -   Scrolling... (4) - Height: 7019
+2026-02-03 00:46:41,513 -   Scrolling... (5) - Height: 8288
+2026-02-03 00:46:43,525 -   Scrolling... (6) - Height: 9558
+2026-02-03 00:46:45,541 -   Scrolling... (7) - Height: 10827
+2026-02-03 00:46:47,553 -   Scrolling... (8) - Height: 12097
+2026-02-03 00:46:49,565 -   Scrolling... (9) - Height: 13366
+2026-02-03 00:46:51,576 -   Scrolling... (10) - Height: 14635
+2026-02-03 00:46:53,595 -   Scrolling... (11) - Height: 15059
+2026-02-03 00:46:55,607 -   Scrolling... (12) - Height: 15059
+2026-02-03 00:46:55,607 -   ✓ Reached bottom after 12 scrolls
+2026-02-03 00:46:55,611 -   ⚠ No reels found for @jasinyavanputten
+2026-02-03 00:46:57,614 - 
+[13/43] surekhinteriorbyshubham_patil
+2026-02-03 00:46:57,614 - 
+============================================================
+2026-02-03 00:46:57,614 - Processing: @surekhinteriorbyshubham_patil
+2026-02-03 00:46:57,614 - ============================================================
+2026-02-03 00:47:03,900 -   Scrolling... (1) - Height: 3280
+2026-02-03 00:47:05,921 -   Scrolling... (2) - Height: 4550
+2026-02-03 00:47:07,938 -   Scrolling... (3) - Height: 5819
+2026-02-03 00:47:09,950 -   Scrolling... (4) - Height: 7089
+2026-02-03 00:47:11,960 -   Scrolling... (5) - Height: 8358
+2026-02-03 00:47:13,971 -   Scrolling... (6) - Height: 9628
+2026-02-03 00:47:15,997 -   Scrolling... (7) - Height: 10897
+2026-02-03 00:47:18,004 -   Scrolling... (8) - Height: 12167
+2026-02-03 00:47:20,014 -   Scrolling... (9) - Height: 13436
+2026-02-03 00:47:22,020 -   Scrolling... (10) - Height: 14705
+2026-02-03 00:47:24,031 -   Scrolling... (11) - Height: 15969
+2026-02-03 00:47:26,044 -   Scrolling... (12) - Height: 15975
+2026-02-03 00:47:28,055 -   Scrolling... (13) - Height: 17244
+2026-02-03 00:47:30,079 -   Scrolling... (14) - Height: 18514
+2026-02-03 00:47:32,088 -   Scrolling... (15) - Height: 19783
+2026-02-03 00:47:34,101 -   Scrolling... (16) - Height: 21053
+2026-02-03 00:47:36,121 -   Scrolling... (17) - Height: 22322
+2026-02-03 00:47:38,131 -   Scrolling... (18) - Height: 23592
+2026-02-03 00:47:40,138 -   Scrolling... (19) - Height: 24861
+2026-02-03 00:47:42,146 -   Scrolling... (20) - Height: 26130
+2026-02-03 00:47:42,149 -   ⚠ No reels found for @surekhinteriorbyshubham_patil
+2026-02-03 00:47:44,154 - 
+[14/43] omairdesigner
+2026-02-03 00:47:44,154 - 
+============================================================
+2026-02-03 00:47:44,154 - Processing: @omairdesigner
+2026-02-03 00:47:44,154 - ============================================================
+2026-02-03 00:47:50,483 -   Scrolling... (1) - Height: 3228
+2026-02-03 00:47:52,498 -   Scrolling... (2) - Height: 4498
+2026-02-03 00:47:54,506 -   Scrolling... (3) - Height: 5767
+2026-02-03 00:47:56,515 -   Scrolling... (4) - Height: 7037
+2026-02-03 00:47:58,521 -   Scrolling... (5) - Height: 8306
+2026-02-03 00:48:00,532 -   Scrolling... (6) - Height: 9576
+2026-02-03 00:48:02,545 -   Scrolling... (7) - Height: 10845
+2026-02-03 00:48:04,557 -   Scrolling... (8) - Height: 12115
+2026-02-03 00:48:06,575 -   Scrolling... (9) - Height: 13384
+2026-02-03 00:48:08,584 -   Scrolling... (10) - Height: 14653
+2026-02-03 00:48:10,606 -   Scrolling... (11) - Height: 15923
+2026-02-03 00:48:12,616 -   Scrolling... (12) - Height: 17192
+2026-02-03 00:48:14,637 -   Scrolling... (13) - Height: 17615
+2026-02-03 00:48:16,646 -   Scrolling... (14) - Height: 17615
+2026-02-03 00:48:16,647 -   ✓ Reached bottom after 14 scrolls
+2026-02-03 00:48:16,651 -   ⚠ No reels found for @omairdesigner
+2026-02-03 00:48:18,656 - 
+[15/43] luxuriateworld
+2026-02-03 00:48:18,657 - 
+============================================================
+2026-02-03 00:48:18,657 - Processing: @luxuriateworld
+2026-02-03 00:48:18,657 - ============================================================
+2026-02-03 00:48:25,467 -   Scrolling... (1) - Height: 3019
+2026-02-03 00:48:27,482 -   Scrolling... (2) - Height: 4289
+2026-02-03 00:48:29,498 -   Scrolling... (3) - Height: 5558
+2026-02-03 00:48:31,523 -   Scrolling... (4) - Height: 6828
+2026-02-03 00:48:33,544 -   Scrolling... (5) - Height: 8097
+2026-02-03 00:48:35,572 -   Scrolling... (6) - Height: 9367
+2026-02-03 00:48:37,593 -   Scrolling... (7) - Height: 10636
+2026-02-03 00:48:39,614 -   Scrolling... (8) - Height: 11906
+2026-02-03 00:48:41,629 -   Scrolling... (9) - Height: 13175
+2026-02-03 00:48:43,646 -   Scrolling... (10) - Height: 14444
+2026-02-03 00:48:45,668 -   Scrolling... (11) - Height: 15714
+2026-02-03 00:48:47,674 -   Scrolling... (12) - Height: 16983
+2026-02-03 00:48:49,696 -   Scrolling... (13) - Height: 18253
+2026-02-03 00:48:51,705 -   Scrolling... (14) - Height: 19522
+2026-02-03 00:48:53,713 -   Scrolling... (15) - Height: 20792
+2026-02-03 00:48:55,730 -   Scrolling... (16) - Height: 22061
+2026-02-03 00:48:57,739 -   Scrolling... (17) - Height: 23331
+2026-02-03 00:48:59,747 -   Scrolling... (18) - Height: 24600
+2026-02-03 00:49:01,754 -   Scrolling... (19) - Height: 25869
+2026-02-03 00:49:03,771 -   Scrolling... (20) - Height: 27139
+2026-02-03 00:49:03,775 -   ⚠ No reels found for @luxuriateworld
+2026-02-03 00:49:05,785 - 
+[16/43] vk_passiondeco_officiel
+2026-02-03 00:49:05,786 - 
+============================================================
+2026-02-03 00:49:05,787 - Processing: @vk_passiondeco_officiel
+2026-02-03 00:49:05,787 - ============================================================
+2026-02-03 00:49:11,649 -   Scrolling... (1) - Height: 3294
+2026-02-03 00:49:13,680 -   Scrolling... (2) - Height: 4558
+2026-02-03 00:49:15,689 -   Scrolling... (3) - Height: 4564
+2026-02-03 00:49:17,709 -   Scrolling... (4) - Height: 5833
+2026-02-03 00:49:19,732 -   Scrolling... (5) - Height: 7103
+2026-02-03 00:49:21,749 -   Scrolling... (6) - Height: 8372
+2026-02-03 00:49:23,773 -   Scrolling... (7) - Height: 9642
+2026-02-03 00:49:25,782 -   Scrolling... (8) - Height: 10911
+2026-02-03 00:49:27,788 -   Scrolling... (9) - Height: 12181
+2026-02-03 00:49:29,807 -   Scrolling... (10) - Height: 13450
+2026-02-03 00:49:31,813 -   Scrolling... (11) - Height: 14719
+2026-02-03 00:49:33,821 -   Scrolling... (12) - Height: 15989
+2026-02-03 00:49:35,833 -   Scrolling... (13) - Height: 17258
+2026-02-03 00:49:37,839 -   Scrolling... (14) - Height: 18528
+2026-02-03 00:49:39,849 -   Scrolling... (15) - Height: 19797
+2026-02-03 00:49:41,862 -   Scrolling... (16) - Height: 21067
+2026-02-03 00:49:43,872 -   Scrolling... (17) - Height: 22336
+2026-02-03 00:49:45,884 -   Scrolling... (18) - Height: 23606
+2026-02-03 00:49:47,895 -   Scrolling... (19) - Height: 24875
+2026-02-03 00:49:49,900 -   Scrolling... (20) - Height: 26144
+2026-02-03 00:49:49,902 -   ⚠ No reels found for @vk_passiondeco_officiel
+2026-02-03 00:49:51,908 - 
+[17/43] chetna_r_corner
+2026-02-03 00:49:51,908 - 
+============================================================
+2026-02-03 00:49:51,908 - Processing: @chetna_r_corner
+2026-02-03 00:49:51,908 - ============================================================
+2026-02-03 00:49:57,881 -   Scrolling... (1) - Height: 3204
+2026-02-03 00:49:59,886 -   Scrolling... (2) - Height: 4474
+2026-02-03 00:50:01,898 -   Scrolling... (3) - Height: 5743
+2026-02-03 00:50:03,915 -   Scrolling... (4) - Height: 7013
+2026-02-03 00:50:05,921 -   Scrolling... (5) - Height: 8282
+2026-02-03 00:50:07,928 -   Scrolling... (6) - Height: 9552
+2026-02-03 00:50:09,937 -   Scrolling... (7) - Height: 10821
+2026-02-03 00:50:11,952 -   Scrolling... (8) - Height: 12091
+2026-02-03 00:50:13,962 -   Scrolling... (9) - Height: 13360
+2026-02-03 00:50:15,973 -   Scrolling... (10) - Height: 14629
+2026-02-03 00:50:17,982 -   Scrolling... (11) - Height: 15899
+2026-02-03 00:50:19,998 -   Scrolling... (12) - Height: 15899
+2026-02-03 00:50:19,998 -   ✓ Reached bottom after 12 scrolls
+2026-02-03 00:50:20,002 -   ⚠ No reels found for @chetna_r_corner
+2026-02-03 00:50:22,008 - 
+[18/43] lipsadcraft
+2026-02-03 00:50:22,008 - 
+============================================================
+2026-02-03 00:50:22,008 - Processing: @lipsadcraft
+2026-02-03 00:50:22,008 - ============================================================
+2026-02-03 00:50:27,955 -   Scrolling... (1) - Height: 3314
+2026-02-03 00:50:29,966 -   Scrolling... (2) - Height: 4584
+2026-02-03 00:50:31,974 -   Scrolling... (3) - Height: 5853
+2026-02-03 00:50:33,985 -   Scrolling... (4) - Height: 7123
+2026-02-03 00:50:35,997 -   Scrolling... (5) - Height: 8392
+2026-02-03 00:50:38,022 -   Scrolling... (6) - Height: 9662
+2026-02-03 00:50:40,037 -   Scrolling... (7) - Height: 10931
+2026-02-03 00:50:42,045 -   Scrolling... (8) - Height: 12201
+2026-02-03 00:50:44,051 -   Scrolling... (9) - Height: 13464
+2026-02-03 00:50:46,063 -   Scrolling... (10) - Height: 13470
+2026-02-03 00:50:48,077 -   Scrolling... (11) - Height: 14739
+2026-02-03 00:50:50,088 -   Scrolling... (12) - Height: 16009
+2026-02-03 00:50:52,103 -   Scrolling... (13) - Height: 17278
+2026-02-03 00:50:54,111 -   Scrolling... (14) - Height: 18548
+2026-02-03 00:50:56,122 -   Scrolling... (15) - Height: 19817
+2026-02-03 00:50:58,135 -   Scrolling... (16) - Height: 21081
+2026-02-03 00:51:00,143 -   Scrolling... (17) - Height: 21087
+2026-02-03 00:51:02,156 -   Scrolling... (18) - Height: 22356
+2026-02-03 00:51:04,165 -   Scrolling... (19) - Height: 23626
+2026-02-03 00:51:06,181 -   Scrolling... (20) - Height: 24895
+2026-02-03 00:51:06,187 -   ⚠ No reels found for @lipsadcraft
+2026-02-03 00:51:08,191 - 
+[19/43] brickbrownofficial
+2026-02-03 00:51:08,191 - 
+============================================================
+2026-02-03 00:51:08,192 - Processing: @brickbrownofficial
+2026-02-03 00:51:08,192 - ============================================================
+2026-02-03 00:51:13,808 -   Scrolling... (1) - Height: 3257
+2026-02-03 00:51:15,816 -   Scrolling... (2) - Height: 3262
+2026-02-03 00:51:17,826 -   Scrolling... (3) - Height: 4532
+2026-02-03 00:51:19,834 -   Scrolling... (4) - Height: 5796
+2026-02-03 00:51:21,845 -   Scrolling... (5) - Height: 5801
+2026-02-03 00:51:23,862 -   Scrolling... (6) - Height: 7071
+2026-02-03 00:51:25,874 -   Scrolling... (7) - Height: 8335
+2026-02-03 00:51:27,883 -   Scrolling... (8) - Height: 8340
+2026-02-03 00:51:29,903 -   Scrolling... (9) - Height: 9610
+2026-02-03 00:51:31,907 -   Scrolling... (10) - Height: 10879
+2026-02-03 00:51:33,923 -   Scrolling... (11) - Height: 12143
+2026-02-03 00:51:35,932 -   Scrolling... (12) - Height: 12149
+2026-02-03 00:51:37,950 -   Scrolling... (13) - Height: 13418
+2026-02-03 00:51:39,966 -   Scrolling... (14) - Height: 14682
+2026-02-03 00:51:41,977 -   Scrolling... (15) - Height: 14687
+2026-02-03 00:51:43,992 -   Scrolling... (16) - Height: 15957
+2026-02-03 00:51:46,000 -   Scrolling... (17) - Height: 17226
+2026-02-03 00:51:48,015 -   Scrolling... (18) - Height: 18496
+2026-02-03 00:51:50,027 -   Scrolling... (19) - Height: 19765
+2026-02-03 00:51:52,036 -   Scrolling... (20) - Height: 21035
+2026-02-03 00:51:52,039 -   ⚠ No reels found for @brickbrownofficial
+2026-02-03 00:51:54,039 - 
+[20/43] youngnagisa
+2026-02-03 00:51:54,040 - 
+============================================================
+2026-02-03 00:51:54,040 - Processing: @youngnagisa
+2026-02-03 00:51:54,040 - ============================================================
+2026-02-03 00:51:59,745 -   Scrolling... (1) - Height: 3184
+2026-02-03 00:52:01,757 -   Scrolling... (2) - Height: 4454
+2026-02-03 00:52:03,780 -   Scrolling... (3) - Height: 5723
+2026-02-03 00:52:05,790 -   Scrolling... (4) - Height: 6993
+2026-02-03 00:52:07,801 -   Scrolling... (5) - Height: 8257
+2026-02-03 00:52:09,814 -   Scrolling... (6) - Height: 8262
+2026-02-03 00:52:11,828 -   Scrolling... (7) - Height: 9532
+2026-02-03 00:52:13,836 -   Scrolling... (8) - Height: 10801
+2026-02-03 00:52:15,841 -   Scrolling... (9) - Height: 12071
+2026-02-03 00:52:17,850 -   Scrolling... (10) - Height: 13334
+2026-02-03 00:52:19,862 -   Scrolling... (11) - Height: 13340
+2026-02-03 00:52:21,872 -   Scrolling... (12) - Height: 14609
+2026-02-03 00:52:23,878 -   Scrolling... (13) - Height: 15879
+2026-02-03 00:52:25,889 -   Scrolling... (14) - Height: 17148
+2026-02-03 00:52:27,901 -   Scrolling... (15) - Height: 18418
+2026-02-03 00:52:29,914 -   Scrolling... (16) - Height: 19687
+2026-02-03 00:52:31,926 -   Scrolling... (17) - Height: 20957
+2026-02-03 00:52:33,938 -   Scrolling... (18) - Height: 22226
+2026-02-03 00:52:35,953 -   Scrolling... (19) - Height: 23496
+2026-02-03 00:52:37,964 -   Scrolling... (20) - Height: 24765
+2026-02-03 00:52:37,973 -   ⚠ No reels found for @youngnagisa
+2026-02-03 00:52:39,979 - 
+[21/43] klk.interiors
+2026-02-03 00:52:39,979 - 
+============================================================
+2026-02-03 00:52:39,979 - Processing: @klk.interiors
+2026-02-03 00:52:39,979 - ============================================================
+2026-02-03 00:52:46,946 -   Scrolling... (1) - Height: 3314
+2026-02-03 00:52:48,957 -   Scrolling... (2) - Height: 4584
+2026-02-03 00:52:50,969 -   Scrolling... (3) - Height: 5853
+2026-02-03 00:52:52,997 -   Scrolling... (4) - Height: 7123
+2026-02-03 00:52:55,016 -   Scrolling... (5) - Height: 8392
+2026-02-03 00:52:57,031 -   Scrolling... (6) - Height: 9662
+2026-02-03 00:52:59,040 -   Scrolling... (7) - Height: 10931
+2026-02-03 00:53:01,052 -   Scrolling... (8) - Height: 12201
+2026-02-03 00:53:03,061 -   Scrolling... (9) - Height: 13470
+2026-02-03 00:53:05,073 -   Scrolling... (10) - Height: 14739
+2026-02-03 00:53:07,080 -   Scrolling... (11) - Height: 16009
+2026-02-03 00:53:09,086 -   Scrolling... (12) - Height: 17278
+2026-02-03 00:53:11,099 -   Scrolling... (13) - Height: 18548
+2026-02-03 00:53:13,118 -   Scrolling... (14) - Height: 19817
+2026-02-03 00:53:15,130 -   Scrolling... (15) - Height: 21087
+2026-02-03 00:53:17,151 -   Scrolling... (16) - Height: 22356
+2026-02-03 00:53:19,157 -   Scrolling... (17) - Height: 23626
+2026-02-03 00:53:21,170 -   Scrolling... (18) - Height: 24895
+2026-02-03 00:53:23,180 -   Scrolling... (19) - Height: 26164
+2026-02-03 00:53:25,187 -   Scrolling... (20) - Height: 27434
+2026-02-03 00:53:25,191 -   ⚠ No reels found for @klk.interiors
+2026-02-03 00:53:27,197 - 
+[22/43] lacasadiclaudia2022
+2026-02-03 00:53:27,197 - 
+============================================================
+2026-02-03 00:53:27,197 - Processing: @lacasadiclaudia2022
+2026-02-03 00:53:27,197 - ============================================================
+2026-02-03 00:53:32,786 -   Scrolling... (1) - Height: 3284
+2026-02-03 00:53:34,917 -   Scrolling... (2) - Height: 4554
+2026-02-03 00:53:37,381 -   Scrolling... (3) - Height: 5823
+2026-02-03 00:53:40,029 -   Scrolling... (4) - Height: 7093
+2026-02-03 00:53:43,347 -   Scrolling... (5) - Height: 8362
+2026-02-03 00:53:46,923 -   Scrolling... (6) - Height: 9632
+2026-02-03 00:53:48,932 -   Scrolling... (7) - Height: 10901
+2026-02-03 00:53:51,055 -   Scrolling... (8) - Height: 12171
+2026-02-03 00:53:53,067 -   Scrolling... (9) - Height: 13440
+2026-02-03 00:53:55,082 -   Scrolling... (10) - Height: 14709
+2026-02-03 00:53:57,089 -   Scrolling... (11) - Height: 15979
+2026-02-03 00:53:59,097 -   Scrolling... (12) - Height: 17248
+2026-02-03 00:54:01,112 -   Scrolling... (13) - Height: 18518
+2026-02-03 00:54:03,137 -   Scrolling... (14) - Height: 19787
+2026-02-03 00:54:05,145 -   Scrolling... (15) - Height: 21057
+2026-02-03 00:54:07,154 -   Scrolling... (16) - Height: 22326
+2026-02-03 00:54:09,170 -   Scrolling... (17) - Height: 23596
+2026-02-03 00:54:11,183 -   Scrolling... (18) - Height: 24865
+2026-02-03 00:54:13,199 -   Scrolling... (19) - Height: 25712
+2026-02-03 00:54:15,213 -   Scrolling... (20) - Height: 25712
+2026-02-03 00:54:15,213 -   ✓ Reached bottom after 20 scrolls
+2026-02-03 00:54:15,218 -   ⚠ No reels found for @lacasadiclaudia2022
+2026-02-03 00:54:17,219 - 
+[23/43] stylewithanku
+2026-02-03 00:54:17,219 - 
+============================================================
+2026-02-03 00:54:17,219 - Processing: @stylewithanku
+2026-02-03 00:54:17,219 - ============================================================
+2026-02-03 00:54:23,301 -   Scrolling... (1) - Height: 3274
+2026-02-03 00:54:25,320 -   Scrolling... (2) - Height: 4544
+2026-02-03 00:54:27,332 -   Scrolling... (3) - Height: 5813
+2026-02-03 00:54:29,351 -   Scrolling... (4) - Height: 7083
+2026-02-03 00:54:31,365 -   Scrolling... (5) - Height: 8352
+2026-02-03 00:54:33,390 -   Scrolling... (6) - Height: 9622
+2026-02-03 00:54:35,402 -   Scrolling... (7) - Height: 10891
+2026-02-03 00:54:37,414 -   Scrolling... (8) - Height: 12161
+2026-02-03 00:54:39,439 -   Scrolling... (9) - Height: 13430
+2026-02-03 00:54:41,455 -   Scrolling... (10) - Height: 14699
+2026-02-03 00:54:43,471 -   Scrolling... (11) - Height: 15969
+2026-02-03 00:54:45,479 -   Scrolling... (12) - Height: 17238
+2026-02-03 00:54:47,491 -   Scrolling... (13) - Height: 18508
+2026-02-03 00:54:49,499 -   Scrolling... (14) - Height: 19777
+2026-02-03 00:54:51,509 -   Scrolling... (15) - Height: 21047
+2026-02-03 00:54:53,513 -   Scrolling... (16) - Height: 22316
+2026-02-03 00:54:55,527 -   Scrolling... (17) - Height: 23586
+2026-02-03 00:54:57,536 -   Scrolling... (18) - Height: 24855
+2026-02-03 00:54:59,541 -   Scrolling... (19) - Height: 26124
+2026-02-03 00:55:01,555 -   Scrolling... (20) - Height: 27394
+2026-02-03 00:55:01,560 -   ⚠ No reels found for @stylewithanku
+2026-02-03 00:55:03,564 - 
+[24/43] peaches.and.glow
+2026-02-03 00:55:03,565 - 
+============================================================
+2026-02-03 00:55:03,565 - Processing: @peaches.and.glow
+2026-02-03 00:55:03,565 - ============================================================
+2026-02-03 00:55:09,368 -   Scrolling... (1) - Height: 3274
+2026-02-03 00:55:11,380 -   Scrolling... (2) - Height: 4544
+2026-02-03 00:55:13,393 -   Scrolling... (3) - Height: 5813
+2026-02-03 00:55:15,403 -   Scrolling... (4) - Height: 7083
+2026-02-03 00:55:17,413 -   Scrolling... (5) - Height: 8352
+2026-02-03 00:55:19,435 -   Scrolling... (6) - Height: 9622
+2026-02-03 00:55:21,448 -   Scrolling... (7) - Height: 10891
+2026-02-03 00:55:23,467 -   Scrolling... (8) - Height: 12161
+2026-02-03 00:55:25,483 -   Scrolling... (9) - Height: 13430
+2026-02-03 00:55:27,493 -   Scrolling... (10) - Height: 14699
+2026-02-03 00:55:29,502 -   Scrolling... (11) - Height: 15969
+2026-02-03 00:55:31,518 -   Scrolling... (12) - Height: 17238
+2026-02-03 00:55:33,535 -   Scrolling... (13) - Height: 18508
+2026-02-03 00:55:35,546 -   Scrolling... (14) - Height: 19777
+2026-02-03 00:55:37,560 -   Scrolling... (15) - Height: 21047
+2026-02-03 00:55:39,585 -   Scrolling... (16) - Height: 22316
+2026-02-03 00:55:41,597 -   Scrolling... (17) - Height: 23586
+2026-02-03 00:55:43,608 -   Scrolling... (18) - Height: 24855
+2026-02-03 00:55:45,620 -   Scrolling... (19) - Height: 26124
+2026-02-03 00:55:47,627 -   Scrolling... (20) - Height: 27394
+2026-02-03 00:55:47,631 -   ⚠ No reels found for @peaches.and.glow
+2026-02-03 00:55:49,636 - 
+[25/43] interiorswithbecky
+2026-02-03 00:55:49,636 - 
+============================================================
+2026-02-03 00:55:49,636 - Processing: @interiorswithbecky
+2026-02-03 00:55:49,636 - ============================================================
+2026-02-03 00:55:55,621 -   Scrolling... (1) - Height: 3067
+2026-02-03 00:55:57,630 -   Scrolling... (2) - Height: 4337
+2026-02-03 00:55:59,652 -   Scrolling... (3) - Height: 5606
+2026-02-03 00:56:01,665 -   Scrolling... (4) - Height: 6876
+2026-02-03 00:56:03,674 -   Scrolling... (5) - Height: 8145
+2026-02-03 00:56:05,685 -   Scrolling... (6) - Height: 9415
+2026-02-03 00:56:07,699 -   Scrolling... (7) - Height: 10684
+2026-02-03 00:56:09,719 -   Scrolling... (8) - Height: 11954
+2026-02-03 00:56:11,736 -   Scrolling... (9) - Height: 13223
+2026-02-03 00:56:13,743 -   Scrolling... (10) - Height: 14492
+2026-02-03 00:56:15,756 -   Scrolling... (11) - Height: 14916
+2026-02-03 00:56:17,770 -   Scrolling... (12) - Height: 14916
+2026-02-03 00:56:17,770 -   ✓ Reached bottom after 12 scrolls
+2026-02-03 00:56:17,774 -   ⚠ No reels found for @interiorswithbecky
+2026-02-03 00:56:19,777 - 
+[26/43] deeps_craft
+2026-02-03 00:56:19,777 - 
+============================================================
+2026-02-03 00:56:19,777 - Processing: @deeps_craft
+2026-02-03 00:56:19,777 - ============================================================
+2026-02-03 00:56:25,804 -   Scrolling... (1) - Height: 3202
+2026-02-03 00:56:27,817 -   Scrolling... (2) - Height: 4472
+2026-02-03 00:56:29,826 -   Scrolling... (3) - Height: 5741
+2026-02-03 00:56:31,834 -   Scrolling... (4) - Height: 7011
+2026-02-03 00:56:33,843 -   Scrolling... (5) - Height: 8280
+2026-02-03 00:56:35,853 -   Scrolling... (6) - Height: 9550
+2026-02-03 00:56:37,870 -   Scrolling... (7) - Height: 10819
+2026-02-03 00:56:39,882 -   Scrolling... (8) - Height: 12089
+2026-02-03 00:56:41,891 -   Scrolling... (9) - Height: 13358
+2026-02-03 00:56:43,908 -   Scrolling... (10) - Height: 14627
+2026-02-03 00:56:45,920 -   Scrolling... (11) - Height: 15897
+2026-02-03 00:56:47,931 -   Scrolling... (12) - Height: 17166
+2026-02-03 00:56:49,941 -   Scrolling... (13) - Height: 18436
+2026-02-03 00:56:51,957 -   Scrolling... (14) - Height: 19705
+2026-02-03 00:56:53,970 -   Scrolling... (15) - Height: 20975
+2026-02-03 00:56:55,979 -   Scrolling... (16) - Height: 22244
+2026-02-03 00:56:57,988 -   Scrolling... (17) - Height: 23514
+2026-02-03 00:56:59,999 -   Scrolling... (18) - Height: 24783
+2026-02-03 00:57:02,009 -   Scrolling... (19) - Height: 26052
+2026-02-03 00:57:04,022 -   Scrolling... (20) - Height: 27322
+2026-02-03 00:57:04,028 -   ⚠ No reels found for @deeps_craft
+2026-02-03 00:57:06,030 - 
+[27/43] cameliadiycraft
+2026-02-03 00:57:06,030 - 
+============================================================
+2026-02-03 00:57:06,030 - Processing: @cameliadiycraft
+2026-02-03 00:57:06,030 - ============================================================
+2026-02-03 00:57:11,964 -   Scrolling... (1) - Height: 1808
+2026-02-03 00:57:13,977 -   Scrolling... (2) - Height: 1808
+2026-02-03 00:57:13,977 -   ✓ Reached bottom after 2 scrolls
+2026-02-03 00:57:13,981 -   ⚠ No reels found for @cameliadiycraft
+2026-02-03 00:57:15,982 - 
+[28/43] memories_insite
+2026-02-03 00:57:15,983 - 
+============================================================
+2026-02-03 00:57:15,983 - Processing: @memories_insite
+2026-02-03 00:57:15,983 - ============================================================
+2026-02-03 00:57:21,869 -   Scrolling... (1) - Height: 3280
+2026-02-03 00:57:23,876 -   Scrolling... (2) - Height: 4550
+2026-02-03 00:57:25,887 -   Scrolling... (3) - Height: 5819
+2026-02-03 00:57:27,896 -   Scrolling... (4) - Height: 7089
+2026-02-03 00:57:29,906 -   Scrolling... (5) - Height: 8358
+2026-02-03 00:57:31,917 -   Scrolling... (6) - Height: 9628
+2026-02-03 00:57:33,931 -   Scrolling... (7) - Height: 10897
+2026-02-03 00:57:35,949 -   Scrolling... (8) - Height: 12167
+2026-02-03 00:57:37,959 -   Scrolling... (9) - Height: 13436
+2026-02-03 00:57:39,983 -   Scrolling... (10) - Height: 14705
+2026-02-03 00:57:41,992 -   Scrolling... (11) - Height: 15975
+2026-02-03 00:57:44,006 -   Scrolling... (12) - Height: 17244
+2026-02-03 00:57:46,023 -   Scrolling... (13) - Height: 18514
+2026-02-03 00:57:48,035 -   Scrolling... (14) - Height: 19778
+2026-02-03 00:57:50,044 -   Scrolling... (15) - Height: 19783
+2026-02-03 00:57:52,060 -   Scrolling... (16) - Height: 21053
+2026-02-03 00:57:54,069 -   Scrolling... (17) - Height: 22322
+2026-02-03 00:57:56,081 -   Scrolling... (18) - Height: 23592
+2026-02-03 00:57:58,099 -   Scrolling... (19) - Height: 24861
+2026-02-03 00:58:00,116 -   Scrolling... (20) - Height: 26130
+2026-02-03 00:58:00,121 -   ⚠ No reels found for @memories_insite
+2026-02-03 00:58:02,122 - 
+[29/43] riyascreativecorner
+2026-02-03 00:58:02,122 - 
+============================================================
+2026-02-03 00:58:02,122 - Processing: @riyascreativecorner
+2026-02-03 00:58:02,123 - ============================================================
+2026-02-03 00:58:07,975 -   Scrolling... (1) - Height: 3242
+2026-02-03 00:58:09,984 -   Scrolling... (2) - Height: 4512
+2026-02-03 00:58:11,993 -   Scrolling... (3) - Height: 5781
+2026-02-03 00:58:14,001 -   Scrolling... (4) - Height: 7051
+2026-02-03 00:58:16,010 -   Scrolling... (5) - Height: 8320
+2026-02-03 00:58:18,024 -   Scrolling... (6) - Height: 9590
+2026-02-03 00:58:20,041 -   Scrolling... (7) - Height: 10859
+2026-02-03 00:58:22,054 -   Scrolling... (8) - Height: 12129
+2026-02-03 00:58:24,067 -   Scrolling... (9) - Height: 13398
+2026-02-03 00:58:26,077 -   Scrolling... (10) - Height: 14667
+2026-02-03 00:58:28,087 -   Scrolling... (11) - Height: 15937
+2026-02-03 00:58:30,100 -   Scrolling... (12) - Height: 17206
+2026-02-03 00:58:32,109 -   Scrolling... (13) - Height: 18476
+2026-02-03 00:58:34,125 -   Scrolling... (14) - Height: 19745
+2026-02-03 00:58:36,147 -   Scrolling... (15) - Height: 21015
+2026-02-03 00:58:38,159 -   Scrolling... (16) - Height: 22284
+2026-02-03 00:58:40,175 -   Scrolling... (17) - Height: 23554
+2026-02-03 00:58:42,184 -   Scrolling... (18) - Height: 24823
+2026-02-03 00:58:44,198 -   Scrolling... (19) - Height: 26092
+2026-02-03 00:58:46,208 -   Scrolling... (20) - Height: 27362
+2026-02-03 00:58:46,214 -   ⚠ No reels found for @riyascreativecorner
+2026-02-03 00:58:48,215 - 
+[30/43] gulnoorhomes
+2026-02-03 00:58:48,215 - 
+============================================================
+2026-02-03 00:58:48,215 - Processing: @gulnoorhomes
+2026-02-03 00:58:48,215 - ============================================================
+2026-02-03 00:58:54,490 -   Scrolling... (1) - Height: 3290
+2026-02-03 00:58:56,500 -   Scrolling... (2) - Height: 4560
+2026-02-03 00:58:58,513 -   Scrolling... (3) - Height: 5829
+2026-02-03 00:59:00,529 -   Scrolling... (4) - Height: 7099
+2026-02-03 00:59:02,540 -   Scrolling... (5) - Height: 8368
+2026-02-03 00:59:04,550 -   Scrolling... (6) - Height: 9638
+2026-02-03 00:59:06,562 -   Scrolling... (7) - Height: 10907
+2026-02-03 00:59:08,578 -   Scrolling... (8) - Height: 12177
+2026-02-03 00:59:10,600 -   Scrolling... (9) - Height: 13446
+2026-02-03 00:59:12,608 -   Scrolling... (10) - Height: 14715
+2026-02-03 00:59:14,619 -   Scrolling... (11) - Height: 15985
+2026-02-03 00:59:16,633 -   Scrolling... (12) - Height: 17254
+2026-02-03 00:59:18,645 -   Scrolling... (13) - Height: 18518
+2026-02-03 00:59:20,656 -   Scrolling... (14) - Height: 18524
+2026-02-03 00:59:22,666 -   Scrolling... (15) - Height: 19793
+2026-02-03 00:59:24,677 -   Scrolling... (16) - Height: 21063
+2026-02-03 00:59:26,688 -   Scrolling... (17) - Height: 22332
+2026-02-03 00:59:28,693 -   Scrolling... (18) - Height: 23602
+2026-02-03 00:59:30,708 -   Scrolling... (19) - Height: 24871
+2026-02-03 00:59:32,715 -   Scrolling... (20) - Height: 26140
+2026-02-03 00:59:32,718 -   ⚠ No reels found for @gulnoorhomes
+2026-02-03 00:59:34,723 - 
+[31/43] thecraftcardio
+2026-02-03 00:59:34,724 - 
+============================================================
+2026-02-03 00:59:34,724 - Processing: @thecraftcardio
+2026-02-03 00:59:34,724 - ============================================================
+2026-02-03 00:59:40,539 -   Scrolling... (1) - Height: 3270
+2026-02-03 00:59:42,554 -   Scrolling... (2) - Height: 4540
+2026-02-03 00:59:44,566 -   Scrolling... (3) - Height: 5809
+2026-02-03 00:59:46,574 -   Scrolling... (4) - Height: 7079
+2026-02-03 00:59:48,586 -   Scrolling... (5) - Height: 8348
+2026-02-03 00:59:50,600 -   Scrolling... (6) - Height: 9618
+2026-02-03 00:59:52,612 -   Scrolling... (7) - Height: 10887
+2026-02-03 00:59:54,627 -   Scrolling... (8) - Height: 12157
+2026-02-03 00:59:56,639 -   Scrolling... (9) - Height: 13426
+2026-02-03 00:59:58,653 -   Scrolling... (10) - Height: 14695
+2026-02-03 01:00:00,667 -   Scrolling... (11) - Height: 15965
+2026-02-03 01:00:02,682 -   Scrolling... (12) - Height: 17234
+2026-02-03 01:00:04,693 -   Scrolling... (13) - Height: 18504
+2026-02-03 01:00:06,702 -   Scrolling... (14) - Height: 19773
+2026-02-03 01:00:08,711 -   Scrolling... (15) - Height: 21043
+2026-02-03 01:00:10,722 -   Scrolling... (16) - Height: 22312
+2026-02-03 01:00:12,734 -   Scrolling... (17) - Height: 23582
+2026-02-03 01:00:14,743 -   Scrolling... (18) - Height: 24851
+2026-02-03 01:00:16,752 -   Scrolling... (19) - Height: 26120
+2026-02-03 01:00:18,761 -   Scrolling... (20) - Height: 27390
+2026-02-03 01:00:18,766 -   ⚠ No reels found for @thecraftcardio
+2026-02-03 01:00:20,767 - 
+[32/43] ourlittlepieceofidahome
+2026-02-03 01:00:20,767 - 
+============================================================
+2026-02-03 01:00:20,767 - Processing: @ourlittlepieceofidahome
+2026-02-03 01:00:20,767 - ============================================================
+2026-02-03 01:00:26,512 -   Scrolling... (1) - Height: 3244
+2026-02-03 01:00:28,524 -   Scrolling... (2) - Height: 4514
+2026-02-03 01:00:30,544 -   Scrolling... (3) - Height: 5778
+2026-02-03 01:00:32,558 -   Scrolling... (4) - Height: 5783
+2026-02-03 01:00:34,567 -   Scrolling... (5) - Height: 7053
+2026-02-03 01:00:36,585 -   Scrolling... (6) - Height: 8322
+2026-02-03 01:00:38,595 -   Scrolling... (7) - Height: 9592
+2026-02-03 01:00:40,605 -   Scrolling... (8) - Height: 10861
+2026-02-03 01:00:42,633 -   Scrolling... (9) - Height: 12131
+2026-02-03 01:00:44,644 -   Scrolling... (10) - Height: 13400
+2026-02-03 01:00:46,652 -   Scrolling... (11) - Height: 14669
+2026-02-03 01:00:48,663 -   Scrolling... (12) - Height: 15933
+2026-02-03 01:00:50,675 -   Scrolling... (13) - Height: 15939
+2026-02-03 01:00:52,682 -   Scrolling... (14) - Height: 17208
+2026-02-03 01:00:54,689 -   Scrolling... (15) - Height: 18478
+2026-02-03 01:00:56,700 -   Scrolling... (16) - Height: 19747
+2026-02-03 01:00:58,712 -   Scrolling... (17) - Height: 21011
+2026-02-03 01:01:00,723 -   Scrolling... (18) - Height: 21017
+2026-02-03 01:01:02,735 -   Scrolling... (19) - Height: 22281
+2026-02-03 01:01:04,743 -   Scrolling... (20) - Height: 22286
+2026-02-03 01:01:04,747 -   ⚠ No reels found for @ourlittlepieceofidahome
+2026-02-03 01:01:06,748 - 
+[33/43] dailyoriginalvids
+2026-02-03 01:01:06,749 - 
+============================================================
+2026-02-03 01:01:06,749 - Processing: @dailyoriginalvids
+2026-02-03 01:01:06,749 - ============================================================
+2026-02-03 01:01:12,629 -   Scrolling... (1) - Height: 3019
+2026-02-03 01:01:14,640 -   Scrolling... (2) - Height: 4289
+2026-02-03 01:01:16,648 -   Scrolling... (3) - Height: 5558
+2026-02-03 01:01:18,659 -   Scrolling... (4) - Height: 6828
+2026-02-03 01:01:20,669 -   Scrolling... (5) - Height: 8097
+2026-02-03 01:01:22,680 -   Scrolling... (6) - Height: 9367
+2026-02-03 01:01:24,693 -   Scrolling... (7) - Height: 10636
+2026-02-03 01:01:26,707 -   Scrolling... (8) - Height: 11906
+2026-02-03 01:01:28,719 -   Scrolling... (9) - Height: 13175
+2026-02-03 01:01:30,740 -   Scrolling... (10) - Height: 14444
+2026-02-03 01:01:32,751 -   Scrolling... (11) - Height: 15714
+2026-02-03 01:01:34,765 -   Scrolling... (12) - Height: 16983
+2026-02-03 01:01:36,783 -   Scrolling... (13) - Height: 18253
+2026-02-03 01:01:38,791 -   Scrolling... (14) - Height: 19522
+2026-02-03 01:01:40,801 -   Scrolling... (15) - Height: 20792
+2026-02-03 01:01:42,813 -   Scrolling... (16) - Height: 22061
+2026-02-03 01:01:44,827 -   Scrolling... (17) - Height: 23331
+2026-02-03 01:01:46,842 -   Scrolling... (18) - Height: 24600
+2026-02-03 01:01:48,853 -   Scrolling... (19) - Height: 25869
+2026-02-03 01:01:50,867 -   Scrolling... (20) - Height: 27139
+2026-02-03 01:01:50,870 -   ⚠ No reels found for @dailyoriginalvids
+2026-02-03 01:01:52,876 - 
+[34/43] navid_metal_wood
+2026-02-03 01:01:52,876 - 
+============================================================
+2026-02-03 01:01:52,876 - Processing: @navid_metal_wood
+2026-02-03 01:01:52,876 - ============================================================
+2026-02-03 01:01:58,790 -   Scrolling... (1) - Height: 3238
+2026-02-03 01:02:00,803 -   Scrolling... (2) - Height: 4508
+2026-02-03 01:02:02,815 -   Scrolling... (3) - Height: 5777
+2026-02-03 01:02:04,823 -   Scrolling... (4) - Height: 7047
+2026-02-03 01:02:06,835 -   Scrolling... (5) - Height: 8316
+2026-02-03 01:02:08,850 -   Scrolling... (6) - Height: 9586
+2026-02-03 01:02:10,862 -   Scrolling... (7) - Height: 9586
+2026-02-03 01:02:10,862 -   ✓ Reached bottom after 7 scrolls
+2026-02-03 01:02:10,867 -   ⚠ No reels found for @navid_metal_wood
+2026-02-03 01:02:12,869 - 
+[35/43] want.zamora
+2026-02-03 01:02:12,869 - 
+============================================================
+2026-02-03 01:02:12,870 - Processing: @want.zamora
+2026-02-03 01:02:12,870 - ============================================================
+2026-02-03 01:02:18,713 -   Scrolling... (1) - Height: 3125
+2026-02-03 01:02:20,724 -   Scrolling... (2) - Height: 4395
+2026-02-03 01:02:22,738 -   Scrolling... (3) - Height: 5664
+2026-02-03 01:02:24,751 -   Scrolling... (4) - Height: 6934
+2026-02-03 01:02:26,758 -   Scrolling... (5) - Height: 8203
+2026-02-03 01:02:28,766 -   Scrolling... (6) - Height: 9473
+2026-02-03 01:02:30,778 -   Scrolling... (7) - Height: 10742
+2026-02-03 01:02:32,792 -   Scrolling... (8) - Height: 12012
+2026-02-03 01:02:34,800 -   Scrolling... (9) - Height: 13281
+2026-02-03 01:02:36,811 -   Scrolling... (10) - Height: 14550
+2026-02-03 01:02:38,828 -   Scrolling... (11) - Height: 15820
+2026-02-03 01:02:40,843 -   Scrolling... (12) - Height: 17089
+2026-02-03 01:02:42,856 -   Scrolling... (13) - Height: 18359
+2026-02-03 01:02:44,867 -   Scrolling... (14) - Height: 19628
+2026-02-03 01:02:46,876 -   Scrolling... (15) - Height: 20898
+2026-02-03 01:02:48,884 -   Scrolling... (16) - Height: 22167
+2026-02-03 01:02:50,902 -   Scrolling... (17) - Height: 23437
+2026-02-03 01:02:52,927 -   Scrolling... (18) - Height: 24706
+2026-02-03 01:02:54,952 -   Scrolling... (19) - Height: 25975
+2026-02-03 01:02:56,977 -   Scrolling... (20) - Height: 27245
+2026-02-03 01:02:56,982 -   ⚠ No reels found for @want.zamora
+2026-02-03 01:02:58,985 - 
+[36/43] green_decorzone
+2026-02-03 01:02:58,985 - 
+============================================================
+2026-02-03 01:02:58,986 - Processing: @green_decorzone
+2026-02-03 01:02:58,986 - ============================================================
+2026-02-03 01:03:06,214 -   Scrolling... (1) - Height: 3292
+2026-02-03 01:03:08,223 -   Scrolling... (2) - Height: 4562
+2026-02-03 01:03:10,237 -   Scrolling... (3) - Height: 5831
+2026-02-03 01:03:12,258 -   Scrolling... (4) - Height: 7101
+2026-02-03 01:03:14,271 -   Scrolling... (5) - Height: 8370
+2026-02-03 01:03:16,281 -   Scrolling... (6) - Height: 9640
+2026-02-03 01:03:18,292 -   Scrolling... (7) - Height: 10064
+2026-02-03 01:03:20,306 -   Scrolling... (8) - Height: 10064
+2026-02-03 01:03:20,306 -   ✓ Reached bottom after 8 scrolls
+2026-02-03 01:03:20,310 -   ⚠ No reels found for @green_decorzone
+2026-02-03 01:03:22,313 - 
+[37/43] interior_xpressions
+2026-02-03 01:03:22,314 - 
+============================================================
+2026-02-03 01:03:22,314 - Processing: @interior_xpressions
+2026-02-03 01:03:22,314 - ============================================================
+2026-02-03 01:03:28,177 -   Scrolling... (1) - Height: 3300
+2026-02-03 01:03:30,187 -   Scrolling... (2) - Height: 4570
+2026-02-03 01:03:32,199 -   Scrolling... (3) - Height: 5839
+2026-02-03 01:03:34,211 -   Scrolling... (4) - Height: 7109
+2026-02-03 01:03:36,220 -   Scrolling... (5) - Height: 8378
+2026-02-03 01:03:38,228 -   Scrolling... (6) - Height: 9648
+2026-02-03 01:03:40,240 -   Scrolling... (7) - Height: 10917
+2026-02-03 01:03:42,252 -   Scrolling... (8) - Height: 12187
+2026-02-03 01:03:44,263 -   Scrolling... (9) - Height: 13456
+2026-02-03 01:03:46,275 -   Scrolling... (10) - Height: 14725
+2026-02-03 01:03:48,291 -   Scrolling... (11) - Height: 15995
+2026-02-03 01:03:50,299 -   Scrolling... (12) - Height: 17264
+2026-02-03 01:03:52,308 -   Scrolling... (13) - Height: 18534
+2026-02-03 01:03:54,320 -   Scrolling... (14) - Height: 19803
+2026-02-03 01:03:56,328 -   Scrolling... (15) - Height: 21073
+2026-02-03 01:03:58,340 -   Scrolling... (16) - Height: 22342
+2026-02-03 01:04:00,360 -   Scrolling... (17) - Height: 23612
+2026-02-03 01:04:02,374 -   Scrolling... (18) - Height: 24881
+2026-02-03 01:04:04,388 -   Scrolling... (19) - Height: 26150
+2026-02-03 01:04:06,409 -   Scrolling... (20) - Height: 27420
+2026-02-03 01:04:06,414 -   ⚠ No reels found for @interior_xpressions
+2026-02-03 01:04:08,418 - 
+[38/43] homesajawat
+2026-02-03 01:04:08,418 - 
+============================================================
+2026-02-03 01:04:08,418 - Processing: @homesajawat
+2026-02-03 01:04:08,419 - ============================================================
+2026-02-03 01:04:14,157 -   Scrolling... (1) - Height: 3300
+2026-02-03 01:04:16,170 -   Scrolling... (2) - Height: 4570
+2026-02-03 01:04:18,196 -   Scrolling... (3) - Height: 5834
+2026-02-03 01:04:20,206 -   Scrolling... (4) - Height: 5839
+2026-02-03 01:04:22,219 -   Scrolling... (5) - Height: 7109
+2026-02-03 01:04:24,230 -   Scrolling... (6) - Height: 8378
+2026-02-03 01:04:26,242 -   Scrolling... (7) - Height: 9648
+2026-02-03 01:04:28,251 -   Scrolling... (8) - Height: 10917
+2026-02-03 01:04:30,275 -   Scrolling... (9) - Height: 12187
+2026-02-03 01:04:32,297 -   Scrolling... (10) - Height: 13456
+2026-02-03 01:04:34,309 -   Scrolling... (11) - Height: 14725
+2026-02-03 01:04:36,334 -   Scrolling... (12) - Height: 15995
+2026-02-03 01:04:38,350 -   Scrolling... (13) - Height: 17264
+2026-02-03 01:04:40,359 -   Scrolling... (14) - Height: 18534
+2026-02-03 01:04:42,378 -   Scrolling... (15) - Height: 19803
+2026-02-03 01:04:44,390 -   Scrolling... (16) - Height: 21073
+2026-02-03 01:04:46,406 -   Scrolling... (17) - Height: 22342
+2026-02-03 01:04:48,418 -   Scrolling... (18) - Height: 23612
+2026-02-03 01:04:50,435 -   Scrolling... (19) - Height: 24881
+2026-02-03 01:04:52,444 -   Scrolling... (20) - Height: 26150
+2026-02-03 01:04:52,448 -   ⚠ No reels found for @homesajawat
+2026-02-03 01:04:54,454 - 
+[39/43] ahouse_to_myhome
+2026-02-03 01:04:54,454 - 
+============================================================
+2026-02-03 01:04:54,454 - Processing: @ahouse_to_myhome
+2026-02-03 01:04:54,454 - ============================================================
+2026-02-03 01:05:00,248 -   Scrolling... (1) - Height: 3312
+2026-02-03 01:05:02,253 -   Scrolling... (2) - Height: 4582
+2026-02-03 01:05:04,267 -   Scrolling... (3) - Height: 5851
+2026-02-03 01:05:06,276 -   Scrolling... (4) - Height: 7121
+2026-02-03 01:05:08,282 -   Scrolling... (5) - Height: 8390
+2026-02-03 01:05:10,288 -   Scrolling... (6) - Height: 9660
+2026-02-03 01:05:12,299 -   Scrolling... (7) - Height: 10929
+2026-02-03 01:05:14,310 -   Scrolling... (8) - Height: 12199
+2026-02-03 01:05:16,317 -   Scrolling... (9) - Height: 13468
+2026-02-03 01:05:18,326 -   Scrolling... (10) - Height: 14737
+2026-02-03 01:05:20,337 -   Scrolling... (11) - Height: 16007
+2026-02-03 01:05:22,350 -   Scrolling... (12) - Height: 17276
+2026-02-03 01:05:24,375 -   Scrolling... (13) - Height: 18546
+2026-02-03 01:05:26,384 -   Scrolling... (14) - Height: 19815
+2026-02-03 01:05:28,407 -   Scrolling... (15) - Height: 21085
+2026-02-03 01:05:30,420 -   Scrolling... (16) - Height: 22354
+2026-02-03 01:05:32,432 -   Scrolling... (17) - Height: 23624
+2026-02-03 01:05:34,443 -   Scrolling... (18) - Height: 24893
+2026-02-03 01:05:36,449 -   Scrolling... (19) - Height: 26162
+2026-02-03 01:05:38,460 -   Scrolling... (20) - Height: 27432
+2026-02-03 01:05:38,466 -   ⚠ No reels found for @ahouse_to_myhome
+2026-02-03 01:05:40,472 - 
+[40/43] the.quirkartforhome
+2026-02-03 01:05:40,472 - 
+============================================================
+2026-02-03 01:05:40,472 - Processing: @the.quirkartforhome
+2026-02-03 01:05:40,472 - ============================================================
+2026-02-03 01:05:46,210 -   Scrolling... (1) - Height: 3294
+2026-02-03 01:05:48,231 -   Scrolling... (2) - Height: 4564
+2026-02-03 01:05:50,243 -   Scrolling... (3) - Height: 5833
+2026-02-03 01:05:52,253 -   Scrolling... (4) - Height: 7103
+2026-02-03 01:05:54,277 -   Scrolling... (5) - Height: 8372
+2026-02-03 01:05:56,290 -   Scrolling... (6) - Height: 9642
+2026-02-03 01:05:58,303 -   Scrolling... (7) - Height: 10911
+2026-02-03 01:06:00,320 -   Scrolling... (8) - Height: 12181
+2026-02-03 01:06:02,330 -   Scrolling... (9) - Height: 13450
+2026-02-03 01:06:04,339 -   Scrolling... (10) - Height: 14719
+2026-02-03 01:06:06,350 -   Scrolling... (11) - Height: 15989
+2026-02-03 01:06:08,359 -   Scrolling... (12) - Height: 17258
+2026-02-03 01:06:10,367 -   Scrolling... (13) - Height: 18528
+2026-02-03 01:06:12,375 -   Scrolling... (14) - Height: 19797
+2026-02-03 01:06:14,388 -   Scrolling... (15) - Height: 21067
+2026-02-03 01:06:16,400 -   Scrolling... (16) - Height: 22336
+2026-02-03 01:06:18,408 -   Scrolling... (17) - Height: 23606
+2026-02-03 01:06:20,418 -   Scrolling... (18) - Height: 24875
+2026-02-03 01:06:22,428 -   Scrolling... (19) - Height: 26144
+2026-02-03 01:06:24,441 -   Scrolling... (20) - Height: 27414
+2026-02-03 01:06:24,447 -   ⚠ No reels found for @the.quirkartforhome
+2026-02-03 01:06:26,448 - 
+[41/43] kayla.amme
+2026-02-03 01:06:26,448 - 
+============================================================
+2026-02-03 01:06:26,448 - Processing: @kayla.amme
+2026-02-03 01:06:26,448 - ============================================================
+2026-02-03 01:06:32,477 -   Scrolling... (1) - Height: 3204
+2026-02-03 01:06:34,491 -   Scrolling... (2) - Height: 4474
+2026-02-03 01:06:36,502 -   Scrolling... (3) - Height: 5743
+2026-02-03 01:06:38,523 -   Scrolling... (4) - Height: 7013
+2026-02-03 01:06:40,545 -   Scrolling... (5) - Height: 8282
+2026-02-03 01:06:42,560 -   Scrolling... (6) - Height: 9552
+2026-02-03 01:06:44,574 -   Scrolling... (7) - Height: 9552
+2026-02-03 01:06:44,574 -   ✓ Reached bottom after 7 scrolls
+2026-02-03 01:06:44,578 -   ⚠ No reels found for @kayla.amme
+2026-02-03 01:06:46,583 - 
+[42/43] explore_home_inspo
+2026-02-03 01:06:46,584 - 
+============================================================
+2026-02-03 01:06:46,584 - Processing: @explore_home_inspo
+2026-02-03 01:06:46,584 - ============================================================
+2026-02-03 01:06:52,327 -   Scrolling... (1) - Height: 835
+2026-02-03 01:06:54,340 -   Scrolling... (2) - Height: 835
+2026-02-03 01:06:54,340 -   ✓ Reached bottom after 2 scrolls
+2026-02-03 01:06:54,343 -   ⚠ No reels found for @explore_home_inspo
+2026-02-03 01:06:56,345 - 
+[43/43] pallavi.sonowal
+2026-02-03 01:06:56,345 - 
+============================================================
+2026-02-03 01:06:56,345 - Processing: @pallavi.sonowal
+2026-02-03 01:06:56,345 - ============================================================
+2026-02-03 01:07:02,115 -   Scrolling... (1) - Height: 3290
+2026-02-03 01:07:04,124 -   Scrolling... (2) - Height: 4560
+2026-02-03 01:07:06,133 -   Scrolling... (3) - Height: 5829
+2026-02-03 01:07:08,141 -   Scrolling... (4) - Height: 7099
+2026-02-03 01:07:10,158 -   Scrolling... (5) - Height: 8368
+2026-02-03 01:07:12,181 -   Scrolling... (6) - Height: 9638
+2026-02-03 01:07:14,190 -   Scrolling... (7) - Height: 10907
+2026-02-03 01:07:16,199 -   Scrolling... (8) - Height: 12177
+2026-02-03 01:07:18,207 -   Scrolling... (9) - Height: 13446
+2026-02-03 01:07:20,216 -   Scrolling... (10) - Height: 14715
+2026-02-03 01:07:22,229 -   Scrolling... (11) - Height: 15985
+2026-02-03 01:07:24,241 -   Scrolling... (12) - Height: 17254
+2026-02-03 01:07:26,256 -   Scrolling... (13) - Height: 18524
+2026-02-03 01:07:28,268 -   Scrolling... (14) - Height: 19793
+2026-02-03 01:07:30,281 -   Scrolling... (15) - Height: 21063
+2026-02-03 01:07:32,294 -   Scrolling... (16) - Height: 22332
+2026-02-03 01:07:34,303 -   Scrolling... (17) - Height: 23602
+2026-02-03 01:07:36,384 -   Scrolling... (18) - Height: 24871
+2026-02-03 01:07:38,394 -   Scrolling... (19) - Height: 26140
+2026-02-03 01:07:40,403 -   Scrolling... (20) - Height: 27410
+2026-02-03 01:07:40,408 -   ⚠ No reels found for @pallavi.sonowal
+2026-02-03 01:07:42,411 - 
+############################################################
+2026-02-03 01:07:42,411 - EXTRACTION COMPLETE!
+2026-02-03 01:07:42,411 - Total videos collected: 0
+2026-02-03 01:07:42,411 - ############################################################
+
+2026-02-03 01:07:42,411 - No results to save!

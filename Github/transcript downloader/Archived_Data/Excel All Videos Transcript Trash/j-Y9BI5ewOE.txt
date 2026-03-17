@@ -1,0 +1,2073 @@
+0:00 Let's see it.
+0:04 Now, chapter number three,
+0:06 and we will also make a copy and pen,
+0:09 so that the chapter three, which is big,
+0:12 will compile it with the summary.
+0:14 We have to understand the concept,
+0:16 and we have to understand the concept,
+0:18 and we have to draft a summary of it.
+0:31 All the copies are ready.
+0:33 Marker, pen, etc.
+0:36 I will also make a speedy one.
+0:38 And now, we will also make the same one.
+0:43 Yes.
+0:45 Let's see what happens in the next chapter.
+0:48 Now, let's see the whole chapter.
+0:51 Listen.
+0:53 Let me see.
+0:55 Listen.
+0:56 Listen.
+0:58 Listen.
+1:00 Now, remember, in the last chapter,
+1:03 we were talking about types of classification of information system controls,
+1:07 and the classification of information system,
+1:10 we reviewed it in five minutes.
+1:12 Page number 27,
+1:14 page number 27, page number 26.
+1:16 From here, from here,
+1:18 we covered it till page number 34.
+1:21 Let me give you a briefing.
+1:23 We have started the classification of information system,
+1:26 which is the reason for the chapter.
+1:28 In this, we divided information system controls in three categories.
+1:32 On the basis of object type,
+1:34 on the basis of nature of ISE resources,
+1:36 on the basis of audit function.
+1:38 Objective, preventive, detective, or a corrective.
+1:41 Nature of ISE resources, environmental control,
+1:44 physical access control, logical access control.
+1:46 And audit function,
+1:48 and an managerial control, or an application control.
+1:49 So, in the objective, preventive, detective, and corrective.
+1:55 So, in the preventive, detective, and corrective,
+1:58 in the meaning of the three categories,
+2:00 all three categories, example.
+2:02 You remember the three, point, four, point, and five,
+2:04 and how did it work?
+2:06 On the basis of nature of ISE resources,
+2:08 on the basis of the environmental exposure,
+2:10 on the basis of the environmental exposure,
+2:12 on the basis of the four, the damage, the fire damage, water damage, pollution damage,
+2:14 and a power spike.
+2:16 And, what are the controls of all the things that were given here?
+2:47 This is why I studied it.
+2:48 I read it.
+2:49 I also covered the top of the logical axis of the control.
+2:52 In the logical axis of control, we read the exposure.
+2:54 What are the exposures?
+2:56 What are the exposures of the logical axis?
+2:58 What were the exposures divided by two parts?
+3:00 What were the technical exposures?
+3:02 And an asynchronous attack.
+3:04 I said asynchronous attack was coming in the number 8.
+3:07 The question came in the number 8.
+3:09 So, I also gave it a question.
+3:10 In the technical exposure, there were 8 points, data didally.
+3:13 One was logic bomb, time bomb, which was in the bomb.
+3:16 One was the Christmas car, which was the worm, rounding down,
+3:20 Salami technique, trepidor, or a cuspuffing.
+3:22 Then, the asynchronous attack was waiting for the transmission line.
+3:28 Or passing, the attack launch was waiting for the transmission line.
+3:31 They said, asynchronous attack.
+3:33 There were four types of data leakage.
+3:36 One was the subversive threat, one was the white taping and one was the piggy.
+3:40 What did they say?
+3:41 Data leakage.
+3:42 Then, subversive threat, white taping, piggy.
+3:44 Meaning, sub-curreality.
+3:46 There is nothing here.
+3:47 There is no subversive threat, one is the data transmitted.
+3:51 It violates, one is the sub-curreality.
+3:54 Or, to read the message or modify it.
+3:57 If it is to read, it is to be modified, and to be modified.
+4:00 Then, piggy making.
+4:02 Now, I gave a diagram, you will see, you will see, you will see,
+4:05 there is a mystery, there is a communication.
+4:08 What are they doing?
+4:09 The message, read the content of mystery.
+4:12 What is the mystery?
+4:14 They are sending it.
+4:16 This is the white taping.
+4:18 What is happening in piggy bank?
+4:24 Here, the hacker is capturing the message.
+4:27 He is adding something in his content.
+4:30 Or, he is sending the message back.
+4:32 What is it?
+4:34 So, the message is read in the white taping.
+4:36 When the message is to read, you will also be able to modify it.
+4:40 Now, the person behind the logic and access is not a question.
+4:44 He is not able to make a question.
+4:46 We started the logic and access control.
+4:48 This was a ribbon area.
+4:49 We also created a summary.
+4:51 Now, you can keep it in a bag.
+4:53 There is a 5 point in this.
+4:54 If you leave the computing, there is no point.
+4:56 There is no point in this.
+4:58 There is a 5 point in this.
+5:00 What was the use and responsivity in the user access control?
+5:03 Network operating system, the application system.
+5:06 What was the use and access control?
+5:08 Network operating system and the application system.
+5:11 In the use and access management, we did not know what was the use and registration, password control,
+5:17 password management, preview of the use and access rights.
+5:22 The use and responsivity was 3 point.
+5:25 So, there were 2 point.
+5:26 Password use and an unattended user equipment.
+5:29 What was the use and equipment?
+5:31 Password use and an unattended user equipment.
+5:34 So, there are 2 point.
+5:35 So, there was no sheet.
+5:37 So, there was no hostel.
+5:39 Next point is network access control.
+5:42 We started the 3 point.
+5:44 Firewall, encryption.
+5:47 Firewall and call by devices.
+5:49 We did the PEM.
+5:52 What was the use and network service in PEM?
+5:54 N4S, network connection and routing control.
+5:58 There were 2 point.
+5:59 The segregation of network and security on network service.
+6:02 Security of network service.
+6:03 We did the operating system.
+6:05 There was a gap point.
+6:07 We made a group of different types.
+6:09 We made a 4 point.
+6:11 Login procedure, access token, access control list, and access control.
+6:13 Next point is user password.
+6:15 The user authentication and authorization.
+6:17 And a password management system.
+6:19 Next point is the detail.
+6:21 D-Metta, D-U-R-S, alarm to save guard user.
+6:23 T-Met terminal timeout.
+6:25 And a limitation on connection time.
+6:27 And at the end, there was a use and system utility.
+6:29 And an automated terminal identification.
+6:31 What was the last two point?
+6:33 Use and system utility.
+6:35 And an automated terminal and a video.
+6:37 And many were clear.
+6:39 We had an application system.
+6:41 We had an application system.
+6:43 We had 5 point.
+6:45 And you remember that sensitive information.
+6:47 And event monitoring.
+6:49 Clock time.
+6:50 Or clock time.
+6:52 And event monitoring.
+6:56 Clock time.
+6:58 So sensitive information.
+7:00 Information.
+7:02 Information access restriction.
+7:04 Event logging.
+7:06 Monitoring system use.
+7:08 And clock time.
+7:10 So, first, what was the last one?
+7:12 Sensitivity system isolation.
+7:14 Here, information access restriction.
+7:18 Event logging.
+7:20 A pointer system use.
+7:22 And a clock restriction.
+7:24 We had a complete area.
+7:26 So, we were talking about classification.
+7:28 We had two classification.
+7:30 One was the object and the other was nature wise.
+7:33 And we talked about audit function.
+7:35 There are two kinds of controls.
+7:37 One is the managerial control and the application control.
+7:39 And another is the big area.
+7:41 So, managerial control.
+7:42 And the managerial control.
+7:43 And the managerial control.
+7:45 And the application control.
+7:47 And the managerial control.
+7:49 So, this is the complete version.
+7:51 But, we have to make a summary.
+7:53 And the topic is so big.
+7:55 We don't know where we started.
+7:57 So, the purpose we will begin is,
+7:59 make a summary.
+8:01 Go for note, and we will logicalize the set for set,
+8:05 and this.
+8:07 Score wrote claim L裡面.
+8:09 Product a cost window.
+8:12 And what is this, and note what a value you canumpy approach,
+8:15 a username, like perturbation,
+8:17 It is a command, etc.
+8:19 And theince letter goes as the last word was one term,
+8:21 and it goes as the last word was one term.
+8:26 Control on the basis of audit function.
+8:28 Divide it into two parts.
+8:32 Control on the basis of audit.
+8:33 First, we prepare the whole thing.
+8:38 Now, here, managerial control.
+8:41 Managerial controls.
+8:43 And here, application controls.
+8:47 Application controls.
+8:52 Managerial control is application controls.
+8:54 First, we use, plus, of course, Managerial control either allows
+9:00 for provisions, control sales, injection control or factor program campaigns.
+9:06 When the 필eralandaagетр is available for workers,
+9:11 tries to work for the divorce by
+9:22 view of security management controls to maintain all types of operations and management controls
+9:48 and restructions.
+9:50 Operational management controls.
+9:52 Janajiga top management and IS management controls, programming management controls, system development management controls, security management controls, quality management controls, data resource management controls, or aK operational management controls.
+10:06 Similarly, application management control, AGO GASER simply boundary controls,
+10:14 AK input controls, input controls, input controls, next-door-gay-processing controls, next-door-output controls,
+10:26 and then-door-gay-processing controls, communication controls, and then-door-gay-processing controls.
+10:36 Boundary control, input control, single-door-output control, communication control, or aK database controls.
+10:41 So, in the application controls, all the controls are found in the Boundary input processing, output communication, or aK database.
+11:18 So, in the application controls, all the controls are found in the Boundary input processing, output communication, or aK application.
+11:59 Next-page management controls, quality assurance management control, security management control, and then-or-prison management controls.
+12:06 So, these are the controls that are in the Boundary control.
+12:13 The controls are in the opposite-trade-trade.
+12:16 You can see the page number 58.
+12:19 The point of the page number 58, which is in the end of the page, the control is in the opposite-trade.
+12:25 You will see the managerial control and their audit date.
+12:29 You will see the top management, IS management controls.
+12:33 Next page will see system development management control.
+12:37 Next page will see programming management control.
+12:41 Next page will see data resource, quality assurance, security management,
+12:45 and operation management.
+12:47 So, the 7 controls here, what to check in the 7 controls.
+12:51 The 8-series will be found here.
+12:55 So, you will see the 8-series.
+12:59 You will see the 8-series.
+13:03 Next page will see page number 40.
+13:07 Page number 40 is the application control.
+13:09 The 1st page will see the report.
+13:13 The 1st page will see the report.
+13:17 Next page will see the input control.
+13:21 Next page number 45 will see the processing control.
+13:27 After processing control, page number 46 will see the output control.
+13:33 After the output control, page 47 will see the database control.
+13:37 After the database control, page number 48 will see the communication control.
+13:41 The 6 controls are the control.
+13:45 The 6 controls are the audit trail.
+13:49 Page number 60 will see the application control.
+13:53 The next page will see the input control.
+13:57 Page number 61 will see the input control.
+14:01 Next page will see the processing control.
+14:05 The 6 controls will see the audit trail.
+14:09 The next page will see the audit trail.
+14:13 This is the major topic.
+14:15 We also saw the class of the IS control.
+14:19 We saw the class of the IS control.
+14:23 We saw the class of the IS control.
+14:25 Page number 15 will see the output control.
+14:27 Page number 15 will see the output control.
+14:31 The last time we saw the data coding control.
+14:35 We saw the data coding error.
+14:37 We will compile the data and the language is simple.
+14:41 The point is that the volume is not right.
+14:45 You will have to submit the data.
+14:49 There is no other solution.
+14:53 We will read the control.
+14:57 The 6 controls will be read.
+15:01 After the major part, the chapter is over.
+15:05 The gen number 35 is in correct�any ت�ع ليس ا France, small paraน理 nieس contributor to page number 35
+15:09 Page number 35 is in correct�any تFTющ 這 is the correct commandeer as well as the minimum commandeer.
+15:21 เรา khiיתי Yummy 50% of our daily requirements and the limit of our continuous application control
+15:25 We certainly need to know the difference between our daily term or our daily term in efficiency.
+15:29 Then today we have 98%.
+15:31 The second measure we have 24th measure is 99.
+15:33 But the top management is responsible for preparing a master plan for the information system function and simply
+15:41 we can say I.S. function.
+15:42 I'll let you know.
+15:43 Master plan for I.S. function.
+15:45 All these are ready.
+15:46 I have one second.
+15:47 You should be careful.
+15:48 I don't want to be here.
+15:49 I'm going to tell you.
+15:50 Listen to me.
+15:51 I'll let you know.
+15:52 I'll let you know.
+15:53 I'll tell you to make some arrangements.
+15:54 I'll tell you to make some arrangements.
+15:55 And today you have to go to the house and study.
+15:58 So that you don't have to do more effort after this topic.
+16:02 The top management is responsible for preparing a master plan for I.S. function.
+16:06 I'll let you know.
+16:07 Master plan for I.S. function.
+16:08 The senior manager who take responsibility of I.S. function.
+16:11 I'm saying I.S.
+16:12 That's the information system.
+16:14 I face many challenges in the organization.
+16:16 So the top management, the organization who takes responsibility to log in to the I.S. function.
+16:22 The information system is responsible for log in to the function.
+16:25 They have to face many challenges.
+16:28 The major function is senior manager must perform.
+16:31 I.S. function is senior manager must perform.
+16:35 If the question comes, then the line will be picked up.
+16:39 The line will be picked up.
+16:41 The major function that is senior manager must perform.
+16:45 What happened?
+16:45 There is a planing.
+16:47 There is an organizing.
+16:48 Next point, look.
+16:49 There is a leading and a controlling.
+16:51 What happened to the four?
+16:52 Planning, organizing, leading and controlling.
+16:55 I'll say again.
+16:57 The leading and the controlling.
+16:58 The management function is the first thing we know.
+17:00 The staffing, the other things are the same.
+17:02 So the planning, organizing, the leading and the controlling.
+17:05 Read the planning.
+17:08 This includes determining the goals of I.S. function.
+17:11 I need to say goals of I.S. function.
+17:13 It includes determining goals of I.S. function.
+17:15 And means to achieve this goal.
+17:17 So the logic of I.S. function is to achieve that goal.
+17:19 And how will the logic be achieved?
+17:21 It is the summary.
+17:22 Now there are four parts.
+17:23 The planning is the third part.
+17:25 One is preparation for the plan.
+17:27 Types of plan and a role of steering committee.
+17:29 What happened?
+17:30 Preparing the plan.
+17:31 Types of plan and a role of steering committee.
+17:34 What is the plan in preparing the plan?
+17:37 Recognizing the opportunity and problem that the,
+17:40 that the, that the, that may be faced by the organization.
+17:43 To implement information technology and information system.
+17:46 In a cost effective manner.
+17:48 So IT co-ISCO organization.
+17:51 Means to take the cost effective.
+18:22 What is the opportunity?
+18:24 What is the problem?
+18:25 How?
+18:26 How resources that the,
+18:27 how the organization will be faced by the organization.
+18:30 And how the organization will be faced by the organization.
+18:32 What will happen?
+18:33 This is the first plan.
+18:34 Types of plan and a role of steering committee.
+18:36 One is strategic plan and one is operational plan.
+18:38 You all know.
+18:39 Strategic plan is the long term plan.
+18:41 Which is 5 years from now.
+18:43 Which is the short term plan of operational plan.
+18:45 Which is your 1 to 3 years from now.
+18:47 Let's calculate.
+18:48 Here long run, long run, 3 to 5 year.
+18:50 Here you will have a short plan 1 to 3 years.
+18:52 So this will be the second plan.
+18:54 One is strategic plan and one is operational plan.
+18:56 Tell me, what is the second plan?
+18:57 Strategic plan and operational plan.
+18:59 Strategic plan will be your long term plan.
+19:01 Which will cover the time of the three to five years.
+19:03 Which will be the operational plan.
+19:04 Which will be the short term plan.
+19:05 Which will cover the time of the three to three years.
+19:08 I will get it.
+19:09 No, not that.
+19:10 Role of steering committee.
+19:11 Because steering committee,
+19:12 we think it's our steering committee.
+19:13 Stering committee means the board member's committee will be the committee.
+19:16 Which will be the organization's direction.
+19:18 Actually, steering.
+19:19 Which means the vehicle's steering is the steering.
+19:20 Stering is the steering of which the vehicle's full direction and the vehicle's full control is in hand.
+19:25 So, in any case, if we do any work,
+19:28 the Alexics steering committee will be the committee.
+19:30 Who will provide the necessary direction and control to such work?
+19:34 The work of which the control will be the committee.
+19:36 The direction will be the same.
+19:38 They are called a steering committee.
+19:39 There is a committee which formulated of the top management.
+19:42 The top management people will be there.
+19:44 Stering committee means that the control and direction is the same.
+19:47 Like all the money we can understand.
+19:49 The vehicle's steering is in hand.
+19:50 It is the control of the vehicle and the vehicle's full direction.
+19:53 The steering will be there.
+19:54 It means that the direction and control of the vehicle is the part of your steering committee.
+19:58 So, the steering committee will consist of the preparations from all areas.
+20:02 Every business area will be there.
+20:04 There will be finance, HR, production, etc.
+20:07 All the head will be made of a steering committee.
+20:10 And IT people will also be there.
+20:12 The committee will be responsible for it.
+20:14 What is the first thing?
+20:15 Overall, I have already said that the steering committee will come.
+20:17 I mean, there will be a big deal of work.
+20:19 What is the direction?
+20:20 Responsibility for IS planning.
+20:22 And overall, responsibility for the IS activities.
+20:25 So, the work of which they will provide the overall direction.
+20:27 The responsibility of IS planning.
+20:29 And here, the IS functionality is here.
+20:31 The responsibility lies beyond the accounting and financial system.
+20:34 For example, the telecommunications system.
+20:36 All these are given to you.
+20:38 What is the whole block?
+20:39 Preparing the plan.
+20:40 Types of plan.
+20:41 And a roll of steering committee.
+20:43 Types of plan will be given to you.
+20:44 Strategic plan and a operational plan.
+20:46 And you have said this whole thing.
+20:47 Planning function.
+20:48 To organize resources.
+20:49 To organize resources.
+20:50 What do we need to do?
+20:51 We need hardware, software, people, HR, human resources, IT personnel.
+20:57 So, we need to organize them.
+20:59 This is your organizing function.
+21:00 But there should be a prescribed IT organizational structure.
+21:03 With documented door and responsibility and agreed job description.
+21:06 This include, this include, this include, gathering, allocating and coordinating the resources.
+21:11 Highlight, gathering, allocating and coordinating resources.
+21:15 Need to accomplish the goal.
+21:17 So, you set the goal in your planning.
+21:20 Now, you need to make that goal a solution.
+21:22 To gather those solutions, allocate them, coordinate them.
+21:26 What is the third word?
+21:27 To allocate them, allocate them, coordinate them.
+21:29 So that, we set the goal.
+21:31 We can achieve that goal.
+21:33 Now, you can see.
+21:34 One is, a resource, IS function.
+21:36 One is, a resource, IS function.
+21:38 And one is, staffing, IS function.
+21:39 What is the resource, IS function?
+21:41 What is the resource, IS function?
+21:42 Staffing, IS function.
+21:43 There is a major responsibility of top management.
+21:45 It is to acquire the resources needed to accomplish the goal.
+21:49 And what is the resource, hardware, software, personal, finance facility.
+21:53 I need to go to Panchpogadko.
+21:54 I need to provide resources, hardware, software, personal, finance and facility.
+22:00 These five needed resources, they should gather.
+22:03 And what is the resource, IS function?
+22:05 I.S. function needs to provide the staff.
+22:07 What is the reason?
+22:08 Equation of IS, personal, development of IS, personal and termination of IS.
+22:12 I.S. personnel should acquire them, develop them, fix them and turn them into net.
+22:17 So, I.S. personnel should acquire them, develop them.
+22:21 What is the purpose of developing the person?
+22:23 They should develop the training.
+22:25 They should develop them.
+22:26 And termination of the IS.
+22:28 And termination of IS.
+22:29 Thank you.
+22:30 So, these two are resources, IS, function and staffing, IS function.
+22:34 No, it is okay.
+22:35 Leading.
+22:36 But what is the leading?
+22:37 People should motivate, guide, and communicate with them.
+22:40 This is the leading part.
+22:41 This includes motivating, guiding and communicating.
+22:44 And write, motivating, guiding, communicating.
+22:46 I.S. personnel should motivate, guide, and communicate with them.
+22:50 Next, there are two parts.
+22:51 One is motivating and leading, I.S. personnel and one is communicating.
+22:54 The three of them are given up.
+22:55 The three of them are given up.
+22:57 Motivating and leading are the first point.
+23:00 And communicating is the second point.
+23:01 You know, there are many theories of motivation exist.
+23:04 But it depends upon particular characteristics of an individual of this environment.
+23:11 You know, motivating is a way to motivate a person.
+23:14 There are many theories.
+23:15 But it depends on how he is doing.
+23:17 And how he is doing.
+23:18 And how he is doing.
+23:19 And what is the motivation?
+23:21 He will be doing.
+23:22 So, you have to motivate the IS.
+23:24 Second, communicating, effective communication.
+23:27 Also essential to promoting a good relationship.
+23:30 And to promote a good relationship, a good relationship.
+23:34 And to communicate with IS.
+23:37 To communicate with IS.
+23:39 So that they can be fit with their understanding and trust.
+23:43 If communication is not done, it is understood by this communication.
+23:48 This communication is not done by the relationship.
+23:51 And the relationship is a mixture of relationships.
+23:53 That is why you have to communicate with IS.
+23:56 So that they can create a good relationship and trust.
+23:59 So, what happened here? Motivating and leading IS personnel and a communicating IS personnel.
+24:06 Next check controlling. Now, I have changed the control. First, tell me.
+24:10 Controlling is the meaning of all the things. How is controlling function?
+24:13 To compare with actual course standard and to identify with the deviation and to get the corrective excel.
+24:19 Yes or no?
+24:20 Yes, I have written that. You can see here. This includes comparing actual performance with the planned performance.
+24:26 As a basis of taking any corrective action. Let's see.
+24:29 The control function of management has been taught by Sruh Sam.
+24:32 The principle is that the actual performance with the budgeted performance or standard performance or the planned performance.
+24:40 To identify the deficiency and to get the corrective excel.
+24:43 So that the deficiency can be removed. This involves determining when the actual ability is set.
+24:49 Next, look at the next setting. Overall control of IS function.
+24:52 Control of IS activity. Control over IS service.
+24:56 What is it? Overall control of IS function. Control of IS activity.
+25:01 And control over IS service. So, overall control.
+25:04 When the top management seeks overall control. Two questions are asked.
+25:08 How much organization should be spending on IS function?
+25:11 We should spend so much and get the organization's value for money.
+25:16 And we should purchase the value for money.
+25:19 The top management should seek to control activity.
+25:23 The basis of policy procedure. Where policy provides general guideline.
+25:26 And behavior. Where is standard provider specific guideline for behavior.
+25:30 So, how to control IS activity? How to make policy? How to make a standard?
+25:34 The policy is the general guideline of behavior. When the standard is the specific guideline of behavior.
+25:40 Control over IS service. For each service level, estimate must be made.
+25:45 And finally, the review committee must establish the priority.
+25:51 So, you have to estimate every service level.
+25:55 You have to spend so much money. You have to consume the resources.
+25:58 And you have to benefit from it. And finally, finally, you have to set the priority.
+26:02 And you have to set the priority. First, we have to take the priority.
+26:05 You have to set the priority.
+26:08 So, you have to make a mistake. What is the main point?
+26:11 Make a mistake. Make a mistake.
+26:14 First, write the top management, the IS management function.
+26:17 Where there are some points, we will make a mistake.
+26:21 Having the top management, top management and IS management controls.
+26:27 Top management and IS management controls.
+26:31 I will write the top management.
+26:34 Write a line here.
+26:38 Responsible for preparing a master plan for IS function.
+26:50 Write one line.
+26:52 And keep the landscape on top.
+26:55 Keep the copy on the landscape.
+26:58 If you keep the landscape on top, then do one thing.
+27:02 Keep the whole image on top.
+27:04 Keep the planning and organizing.
+27:07 And then do the leading and control.
+27:10 Okay, allocate sufficient space.
+27:13 Keep the landscape on top.
+27:15 If you keep the portrait on top, then keep the image on top.
+27:17 And divide it.
+27:20 Now divide it into 4 parts.
+27:22 Divide it into 4 parts.
+27:24 First, planing.
+27:27 First, planing.
+27:29 AK organizing.
+27:31 Organizing.
+27:33 AK leading.
+27:35 And then control.
+27:37 And then control.
+27:39 And then control.
+27:42 Planning, organizing.
+27:45 And then control.
+27:47 Okay, if you talk about planning, then do three points.
+27:50 And then preparing the plan.
+27:53 Preparing the plan.
+27:56 Next type of plan.
+27:59 Type of plan.
+28:00 Type of plan.
+28:01 Further, two points.
+28:02 Here, do one strategic plan.
+28:05 And one operational plan.
+28:08 Here, do three to five.
+28:09 Here, do one to three.
+28:10 This is short term.
+28:11 This is long term.
+28:12 Now, next, roll up steering committee.
+28:14 Roll up steering committee.
+28:18 Okay, so, the main point of heading is that if you write a number of different numbers,
+28:26 then you can write it properly.
+28:27 And heading, you will remember.
+28:29 Organizing, I.S.
+28:31 Function.
+28:32 Resourcing, I.S.
+28:34 Function.
+28:35 Resourcing, I.S. Function.
+28:37 And then staffing, I.S. Function.
+28:39 Staffing, I.S. Function.
+28:42 So, resources, there are other resources.
+28:44 So, here, hardware, software, finance, facility.
+28:47 Here, we have human resource.
+28:49 Human resource.
+28:50 Think about it.
+28:51 Equation of human resource.
+28:52 Equation of I.S. Personal.
+28:53 Development of I.S. Personal.
+28:54 Or, it, go, go.
+28:55 And here, determination.
+28:56 You can write it in the sub-related information.
+28:58 Equation.
+28:59 Equation.
+29:01 How, development.
+29:02 Development.
+29:05 Or a kind of termination.
+29:07 Termination of I.S. Personal.
+29:10 I.S. Personal.
+29:13 Equation, development and termination is personal.
+29:15 Yes, stuffing will be there.
+29:20 So, in organizing, there are two parts.
+29:21 One is resourcing and the other is stuffing.
+29:23 Resourcing, IS function, stuffing, IS function.
+29:25 And in this, all these things will come.
+29:27 Okay, somebody will come and go.
+29:29 In reading, you see here, motivating,
+29:32 motivating, and reading,
+29:36 and reading, IS personal.
+29:39 And there is a communicating with IS personals.
+29:42 Communicating, communicating with IS personals.
+29:49 IS personals.
+29:51 Motivating and reading, IS personal,
+29:53 are communicating with IS personals.
+29:55 Okay, this expression is very simple.
+29:57 Motivating, I was told, although many theory of motivation exist,
+30:00 but it depends upon the individual and the environment in which it operates.
+30:04 Communicating, I was told,
+30:05 regular communication is essential with IS personals
+30:08 to promote a good relationship and trust.
+30:11 Okay, here is the thing.
+30:13 Okay, controlling will come in three points.
+30:15 First, overall control.
+30:17 Take a look at this.
+30:19 One, overall control of IS function.
+30:23 Overall control of IS function.
+30:26 Second, control of IS activities.
+30:31 And then, what is this?
+30:33 And third, control over,
+30:36 over IS service.
+30:40 Control over IS service.
+30:42 So, IS function,
+30:43 IS activity, IS service.
+30:45 Overall control of IS function.
+30:47 Control of IS activity.
+30:49 Control over IS service.
+30:51 IS function, IS activity, IS service.
+30:54 So, IS service is control over IS activity.
+30:56 Is function is control.
+30:58 Okay.
+31:00 There is one thing.
+31:02 The planning, organizing, and leading are controlled.
+31:07 Here are three points, here are two points, here are two points, here are three points, three, two, two, three.
+31:12 Here are three points, preparing the plan, types of plan, roll-ups, steering committee.
+31:15 Here are two points, the resource is the IS function, staffing is the IS function.
+31:19 The leading is motivated, the leading and the communicating is also coming in the meaning.
+31:23 And the controlling is the control of IS function, the control of IS activity, the control of IS service.
+31:28 Overall control of IS function, control of IS activity, and control of IS service.
+31:33 Okay? See another one, another one.
+31:37 But I was told that the top management IS, basically the catchage is responsible for IS function,
+31:41 which has four activities, planning, organizing, leading and controlling.
+31:44 What is the planning? Preparing the plan, types of plan, roll-ups, steering committee.
+31:48 One second, I mean in types of plan, there is a plan, strategic plan, operational plan.
+31:53 What is the organization? The resource is the IS function, staffing is the issue.
+31:56 The resources are the rest resources, like hardware, software, finance, facility, that is all.
+32:00 I am talking about the IS personnel, the IS personnel, the IS personnel, to acquire them, to develop them, to terminate them.
+32:08 I have said in the leading, there are three words, motivating, leading and communicating.
+32:13 So motivating and leading is the first point, communicating is the second point.
+32:16 And this action has also been very big. I have also said in the motivating, there are many theories of motivation exist.
+32:20 But the deep men in the person in their environment, I have said in the community.
+32:23 When regular communication with the IS personnel is essential,
+32:27 you keep two-bring relationship of trust and good relationship.
+32:31 So you will come here.
+32:32 There is an overall control of IS function, I have to control some overall.
+32:36 There are two questions, answer them.
+32:37 How much are we doing?
+32:39 And how much are we doing? What is the value we are getting?
+32:41 Next, there is control of IS activity.
+32:43 So you are making policy, you are making a standard, you control the guideline.
+33:18 Now, you have to come to audit trail, because you will understand immediately.
+33:22 Now, you will get the page number 58.
+33:24 Page number 58.
+33:26 Here, the top management, IS management control, the audit trail is not here.
+33:29 So, if we are going to do the correspondingly, the immediately will be finished.
+33:32 Okay?
+33:34 Now, what are we doing here?
+33:36 Managerial control and audit trail.
+33:38 So, when the audit trail will be done, when management control will be done,
+33:42 then what will happen to it?
+33:44 So, the top management, IS management control, the major activity, the senior management,
+33:48 perform, what is the planning, organizing, controlling and reading?
+33:52 So, you understand?
+33:54 There are four reading, planning, organizing, reading and controlling.
+33:57 Now, we were talking about control, but we will talk about the order here.
+34:01 What are we talking about here?
+34:03 We will also write the order of audit.
+34:06 But, the order needs to evaluate.
+34:08 Yes, my dear, how is the result?
+34:10 So, the order needs, the top management is doing this.
+34:13 What is written here?
+34:15 The top management does this.
+34:16 Where will they write it?
+34:17 They will write it in control.
+34:18 Now, remember, what is the question?
+34:20 You are asking the control.
+34:21 The order point is also asking.
+34:23 The order point is asking.
+34:24 You will have to write it.
+34:25 If the management point is asking, the control point will have to be written.
+34:28 The management will have to exercise here.
+34:30 What you have discussed till is the procedure or the activity or the guideline followed by the management exercise controls.
+34:37 Yes or no?
+34:38 We are talking about the order.
+34:39 And, the need to evaluate whether the top management has formulated high quality IS plan and we will get appropriate.
+34:45 Now, we will have to see what the management has done to make the top quality IS plan.
+34:50 And, what is the plan appropriate?
+34:52 Because, because a poor quality information system is ineffective and inefficient that leads to lose of the competitive advantage.
+35:01 If you have put a poor quality information system in your organization,
+35:05 If a poor quality is there and it will be ineffective, inefficient and your competitive advantage will be there.
+35:13 So, you will have to see what the management has done to make the top management.
+35:16 Who is looking at this?
+35:17 Who is looking at IS?
+35:19 So, will the IS?
+35:20 Will the top management have made a better IS quality plan?
+35:24 No, it has not been done.
+35:25 This has been done about your planning.
+35:27 Okay?
+35:28 Next.
+35:29 What is the plan?
+35:30 The plan is to make the top management require and manage the top resources.
+35:35 How much better is that you have required the top resources?
+35:38 And, you have done the job.
+35:39 But, remember, the point of the management was that,
+35:42 What was the resources, IS, the resources, IS function, staffing, IS function?
+35:46 Remember, what was the two points in the organization?
+35:49 What was the resources, IS function, staffing, IS?
+35:52 What was the one in the organization?
+35:53 The resources, hardware, software, finance and facility?
+35:57 The management has required the top resources, so that the IS function can be achieved.
+36:01 And, in IS, there were three things.
+36:03 Equation of IS, personal, development of IS, personal and termination of IS.
+36:07 So, the better the better the management has required the IS person, the better the job is.
+36:12 That is what it will be.
+36:13 This is the reason why it is necessary.
+36:15 But, the third reason is that, the effectiveness of IS function depends upon quality of staff.
+36:20 Today, we are doing some work.
+36:22 We will depend on the quality of staff.
+36:24 If the staff's quality is good, then it will be performed properly.
+36:26 The IS staff need to be remain up to date and motivate them to operate.
+36:30 And, they should be motivated to work.
+36:32 Intense competition and high turnover have made.
+36:35 Retaining good staff is a good compliment.
+36:37 Today, we have to keep the organization together.
+36:39 Because, the turnover is much more than the staff turnover.
+36:42 And, today, the market is much more than the competition.
+36:45 Okay, you can't give them good payment until you can't retain them.
+36:49 Next, we have research indicated that,
+36:51 Employee are the most likely person to perpetrate irregularity.
+36:55 You gave it first.
+36:57 How is the third reason?
+36:59 Employee is the most likely person to perpetrate.
+37:01 So, you must keep the staff properly.
+37:04 You must keep the staff's and the control of the control.
+37:06 You must develop them properly.
+37:08 So, it is a good step and need to be done properly.
+37:11 So, the staff's quality is most likely.
+37:13 So, you must also control the control.
+37:15 So, this is what I am trying to look at.
+37:17 What is the management of ISP?
+37:19 You have clearly observed that,
+37:50 I have two points here.
+37:52 First, Motivating and leading IS personnel, Communicating with the IS personnel.
+37:57 I have three points.
+37:59 I have three points.
+38:00 Motivating, leading and Thithratkya, Community Carry.
+38:04 They have to say Motivating, leading and Community Carry.
+38:07 That is why they have two points.
+38:09 Motivating and leading IS personnel, Communicating with the IS.
+38:11 What is the motivation in the IS?
+38:13 Although many theories of motivation exist.
+38:15 But it depends upon the individual and their function.
+38:19 They have to say that they are going to communicate with the IS.
+38:22 What will you see about the alternative situation?
+38:25 Generally, the alternative example is that of an indicator,
+38:29 when a motivation problem exists and suggests that the IS is a poor relationship.
+38:33 If you are doing this, then the situation will be a problem.
+38:38 The IS is not good here, because the IS is not able to motivate people.
+38:42 The statistics are all stopped.
+38:45 You can see the statistics are stopped.
+38:48 You can see the statistics are stopped.
+38:51 People are coming out.
+38:53 People are coming out.
+38:55 This will show the organization.
+38:57 And stop absentee system.
+38:59 When the IS is not able to evaluate the leading function,
+39:01 you will have to see the two factors.
+39:03 What will happen?
+39:04 Stop, turn, turn, turn, turn, and stop absentee system.
+39:08 What will happen?
+39:11 Stop, turn, turn, turn, turn, turn, and stop.
+39:15 You will have to understand the leading function.
+39:18 How much you are able to lead the organization?
+39:21 And in return, you will have to evaluate the firm and informal source of evidence.
+39:26 How to communicate with their staff?
+39:28 How to communicate with their staff?
+39:30 How to communicate with their staff?
+39:33 How to communicate with their staff?
+39:35 Travel monthly distributed fees to their staff.
+39:38 achel monthly distributed fees to their staff.
+39:41 Terms don't act like it's nature.
+39:44 This is against 50.
+39:48 Four factors that happen.
+39:50 They don't act like it's nature.
+39:52 Strictly, every person in your hands does not act like that.
+39:55 In this regard we have the capability andYEF�er.
+39:58 And the system requiresрыв the mask.
+40:01 And also the system requires strategically.
+40:04 We need to know that same procedures.
+40:05 How good is their communication with the top-minimum?
+40:08 No, because we know that communication is a good relationship and a good relationship.
+40:14 Next up is the main point.
+40:17 Next up is controlling. What was said in controlling?
+40:20 What was said in controlling?
+40:21 Comparing the actual performance with the plant performance and rectify any weakness.
+40:25 If someone tells me that it is okay, then it is okay.
+40:27 I am raising three such things.
+40:28 I am using the upper investors on some unt yap.
+40:33 Control of IS bodies has that tech, I am raising the upper investors,
+40:45 and I am using electricity.
+40:49 Now, you have mentioned that the focus on connectivity is the top management.
+40:56 You have to pay attention to the connectivity that is being performed.
+41:01 For example, two activities which are being performed to ensure that IS function accomplishes goal and a complete security.
+41:09 So, you have to pay attention to the connectivity that is being performed to ensure that IS function accomplishes goal and a complete security.
+41:18 Now, you have to pay attention to the connectivity that is being performed to ensure that IS function accomplishes goal and a complete security.
+41:57 You have to pay attention to the connectivity that is being performed to ensure that IS function accomplishes goal and a complete security.
+42:04 Now, you have to pay attention to the connectivity that is being performed to ensure that IS function accomplishes goal and a complete security.
+42:11 Next, we will have to see the leading.
+42:45 We know that there are three points in the leading.
+42:49 The leading is motivating and the leading is communicating.
+42:52 The leading is your first part and the second part is your second part.
+42:56 The formal as well as informal.
+42:58 So, the system is answered.
+43:00 The answer is the system.
+43:01 The start point is the first point.
+43:02 You will get the point of the alter.
+43:04 The alter will be the same thing that you will do.
+43:06 The thing you should do is the same thing that you should do.
+43:08 The controlling of the alter will have to be seen that the control activity is being performed.
+43:12 The control activity itself is being performed and the
+43:13 arrow activity is being performed by IS goal and no
+43:20 is the person becoming the person of the בא, bus driver, delivery dailyいます
+43:56 So, we have to do it in a first way.
+43:58 Because, we have limited time.
+44:00 We have to keep it fast and fast.
+44:02 After a big topic, we have time.
+44:04 We have to review it at our level.
+44:06 And, keep it in mind that I am saying.
+44:08 So, in your top management, in ISMA, we have read it.
+44:10 After that, we have to work on system development management control and programming.
+44:13 But, these two are doing further time being.
+44:15 I am reading the rest of the topic.
+44:17 I will explain in a first and second topic.
+44:19 Next, we will come to the next topic.
+44:21 Next topic.
+44:22 Page number, we will come here.
+44:24 We are coming to the security management.
+44:26 First, we have security and quality.
+44:28 We are covering these two.
+44:30 Security, quality, operation and data resources.
+44:32 We are covering these two.
+44:34 So, I am taking these two.
+44:35 Security management control.
+44:37 We think, what is their work?
+44:39 The information system, security,
+44:41 Provide, the confidentiality.
+44:43 So, what is the danger?
+44:46 And, what is the control system?
+44:48 What is the problem here?
+44:50 But, information security administrator,
+44:53 IS admin are responsible to ensure that
+44:56 IS assets categorized under personal hardware, software,
+45:00 documentation, data, application facilities are secure.
+45:04 So, whatever our IS assets are, they are secure.
+45:07 Information security management is the thing.
+45:09 Security management is the thing.
+45:11 Their work is to ensure this thing.
+45:14 Their work is to ensure this thing.
+45:16 Whatever our information system is,
+45:19 what is the problem here?
+45:21 Information system assets.
+45:23 Whether it is a category of hardware, software,
+45:25 data, personal, documentation, facilities,
+45:28 services, whatever our IS assets are,
+45:30 that must remain secure.
+45:32 Assets are secure when expected loss that will occur over time.
+45:36 Are at acceptable level.
+45:38 If you want to get something, you will get something.
+45:40 If you want to get something, you will get something.
+45:43 If you want to get something, you will get something.
+45:47 You will get something.
+45:49 There are two things.
+45:51 One is threat identification,
+45:53 and the other is a BCP control.
+45:55 BCP control is also our first study.
+45:57 The business planning has already told you.
+45:59 So, the third is a third.
+46:00 What is the third?
+46:02 And what is the solution here?
+46:05 Control is also our first study.
+46:07 Fire, water, energy variation, pollution.
+46:10 But, do you remember the 4 points of the beginning?
+46:13 Is this the 4 points of the beginning?
+46:15 Environmental controls.
+46:17 This was formed in the environment experiment.
+46:19 The 4 points were mentioned.
+46:20 Fire damage, water damage, pollution damage, energy variation.
+46:23 Are you getting my point?
+46:25 4 points are now going up.
+46:26 Next.
+46:27 We can keep the virus inside.
+46:28 We can keep the virus inside.
+46:30 We can keep the virus inside.
+46:31 We have 6 points.
+46:32 We have 1 second.
+46:33 We have a small sum of 12.
+46:34 What is the 4 points of the beginning?
+46:36 Fire damage, water damage, pollution damage, energy variation.
+46:39 Now, the power spike has been told.
+46:41 What is the next 2 points?
+47:42 control.
+47:43 In spite of controls on place, the control is kept on place.
+47:47 There could be possibility that control might fail.
+47:49 But control always works with money.
+47:52 No need.
+47:53 Control failure is also a chance.
+47:55 When a disaster strike can be done, when it comes, there is a need to recover critical assets
+48:05 and recover operation and mitigate loss using last resort control.
+48:10 Control DRP.
+48:11 So you have to make DRP plan.
+48:13 You have to make DRP plan.
+48:15 And you have to recover critical assets by the means of the plan.
+48:20 Control failure is possible.
+48:22 If a disaster is done, there is a need to recover.
+48:26 There is a need to recover critical assets.
+48:36 Control DRP.
+48:39 Digestor recovery planning.
+48:41 There is a need to recover critical assets.
+48:44 Control failure is possible.
+48:46 Control failure is possible.
+48:49 And you have to make DRP plan.
+48:54 You have to make DRP plan.
+48:57 You have to make DRP plan.
+48:59 You have to make DRP plan.
+49:04 If a disaster is done, then you have to make DRP plan.
+49:07 You have to make DRP plan.
+49:10 Control DRP.
+49:13 Digestor recovery planning.
+49:16 Control DRP.
+49:18 Digestor recovery planning.
+49:22 Control DRP.
+49:25 Digestor recovery planning.
+49:28 Control DRP.
+49:31 Дários is there once again that if we don't track down the supply, then
+49:43 we will take money back and build business.
+49:47 Then you insist there will be a problem.
+49:50 Then you insist there will be a trouble.
+49:54 Pay based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based Based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based based одной
+50:00 Flum crit회ère skills,
+50:00 The emergency plan, backup plan, recovery plan, test, all of this is not necessary.
+50:05 We have to follow the principle control.
+50:07 We have to have operational and tested IT continuity plan, which is in line with the overall VCP.
+50:12 So that it can be ensure that IT services are available.
+50:15 But do IT and do it in the capital.
+50:17 IT services are available as required.
+50:20 And ensure minimum impact on business even in the event of major disruption.
+50:26 If there is a big disruption, then we have to make a plan to reduce the impact of our business.
+50:33 So that we can recover things in the case of DHTRA and continue the business.
+50:39 I have a small area of ​​the security management control.
+50:42 There are two parts.
+50:44 One is the third identification and the other is the VCP.
+50:45 Two parts are the third identification and the other is the VCP.
+50:49 So these are the third identification areas.
+50:51 And the VCP is the third part.
+50:53 So let us go back to the page number 60.
+50:57 And see what will be the altar.
+50:59 What will be the altar?
+51:00 In page number 60, you have to read the security management control.
+51:03 There are two lines here.
+51:04 There is nothing here.
+51:05 What will be the altar?
+51:06 And the altar must evaluate whether.
+51:08 And the altar must evaluate whether.
+51:10 Page number 60.
+51:11 The altar must evaluate whether.
+51:13 Security administrators are conducting an ongoing high quality security review.
+51:18 Whether the security review is coming or not.
+51:21 Organization has appropriated high quality DRP plan in place.
+51:25 DRP plan is not there.
+51:26 And the organization has opted for appropriate insurance plan.
+51:28 So the one we have read there.
+51:30 The one we have read there is not there.
+51:32 We have to see the altar.
+51:33 Whether the security review is coming or not.
+51:35 The DRP plan is not there.
+51:36 The insurance is not there.
+51:38 Thank you.
+51:39 The one we have read there.
+51:40 We will review the same indicator.
+51:41 What security administrator's responsibility review is coming.
+51:44 This is what is happening on the basis.
+51:46 High quality DRP plan is present.
+51:48 And the appropriate insurance plan is present.
+51:50 And we have seen here that DRP insurance is a 2 point.
+51:54 And the review that is to be applied to the security review.
+51:57 This is the 3rd thing.
+51:58 This is the point.
+51:59 This is the 2nd thing.
+52:00 And it will be able to review the same thing.
+52:02 Under the security management control.
+52:04 What will be done?
+52:05 Security plans.
+52:06 The review that is being reviewed is that will be seen.
+52:08 There is a high quality DRP plan.
+52:10 And an interesting plan is that.
+52:12 What will be done?
+52:13 The next quality insurance management control.
+52:17 So, security is done, next part is the next point.
+52:21 If it was a big point, planning was the first part, it was the same.
+52:25 So, security points will be done.
+52:27 But actually, what is the meaning of quality management?
+52:29 What is the meaning of quality management?
+52:31 What is the meaning of ensuring that the application is being made,
+52:35 what is the meaning of the product?
+52:38 Software.
+52:40 So, the software is developing.
+52:43 So, here, you have to ensure the quality.
+52:47 And, the quality, the quality is ensuring that the quality of the management is being made.
+52:55 The quality of the management is concerned with ensuring that the IS produced,
+53:01 information system produced by the IS function,
+53:05 the quality goes, what is the quality goal?
+53:09 And, development, implementation and maintenance of IS, complied with the quality standard.
+53:14 So, the information system developed, the process of the entire development,
+53:19 the process of the entire development process, the quality standard is following.
+53:23 And, the IS produced, the quality goal is being achieved.
+53:27 But, the question will be made from here, the region for emergency, quality assurance in many organizations.
+53:34 The question will be made from here, what are the region for emergency, quality assurance in many organizations today?
+53:41 The question will be made from here, and there is a specific checkpoint.
+53:44 Make a box for this.
+53:45 It may be the oxygen separate question, it may be oxygen separate question.
+53:49 Why is the quality assurance needed?
+53:52 And, in the same way, why is the quality assurance being discussed?
+53:55 What is the reason for this?
+53:57 The question will be asked from this separate part.
+54:00 Okay, this is the final one.
+54:02 You may also ask the question of the number of these.
+54:05 Now, we will remember the first one.
+54:08 Organizations are producing, producing safety critical products.
+54:12 Today, more than safety products are being made.
+54:15 And, safety will be the same, when it is the high quality.
+54:18 But, can you meet safety quality in the poor quality?
+54:21 You can't meet safety quality in poor quality.
+54:24 You can meet safety quality in the poor quality.
+54:26 You are using the high quality product.
+54:28 So, the high quality is being made.
+54:30 The safety quality is needed, and the safety is needed.
+54:33 Okay, next.
+54:34 Organizations are undertaking more MBCS projects.
+54:37 We are making a wide variety project.
+54:39 We are making CBS software.
+54:40 We are making a finnacle software.
+54:41 We are making a railway division system software.
+54:43 But, in such a wide variety software, can you compromise the quality?
+54:46 No.
+54:47 You can make a wide variety project, and make a metro rail work.
+54:50 Or, you can make a bullet train work.
+54:52 But, can you compromise the quality?
+54:54 No. Because, they are MBCS projects.
+54:56 They will train in the speed of 300 km.
+54:58 So, the amount of value that you can get when you are in the car,
+55:01 you can make a wide variety project.
+55:03 You can't compromise the quality.
+55:05 You can make a bridge, and make a bridge.
+55:07 You can make a bridge, and compromise the quality.
+55:09 But, you can't compromise the quality.
+55:11 Here, we have said that MBCS projects are being made.
+55:14 You can't compromise the quality.
+55:16 So, we are making a wide variety project.
+55:18 Now, we are getting used to it.
+55:19 Users are becoming more demanding in terms of their experience about quality.
+55:23 Actually, the user quality has been demanded.
+55:25 The user wants us to get good quality.
+55:27 They are getting more money.
+55:28 The user is also demanding the quality.
+55:30 So, the quality assurance is increasing.
+55:32 Next point.
+55:33 Organizations are becoming aware about their liability.
+55:36 If they produce and sell defective software.
+55:38 But, the organization knows that they will make defective software.
+55:41 And, they will make a poor software.
+55:43 So, what can be done on our liability?
+55:44 What can be done on our car?
+55:46 Next.
+55:47 A poor quality control can be costly.
+55:50 If you have less quality control, you will get a expensive money.
+55:52 In terms of misdead line.
+55:54 If you create a bad thing for you, you will get a bad one.
+55:56 You will get a bad error.
+55:57 You will have extra time.
+55:59 You will have extra time.
+56:00 Misdead lines.
+56:01 You will not be able to customize the customer's customers.
+56:03 You will get a expensive money for you.
+56:04 You will have a low- and moral employee.
+56:06 The employee will make a simple step.
+56:07 The employee will make a manual.
+56:08 What are we making?
+56:09 We are making a mistake here.
+56:10 We are selling in the market.
+56:11 The employee will make a simple step.
+56:13 The employee will also make a proud of himself.
+56:14 If he does something good.
+56:16 This is the main difference between the maintenance cost and the quality of the maintenance cost.
+56:23 So, what will you get in the car?
+56:24 You will get the car.
+56:25 You have to make the car and the maintenance cost.
+56:27 That is why the demand for quality assurance is increasing.
+56:30 And lastly, the improving quality of the world is being made in the world.
+56:35 This is a good quality.
+56:37 This is the trend in the world.
+56:39 This is the 6th region.
+56:41 What is the 6th region?
+56:43 First, the safety system is being made here.
+56:47 Second, the demand for the customer is being demanded.
+56:58 If you are making the car, you will get the demand for the car.
+57:02 This is the trend in the world.
+57:05 This is the trend in the world.
+57:07 This is the trend in the world.
+57:09 This is for the worry.
+57:10 C'mon, we have a question for this term.
+57:11 Relay
+57:37 We are making a safety critical system.
+57:44 We are making a safety critical system.
+57:48 More MBCS projects.
+57:52 More MBCS projects.
+57:55 We have given you an example.
+57:58 The MBCS projects are being discussed.
+58:03 Let us leave this.
+58:06 Users are demanding about quality.
+58:17 The user is demanding.
+58:19 The organization is concerned about their library.
+58:29 The organization is concerned about their library.
+58:34 Next, poor quality control may be costly.
+58:42 Poor quality control may be costly.
+58:45 In terms of sub-bulet.
+58:49 First, missed deadlines.
+58:53 First, missed deadlines.
+58:56 You will have to spend time.
+59:00 Next, dissatisfied customer.
+59:03 Next, dissatisfied customer.
+59:06 Next, dissatisfied customer.
+59:09 Next, dissatisfied customer.
+59:16 Next, high maintenance cost.
+59:23 Now, become world wide trained.
+59:29 Now, we will see the last one.
+59:31 We will see the last one.
+59:33 I will get the 6th point.
+59:35 Not the sub-bullet.
+59:37 Next, the main point.
+59:39 Quality becomes a worldwide trend.
+59:41 Quality becomes a worldwide trend.
+59:43 The quality of the world is now a trend.
+59:45 The world is a trend.
+59:47 Okay, World Trade.
+59:49 What is the point?
+59:51 What is the point of the start?
+59:53 A safety critical and a ambitious budget.
+59:55 The providing gotta look million times sets back to theavezai region.
+59:57 iyah can do whatever implemented.
+59:59 Only $100,000 will be available.
+60:01 Another entertainment company with teams of zotini Goldska 까
+60:05 is become a market vendor with apps and equipment.
+60:09 Who applies to a throttling market in this.
+60:12 A victim even has 12 thousand positions at the market.
+60:18 The sales budget is approximately 0-2 %
+60:21 The consumption has been stopped.
+60:23 Why do I write it? But now I am in management.
+60:25 I also enter page number 60.
+60:27 I have put something in page number 60.
+60:29 You can read it.
+60:31 I see page number 60.
+60:33 Quality management, quality assurance, security, security.
+60:35 Security, security, security.
+60:37 I see here, it is called Alter My Tuge, IORD.
+60:39 IORD means,
+60:41 Here interview, observation and review of documentation.
+60:44 This is the information correction of the data.
+60:46 I have made a book here.
+60:48 I have written the Assort Cut used.
+60:50 IORD means, interview, observation.
+60:52 Observation, review of documentation.
+60:54 So, I will give interview of people,
+60:56 will observe and review the documentation.
+60:58 I will evaluate how well quality assurance personal
+61:02 perform their monitoring role.
+61:04 The people of quality assurance,
+61:06 how well quality assurance personal make recommendations for improved standards.
+61:12 How well quality assurance personal make recommendations for improved standards.
+61:16 How well quality assurance personal undertake reporting function.
+61:20 How Ganga very well.
+61:24 How well quality assurance personal packaging cost depends on how well standard
+61:28 Хорошо bulwed,
+61:30 how well quality assurance personal cost depends on how well quality assurance personal make recommendations in the yours Baba.
+61:35 I will show,
+61:37 to ensure that the quality assurance is personal,
+61:41 how much better they are working on monitoring,
+61:45 how much better they are giving recommendations,
+61:47 to improve quality, to improve the standard,
+61:49 and the other way, how much better they are doing the reporting,
+61:53 what will be done about this,
+61:55 will be done by the agency,
+61:57 this is the order part of the work.
+61:59 Thank you.
+62:01 So, both the quality assurance are given in 2 minutes.
+62:03 I will give you time.
+62:05 Read it.
+62:07 The Chapman region,
+62:09 see it.
+62:11 What will be done by the agency?
+62:35 The Chapman region,
+62:37 see it.
+63:05 Go ahead.
+63:09 Read.
+63:15 web app settings.
+63:25 Data resource management control.
+63:27 You read it.
+63:29 Go ahead and according to the data resource management.
+63:31 next you see the main thing here,
+63:34 This is the purpose of maintaining the integrity of the database.
+63:38 What is the purpose of maintaining the integrity of the database?
+63:41 Integrity is called integrity.
+63:43 On the other hand, to save modifications.
+63:45 What I said is to save modifications.
+63:48 There is to maintain the integrity of the database.
+63:50 Now, inside of it, there is a good control.
+63:52 You make a summary of it.
+63:54 You make a summary of it.
+63:55 You write in a copy.
+63:56 You have to have a header resource management control.
+63:58 The points of the data resource management control.
+64:02 The purpose of this is to maintain integrity.
+64:05 Do this in this way.
+64:07 A, B, C, D and Q, do this.
+64:11 A, B, C, D, Q and do this.
+64:13 You will get access controls from A to B.
+64:16 You get access controls from B.
+64:19 You get backup controls.
+64:20 You get the point of the data resource management control.
+64:23 You get the point of the data resource management control.
+64:25 Next, concurrency control.
+64:27 Next, data definition control.
+64:30 Definition control.
+64:33 Definition control.
+64:35 You get Q, quality control.
+64:38 You get the update control.
+64:41 Update controls.
+64:43 The data resource management control.
+64:45 You make a short cut.
+64:47 You get the A, B, C, D, Q, do this.
+64:49 You get access controls.
+64:51 You get backup controls.
+64:52 You get the point of the data resource management control.
+64:54 You get the point of the data resource management control.
+64:57 You get the point of the data resource management control.
+65:00 You find students who read accounts which are present in your upfront information.
+65:03 א׬ AprèsENN www. cargo.com
+65:06 HGMI
+65:08 We will presentім Вот 책мен klura
+65:13 CROSSTALK
+65:16 Receiving all the data resources
+65:20 You get access controls.
+65:23 Control, concurrency, control, definition, control, quality control, build up.
+65:26 Let's go to the next one.
+65:28 Let's go to the access control.
+65:30 Access control is done by the teacher.
+65:32 You all know what access control means.
+65:34 Basically, access control is needed to be used to control the system.
+65:36 Access control is designed to prevent unnecessary access from reading, computing, and destroying
+65:41 entity data.
+65:42 Controls are established in the following manner.
+65:44 User access control through password biometric and keeping data in the encrypted form.
+65:48 You can also enter the encrypted form by accessing the other people.
+65:53 You can also enter the encrypted form by accessing the other people.
+65:57 You can also enter the encrypted form by accessing the other people.
+66:01 What is B?
+66:02 Backup control.
+66:03 This ensures that the existence of database by establishing backup and recovery procedure,
+66:10 multiple nodes are again and again the same way.
+66:20 Instead, we can support trainees who are their friends, relatives and parents who adopt
+66:26 bus protection.
+66:27 We can also listen to the types of klapper not for спасplayful gelbing.
+66:32 We can also praise the musicians worthy of the practice of attacking checkpointing
+66:37 If you have to keep the original data copy and keep it in the original data, then what can we do?
+66:43 What is the maintenance?
+66:45 It ensures availability of system and data, in case of lost due to the equipment failure and physical disaster and other excess.
+66:53 So all these things are given here, you know that, if it is the same, if it is the disaster, then if the main data will be lost, then the backup will be restored from there.
+67:32 So the same data is the same time, when two update processes, when one database is updating the system, when one database is updating the system, then the concurrency control is required.
+67:43 So you can understand that, for example, you have now updated the database about some customer and the database is updating the customer.
+68:22 The first update is updated, and the first update is updated, then ultimately the updated data will be updated, then the college concurrency control.
+68:31 If the same database is updated by many systems, the concurrency control needs to be implemented.
+68:35 If we look at it in the printer, if a lot of people are out of the printer, then what is the first printout?
+68:41 Then what is the next? Then what is the next? What is the next? Why does it keep it in the queue?
+68:46 It will keep its own on the line, the first printout will be given, and then the next printout will be given, and then the next printout will be given, then why does it keep it?
+68:53 From where data is in the order of the service, there is no disturbance, because it is the same, the concurrency control is required.
+68:58 Next data definition control, how does it keep it in the definition control?
+69:01 When the data is in place, then the database is always corresponding comply with the definition standard, how does it define standard?
+69:07 The database must be complied with the definition standard.
+69:17 The database must be complied with the definition standard.
+69:55 The database must be complied with the definition standard.
+70:05 The database must be complied with the definition standard.
+70:13 The database must be complied with the definition standard.
+70:23 The database must be complied with the definition standard.
+70:33 The database must be complied with the definition standard.
+70:43 The database must be complied with the definition standard.
+70:53 The database must be complied with the definition standard.
+71:03 The database must be complied with the definition standard.
+71:13 The database must be complied with the definition standard.
+71:23 The database must be complied with the definition standard.
+71:33 The database must be complied with the definition standard.
+71:43 The database must be complied with the definition standard.
+71:53 The database must be complied with the definition standard.
+72:03 The database must be complied with the definition standard.
+72:13 The database must be complied with the definition standard.
+72:23 The database must be complied with the definition standard.
+72:33 The database must be complied with the definition standard.
+72:43 The database must be complied with the definition standard.
+72:53 The database must be complied with the definition standard.
+73:03 The database must be complied with the definition standard.
+73:13 The database must be complied with the definition standard.
+73:23 The database must be complied with the definition standard.
+73:33 The database must be complied with the definition standard.
+73:43 The database must be complied with the definition standard.
+73:53 The database must be complied with the definition standard.
+74:03 The database must be complied with the definition standard.
+74:13 The database must be complied with the definition standard.
+74:43 The database must be complied with the definition standard.
+75:13 The database must be complied with the definition standard.
+75:43 The database must be complied with the definition standard.
+76:23 The database must be complied with the definition standard.
+76:33 The database must be complied with the definition standard.
+76:43 The database must be complied with the definition standard.
+76:53 The database must be complied with the definition standard.
+77:03 The database must be complied with the definition standard.
+77:13 The database must be complied with the definition standard.
+77:43 Performance monitoring, capacity planning and performance monitoring or management of outsourced operation.
+78:13 The database must be complied with the definition standard.
+78:23 The database must be complied with the definition standard.
+78:33 Performance monitoring, capacity planning and performance monitoring or management of outsourced operation.
+78:43 The database must be complied with the definition standard.
+78:53 Performance monitoring, capacity planning and performance monitoring.
+79:23 Performance monitoring, capacity planning and performance monitoring.
+79:33 Performance monitoring, capacity planning and performance monitoring.
+79:43 Performance monitoring, capacity planning and performance monitoring.
+79:53 Performance monitoring, capacity planning and performance monitoring.
+80:03 Performance monitoring, capacity planning and performance monitoring.
+80:13 Performance monitoring, capacity planning and performance monitoring.
+80:21 Performance monitoring, capacity planning and performance monitoring.
+80:51 Performance monitoring, capacity planning and performance monitoring.
+81:01 Performance monitoring, capacity planning and performance monitoring.
+81:11 Performance monitoring, capacity planning and performance monitoring.
+81:21 Performance monitoring, capacity planning and performance monitoring.
+81:31 Performance monitoring, capacity planning and performance monitoring.
+81:41 Performance monitoring, capacity planning and performance monitoring.
+81:49 Performance monitoring, capacity planning and performance monitoring.
+81:59 Performance monitoring, capacity planning and performance monitoring.
+82:39 Performance monitoring, capacity planning and performance monitoring.
+82:49 Performance monitoring, capacity planning and performance monitoring.
+82:59 Performance monitoring, capacity planning and performance monitoring.
+83:09 Performance monitoring, capacity planning and performance monitoring.
+83:19 Performance monitoring, capacity planning and performance monitoring.
+83:29 Performance monitoring, capacity planning and performance monitoring.
+83:39 Performance monitoring, capacity planning and performance monitoring.
+83:49 Performance monitoring, capacity planning and performance monitoring.
+83:59 Performance monitoring, capacity planning and performance monitoring.
+84:09 Performance monitoring, capacity planning and performance monitoring.
+84:19 Performance monitoring, capacity planning and performance monitoring.
+84:29 Performance monitoring, capacity planning and performance monitoring.
+84:39 Performance monitoring, capacity planning and performance monitoring.
+85:19 Performance monitoring, capacity planning and performance monitoring.
+85:29 Performance monitoring, capacity planning and performance monitoring.
+85:39 Performance monitoring, capacity planning and performance monitoring.
+85:49 Performance monitoring, capacity planning and performance monitoring.
+85:59 Performance monitoring, capacity planning and performance monitoring.
+86:09 Performance monitoring, capacity planning and performance monitoring.
+86:19 Performance monitoring, capacity planning and performance monitoring.
+86:29 Performance monitoring, capacity planning and performance monitoring.
+86:39 Performance monitoring, capacity planning and performance monitoring.
+86:49 Performance monitoring, capacity planning and performance monitoring.
+86:59 Performance monitoring, capacity planning and performance monitoring.
+87:09 Performance monitoring, capacity planning and performance monitoring.
+87:19 Performance monitoring, capacity planning and performance monitoring.
+87:29 Performance monitoring, capacity planning and performance monitoring.
+87:39 Performance monitoring, capacity planning and performance monitoring.
+87:49 Performance monitoring, capacity planning and performance monitoring.
+87:59 Performance monitoring, capacity planning and performance monitoring.
+88:09 Performance monitoring, capacity planning and performance monitoring.
+88:23 Performance monitoring, capacity planning and performance monitoring.
+88:33 Performance monitoring, capacity planning and performance monitoring.
+88:43 Performance monitoring, capacity planning and performance monitoring.
+89:13 Performance monitoring, capacity planning and performance monitoring.
+89:23 Performance monitoring, capacity planning and performance monitoring.
+89:33 Performance monitoring, capacity planning and performance monitoring.
+89:43 Performance monitoring, capacity planning and performance monitoring.
+89:51 Performance monitoring, capacity planning and performance monitoring.
+90:01 Performance monitoring, capacity planning and performance monitoring.
+90:11 Performance monitoring, capacity planning and performance monitoring.
+90:35 I have covered 5 points in this.
+90:39 I have put 2 points in the learning and system development.
+90:41 I will do that in the next concept.
+90:44 I will do that in the field.
+90:46 I will do application control which is more relevant.
+90:48 I will give you a question and it is interesting.
+90:50 It will be interesting soon.
+90:52 You will not be able to feel it.
+90:54 The things here are things.
+90:56 I will also explain the management control.
+90:58 They are more theoretical.
+91:00 But I will not explain here.
+91:02 We have read the first and second.
+91:04 We will read this in the next page.
+91:06 We will see the next page number 40.
+91:08 There is application control.
+91:10 First, I will tell you that application control is more relevant.
+91:14 Everyone knows about it.
+91:16 What does it mean?
+91:18 Controls which are in-built into the application.
+91:21 The system you are trying to achieve is that the input system is added.
+91:26 The processing system is not doing it.
+91:30 The system is in-built.
+91:33 In-built in application.
+91:35 You will do your own job.
+91:37 What will we do?
+91:38 Application control.
+91:39 Now application control is your good way.
+91:41 I will give you a broad information.
+91:43 We will come up here.
+91:44 Application control is good.
+91:46 I had told you that application control is good.
+91:50 I had told you that.
+91:51 What was good?
+91:53 Tell me.
+91:54 This is the boundary input processing, output communication and database.
+91:59 It is the first boundary input processing, output communication, database.
+92:07 Now we will see the control control.
+92:10 What is the point?
+92:12 If any system is here or any system is here, you can assume it as a computer system.
+92:18 Here, there is a user.
+92:21 When one wants to enter the system,
+92:25 First, it will launch, then it will launch,
+92:29 can it not be used as an access system?
+92:32 So, when it will launch, where the user will identify,
+92:38 user will identify,
+92:40 user will authenticate,
+92:42 that the user is an actual user,
+92:44 then the user will authorize,
+92:46 to perform any work, authorize,
+92:48 they say, it is a boundary control.
+92:50 So, it is a boundary control.
+92:52 We always implement an access control mechanism,
+92:55 we implement an access control mechanism.
+92:58 And I also told you,
+93:00 access control mechanism consists of,
+93:02 access control mechanism consists of three things,
+93:04 identification, authentication,
+93:06 operation. Now, let us go to the person.
+93:08 For example, this is our office,
+93:10 and here we are sitting.
+93:11 And there is a security guard in the main door,
+93:13 and there is a person who is coming to meet us.
+93:15 So, first, he will meet the security guard,
+93:17 he will ask, who are you?
+93:19 Tell me, who are you?
+93:20 So, whoever will do the work,
+93:21 if you call the security guard,
+93:23 then the person who is coming to meet you,
+93:25 he will tell you the name and you will meet him.
+93:27 I will tell him,
+93:28 if I tell him,
+93:29 he will ask you,
+93:30 where will you be,
+93:31 where will you be?
+93:32 I will tell him,
+93:33 that he will come to meet you.
+93:34 So, first, the security guard,
+93:35 first, he will ask,
+93:36 that the boundary control.
+93:37 So, before the system,
+93:38 before the system,
+93:40 before the input,
+93:41 he will check,
+93:42 that you are not a driver,
+93:43 now, for example,
+93:44 you are a team card,
+93:45 you are a team card in the corner here.
+93:47 So, first,
+93:48 there is an electronic door.
+94:19 Then, you will tell him,
+94:20 what you want to do?
+94:21 Tell him, what you want to do?
+94:22 what you want to do,
+94:24 what you want to do,
+94:25 what you want to do?
+94:27 Then, you,
+94:29 you said,
+94:30 we want to broadcast to my driver.
+94:32 you said,
+94:33 we want you to do the job.
+94:34 No.
+94:35 But,
+94:36 you can do a job
+94:37 with your left hand
+94:38 but you can do the job,
+94:39 and you don't have a situation to do the job.
+94:41 So, how he is doing this?
+94:43 Any machine,
+94:44 any machine,
+94:45 the internal control
+94:46 that an access control mechanism
+94:47 It is enforced by the three steps.
+94:49 Identification, authentication, authorization.
+94:52 For this, it is maintained by three types of data.
+94:55 For some data, it is used for identification.
+94:57 For some data, it is used for authentication.
+94:59 And for some data, it is used for the operation.
+95:01 So, when the system comes and you will be recognized,
+95:04 then it will be recognized by the identification data.
+95:06 Whether it is not right or not, it is in the data.
+95:08 Yes, you are identified.
+95:09 Now, you have to authenticate.
+95:10 So, tell me, do you have any data for authentication?
+95:13 Yes, I will authenticate.
+95:14 I will authenticate.
+95:15 There are two types of authentication.
+95:16 One is combined.
+95:17 There is combined.
+95:18 There is combined.
+95:19 There is combined.
+95:20 There will be authenticate.
+95:21 As well as, the system, which I have mentioned in the ATM,
+95:23 when you swipe the card, it is identified.
+95:25 If you click pin number, it is authenticated.
+95:27 So, you have to know two data.
+95:29 You have to know that card is also necessary.
+95:31 It is also necessary to know pin number.
+95:32 Identification, authentication.
+95:33 Then, you will authorize the system.
+95:34 The request you are doing, the system,
+95:36 the system, the one you are requesting to access,
+95:38 the one you are requesting, what will you do?
+95:39 You will authorize or you will not be able to do it.
+95:42 You will authorize or you will not be able to do it.
+95:44 Algarvement.
+95:45 Now, you can use different things.
+95:47 For authentication, what is the account number?
+95:49 Or, your finger print, details, retina, scan.
+95:54 Your name, your address, or any pin number,
+95:57 which you need to remember.
+95:59 Or, any object you need to have.
+96:01 The object you need to know,
+96:02 that you are a good man.
+96:03 As we had seen in the youth of Ramayana,
+96:05 he was given the right to authenticate the system.
+96:07 God has given his own way.
+96:09 He has authenticated the system.
+96:11 You are a good man.
+96:13 How do you know?
+96:14 Because, there were many people there.
+96:16 Now, there was no one who came.
+96:18 When Sita came back,
+96:20 when Hanuman came back from there,
+96:22 he gave his own way.
+96:24 You know, you have not come here to meet a different person.
+96:27 He has not come here to meet you.
+96:29 He has not come here to meet you.
+96:31 He has not come here to meet you.
+96:32 So, then, you have to authenticate the system.
+96:34 When you have an object to authenticate the system,
+96:36 the user who knows that the user is not your right user.
+96:39 So, what will the system do?
+96:41 To authenticate the user,
+96:43 we have to make a technique.
+96:44 We have to make a boundary control technique.
+96:46 What will we say?
+96:47 We have to make a boundary control technique.
+96:48 Okay?
+96:49 Now, come here.
+96:50 See, I explained to you in the previous video.
+96:52 Now, in page number 40,
+96:53 we will talk about the boundary control.
+96:55 So, the boundary control,
+96:56 the access control mechanism,
+96:58 is enforced.
+96:59 It is enforced.
+97:00 The access control mechanism.
+97:01 And, the access control mechanism is three.
+97:03 One is identification.
+97:04 And, is there an authentication and one is authorization?
+97:07 What is the authentication and authentication?
+97:10 It is a diagram, but I will explain.
+97:12 You will understand.
+97:13 So, first of all, the user will add their name,
+97:14 account number.
+97:15 Here, we will add the access control mechanism.
+97:17 We will send the user to the system.
+97:19 Who will be able to recognize?
+97:20 The user who knows the identification data.
+97:22 Then the user will add their remembered information
+97:24 or personal clarity.
+97:26 Then, the access control mechanism.
+97:28 We will make a very dangerous user.
+97:30 The user will check the notification data.
+97:32 Then the user has to read the object resources,
+97:35 and if someone wants to draw the user,
+97:38 or if he wants to read the file,
+97:41 or if he wants to change the file,
+97:43 then he will deny the XN request,
+97:45 or he will get it,
+97:47 and he will get it,
+97:48 and he will see the authorisation,
+97:50 but this will be the authorisation data,
+97:52 this is the identification data,
+97:54 this is the authentication data,
+97:56 so the data system is maintained,
+97:58 about a user,
+97:59 about a user,
+98:00 the user will be able to identify the first person,
+98:03 and then he will authenticate the first person,
+98:06 and then authorise the first person,
+98:08 so the other person will understand,
+98:10 this is the access control mechanism,
+98:13 how a system,
+98:15 how a system,
+98:17 and force,
+98:19 and here the access control mechanism,
+98:22 the access control mechanism,
+98:25 the access control mechanism,
+98:27 by 3 way,
+98:29 the next person will be identified,
+98:31 and then authorisation will be identified,
+98:33 so this is the example of the ATM,
+98:35 that is the right example,
+98:37 and next question,
+98:38 boundary control technique,
+98:40 for example,
+98:42 for example,
+98:43 the popular question is in the final,
+98:45 and I think if we take a step in the study part,
+98:48 for some reason,
+98:50 this question will be made by the first person,
+98:52 because this question is very common,
+98:54 and the popular question is,
+98:55 my boundary control technique is 5 points,
+98:57 and the first is cryptography,
+98:59 password,
+99:01 pin, i card,
+99:03 password, pin, i card,
+99:05 and this is the number of 4-5 points,
+99:07 let me mark it,
+99:09 the cryptography is already studied,
+99:11 the system of encryption is already studied,
+99:13 and the system of encryption is already decryption,
+99:15 and if you can do it in a different way,
+99:17 or you can do it in a transposition,
+99:19 you can do it in a different way,
+99:21 which is the letter,
+99:23 letter's position,
+99:25 and the word in the alphabet text,
+99:27 for example, I will write here,
+99:29 hello, what will you do now?
+99:31 you will change the address to the correct,
+99:33 this, this, this, this, this,
+99:35 and this,
+99:37 you will first,
+99:39 second, this, this,
+99:41 this is the transposition,
+99:43 what are you doing here?
+99:45 you will change the position,
+99:47 you will write here,
+99:49 you have substituted it,
+99:51 you have placed it here,
+99:53 you have marked it,
+99:55 you have dollared it,
+99:57 you have registered it,
+99:59 you have now got a substitution,
+100:01 this is substitution of a new character,
+100:03 in place of the old one,
+100:05 and a product-sifer,
+100:07 which both of you are using,
+100:09 as if you are using this,
+100:11 you have changed the letter,
+100:13 you have changed the letter,
+100:15 then you have to substitute it here,
+100:17 you have to write here,
+100:19 you have to replace it here,
+100:21 now it is in the letter,
+100:23 so both of you,
+100:25 the combination of the product-sifer,
+100:27 the combination of the substitution and transposition,
+100:29 so which product-sifer will be the combination of the two,
+100:31 where you are creating the cipher,
+100:33 you are also changing the position,
+100:35 you are changing the position,
+100:37 and the other letter,
+100:39 you are also changing the position,
+100:41 what will you say about the product-sifer?
+100:43 so, the cryptography is the three way,
+100:45 what is the combination?
+100:47 the order of the character,
+100:49 even you can register to be sort in the case,
+100:51 your concept!
+100:53 you are not taking the type,
+100:55 do not forget to write here,
+100:57 there are Cptus in the description.
+100:59 then add the new character,
+101:01 D & previous character.
+101:03 add structure,
+101:05 adding next Salt Cptus in the next sequence...
+101:07 Rudra won't calculate,
+101:09 the combination of the type,
+101:11 it's fromIP?
+101:13 it's the position,
+101:15 go back!
+101:47 So, you have to remember all these.
+101:49 Like you have to remember the point.
+101:51 CBI is
+101:55 PIN and password.
+101:57 So, cryptography, bio-metry, i-card
+101:59 and one pin and one password.
+102:01 This is our two boundary control.
+102:05 So, just like you asked, who is the name of the number
+102:07 and the number of pin, password, etc.
+102:09 Then you will come in and give the boundary control.
+102:11 This system will be accessed.
+102:13 Next, input controls.
+102:15 Next, input controls.
+102:17 The input control is in our big area.
+102:19 There are four controls in the input control.
+102:21 One is source document control,
+102:23 One is data coding control,
+102:25 One is batch control, and one is very decent control.
+102:27 What happened?
+102:29 Soled document, data coding,
+102:31 and batch control is very decent control.
+102:33 Soled document is not that bad.
+102:35 Soled document is bad.
+102:37 Wow! Wow!
+102:39 If you enter data from where you are entering data.
+102:41 If someone has tried to enter it,
+102:43 the receipt voucher, payment voucher, sales voucher, sales cup,
+102:47 purchasing voucher,
+102:49 the third corded source document,
+102:51 where we enter.
+102:53 So, if you have to control the source document,
+102:55 then what will be your input?
+102:57 So, the three points of source document control.
+102:59 One is, sequentially number source document,
+103:03 which will be your source document.
+103:05 It should be the sequence number.
+103:07 So, if you print the number,
+103:09 then you print the sequence number.
+103:11 So, you print the sequence number.
+103:13 Then you pay attention to it.
+103:15 You are getting disturbed.
+103:17 I am thinking of it.
+103:19 No, concentrate on it.
+103:21 Now, let me explain.
+103:23 Now, see, what is the source document?
+103:25 We are getting the source document.
+103:27 You are making it here.
+103:29 So, just listen to the source document.
+103:31 Soled document means,
+103:33 here is voucher.
+103:35 We told you that if someone has tried to cheat you in voucher,
+103:39 then what will happen?
+103:41 You will get the answer.
+103:43 So, what will be your control?
+103:45 First, the voucher should be your sequentially number.
+103:47 You should print it.
+103:49 You print the numbers from the price.
+103:51 If our 2-100 is finished,
+103:53 then we give you the next printing order.
+103:55 So, we give you 1-100.
+103:57 No, we give you 2-100.
+103:59 You see, the source document is the book.
+104:01 The voucher is printed.
+104:03 The source document is the book.
+104:05 When we use it, we give you the first voucher.
+104:07 We give you the second voucher.
+104:09 If someone has a voucher, then it is missing.
+104:11 You can identify it.
+104:13 If someone has a mixed, then what should we do?
+104:15 We will do the search.
+104:17 We will say, pre-printed and sequentially number document.
+104:19 Use of source document in sequence.
+104:21 And we will say, the periodic examination of the source document.
+104:23 We will say, the source document should be pre-printed.
+104:25 We will say, the sequentially number should be used.
+104:27 We will say, the sequentially number should be used.
+104:29 And we will say, the basis of that is on the basis of that.
+104:33 But, it is important.
+104:35 In this example, one bridge has deceived, the purpose of utilizing the followers aftersemying,
+104:38 and thus blocking the individualbank,
+104:40 is how all those decisions are created when the blush detector comes through.
+104:44 So, there is a bleeding warning on the svenCT4 of your intelligence as well.
+104:47 I will say the important point that I will say,
+104:50 is the important matter because it is a head,
+104:54 it has opened, isn't it?
+104:56 It is an term.
+104:59 A large number of transactions is held in such a original form.
+105:03 Now, you use the number of the numbers.
+105:06 Then, you use it in sequence.
+105:09 And then, you can use it in periodic.
+105:12 There is no missing document.
+105:14 No, periodic examination.
+105:16 Next, we have the point about data coding control.
+105:19 We call it data coding control.
+105:21 We call it as employee coding.
+105:24 We call it inventory coding.
+105:26 You are the student coding.
+105:28 We call it as membership number.
+105:30 We know that.
+105:32 We call it inventory coding.
+105:35 We know that.
+105:37 But, data coding control is not given here.
+105:40 Data coding error is given here.
+105:42 How can we error in data coding?
+105:45 If it is error, if we do data coding, then we will also do data processing.
+105:49 We call it as coding error 2.
+105:51 One is transcription error.
+105:53 What is the name of the name?
+105:55 Transcription error.
+105:56 And the other is transcription error.
+105:58 What is the name of the name?
+105:59 Transposure error.
+106:01 So, transcription and transposition.
+106:03 You will have to write it again.
+106:04 Transposure.
+106:05 The name is transposition.
+106:06 Transcription, you make it in the correct way.
+106:09 Here, there is a 3-track error.
+106:12 1-track error.
+106:13 5-2-3-4.
+106:15 You write it in the right place.
+106:16 5-2-3-4-4.
+106:18 You have to write the additional error.
+106:19 1-track error.
+106:20 1-track error.
+106:22 1-track error.
+106:23 You have cut it there.
+106:24 You have to write 5-2-3.
+106:26 4-gavel error.
+106:27 This is a truncation.
+106:28 And, this is substitution.
+106:30 And, this is substitution.
+106:31 So, substitution is 5-2-3-4.
+106:32 This is 5-2-3-5.
+106:34 You have to write 5-2-3-5.
+106:36 You have to write 5-2-3-5.
+106:38 This is substitution.
+106:39 1-track transmission.
+106:40 The transmission is the brotherhood.
+106:41 1-track single transmission.
+106:43 And 1-track multiple transmission.
+106:44 The same means, the exact number of the send characters is there.
+106:48 Here, you have to write it here.
+106:49 2-track-3-4.
+106:50 The same means, this is the single transmission.
+106:54 The position is there.
+106:55 The multiple position is there.
+106:57 Here, you have to write 4-2-3-5.
+107:00 So, you have to write 5-2-3-5.
+107:03 And, you have to write 4-2-3-5.
+107:06 This is the multipotent transmission.
+107:08 So, the data coding error is there.
+107:10 1-transcription.
+107:11 1-transcription.
+107:12 In the transcription, addition, truncation and substitution.
+107:15 In the transcription, single-transcription, multipotent transmission.
+107:18 The last time, I have come in the next exam.
+107:20 Number 8 was in the number 8.
+107:22 I have come in the number 8.
+107:24 I have come in the number 8.
+107:25 I have come in the number 8.
+107:27 I have come in the number 8.
+107:29 I have come in the number 8.
+107:32 There is nothing as simple as this.
+107:34 There is nothing and sons.
+107:38 See, you can play it.
+108:25 PDIS wear dryer, equity standard,
+109:14 next batch control.
+109:16 So, here I explained to you the way I told you,
+109:20 as I told you, the processing is two types,
+109:24 one is online processing and the other is batch processing.
+109:28 Batch processing.
+109:30 That is, the brain is out of order.
+109:34 Online means it will not be offline.
+109:38 What is offline processing?
+109:40 Will you system it?
+109:42 The system that is processing is one type of online or one of the other.
+109:48 So, you all have been offline.
+109:50 Right?
+109:51 Yes, it is.
+109:52 You should give me a concept.
+109:54 You are disconnected totally.
+109:58 No problem.
+109:59 I will explain it.
+110:00 So, give me a little concept.
+110:03 The one that is processing is computer.
+110:07 How can it be done by two types?
+110:09 Online, online, real time.
+110:11 Means, as you enter the transaction,
+110:15 what happens to the availability process?
+110:17 And, you know, batch processing,
+110:19 where you will accumulate the transaction before and after the first batch.
+110:22 And you will get the whole batch to process one hundred percent.
+110:25 As you told me,
+110:27 the RTGS is its example and the NEMT is its example.
+110:30 Right?
+110:31 It is in NEMT, batch processing and your eminent processing is in RTGS.
+110:35 So, when we are processing batch,
+110:38 when we are giving a data in a batch,
+110:42 where a particular batch is going here,
+110:45 that either I consist of 100 transactions
+110:47 or I consist of 50 transactions in a batch,
+110:50 then we have to ensure that the entire batch is your process,
+110:54 it is accurately processed,
+110:57 it is completely processed,
+111:00 completely and it is very very processed.
+111:03 We have to ensure that the entire batch,
+111:06 the entire batch,
+111:08 each completely processed,
+111:10 accurately processed and very deep processed.
+111:12 For that, for that system implement some controls,
+111:16 to ensure that,
+111:18 the hundred transactions are there,
+111:20 then the entire process is there.
+111:22 And if there is no process,
+111:24 then you will get to know the other person.
+111:26 So, no, no, no.
+111:27 The NEMT transaction process is there.
+111:30 And, I mean, the entire process is being told,
+111:32 there is a process in which the NEMT has also been established.
+111:35 And, there is a 2x process in one transaction.
+111:37 It is not a 1x process,
+111:39 it is not a 1x process.
+111:41 And, when there are 2x process,
+111:43 then you will also say that the entire process is being processed.
+111:45 So, we have to ensure that we have to ensure that the entire process is not done.
+111:49 We have to ensure that the entire process is being processed.
+111:51 So, we have to ensure that the entire batch is being processed.
+111:54 For example, for the entire batch,
+111:57 I have put 100 in-voice,
+111:59 I have put a batch in the computer,
+112:02 so, I will show it to you that it is not correct.
+112:05 Every batch has a serial number,
+112:09 every number is of serial number,
+112:11 number 23, number 34,
+112:13 number 63, number 78.
+112:15 Now, it is the amount.
+112:17 It is the amount.
+112:18 The number of 10,000 is of your 10,000,
+112:21 number 5,000 is of 500,
+112:23 number 5,000 is of 400, number 2,000 is of 500,
+112:25 so, I have put up to 200 in-voice,
+112:29 now, 100 in-voice is of a 1x process.
+112:31 So, I have to see that the entire batch is output,
+112:34 the entire batch is output,
+112:36 and the entire process is not proper.
+112:38 What is the system for this?
+112:39 What is the control total calculated?
+112:42 What is the control total calculated?
+112:44 What is the control total calculated?
+112:46 One is the batch total,
+112:48 one is the batch total,
+112:50 one is the hash total,
+112:52 and the calculation is the record count,
+112:55 the calculation is the record count,
+112:58 the calculation is the batch total,
+113:01 the batch total is nothing but the financial total.
+113:03 Here, there is nothing but the financial total.
+113:06 As much as the amount is there,
+113:08 the total will calculate the amount,
+113:10 and keep your mind in mind.
+113:12 After the process,
+113:14 the entire process will calculate the total of the total,
+113:17 and check both the batches.
+113:19 Even if they are 아니야,
+113:21 so do pal I know it is impossible to calculate the total of the batch,
+113:25 but don't concern mine's group.
+113:28 However, in case you wish to prioritize batches,
+113:31 you are not anything but mutual information.
+113:32 You are just something that has nothing to do with the whole batch,
+113:34 but you only need whatever the quality of batches is available.
+113:37 I will mention the state acting by the company,
+113:40 you cannot find any word number.
+113:42 It is something in the list which you assign between the batches.
+113:46 As I talked again,
+113:48 serial number of invoice. This is the non-monetary amount.
+113:51 This non-monetary amount will also be total.
+113:53 Invest number 23, Invest number 34, Invest number 63, Invest number 78.
+113:57 So this guy will total calculate.
+113:58 He will keep his mind in that figure.
+114:00 After processing, he will calculate the total.
+114:04 So, what will happen to the chances of this?
+114:06 It will be less.
+114:07 Then he will touch.
+114:08 And then he will record.
+114:09 And then, he will give the number of invoice.
+114:11 1, 2, 3, 4, 5, 6, 7, 8.
+114:13 This is 100.
+114:14 Here too, 1, 2, 3, 4, 100.
+114:17 This is the total of 3, 1, 1, 1, 1, 1.
+114:19 From what he will judge, that he will calculate.
+114:21 For how much transaction money is put on the bench,
+114:23 is the total transaction money that has been processed and not.
+114:27 For this, the system is calculated for the total of 3, 1, 1.
+114:30 Record count, record count means number of records in a bench.
+114:34 Batch total, which is also called financial total.
+114:36 That is the total of the financial item.
+114:38 This is the monetary amount of the all the batch.
+114:41 It means that total of the non-monetary amount.
+114:45 Non-monetary amount.
+114:46 There is no monitor and there is no item and there is a code.
+114:49 It will total it.
+114:51 So that you can change it.
+114:52 If you can ensure that the entire entire process is completed by 3 total calculations.
+114:59 So this control will calculate 3.
+115:01 What is the result?
+115:02 Hashtotal record count.
+115:04 Like the data coding control number was added.
+115:07 The batch control number can also be added.
+115:10 You can add batch control and 2 marks.
+115:13 You can change batch control number to 2 marks.
+115:16 You can change batch control number to 2 marks.
+115:19 What is the result?
+115:22 What is the result?
+115:24 Hashtotal record count.
+115:26 The type of batch is added.
+115:28 You can add it.
+115:30 The batch is given.
+115:33 It is not given.
+115:34 You can submit the document of the batch.
+115:36 Or you can submit it.
+115:38 It is not given.
+115:40 It is not given.
+116:02 The amount.
+116:03 So this is free to monitor.
+116:04 The amount is the total.
+116:05 Hashtotal means the total is calculated for any code on the document.
+116:08 For example, the source document serial number is given.
+116:11 The number of the batch is given.
+116:14 The number of the batch is given.
+116:17 If the number of the batch is given, check it out.
+116:19 Check the total.
+116:20 Check the total.
+116:22 Check the code.
+116:24 Check the code.
+116:26 Check the total.
+116:28 I will write it in the evening.
+116:30 You can submit it in the evening.
+116:32 Pressing control.
+116:35 You can complete it all.
+116:37 This is done like this.
+116:40 You enter into the same level.
+116:43 You choose as well.
+116:45 When one level is equal to 6, 5, 6, 6, 7…
+116:49 If we check flow drops,
+116:50 then this is theours.
+116:52 Text, actual speed and restriction have been set.
+116:54 It is a memory of 1.观 2.
+116:59 You want to float faster than before.
+117:02 If you allow,

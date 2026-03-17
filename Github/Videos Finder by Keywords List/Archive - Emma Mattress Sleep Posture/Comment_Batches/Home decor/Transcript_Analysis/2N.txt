@@ -1,0 +1,757 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The Relatable Struggle (Embarrassment/Constraint)",
+      "The Authority/Expert Promise (Mistakes to Avoid)",
+      "The Emotional Backstory (Nostalgia/Family)"
+    ],
+    "exact_hook_examples": [
+      "Actually I randomly visited my sister in law's house and as soon as I saw this bedroom I decided that this room needs a makeover very badly.",
+      "Can you show us a small bathroom? Now it can't be like this... This is impossible to do, but one thing is that I'll tell you about the simple tricks.",
+      "I know this is the most awaited video... In this project, I have transformed this small one room house into a space full of character.",
+      "This is my sister's kitchen... the problem here is this kitchen is connecting to the living room... she don't feel embarrassed anymore.",
+      "Kitchen is the most important thing in our family... But when the kitchen is being used, we understand what we have blunders.",
+      "This was my grandfather's room which used it to be so neat... I have used everything existing, revamped it and made it a beautiful room again."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The Transformation Arc: Context -> The Mess/Problem -> The Process (DIY/Tips) -> The Reveal",
+    "video_breakdowns": [
+      {
+        "video_id": "oY0PAXa6hIU",
+        "video_title": "Middle Class Indian Bedroom Makeover in low Budget|Extreme Bedroom Makeover",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Explains visiting sister-in-law, seeing the bad condition of the room, and deciding to transform it immediately."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "0:42",
+            "what_happens_exact": "Applying wallpaper to iron wardrobe, moving furniture to clear clutter, and creating DIY mirror frames using cardboard."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "3:44",
+            "what_happens_exact": "Explains a 'Jugaad' DIY mirror frame made for 400 rupees to replicate a 3000 rupee Amazon item."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "11:02",
+            "what_happens_exact": "Final cinematic reveal of the room, comparing before and after, highlighting the 'favorite corner'."
+          }
+        ]
+      },
+      {
+        "video_id": "uJ7vT6jQY84",
+        "video_title": "Make you SMALL BATHROOM look bigger with just 12 simple steps. Create a spacious bathroom design.",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "A skit/dialogue about a small bathroom followed by an introduction promising simple tricks to make it look bigger."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "1:13",
+            "what_happens_exact": "Lists technical tips: Light colored tiles, small tile sizes, avoiding busy patterns, and using monochromatic themes."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "3:31",
+            "what_happens_exact": "References 'figure ground relationship theory' and 'irradiation illusion' to back up design claims with science."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "15:00",
+            "what_happens_exact": "Summary of points and a call to action to join their WhatsApp group for professional design help."
+          }
+        ]
+      },
+      {
+        "video_id": "hssrQz5aVfM",
+        "video_title": "Extreme One Room House Makeover in less Budget| Indian Single Room House Makeover",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Introduces a challenging project: a one-room house for a washerman family, emphasizing that no home is too humble."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "3:36",
+            "what_happens_exact": "Clearing clutter, upcycling old buckets into stools, creating a DIY kitchen counter using leftover granite."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "8:39",
+            "what_happens_exact": "Creates a 'Mummy da Dhaba' sign using cardboard and printouts, emphasizing low-cost emotional decor."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "16:52",
+            "what_happens_exact": "Reaction of the family seeing the room, followed by a detailed tour of the kitchen, TV unit, and dressing area."
+          }
+        ]
+      },
+      {
+        "video_id": "xCeFtZUIIxE",
+        "video_title": "5 Budget Friendly DIWALI Home Decor Ideas | DIYQueen",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "A skit involving a mother and child discussing Diwali preparations and saving money."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "1:22",
+            "what_happens_exact": "Demonstrates making a flower hook decoration using ribbon and candles, then a bottle decoration with fairy lights."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "3:03",
+            "what_happens_exact": "Mentions specific low costs (e.g., 'just 69') to emphasize the budget-friendly nature of the crafts."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "5:42",
+            "what_happens_exact": "Final display of the wall hangings and decor items with a closing message about festive home decor."
+          }
+        ]
+      },
+      {
+        "video_id": "MA1NHXhi4yQ",
+        "video_title": "Small Bedroom Budget Makeover | Rental Friendly | Minimalist and BOHO",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "References a community poll to justify the video topic and introduces a minimalist/boho theme."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "1:47",
+            "what_happens_exact": "Setting up a pallet bed, adding a grey rug, and repurposing a crib side for hanging plants."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "5:32",
+            "what_happens_exact": "References a previous DIY video for hexagon shelves and links products in the description."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "9:56",
+            "what_happens_exact": "Montage of the finished boho room with soft lighting and plants."
+          }
+        ]
+      },
+      {
+        "video_id": "5UrsGVt1e-U",
+        "video_title": "Inside The World’s Largest Private Home: India’s Lakshmi Vilas Palace | Architectural Digest",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Radhika Raje Gaekwad welcomes viewers to Lakshmi Vilas Palace, establishing its history since 1890."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "1:59",
+            "what_happens_exact": "Tour of the Darbar Hall, Coronation Room, and private courtyards, explaining the mix of European and Indian styles."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "6:07",
+            "what_happens_exact": "Personal anecdotes about daily life in the palace, kids playing, and modern adaptations like air conditioning."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "9:18",
+            "what_happens_exact": "Reflective closing thoughts on the palace as a happy home for generations."
+          }
+        ]
+      },
+      {
+        "video_id": "xi2gIbIxsu8",
+        "video_title": "10 EASY Home Hacks that will ELEVATE Your Home | Affordable + Renter Friendly!",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Promises 10 hacks she wish she knew earlier, specifically targeting renters with no budget."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "0:33",
+            "what_happens_exact": "Demonstrates hacks like using a socket adapter for outdoor lights, faux stained glass decals, and painting outlet covers."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "5:08",
+            "what_happens_exact": "Recommends 'Crayola Washable Paint' for neutralizing brick colors because it's easy to clean off for deposits."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "16:30",
+            "what_happens_exact": "Summary of tips and a teaser for a future thrifting guide."
+          }
+        ]
+      },
+      {
+        "video_id": "_uxFkuhpBME",
+        "video_title": "House in Mumbai | Smriti House | Architect Nitin Killawala (Home Tour).",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Architect Nitin Killawala introduces his family property of 50 years and the need to rebuild for an expanded family."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "0:57",
+            "what_happens_exact": "Explains the 'chest of drawers' concept for the building structure and the use of steel and deck slabs."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "5:02",
+            "what_happens_exact": "Discusses the art collection accumulated over decades and the philosophy of not maximizing FSI (Floor Space Index)."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "6:52",
+            "what_happens_exact": "Final thoughts on the positivity the house brings to the family."
+          }
+        ]
+      },
+      {
+        "video_id": "EF6c4--aCLA",
+        "video_title": "This Coimbatore Home is Inspired by Dravidian, Chettinad and Colonial Design Styles (Home Tour).",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Explanation of the 'Kolam' concept and how the house reflects the architect's personality and heritage."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "1:33",
+            "what_happens_exact": "Walkthrough from the parking to the foyer, highlighting the marble flooring, vintage switches, and Chettinad door."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "6:23",
+            "what_happens_exact": "Showcases a 100-year-old wooden column sourced from Karaikudi and hand-painted ceilings."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "11:28",
+            "what_happens_exact": "Conclusion emphasizing that the house is a collection of memories and travel experiences."
+          }
+        ]
+      },
+      {
+        "video_id": "RsT3SHHOP4E",
+        "video_title": "I built my DREAM BEDROOM with thrifted finds!! (i can't believe the transformation!)",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "High energy intro showing the 'before' state and explaining the shift to a 'whimsigoth' aesthetic."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "5:25",
+            "what_happens_exact": "Vlog-style footage of thrifting at Goodwill and antique stores, looking for specific decor items."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "13:59",
+            "what_happens_exact": "Shows the price of items (e.g., $20 nightstand) to prove the budget-friendly nature of the makeover."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "55:51",
+            "what_happens_exact": "Grand reveal of the finished room with day and night tours, highlighting the cozy lighting."
+          }
+        ]
+      },
+      {
+        "video_id": "_L6jEtMK8No",
+        "video_title": "Title Not Available",
+        "insufficient_data": true,
+        "inferred_structure": "Transcript contains repetitive nonsense phrases ('hole in the middle of the hole')."
+      },
+      {
+        "video_id": "WLg7eIzvyyA",
+        "video_title": "10 WAYS TO MAKE YOUR BEDROOM LOOK EXPENSIVE | DESIGN HACKS",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Intro promising 10 tips to make a bedroom look expensive and luxurious."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "0:23",
+            "what_happens_exact": "Tips include spraying sheets with water to remove wrinkles, using large nightstands, and organizing with trays."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "5:35",
+            "what_happens_exact": "Integrates a sponsor (QVC/HSN) naturally by showing products used in the guest bedroom setup."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "11:04",
+            "what_happens_exact": "Recap of tips and call to subscribe for more home content."
+          }
+        ]
+      },
+      {
+        "video_id": "l148NWOkXkw",
+        "video_title": "Compact 30x40 Bengaluru House Embraces Natural Light (House Tour).",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Architects explain the site context, specifically the blooming Tabebuia trees that inspired the 'Blooming House' name."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "2:30",
+            "what_happens_exact": "Tour starts from the southeast entrance, moving to the living area with a water body and swing."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "6:58",
+            "what_happens_exact": "Details about using I-sections to keep the structure lightweight and avoiding heavy beams."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "9:03",
+            "what_happens_exact": "Conclusion focusing on the tranquility and greenery achieved in the compact urban home."
+          }
+        ]
+      },
+      {
+        "video_id": "CcU4at7PuEI",
+        "video_title": "Bedroom Interior Design 10x10 | Bedroom Design Ideas for small rooms |Smart Study Table design ideas",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Introduces a 10x10 bedroom design for a 20-year-old cousin, focusing on smart and cute design."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "2:04",
+            "what_happens_exact": "Detailed layout explanation: Dresser placement, window views, and scattering storage to avoid clutter."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "12:20",
+            "what_happens_exact": "Demonstrates a custom 'turn table' mechanism for the study desk using simple hardware fittings."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "18:05",
+            "what_happens_exact": "Final thoughts on the happiness of the client/cousin and a call to subscribe."
+          }
+        ]
+      },
+      {
+        "video_id": "a4LytE4v9wM",
+        "video_title": "11 No Cost Kitchen Organization Ideas | Organize Your Kitchen for Free",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Responds to viewer requests for 'no cost' ideas following a rental-friendly series."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "0:38",
+            "what_happens_exact": "Tutorials on turning rice bags into baskets, using old clothes for wipes, and repurposing cardboard boxes."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "9:18",
+            "what_happens_exact": "Shows how to use vinyl sheets to make old glass jars look like expensive wooden-lid containers."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "11:42",
+            "what_happens_exact": "Final look of the organized kitchen counter using the DIY items."
+          }
+        ]
+      },
+      {
+        "video_id": "eEzH8Pz8LTY",
+        "video_title": "30×53 Luxurious 5BHK Modern House With Premium Interior work | Furnished House in jaipur",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Real estate agent introduces the location (Jaipur, Vaishali Nagar) and proximity to the highway."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "2:08",
+            "what_happens_exact": "Walkthrough of the drawing area, dining space, modular kitchen, and bedrooms."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "11:28",
+            "what_happens_exact": "Mentions the price (2.50 CR) and plot size (208 sq yards) clearly."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "12:53",
+            "what_happens_exact": "Final shots of the terrace and contact information for booking."
+          }
+        ]
+      },
+      {
+        "video_id": "vO8YZ8A_mQE",
+        "video_title": "Make you SMALL BEDROOM & room look 2x double and more spacious in 8 simple steps with 91Homes",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Addresses the common desire to make a small room look bigger and introduces 91 Homes services."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "0:56",
+            "what_happens_exact": "Detailed points on paint selection (matte finish, neutral colors), furniture placement (50-50 rule), and flooring."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "11:02",
+            "what_happens_exact": "Explains the 'Mirror Point' trick used in malls to create depth perception."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "19:48",
+            "what_happens_exact": "Recap of points and invitation to connect via WhatsApp for design consultancy."
+          }
+        ]
+      },
+      {
+        "video_id": "q9TsQ8U7T8E",
+        "video_title": "Indian Non modular kitchen Makeover|Extreme Kitchen Makeover",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Shows the sister's messy kitchen visible from the living room, causing embarrassment."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "1:10",
+            "what_happens_exact": "Clearing the space, fixing a damaged organizer, organizing drawers, and painting old spatulas as decor."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "5:43",
+            "what_happens_exact": "Mentions using 'Deco transfer sheets' from a specific store but clarifies she doesn't take orders."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "12:49",
+            "what_happens_exact": "Final tour showing the organized shelves, hidden clutter, and decorated corners."
+          }
+        ]
+      },
+      {
+        "video_id": "S-tgS-El2Lk",
+        "video_title": "10 Modular Kitchen Design mistakes will total waste of money | Avoid this useless kitchen trends",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Warns that trendy high-end kitchen items can be a total waste of money."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "0:57",
+            "what_happens_exact": "Lists mistakes: S-Carousel corners (waste space), Piano sinks (expensive/hard to clean), and Built-in hobs (low flame issues)."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "8:45",
+            "what_happens_exact": "Recommends Granite as the best alternative to Korean marble due to heat resistance and cost."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "13:10",
+            "what_happens_exact": "Summary of the first 6 mistakes and a teaser for Part 2."
+          }
+        ]
+      },
+      {
+        "video_id": "-0XNJGDZwmU",
+        "video_title": "no cost easy diy Diwali home decor ideas at home, how to make without wool home decor, waste reuse/",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Starts immediately with the craft process using fiber beads and milk (visual hook)."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "0:28",
+            "what_happens_exact": "Demonstrates wrapping fabric, creating shapes, and assembling wall hangings using waste cardboard."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "12:02",
+            "what_happens_exact": "Encourages using available household items ('we always have them') instead of buying new materials."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "14:28",
+            "what_happens_exact": "Final display of the handmade candle holders and wall decor."
+          }
+        ]
+      },
+      {
+        "video_id": "zWogI3Qt61o",
+        "video_title": "Twinkle Khanna’s budget-friendly hacks to decorate your bedroom | Spacelift | Tweak India",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Twinkle Khanna compares living rooms to 'popular girls' and bedrooms to neglected spaces."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "1:14",
+            "what_happens_exact": "Tips on custom headboards, bedside tables for water jugs, and using baskets for storage."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "2:41",
+            "what_happens_exact": "Addresses landlord restrictions ('rent is in his heart, not his wall') and suggests non-damaging decor."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "7:19",
+            "what_happens_exact": "Closing advice on keeping a neutral color scheme for relaxation."
+          }
+        ]
+      },
+      {
+        "video_id": "lHQfa-RaET4",
+        "video_title": "Small Bedroom Makeover || Rental Friendly Decor || Interior Maata",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "A skit where friends are visiting, creating urgency to renovate the guest room."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "1:13",
+            "what_happens_exact": "Cleaning the room, shopping for plants at a nursery, and setting up a fish bowl."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "6:45",
+            "what_happens_exact": "Explains using 3M Command hooks for rental-friendly wall decor without drilling."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "9:31",
+            "what_happens_exact": "Final look of the 'Pinterest friendly' guest room makeover."
+          }
+        ]
+      },
+      {
+        "video_id": "WDvz3rsNAUY",
+        "video_title": "Inside Mohini's Indian Home That Is Full Of Colours, Brass, And Indian Art!!",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Mohini introduces her home as full of colors, brass, and Indian art."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "0:25",
+            "what_happens_exact": "Tour of the living area with a swing, dining space with blue dinnerware, and the bedrooms."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "3:50",
+            "what_happens_exact": "Shows a framed piece of fabric from an old suit as a DIY wall art piece."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "7:32",
+            "what_happens_exact": "Closing shots of the colorful, handmade decor elements."
+          }
+        ]
+      },
+      {
+        "video_id": "LDQ8hu6g_y4",
+        "video_title": "This 2,400 sq.ft. Traditional Home Is Centered Around A Beautiful Courtyard (Home Tour).",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Architects explain the concept of 'Thotti Mane' (Courtyard House) and the initial client meeting on the footpath."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "3:30",
+            "what_happens_exact": "Walkthrough from the pedestrian entry, past the Tulsi Vrindavan, into the main foyer and central courtyard."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "4:46",
+            "what_happens_exact": "Highlights the swing made of reclaimed wood and brass chains as a traditional centerpiece."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "8:10",
+            "what_happens_exact": "Client testimonial expressing satisfaction with the warm, traditional feel of the home."
+          }
+        ]
+      },
+      {
+        "video_id": "oNFFGCofmI0",
+        "video_title": "12 Mistakes to avoid while planning your kitchen to improve workability and functionality | Hindi |",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "States that kitchen planning mistakes are often realized only after using the kitchen."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "1:53",
+            "what_happens_exact": "Discusses mistakes: Poor planning of water purifier pipes, incorrect countertop height, and ignoring the work triangle."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "8:29",
+            "what_happens_exact": "Advises buying 'sound proof sinks' to avoid irritation from water noise."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "13:15",
+            "what_happens_exact": "Wrap up of the first 6 mistakes and a prompt to wait for Part 2."
+          }
+        ]
+      },
+      {
+        "video_id": "UHGbaNCqz64",
+        "video_title": "A Traditional Chettinad Style Courtyard House in Gujarat (Home Tour).",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Architects introduce 'Savita Vadi', a Chettinad style farmhouse in Gujarat, built for a client with Tamil Nadu connections."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "2:47",
+            "what_happens_exact": "Tour of the entrance porch (Mughapu), the stone columns sourced from Tamil Nadu, and the central courtyard."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "4:30",
+            "what_happens_exact": "Detailed explanation of the 'Nagar columns' made of granite with four specific parts."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "7:24",
+            "what_happens_exact": "Philosophical conclusion about enjoying the process of building."
+          }
+        ]
+      },
+      {
+        "video_id": "KS6G-9-pj7Y",
+        "video_title": "My Grandfather’s old bedroom makeover in vintage style|small Vintage bedroom",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Mentions huge response to previous video and introduces the emotional project of restoring her grandfather's room."
+          },
+          {
+            "segment_name": "The Process / Walkthrough",
+            "timestamp_start": "3:25",
+            "what_happens_exact": "Restoring old trunks with paint, creating a DIY faux window frame, and stenciling the walls."
+          },
+          {
+            "segment_name": "The Details / Trust Building",
+            "timestamp_start": "10:13",
+            "what_happens_exact": "Cleaning grandfather's old belongings (watch, spectacles) with WD-40 instead of throwing them away."
+          },
+          {
+            "segment_name": "The Payoff / Reveal",
+            "timestamp_start": "14:38",
+            "what_happens_exact": "Final reveal showing the vintage aesthetic, highlighting the restored trunks and emotional value."
+          }
+        ]
+      }
+    ]
+  },
+  "power_phrases": [
+    {
+      "phrase": "Jugaad",
+      "context": "Used when creating a DIY solution that saves money (e.g., making a mirror frame from cardboard)."
+    },
+    {
+      "phrase": "Middle Class",
+      "context": "Used in the hook to establish relatability and manage expectations about budget."
+    },
+    {
+      "phrase": "Rented House / Rental Friendly",
+      "context": "Used to justify non-permanent decor choices like stickers or command hooks."
+    },
+    {
+      "phrase": "Zero Cost / No Cost",
+      "context": "Used to describe projects that utilize waste materials or existing items."
+    },
+    {
+      "phrase": "Waste Material",
+      "context": "Used to build trust in the creator's resourcefulness and eco-friendliness."
+    },
+    {
+      "phrase": "Most Awaited Video",
+      "context": "Used in the intro to create a sense of community demand and hype."
+    }
+  ],
+  "product_pitch_technique": "The 'Casual Problem-Solver' Method: They rarely do hard sells. Instead, they introduce products as solutions to specific annoyances encountered during the makeover (e.g., 'I used this specific glue because the other one failed' or 'I bought this organizer because the drawer was messy'). They often mention prices to prove affordability (e.g., 'Just 43 rupees')."
+}

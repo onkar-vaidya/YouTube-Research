@@ -1,0 +1,19 @@
+# General
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# Environment Variables
+.env
+env/
+venv/
+
+# API Keys and Secrets
+Comments Analyzer/api_keys.txt
+api_keys.txt
+Keywords Finder By Youtube endpoit/sooperblooper-llp-*.json
+
+# specific exclusions based on findings
+Keywords Finder By Youtube endpoit/*.json

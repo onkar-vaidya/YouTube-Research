@@ -1,0 +1,888 @@
+0:30 We will read the audit trail.
+0:33 What is the meaning of audit trail?
+0:35 And the three controls are the physical access control,
+0:37 logical access control, and environmental control.
+0:39 How will the audit team go?
+0:42 Next topic is the audit team of environmental controls.
+0:45 The audit team is the physical security control,
+0:48 and the audit team is the logical access control.
+0:50 And the logical access is a big topic in itself.
+0:53 So I will give you a summary of this.
+0:55 I have done the audit trail of the manager control.
+0:59 There is no control control in the application control.
+1:02 I will tell you that the relevant is not.
+1:04 There are no chances of coming.
+1:06 There are many areas.
+1:08 And the application and the trail and the organization structure.
+1:10 This is not necessary to read.
+1:12 The organization structure is not necessary in the end.
+1:14 We will leave these two topics to the end.
+1:17 And the other topics of the audit trail are the ones that will read.
+1:20 They will read.
+1:21 After reading, the starting area of the project will be our one.
+1:25 Okay?
+1:26 So I will talk about the evening class.
+1:28 So I will talk about evening class.
+1:30 Chapter number three.
+1:32 Okay?
+1:33 But tomorrow morning, I will explain everything.
+1:35 This time, there are many times that we have been in the class.
+1:37 But there is a mini-agget.
+1:39 Now you will get the audit.
+1:41 If the audit trail is nothing but the log, the record.
+1:45 That capture the data from the initiation to the end.
+1:52 The sequence of the transaction is the log that we call audit trail.
+1:59 Normally, you get an audit trail in the manual environment.
+2:03 Because every step has a document.
+2:06 You can find the link and you can find the audit trail.
+2:12 But you don't get an audit trail in a system.
+2:17 That is why I don't get it.
+2:18 Because the audit trail is something like this.
+2:22 The system that you generate is the log that we cannot be available in the system.
+2:28 So we have to see that the system is doing this.
+2:32 When the audit is doing this, what is the system that is maintaining the audit trail?
+2:38 What is the system that is maintaining the audit trail?
+2:41 And if the system is maintaining the audit trail?
+2:44 So the audit trail is done in many respects.
+2:48 And the audit trail is also a security impure.
+2:51 Whenever we are performing an audit in an EDP environment or in a computerized environment,
+2:57 we must ensure that the audit trail is present in the system.
+3:01 And the audit trail must be examined by the audit to ensure security of the system.
+3:07 Let me see.
+3:08 And what is the audit trail?
+3:10 Let me talk about it.
+3:11 So, audit trail are the log.
+3:13 Underneath the audit, these are the log that can be designed to record activity at the system.
+3:18 Hurry it up.
+3:19 Record activity.
+3:20 These are the log that can be designed to record activity at the system.
+3:25 Application or user level.
+3:27 When properly maintained, properly implemented, audit trail provides an important detective control
+3:33 to help a complete security policy objective.
+3:37 If the audit trail is implemented properly, then this can be a very important detective control.
+3:42 Yes, but which control can be done?
+3:44 If any such disruptive event is happening, any such disruptive event is happening,
+3:50 which means that the system will be able to be reserved,
+3:55 then this can be a very helpful tool.
+3:57 Many operating systems allow the management to select the level of operating to be provided by the system.
+4:04 The determine which event will be recorded in the log and effective audit policy will capture all significant events
+4:12 without cluttering the log with a trivial comment.
+4:16 Insignificant.
+4:17 So, audit log will cover all the impunity of the audit log.
+4:21 Leave the trivial activity, which means the activity is left.
+4:24 Okay.
+4:25 Audit trail control attempt to ensure that a chronological record of all events that have occurred in the system
+4:32 is maintained.
+4:33 The system which has event to eye, what is the chronological?
+4:36 In sequence.
+4:37 What is the chronological?
+4:38 In sequence.
+4:39 So, the activity is performed in the entire sequence.
+4:43 The activity is performed in the entire sequence.
+4:45 The activity is maintained here.
+4:47 This record is needed to answer query, full free stage requirement, detect the consequence of any error
+4:54 and allow system monitoring.
+4:56 And then, allow system monitoring.
+4:58 So, the system will allow you to know the system and the system will be provided by the system.
+5:05 If you are doing any work in sequence, you will get the information that you are doing.
+5:08 If you are doing any requirement, you will get the information that you are doing.
+5:12 So, the audit trail is very useful for the entire operation.
+5:15 And there is a lot of impunity here.
+5:17 Okay.
+5:18 Look.
+5:19 The audit trail is in two ways.
+5:20 One is accounting and the other is operation and the other is operation and the other is the delay.
+5:23 What happened?
+5:24 Accounting and the delay is operation and the delay is the delay.
+5:26 Accounting and the delay is maintained here.
+5:29 It is maintained in the activity and the system is performed inside the system.
+5:33 Actually, this means it is already here.
+5:35 You will see how you will get the information.
+5:36 Look.
+5:37 Look.
+5:38 Look.
+5:39 There is a number of 16.
+5:40 There is a number of 16.
+5:42 Here, there is a number of 16 and the delay is the same.
+5:43 So, accounting and the delay is maintained in the record of an event within the system or the subsystem.
+5:49 Any subsystem that is being activated will be maintained in the record.
+5:52 It is maintained the record of an event within the subsystem.
+5:55 In the subsystem, whoever is having an event will be maintained in its record.
+5:59 When the operation and the delay taken is maintained in its record of the resources consumption associated with each event.
+6:05 But in every event, the resources consumption has been maintained.
+6:09 In every event, the resources consumed by the resources consumption will be maintained in its operation.
+6:15 In every system, the activity performance is being performed in its account.
+6:20 So, what is the activity performed in any subsystem?
+6:25 The log will maintain this, and the accounting will be generated.
+6:28 And the results will be generated in every activity.
+6:32 So, the two types of the criteria are,
+6:35 I have already logged in here, and I have also performed this,
+6:39 and the accounting will be generated in every activity.
+6:43 So, the accounting will be generated, and in every event,
+6:47 I have also performed the time, CPU time, and resources.
+6:52 What will the result be?
+6:56 The log is in the mobile, and the log is maintained.
+7:01 I have also called them, and they have also received the call.
+7:08 They have received the call, and the accounting will be generated.
+7:10 And every resource has been spent in every call.
+7:14 The number of people who have been paid, and the number of people who have been paid,
+7:18 has been spent here for 3 minutes, and you have to pay here for 2 minutes.
+7:23 You have to pay here for 5 minutes.
+7:26 So, what will the result be?
+7:29 The results will be generated in every event.
+7:33 Some activity will be maintained in any event, and the accounting will be generated.
+7:38 And each activity will be maintained in every resource, and that will be generated.
+7:43 Now, you can see audit trail object.
+7:46 You can see this in the final exam of this, and the number of people who have been paid,
+7:51 can be used to support security of your TV.
+7:55 This is why you will be able to make a question.
+7:58 How audit trail can be used to support security of your TV?
+8:03 Write a question here.
+8:06 You can come to this exam in a few minutes, and you can come to this final exam.
+8:09 How audit trail can be used to support security of your TV?
+8:24 So, how can you use audit trail?
+8:27 We can use audit trail for security of your TV.
+8:29 How can you use audit trail for security of your TV?
+8:32 First, you can detect on a thrice excess.
+8:35 If you are using audit trail for security of your TV, then you can use audit trail for security of your TV.
+8:41 Detecting on a thrice excess can occur in real time and after the fact detection,
+8:46 the primary method can be used to detect on a thrice excess.
+8:50 One, you will identify on a real time, and another, you will identify later.
+8:55 Real time is good, but in this, you will be more resourceful.
+8:58 In this, you will be more resourceful.
+9:00 And after the fact, the event is done, you will be able to maintain it in the log, and you will be able to see that later.
+9:07 And you will be able to see that later, you will be able to see that later.
+9:11 Okay, but here, the primary objective is to protect the system from outsiders,
+9:23 who are attempting to breach the system control.
+9:26 But real time detection can impose a significant overhead on the operating system.
+9:31 Real time detection will make you more resourceful.
+9:33 And after the fact detection, these are log that can be stored electronically and reviewed periodically.
+9:39 Thank you.
+9:40 So, the another excess, if we are doing this in our system, then we are maintaining the system.
+9:45 We are maintaining our activity here, and we are maintaining the log.
+9:49 We will maintain the log, and we will maintain it in two ways.
+9:52 One is real time, and the other is after the fact detection.
+9:55 Real time log is good, but we will maintain the resources more, and we will maintain the overhead.
+10:01 Because you have to make the system as such that you can repot the humidity.
+10:04 So, after the fact, whatever event is happening, you will record the log, record the log, and then you will be able to research it,
+10:14 and you will be able to research the water, that there was no excess here.
+10:18 So, you have understood what I was saying.
+10:22 So, there is a reconstruction of event, reconstruction of event.
+10:27 So, you will be able to analyze the water, and you will understand that where this happened,
+10:33 and what kind of event happened, and what kind of event happened, because of which, there was a disruption in the system,
+10:39 whether it was failure or error created.
+10:42 You can understand that it was fine here, and after that, you can recover things, or you can keep the things in place,
+10:49 and you will be able to recover the destruction of the event.
+10:52 And you will be able to recover the destruction of the event, because you can understand that where the thing was,
+11:02 and what kind of event happened, whether it was a system or a failure,
+11:07 so you can avoid such situations in future.
+11:10 Or you can recover the rest of the data, and then you can recover the data from it.
+11:17 Okay, put it here.
+11:18 Or it analysis can be used to reconstruct the step that leads to any event, such as system failure,
+11:24 security violation by individual, or application error, knowledge of the condition that existed at the time of system failure,
+11:31 can be used, so which of the system failure was there, and what was there,
+11:36 and what was there in this, and what was there in this, and what was there in this,
+11:39 we can assign responsibility to this, and avoid similar situations in the future.
+11:45 You can see, you did not perform the task, so it was wrong.
+11:50 So you can do it, and what can we do in such situations in future,
+11:54 so this is the reconstruction of the event.
+11:56 So we can construct the event, and fix the things that can be fixed in such situations,
+12:00 and we can see them in future.
+12:03 In the end, you have to read the last one, personal account,
+12:07 you have to say that this is the case, so you will be able to fix the situation,
+12:10 and you will be able to see that this is the failure, this is the case,
+12:13 this is the case of your login ID, this is the case of your login ID,
+12:16 you have been logged in the process of 10 years, and you have been told that
+12:19 if you have done this in 10 years, then you have been destructed in 10 years.
+12:22 So you can fix the responsibility, and it can be used to monitor user activity,
+12:27 highlight it, monitor user activity, you can monitor user activity,
+12:31 the capability is a preventive control that can be used to influence the behaviour of individual,
+12:36 the company will work on a preventive control,
+12:38 you will see that this is what happens, so that you do not do this again,
+12:42 the individual are likely to violate an preventive control,
+12:46 and they know that their action is not recorded in the log,
+12:50 if you have not noticed, or you have not heard anything,
+12:55 or you have not heard anything, or you have not heard any of the activity log,
+12:58 then you will be able to use the wrong file,
+13:00 if you have noticed, or you have not heard anything,
+13:03 This record is happening, you will not be able to do it.
+13:06 So, this is the only thing. Personal accountability will be fixed.
+13:09 Listen, you saw that you are doing the same thing in order to complete the security of the hotel.
+13:14 So, what is the 3 point? What is the 3 point?
+13:16 One is detecting, another is accessing, another is reconstructing an event.
+13:20 And the other is personal dialogue.
+13:22 Both of them will sit in the past. They will stay better.
+13:24 So, you will sit in the past.
+13:26 When you are playing, you will sit in the past.
+13:29 When you are playing, you will sit in the past.
+13:31 They will sit in the past.
+13:33 The 3 point is detecting and another is accessing, another is reconstructing an event and another is personal dialogue.
+13:40 So, DRP is the 3 point.
+13:42 Why did you tell me that what happened?
+13:43 Detecting and another is accessing an event and another is personal accountability.
+13:50 Once again, detecting and another is accessing, another is reconstruction and another is personal accountability.
+15:58 You can write it.
+15:59 Fire detection suppression.
+16:01 The editor determine if the fire detection equipment is adequate.
+16:04 Stop member understand the function.
+16:06 They are tested.
+16:07 He and C.
+16:08 He and C.
+16:09 Should determine how frequently fire suppression system is inspected.
+16:13 And if organization emergency evacuation plan.
+16:15 So what is the fire detection?
+16:17 The emergency plan is that the fire protection system is present.
+16:21 That they have to use.
+16:22 That they are maintained.
+16:23 That they are maintaining the fire dog.
+16:25 That is the reason.
+16:26 That is the reason.
+16:27 This is the dust.
+16:28 The point of the resistance is pollution.
+16:31 The editor should examine data center to see how clean they are.
+16:35 They are not clean.
+16:36 Look at the IT equipment air filter.
+16:38 Inside the IT component should be examined.
+16:41 To see if there is an accumulation of dust and dirt.
+16:44 Where the dust is.
+16:48 Where the dust is.
+16:49 Where the dust is.
+16:50 Where the dust is.
+16:51 Where the dust is.
+16:52 Where the dust is.
+16:53 Where the dust is.
+16:54 Where the dust is.
+16:55 Where the dust is.
+16:56 All of them to slide to this automation sphere and collect dust.
+16:57 And to do this work.
+16:58 Where some people have to, please do the test with?
+16:59 Dude, the dust is clean.
+17:00 That who needs?
+17:01 That who need?
+17:02 That who needs?
+17:03 That who needs?
+17:04 There the dust and dirt on any EUB or needs.
+17:05 Delete the dust and dust in the media zone.
+17:06 complaint nitrogen report.
+17:07 It should be done in this case.
+17:08 You should什麼 gas.
+17:09 You should什麼 gas.
+17:16 You must fight in this case.
+17:18 You must know that.
+17:19 You must know that.
+17:20 Right?
+17:21 Imagine you need to eliminate the dust.
+17:22 Right?
+17:23 You must know that.
+17:24 One is that the environmental control, environmental controls, the point of the inside is just one type of control.
+17:31 The main point of the inside is that you have to remember that.
+17:34 Physical excess controls.
+17:37 The control we read there was the control.
+17:40 Now what we read is audit.
+17:43 Now what happened in it?
+17:45 Power conditioning.
+17:47 Power conditioning.
+17:49 Let us go to the proper point.
+17:51 TIO.
+17:58 AK backup power.
+18:03 AK backup power.
+18:05 HVAC heat ventilation and air conditioning.
+18:09 Water detection.
+18:11 Water detection.
+18:14 AK fire detection.
+18:18 And a cleanliness.
+18:21 Now if you compare it with fire detection, fire detection, fire separation, water point, dust point, power conditioning, backup power, HVAC.
+18:33 HVAC power will not come in the air conditioning.
+18:38 Let us go to the right.
+18:41 One point of the main point.
+18:44 Fire detection.
+18:47 Water.
+18:49 Power conditioning.
+18:52 You can collate with it.
+18:54 Now let us see.
+18:56 Let us divide it into two parts.
+18:59 Physical excess control.
+19:01 One is roll of IS auditor.
+19:04 AK roll of IS auditor.
+19:08 And AK audit.
+19:11 And AK audit of physical excess controls.
+19:16 Roll of IS auditor has three points.
+19:18 One is to perform risk assessment.
+19:20 Risk assessment.
+19:22 AK control assessment.
+19:24 And a review of documents.
+19:27 Review of documents.
+19:30 Risk assessment.
+19:32 In control assessment.
+19:33 And audit of control.
+19:35 Here you will see.
+19:36 There is a site and marking.
+19:40 A physical barrier.
+19:44 Physical barrier.
+19:46 You remember where I read it.
+19:48 There was a point.
+19:50 Perimeter fencing.
+19:52 You remember your physical barrier.
+19:55 Then surveillance.
+19:58 There was a CCTV camera.
+20:01 Then guards and dogs.
+20:05 The security guards.
+20:07 Now they are taking a dog and putting it in the company.
+20:10 And a key card system.
+20:14 The punch card.
+20:16 The card scratch.
+20:19 This is electronic door lock.
+20:22 This is the eye card.
+20:25 You have got five points.
+20:28 Sighting and marking.
+20:29 Physical barrier.
+20:31 Surveillance.
+20:32 Gourmet and dog.
+20:33 And a key card system.
+20:36 This is the environmental control.
+20:38 And two parts are in physical excess.
+20:40 Roll of IS auditor.
+20:42 And an audit of physical excess controls.
+20:45 Okay.
+20:46 Okay.
+20:47 Do 15.
+20:48 Then you will understand.
+20:49 Then you will read it.
+20:50 Sighting and marking.
+20:52 Do 15.
+20:53 Do 15.
+20:55 Do 15.
+20:56 Do 15.
+20:57 Do 15.
+20:58 Do 15.
+20:59 Do 15.
+21:00 Do 15.
+21:01 Do 15.
+21:02 Do 15.
+21:03 Do 15.
+21:04 Do 15.
+21:05 Do 15.
+21:06 Now you have a meeting in this area.
+21:08 Where there are thousands of people.
+21:10 There is a proximity to thousands.
+21:13 And marking.
+22:16 You can name it.
+22:17 And you will watch it.
+22:18 There are thousands of people.
+22:19 And a queue.
+22:21 There is a queue.
+22:22 You can cast a queue.
+22:24 And so the queue was,
+25:13 And that will work in the entry.
+25:17 The ISWater need to understand how the key card system
+25:20 are used to control access of the facility,
+25:22 like how all the key cards are used.
+25:24 The card is used to control the facility.
+25:28 And when you use the same card to control the system,
+25:31 you can use the card to control the system.
+25:35 The card is used to control the system.
+25:37 The entire system is open to you.
+25:40 So, the same thing is done here.
+25:42 Some points including work zone,
+25:44 whether facility divided into security zone,
+25:46 and which personnel permitted to access
+25:48 which zone, whether card system, record personal movement,
+25:51 which facility will be allowed to go to?
+25:53 Which facility will not be allowed to go to?
+25:55 So, all the cards should be in the card.
+25:57 So, if you go to another person,
+25:59 you will be able to do the card.
+26:01 You will not be able to access the card.
+26:03 But procedure, procedure being used,
+26:05 what procedure will be used to control the card?
+26:07 How will the employee be allowed to go to?
+26:10 Sister!
+26:10 …..
+26:11 Brother!
+26:11 …..
+26:13 You will not be able to see that.
+26:14 You will not be able to see this.
+26:15 You will not be able to see the employee.
+26:15 You will not be able to see this.
+26:17 You will not be able to see.
+26:19 You will not be able to see the employee.
+26:20 You will not be able to see this.
+26:21 Sister!
+26:22 Sister!
+26:23 Sister!
+26:24 Sister!
+26:24 Sister!
+26:25 Where is your reserve at?
+26:26 You will not know what is there .
+26:27 So, you will not be able to see.
+26:28 Sister!
+26:29 Sister!
+26:30 Hey?
+26:31 Sister!
+26:32 Sister!
+26:32 Where is your reserve at?
+26:33 What..
+26:36 Sister!
+26:37 Sister!
+26:38 Sister!
+26:38 If there is no market, then the physical access control will be good.
+26:48 If there is no market, then no market will be there.
+26:54 If there is no market, then the person will identify.
+26:56 You can say, there is no market in our market.
+26:58 People who know the market will know.
+27:00 They don't know.
+27:01 We have a village in the village.
+27:03 We have kept the temple and the river.
+27:05 Nobody knows whether there is a market or not.
+27:07 Even the area that is not known is not known.
+27:09 The secret is the movement.
+27:11 If there is a market, then the person will know.
+27:15 We can reach the point where we can reach the point.
+27:20 We can reach the point where we can reach the point.
+27:24 Yes, tell me.
+27:26 What is the significance of the surveillance?
+27:29 The alternative need to understand how video and human surveillance are used.
+27:32 The surveillance is used to control and monitor the access.
+27:34 Like this video surveillance is done.
+27:36 The CCTV cameras are also done.
+27:38 Or the human is doing surveillance.
+27:40 What is happening?
+27:42 And he needs to understand how video is recorded, reviewed, any video effect.
+27:47 So, the video recording is not done.
+27:49 Is it not done?
+27:50 Is it not doing the monitoring of the effect?
+27:52 This is the case.
+27:53 So, what is the comfortable?
+27:54 So, what is the physical access control?
+27:56 So, what is the physical access control?
+27:58 There is a sighting and marking, physical barrier, surveillance, garden, dock and a key car system.
+28:04 Now, we have a logical access control.
+28:06 Now, we have a logical access control.
+28:08 We will complete the last area.
+28:10 We will head here.
+28:12 Auditing logical access control.
+28:14 Then, we will complete the whole process.
+28:16 We will understand everything.
+28:18 But, you will understand everything.
+28:20 Auditing logical access control.
+28:22 We have to keep the points in mind.
+28:24 Auditing logical access control.
+28:29 Okay.
+28:30 I will divide the four parts.
+28:34 I will divide the four parts.
+28:36 The main points are the role of the pointer.
+28:38 We will go to the next point.
+28:40 Now, divide the four parts.
+28:42 One is the audit of
+28:46 the user access controls.
+28:50 The user access controls.
+28:54 We will go to the next point.
+28:56 And the user access control.
+29:14 Okay, next here.
+29:18 User access log, user access log,
+29:24 user access log,
+29:26 third is investigative procedure,
+29:29 investigative procedure,
+29:33 investigative procedure,
+29:35 fourth is internet point of presence,
+29:39 internet point of presence,
+29:43 internet point of presence,
+29:46 this is four parts.
+29:48 Actually, in this, there are four parts,
+29:51 so four parts will not be able to be able to come here.
+29:53 I am doing this, I am doing this next page.
+29:55 If you have space to write, you can write here.
+29:59 I will cover this in the EURX.
+30:02 What will be in the EUR access log?
+30:04 Centralized access log,
+30:07 centralized access log,
+30:09 access log protection,
+30:13 access log protection,
+30:17 access log review,
+30:21 access log retention,
+30:25 retention.
+30:27 So access log, centralized,
+30:29 protection review, retention.
+30:31 Investigative procedure,
+30:33 first, policy and procedure,
+30:36 policies and procedures.
+30:40 Next, computer,
+30:43 crime, investigation.
+30:45 Computer, crime, investigation.
+30:50 Computer, crime, investigation.
+30:52 Next, computer, forensics.
+30:56 Computer, forensics.
+31:01 It is point of view.
+31:03 Internet point of presence, search engine.
+31:06 Search engine.
+31:07 Social networking sites.
+31:11 Social networking sites.
+31:14 Where are you going to find out about your company?
+31:17 Online sales sites.
+31:20 Online sales sites.
+31:23 Next, domain name.
+31:26 Domain name.
+31:28 And then, justification.
+31:32 Justification of online presence.
+31:38 A.K. search engine.
+31:40 A.K. social networking sites.
+31:42 Online sales sites.
+31:44 Domain name.
+31:46 Or a.K. justification of online presence.
+31:48 Search engine.
+31:50 Social networking sites.
+31:52 A.K. online sales sites.
+31:55 Domain name. Or a.K. justification of online presence.
+31:58 Okay. EUR access control.
+32:00 Which I am going to explain next.
+32:03 Use your access control.
+32:05 Use your access control.
+32:08 Actually, there are four parts.
+32:10 This is the beginning of this access control.
+32:11 There are four areas.
+32:13 Okay.
+32:15 First, you see.
+32:17 Audit.
+32:19 Audit use your access control.
+32:21 Audit use your access control.
+32:25 Next, you have already done.
+32:28 Audit password management.
+32:30 Audit password management.
+32:33 Next.
+32:35 Auditing.
+32:37 Use your access provisioning.
+32:41 Use your access provisioning.
+32:44 Or a.K. auditing.
+32:47 Auditing.
+32:49 Employee termination.
+32:51 Employee termination.
+32:54 Auditing. Use your auditing.
+32:56 Employee termination.
+33:00 Okay.
+33:01 Auditing.
+33:03 Auditing.
+33:05 Authentication.
+33:08 Authentication.
+33:10 Repair picture.
+33:12 A.K. access violation.
+33:16 A.K. user account.
+33:18 Lockout.
+33:20 User account.
+33:22 Lockout.
+33:24 A.K. Intrusion detection.
+33:26 Intrusion detection.
+33:28 Intrusion detection.
+33:31 Intrusion detection.
+33:34 Intrusion detection.
+33:36 Next, dormant account.
+33:39 dormant account.
+33:41 A.K. shared account.
+33:44 Shared account.
+33:46 A.K. system account.
+33:49 A.K. system account.
+33:51 A.K. shared account.
+33:53 Okay. Here.
+33:55 Password management.
+33:57 Password standard.
+33:59 Password standard.
+34:01 Next, next.
+34:04 A.K. access request process.
+34:08 A.K. access request process.
+34:11 A.K. access approval.
+34:13 A.K. access approval.
+34:16 New employee provisioning.
+34:19 New employee provisioning.
+34:23 New employee provisioning.
+34:25 A.K. segregation of duties.
+34:27 A.K. access review.
+34:28 A. Great laziness review.
+34:30 A.X.S. review.
+34:40 A.S.S PC review.
+34:42 An战艶odo.
+34:44 An deal.
+34:45 Anści CNT diminishing your contacts.
+34:47 XS and termination. Contractor XS and termination. Contractor XS and termination. The auditing user
+35:12 XS and termination. The first point is the first part of the user XS and termination.
+35:28 The second point is the first point of the user XS and termination. The second point is the first point of the user XS and termination.
+35:44 The third point is the first point of the user XS and termination. The third point is the first point of the user XS and termination.
+36:00 The third point is the first point of the user XS and termination. The third point is the first point of the user XS and termination.
+36:10 The third point is the first point of the user XS and termination. The third point is the third point of the user XS and termination.
+36:24 Intent point of presence.
+36:26 This is 4 point, 1 is 1, 2 is 2, 3 is 4 and 4 is 4.
+36:32 Then 1 is next page.
+36:34 EGR access control is 4 parts.
+36:37 In this page, we will understand the summary.
+36:39 Let's start with 1 by 1.
+36:41 First, we come to EGR access control.
+36:43 EGR access control is known to you.
+36:45 EGR access management is not a big deal.
+36:47 In that, we learn 4 points.
+36:49 EGR registration, password management,
+36:51 Prevary management, review of EGR access rights.
+36:53 T40 point that we got to see now.
+36:55 And we see again a few things.
+36:57 Again only see this screen.
+36:58 Because there is a need to put extra effort on thispper.
+37:01 Now see what are you watching the picture.
+37:07 Here, see page number 55.
+37:09 First, the audit Mantis user-access control.
+37:11 List of audit Mantis user-access control is first applied.
+37:16 QSEORT Exam – north apart糙unik kya assessing the language of egregious epic3000m in espírtor
+37:19 GThoretor REM
+37:22 Netters will review like that.
+37:24 Network and system resource to determine if they require authentication
+37:28 or whether any resource can be accessed without authenticating.
+37:31 You can see that the system resources are available to access it.
+37:35 There are some resources like that which are available without authentication.
+37:40 You will have to see that.
+37:42 Second, access violation.
+37:43 The return should determine.
+37:45 How will we always start?
+37:46 The return should determine or review or evaluate or examine like that.
+37:50 If the system network authentication mechanism can log access violation.
+37:55 Is it that the system is doing the login maintenance of access violation?
+38:00 Is it that the system is doing the login maintenance of access violation?
+38:08 This usually exists in the form of system log showing invalid login attempt
+38:13 which we indicate that intruder who are trying to log into the employee user account.
+38:19 The invariate attempt will also log in which it will be identified.
+38:22 What are the people doing to not pass the login to the employee?
+38:28 Next, user account log out.
+38:30 After three unsuccessful attempts, what to do after the user account log out?
+38:35 The log should be in the ATM.
+38:37 The data should be determined.
+38:40 If the system is automatically logged in the network, the user account is the target of attack.
+38:46 The typical system configuration is not given.
+38:49 That will log in the user account after five unsuccessful log in attempts.
+38:53 Do it.
+38:54 The user account after five unsuccessful log in attempts.
+38:57 If you have done the log in attempt five times and you have done the log in attempt.
+39:00 What to do after the system is to log out?
+39:04 The system will not be able to see the header.
+39:06 I have told you before.
+39:08 It is not like that.
+39:09 Because the framework is ready.
+39:11 You will have to find out what will be the point.
+39:14 You have to find out what will be the point.
+39:17 Intrusion detection is a prevention.
+39:19 The users will determine if there is any IDS.
+39:21 If there is any IDS, you will have to check the internal detection system.
+39:24 Or IPS, Intrusion prevention system.
+39:27 That will detect authentication by pass attempt.
+39:30 The user examines the system to see whether they have to date configuration and signature.
+39:36 Whether they generate alert, whether recipient, whether they generate alert.
+39:41 Operate configuration is not there.
+39:45 Means, there is no alert, whether they generate alert.
+39:49 Those who determineอะ's ë cuerandenceí
+39:51 If any Injection sí цен the assembly.
+39:53 Any element or manner needed as an officer to identify the meta-com언ters IC,
+40:03 Whether anere AnereER.
+40:05 that exist but are unused, highlight it and this is the account which is present but it is the
+40:11 inactive. This account present to the environment as they present an additional path between
+40:16 the intruder and sensitivity because this is a trap door, you will be able to do it.
+40:21 The dormant account is a trap door, you will be able to do it. What is the word?
+40:24 That can be used by the intruder to insert some specific logic because it is inactive.
+40:29 So if it is in the system then it can be entered into the account of its account and then it can enter
+40:35 it. So this account is there, you will have to see what is the present account, the dormant account.
+40:39 Next to it is shared account, what is the shared account? The interest will determine if there is
+40:44 any shared account, each account is routinely and frequently used by more than one person,
+40:50 highlight it, there are used by more than one person, like your partner's account is open.
+40:55 There can be used by two or more partners, they are shared accounts. The principal risk which shared
+41:00 account is that inability to determine the accountability is in it. Who has done it?
+41:05 They cannot identify it. They can access it for two or three days. If they can access it for a shared
+41:10 account, then this is the end. Next to the system account, the interest will identify all system level
+41:15 account or network system application. The purpose of each system account should be identified and should
+41:19 be determined if the system account is still required. The interest will determine who has the password
+41:24 for each system account, whether access to the system account or the admin account, the system can access
+41:30 it and how it can change the system. So this will also have to be identified. Whether access by system accounts are
+41:36 logged and who monitor the log, then the system account is also accessing that log.
+41:40 What is the logging and the monitoring of that log? They have given it. So now, see the point.
+41:47 What is the point? An authentication, an access violation, account lockout, into your
+41:52 detection, into your prevention, IPS or ideas. They can call it IPS and ideas.
+41:56 What is the third point? The government account, shared account, system account.
+42:00 Then the beta. Here you can do one thing. Start with three points. What is the third point?
+42:04 What is the third point? Authentication, access violation, account lockout, account lockout,
+42:09 an IDS IPS, call it. The government account, shared account, system account.
+42:14 Next, let's go to the password management. What is the next step? The return need to
+42:20 examine password configuration setting on information system to determine how passwords are controlled,
+42:26 how passwords are controlled, how password is controlled, how password is controlled, how it is being done.
+42:31 Some of the areas requiring examination are how many characters must be password, how many characters must be password.
+42:38 There is the maximum length, how frequently must be the password change. Whether a former password may be used again,
+42:46 whether a password is displayed on the login and creating a new password. What is the password that is displayed?
+42:51 When you login, you know normally that dot dot is displayed there.
+42:55 So, there is no problem. You don't have to put the password in your browser. What is the password?
+42:59 What is the password that is displayed there? What is the dot dot? Yes or no?
+43:02 So, you can see that the password is in the internet. You can change the compass in 7 days.
+43:08 Without the 8 characters, it is not done. So, is this the thing that is not there?
+43:12 You have to check the password. So, the system is not there.
+43:15 It is called password management. You can see it somewhere. I told you that you can read it.
+43:20 You can read it in the evening. This area is not a technical area.
+43:23 There is no access provision of the operating user. Read it once. Read it once.
+43:29 I told you that you can read it. I will read it. What is the check? I will read it.
+43:42 I will read it.
+44:12 What is the check? You can check it. You can check it.
+44:20 What is the fifth point? You can see that there is an access request process.
+44:26 Access approval, access review. What is the third point?
+44:30 Access request process, access approval, access review.
+44:34 There are two other points. Access Registration of duty and new employee provision.
+44:38 If new employee admission process is also said, it will be sent.
+44:43 If you do the setting, if new employee registration process is said, it will be sent.
+44:51 Are you getting? This is it. Now, you see the third point.
+44:56 There is a common point of access review.
+44:59 There is a common point of access review.
+45:02 Termination process and a contact access. Read it.
+45:05 All the terminations process. The author should examine the employee termination process and determine its effectiveness.
+45:11 I will read it. Termination process and its effectiveness.
+45:14 What is the preparation of termination process?
+45:17 What is it? What is the preparation of termination process?
+45:18 These examinations would include understanding on how terminations are performed and how user account management personnel should not be notified to the termination.
+45:26 So, what is the termination process and how is it being explained?
+45:32 What is the preparation of termination process and how is it being explained?
+45:35 The author should determine if any internal review of termination and terminated account is performed.
+45:44 What is the internal review of terminated account?
+45:48 This will indicate a pattern of concern for effectiveness of this impunity.
+45:53 If such review is performed, the author should determine if any misdetermination or identified or had any information about the terminated account is not available.
+46:04 And if any process is implemented or has to be implemented or has to be done, what is the need for the process to be implemented or what is the need for the author to be informed.
+46:12 In the end, the author should determine how contractor access and termination is being managed.
+46:19 What is the meaning?
+46:21 The temporary basis is being given.
+46:24 How they are given access to the termination process and how they are being monitored.
+46:29 What is the procedure of this procedure? The contractor access and termination.
+46:33 It is done.
+46:35 The termination process is a review of the process and a contented access and termination.
+46:39 What was the second point?
+46:44 The second point is the user access lock.
+46:48 The user access lock is read.
+46:49 There are four points.
+46:50 The center-line access lock, the review of the process and the access lock.
+46:57 How is the access lock being retained?
+46:59 How is the review going?
+47:00 How is the product going?
+47:02 The center-line is not being released.
+47:05 The author should determine if the organization access lock is being aggregated.
+47:09 How should I decentralize?
+47:10 How should I decentralize?
+47:12 If the organization access lock is being centralized.
+47:15 That's all.
+47:17 That's all.
+47:18 The second point is the author should determine if the access lock can be auter, destroyer, attack to cause system to stop logging.
+47:25 How can the access lock be changed?
+47:29 How can the access lock be destroyed?
+47:31 How can the attack be destroyed?
+47:33 That's all.
+47:34 That's all.
+47:35 The author needs to determine if there is a policy process and procedure regarding access lock review.
+47:41 How should I let go?
+47:42 Policy process and procedure.
+47:43 How can the access lock review be retained?
+47:47 How are the policies being maintained?
+47:50 If the access lock review can be explained, who performs the access lock review?
+47:55 Who performs the access lock review?
+47:57 How is the issue going there?
+47:59 And what is the action of the issue?
+48:01 How are the issues being identified?
+48:05 But the action is taken.
+48:07 And the access lock retention of the criminal is determined.
+48:10 How long access lock are retained?
+48:12 How long access locks are retained?
+48:15 How long access locks are retained?
+48:18 How long access locks are retained?
+48:20 First, how does the access lock review be retained?
+48:24 How can the identify, how the criminal is returned?
+48:27 How long are the reasons for the registration?
+48:30 How can the transaction be maintained?
+48:33 How can the attack be removed?
+48:36 How can the destroyer be destroyed?
+48:37 How can the access lock be maintained?
+48:39 Centric.
+48:40 I should have said that the access lock is maintained.
+48:43 How long is the transaction being maintained?
+49:15 How is the transaction being maintained?
+49:17 You will see this.
+49:19 Where is the information?
+49:21 The search engine has been decided.
+49:23 Or the search engine has been switched on online,
+49:25 and the domain name has been decided.
+49:27 And the justification in the eyes.
+49:29 So you will justify that the online page is mentioned.
+49:32 How many people know the label is maintained?
+49:34 How many people know the label?
+49:36 How many people know the label?
+49:38 Social networking site.
+49:40 Social networking site.
+49:41 So we search to see what employee, former employee and other
+49:46 sir saying about the organization.
+49:48 What they say about the organization?
+49:50 The fan page is there.
+49:51 You can see all of them here.
+49:53 Online message site like a cragglist eBay should be search to see.
+49:57 If anything related to the organization, it is sold online.
+49:59 There is no problem.
+50:00 There is no problem.
+50:01 There is no problem.
+50:02 In the domain name, the hitters should verify.
+50:06 Contact information for known domain name, other domain name.
+50:09 It is not like my company.net, my company.info, my company.biz to see if they are registered.
+50:20 What kind of content available?
+50:21 It is not like that.
+50:22 One company name is 2-3.
+50:23 It is safe.
+50:24 What will be confirmed?
+50:25 You can see the information there.
+50:26 You can see it.
+50:27 You can see it.
+50:28 You can see it.
+50:29 It is not good.
+50:30 It is not good.
+50:31 It is good.
+50:32 You can see it.
+50:33 It is good.
+50:34 The eyes are interested.
+50:35 The business record of the determined matter.
+50:36 What is the basis of the organization?
+50:38 This is just app enable.
+50:43 Its number.
+50:44 It is game said achievement.
+50:46 It is game.
+50:47 It is Small怎麼辦.
+50:50 This measure is gone.
+50:51 Their vision is at the limit.
+50:52 What is they saying.
+50:52 What is supporting?
+50:54 Pick up the information.
+50:55 One word from another point.
+50:56 Check it.
+50:58 On which we have приг consequent or buying.
+51:01 The market.
+51:02 If you give internet access, what is the region behind it?
+51:04 That you expose it.
+51:06 Okay?
+51:07 Then, the research procedure of this study is done.
+51:18 So, there is a training for forensic.
+51:22 Is it qualified to do forensic research?
+51:26 Is there anything else to do?
+51:28 Is there tools or techniques?
+51:30 There are three headings.
+51:32 The headings are the same.
+51:34 Notice that.
+51:36 The whole study is done.
+51:38 The auditing of the experimental control.
+51:42 Physical access control.
+51:44 Physical access control.
+51:46 The completed area behind it.
+51:48 We had to control the manager.
+51:50 We had to control the application.
+51:52 We will ignore the organization part.
+51:54 The starting is the starting.
+51:56 I said that the network was running.
+52:00 I read the first 18 pages of the study.
+52:04 I will do the 11th topic today.
+52:06 Today is evening.
+52:08 The evening class will be completed.
+52:10 It will be completed in 6 months.
+52:14 545.
+52:16 545 to 830.
+52:18 I will complete the chapter.
+52:20 I will complete the chapter.
+52:22 And then, the part of the SM class of the 3 hours class will be completed.
+52:26 The one who is comfortable.
+52:28 Till then, how to do it?

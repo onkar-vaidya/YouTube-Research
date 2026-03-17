@@ -1,0 +1,248 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The 'Volume & Value' Promise (High quantity, low price)",
+      "The 'Relatable Struggle' (Small space, rental limits, festive exhaustion)",
+      "The 'Transformation Story' (Emotional connection to a space)",
+      "The 'Authority/Expert' Stance (Architect/Designer correcting mistakes)"
+    ],
+    "exact_hook_examples": [
+      "In one video, you will be able to show you 100 meesho home decor items... I can bet on this.",
+      "What's worse than having a tiny apartment that's too small? A tiny studio apartment that is badly designed.",
+      "Diwali may be known as a festival of lights but at this point it's also the festival of exhaustion.",
+      "This old room in my grandparents house has been abandoned for years... I decided to bring it back to life.",
+      "Today's vlog is about the decoration of Ganpati... if you don't think about the decoration yet, today's vlog is for you."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The 'Value-First' Flow: Relatable Hook -> Context/Credibility -> The Value Delivery (List/Process) -> The Payoff (Reveal/Summary)",
+    "video_breakdowns": [
+      {
+        "video_id": "ujWKjmtp8rE",
+        "video_title": "Easy & Affordable Ganpati Backdrop Decoration",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "States the occasion (Ganpati) and the problem (haven't decorated yet? this is for you)."
+          },
+          {
+            "segment_name": "Context/Credibility",
+            "timestamp_start": "0:16",
+            "what_happens_exact": "Explains the theme (Himalayas/Shiv) and promises ease ('do it in two days')."
+          },
+          {
+            "segment_name": "The Value Delivery",
+            "timestamp_start": "0:46",
+            "what_happens_exact": "Step-by-step DIY process: Cutting cardboard, applying texture, painting, making the Shivling and mountains."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "12:04",
+            "what_happens_exact": "Final reveal of the lit-up decoration and call to action for comments."
+          }
+        ]
+      },
+      {
+        "video_id": "7yw0XkCc3rc",
+        "video_title": "10 Mind Blowing Home Decor and Organizations Hacks",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Asks a rhetorical question about loving home hacks and promises 10 amazing ones."
+          },
+          {
+            "segment_name": "Context/Credibility",
+            "timestamp_start": "0:28",
+            "what_happens_exact": "States she has tried these personally and they are affordable/stylish. Includes a product integration (Wax warmer)."
+          },
+          {
+            "segment_name": "The Value Delivery",
+            "timestamp_start": "3:49",
+            "what_happens_exact": "Rapid-fire execution of hacks: DIY organizer from cardboard, wooden spoons for pickles, fridge magnets, S-hooks for cleaning tools."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "16:41",
+            "what_happens_exact": "Asks viewers for their favorite hack and reads out previous subscriber comments to build community."
+          }
+        ]
+      },
+      {
+        "video_id": "RZMZS-UC2eo",
+        "video_title": "How to decorate your studio apartment!",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Identifies the pain point: A tiny studio apartment that is badly designed."
+          },
+          {
+            "segment_name": "Context/Credibility",
+            "timestamp_start": "0:22",
+            "what_happens_exact": "Introduces herself as a licensed architect who has planned thousands of apartments."
+          },
+          {
+            "segment_name": "The Value Delivery",
+            "timestamp_start": "0:50",
+            "what_happens_exact": "Delivers specific 'Dos and Don'ts': Open storage is a lie, floor-to-ceiling storage, bed positioning, zoning."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "8:51",
+            "what_happens_exact": "Summarizes the philosophy (design for who you are) and CTA to subscribe."
+          }
+        ]
+      },
+      {
+        "video_id": "s_otiJSe2fc",
+        "video_title": "Meesho 100 Home Decor Items",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "High-energy promise: Showing 100 items in one video, betting no one else has done it."
+          },
+          {
+            "segment_name": "Context/Credibility",
+            "timestamp_start": "1:18",
+            "what_happens_exact": "Disclaimers about video length and a challenge to viewers to count the exact number of products for a giveaway."
+          },
+          {
+            "segment_name": "The Value Delivery",
+            "timestamp_start": "3:47",
+            "what_happens_exact": "Rapid-fire showcase of products (Cake stand, baskets, frames) with quick quality/price verdicts."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "87:27",
+            "what_happens_exact": "Asks for feedback on recommendations and reminds viewers to comment for the giveaway."
+          }
+        ]
+      },
+      {
+        "video_id": "w5drAnI8dbk",
+        "video_title": "Extreme Bedroom Makeover",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:11",
+            "what_happens_exact": "Emotional hook: An abandoned room in grandparents' house asking to be loved again."
+          },
+          {
+            "segment_name": "Context/Credibility",
+            "timestamp_start": "0:32",
+            "what_happens_exact": "Sets the theme: Village charm, old world feel, using existing items (budget/sentimental)."
+          },
+          {
+            "segment_name": "The Value Delivery",
+            "timestamp_start": "1:06",
+            "what_happens_exact": "The process: Cleaning, painting furniture, DIY decor from branches, sewing curtains from old saree."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "9:18",
+            "what_happens_exact": "Cinematic final reveal of the transformed vintage-style room."
+          }
+        ]
+      },
+      {
+        "video_id": "7Mhg3P2i_dw",
+        "video_title": "Post Diwali Home Reset",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:41",
+            "what_happens_exact": "Relatable scenario: Diwali is over, decorations need to be put away."
+          },
+          {
+            "segment_name": "Context/Credibility",
+            "timestamp_start": "1:20",
+            "what_happens_exact": "Explains philosophy of reusing items for years by storing them carefully."
+          },
+          {
+            "segment_name": "The Value Delivery",
+            "timestamp_start": "1:50",
+            "what_happens_exact": "Practical tips: Storing garlands in pillow covers, wrapping lights on cardboard, melting old wax to make new candles."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "18:09",
+            "what_happens_exact": "Reflective outro about the cycle of festivals and returning to routine."
+          }
+        ]
+      },
+      {
+        "video_id": "jvkXGVFNBkY",
+        "video_title": "100 Amazon Home Decor Finds",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Promise to transform home from ordinary to extraordinary with stylish finds."
+          },
+          {
+            "segment_name": "Context/Credibility",
+            "timestamp_start": "0:12",
+            "what_happens_exact": "Brief statement that links are in description."
+          },
+          {
+            "segment_name": "The Value Delivery",
+            "timestamp_start": "0:18",
+            "what_happens_exact": "Voiceover describing features of products one by one (Smart planter, lights, clock, etc.)."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "30:04",
+            "what_happens_exact": "Final product description (Ceiling light) and end of video."
+          }
+        ]
+      },
+      {
+        "video_id": "ns0uOu3eAm0",
+        "video_title": "Eco friendly Ganpati Decoration",
+        "insufficient_data": true,
+        "inferred_structure": "Visual DIY Tutorial (Music + Visuals only)"
+      }
+    ]
+  },
+  "power_phrases": [
+      {
+        "phrase": "Tried and tested",
+        "context": "Used to validate a hack or product quality to build trust."
+      },
+      {
+        "phrase": "Budget-friendly / Pocket-friendly",
+        "context": "Used constantly to reassure viewers that the makeover won't be expensive."
+      },
+      {
+        "phrase": "Renter-friendly",
+        "context": "Crucial for Indian urban audiences who cannot drill holes or paint walls."
+      },
+      {
+        "phrase": "Jugaad",
+        "context": "Implied or spoken when using waste materials (cardboard, old sarees) to create decor."
+      },
+      {
+        "phrase": "Festive vibe / Festive touch",
+        "context": "Used to describe the emotional goal of the decoration (Diwali/Ganpati)."
+      },
+      {
+        "phrase": "Totally worth it",
+        "context": "Verdict phrase after unboxing a cheap item that looks good."
+      },
+      {
+        "phrase": "My personal favorite",
+        "context": "Used to highlight specific items in a large haul to guide purchasing decisions."
+      }
+    ],
+    "product_pitch_technique": "The 'Resource-First' Pitch: They position products as solutions to the specific problem they just demonstrated (e.g., 'This corner was dark, so I bought this specific lamp'). They often use phrases like 'I've been using this for years' or 'I bought this with my own money' to separate themselves from generic salespeople. Links are passively mentioned as being in the description box for convenience, rather than aggressively pushed."
+}

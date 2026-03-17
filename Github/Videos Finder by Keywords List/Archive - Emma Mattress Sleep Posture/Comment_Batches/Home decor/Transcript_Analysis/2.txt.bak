@@ -1,0 +1,163 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The Relatable Struggle & Personal Connection",
+      "The Community Request/Feedback Loop",
+      "The 'Middle Class' or 'Budget' Constraint Call-out"
+    ],
+    "exact_hook_examples": [
+      "Actually I randomly visited my sister in law's house and as soon as I saw this bedroom I decided that this room needs a makeover very badly...",
+      "I know this is the most awaited video... In this project, I have transformed this small one room house... no home is too humble to shine.",
+      "Can you show us a small bathroom? Now it can't be like this... I'll tell you about the simple tricks...",
+      "My sister has been asking for a very long time to do something for this space... she don't feel embarrassed anymore when someone is looking at her kitchen...",
+      "This was my grandfather's room which used it to be so neat, lively and we used to get that spiritual feeling... no online purchases, no expensive decor items..."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The Emotional Transformation Arc: Context -> The 'Messy' Reality -> The 'Jugaad' Process (DIY/Fix) -> The Cinematic Reveal",
+    "video_breakdowns": [
+      {
+        "video_id": "oY0PAXa6hIU",
+        "video_title": "Middle Class Indian Bedroom Makeover in low Budget|Extreme Bedroom Makeover",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Context & Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Explains visiting sister-in-law, seeing the bad condition of the room, and the decision to transform it immediately."
+          },
+          {
+            "segment_name": "The 'Before' Reality",
+            "timestamp_start": "0:42",
+            "what_happens_exact": "Shows the iron wardrobe in bad condition, cluttered corners, and the 'messy' reality of the current space."
+          },
+          {
+            "segment_name": "The Process (DIY/Fix)",
+            "timestamp_start": "0:55",
+            "what_happens_exact": "Applying wallpaper to wardrobe, reorganizing furniture to open space, creating DIY mirror frame from cardboard, making hanging shelves from cookie boxes."
+          },
+          {
+            "segment_name": "The Cinematic Reveal",
+            "timestamp_start": "11:02",
+            "what_happens_exact": "Slow-motion tour of the finished room, highlighting specific changes (stickers, lighting, organized corners) with voiceover explaining the impact."
+          }
+        ]
+      },
+      {
+        "video_id": "hssrQz5aVfM",
+        "video_title": "Extreme One Room House Makeover in less Budget| Indian Single Room House Makeover",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Context & Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Acknowledges audience request, sets the emotional tone ('no home is too humble'), and introduces the challenge of a one-room house."
+          },
+          {
+            "segment_name": "The 'Before' Reality",
+            "timestamp_start": "2:18",
+            "what_happens_exact": "Shows the washman family's struggle with space, lack of shelves, and clutter piled up."
+          },
+          {
+            "segment_name": "The Process (DIY/Fix)",
+            "timestamp_start": "3:36",
+            "what_happens_exact": "Clearing the room, upcycling old buckets into stools, fixing broken mirrors with M-seal, building a stone countertop for the kitchen area."
+          },
+          {
+            "segment_name": "The Cinematic Reveal",
+            "timestamp_start": "16:52",
+            "what_happens_exact": "Reaction of the family (in Telugu), followed by a detailed tour of the organized kitchen, TV unit, and sleeping area with night lighting."
+          }
+        ]
+      },
+      {
+        "video_id": "q9TsQ8U7T8E",
+        "video_title": "Indian Non modular kitchen Makeover|Extreme Kitchen Makeover",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Context & Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Introduces sister's kitchen, highlights the specific pain point: the kitchen is visible from the living room causing embarrassment."
+          },
+          {
+            "segment_name": "The 'Before' Reality",
+            "timestamp_start": "0:32",
+            "what_happens_exact": "Shows the messy open space under the countertop and cluttered steel racks."
+          },
+          {
+            "segment_name": "The Process (DIY/Fix)",
+            "timestamp_start": "1:30",
+            "what_happens_exact": "Installing white organizers under the counter, decluttering drawers, painting old wooden spatulas as decor, applying wallpaper to stained walls."
+          },
+          {
+            "segment_name": "The Cinematic Reveal",
+            "timestamp_start": "12:47",
+            "what_happens_exact": "Final walkthrough showing the organized shelves, the decorated corner with DIY spatulas, and the clean countertop."
+          }
+        ]
+      },
+      {
+        "video_id": "KS6G-9-pj7Y",
+        "video_title": "My Grandfather’s old bedroom makeover in vintage style|small Vintage bedroom",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Context & Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Mentions huge response to previous video, introduces the emotional value of the grandfather's room and the 'zero cost' challenge."
+          },
+          {
+            "segment_name": "The 'Before' Reality",
+            "timestamp_start": "0:40",
+            "what_happens_exact": "Shows damaged items, railway trunks covered in dust, and the general dilapidated state of the room."
+          },
+          {
+            "segment_name": "The Process (DIY/Fix)",
+            "timestamp_start": "3:25",
+            "what_happens_exact": "Restoring/painting old trunks, stencil painting the walls with Asian Paints, creating a faux window frame from wooden beadings."
+          },
+          {
+            "segment_name": "The Cinematic Reveal",
+            "timestamp_start": "13:57",
+            "what_happens_exact": "Final look focusing on the vintage aesthetic, the restored trunks used as tables, and the sentimental value of the grandfather's belongings on display."
+          }
+        ]
+      },
+      {
+        "video_id": "_L6jEtMK8No",
+        "video_title": "Title Not Available",
+        "insufficient_data": true,
+        "inferred_structure": "Transcript contains repetitive/gibberish phrases ('hole in the middle'). Cannot analyze structure."
+      }
+    ]
+  },
+    "power_phrases": [
+      {
+        "phrase": "Middle Class",
+        "context": "Used in titles and intros to establish immediate relatability and manage budget expectations."
+      },
+      {
+        "phrase": "Jugaad / Jugadu",
+        "context": "Used when introducing a DIY solution that saves money (e.g., making a mirror frame from cardboard)."
+      },
+      {
+        "phrase": "Rental Friendly",
+        "context": "Used to assure viewers that changes (like wallpapers or stickers) won't lose them their deposit."
+      },
+      {
+        "phrase": "No Cost / Zero Cost",
+        "context": "Used to hook viewers looking for transformation without spending money, often by upcycling existing items."
+      },
+      {
+        "phrase": "Embarrassed / Embarrassment",
+        "context": "Used to describe the 'Before' state to create an emotional stake in the transformation."
+      },
+      {
+        "phrase": "Aesthetic",
+        "context": "Used frequently to describe the desired 'After' look, even when using cheap materials."
+      }
+    ],
+    "product_pitch_technique": "The 'Helper' Strategy: Products are never pitched as 'sponsors' first. They are introduced as solutions to a specific problem encountered during the makeover (e.g., 'This corner was dark, so I bought this light'). Links are mentioned casually as a resource for the viewer ('I'll put the link in the description in case you need it'), making the sale feel like a helpful recommendation rather than an ad."
+  }
+}

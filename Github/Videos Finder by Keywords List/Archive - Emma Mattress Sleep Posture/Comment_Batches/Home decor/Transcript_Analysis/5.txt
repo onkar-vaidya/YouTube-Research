@@ -1,0 +1,165 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The 'Relatable Struggle' Opener (Focus on space constraints or clutter)",
+      "The 'Aspirational Promise' (Luxury on a budget/Zero cost)",
+      "The 'Insider Secret' (Designer tips/Secrets no one tells you)",
+      "The 'Transformation Tease' (Before/After or 'Wait till you see')"
+    ],
+    "exact_hook_examples": [
+      "You know how people often ask how does your home looks so put together? Well today I am finally sharing some of my home decor secrets...",
+      "If you are making wardrobe, you will have to have a lot of questions... Sliding or openable... Wait! I will tell you all...",
+      "Do you think of a small room or living room? What do I do in this interior? If you have a small room, don't worry...",
+      "Many of us have a spare room that we use as a dumping ground for objects that do not have a designated space... I'm here to help...",
+      "This year I have already ordered all my Diwali decorations thanks to the Amazon Great Indian festival sale, where I got everything at amazing discounted prices."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The 'Educational Walkthrough' Model: Hook (Problem/Promise) -> Context (Size/Brief) -> Spatial/Logical Progression (Room by Room or Tip by Tip) -> The 'Why' (Technical/Aesthetic Reasoning) -> Conclusion/CTA",
+    "video_breakdowns": [
+      {
+        "video_id": "t8GLgWL6Cp0",
+        "video_title": "Beautiful & Budget-Friendly Diwali Decoration Ideas",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "States the necessity of festive decor and the benefit of planning ahead/sales (Amazon collab mention)."
+          },
+          {
+            "segment_name": "The Walkthrough / Solution",
+            "timestamp_start": "0:44",
+            "what_happens_exact": "Systematic decoration process: Starts with the Temple (Torans, Idols), moves to Entrance (Rangoli, Urli), then Balcony."
+          },
+          {
+            "segment_name": "The 'Why' / Education",
+            "timestamp_start": "1:12",
+            "what_happens_exact": "Explains why specific items were chosen (e.g., Torans for elegance, red velvet for contrast) and gives honest feedback on product quality (e.g., 'quality is not great' for diya stands)."
+          },
+          {
+            "segment_name": "The Outro",
+            "timestamp_start": "11:47",
+            "what_happens_exact": "Final look reveal, reminder of the sale/links, and sign off."
+          }
+        ]
+      },
+      {
+        "video_id": "4oxulHQpUAI",
+        "video_title": "Wardrobe Design for Bedroom",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Lists common confusion points (Sliding vs Openable, Materials) and promises answers."
+          },
+          {
+            "segment_name": "The Walkthrough / Solution",
+            "timestamp_start": "0:30",
+            "what_happens_exact": "Detailed comparison of Openable vs Sliding doors, followed by internal layout planning for couples, kids, and parents."
+          },
+          {
+            "segment_name": "The 'Why' / Education",
+            "timestamp_start": "9:03",
+            "what_happens_exact": "Technical deep dive into materials (Plywood vs MDF vs Particle Board) and finishes (Laminate, Acrylic, Glass), explaining durability and cost."
+          },
+          {
+            "segment_name": "The Outro",
+            "timestamp_start": "13:45",
+            "what_happens_exact": "Summary of hardware brands and CTA to subscribe for more design tips."
+          }
+        ]
+      },
+      {
+        "video_id": "BQcSCdOtXGw",
+        "video_title": "15 Home Decor Secrets that no one tells you",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Addresses a common viewer question ('How does your home look put together?') and frames the video as revealing 'secrets'."
+          },
+          {
+            "segment_name": "The Walkthrough / Solution",
+            "timestamp_start": "0:41",
+            "what_happens_exact": "Rapid-fire delivery of 15 specific hacks (e.g., using drawer liners under rugs, trimming nursery pots, using baking paper in spice boxes)."
+          },
+          {
+            "segment_name": "The 'Why' / Education",
+            "timestamp_start": "2:32",
+            "what_happens_exact": "Explains the functional benefit of each hack (e.g., transparent holders for plants allow breathing space, oversized baskets hide clutter better)."
+          },
+          {
+            "segment_name": "The Outro",
+            "timestamp_start": "14:59",
+            "what_happens_exact": "Recap of the 'secrets' and asking viewers to comment their favorite."
+          }
+        ]
+      },
+      {
+        "video_id": "mceboaN9Y6M",
+        "video_title": "Dream Home in 650 sq ft | 2BHK Interiors",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Introduces the challenge: A very compact 650 sq ft flat that needs to look luxurious and spacious."
+          },
+          {
+            "segment_name": "The Walkthrough / Solution",
+            "timestamp_start": "0:31",
+            "what_happens_exact": "Room-by-room tour starting from the entrance (safety door hack), living room (TV unit placement), kitchen (C-shape conversion), to bedrooms."
+          },
+          {
+            "segment_name": "The 'Why' / Education",
+            "timestamp_start": "6:00",
+            "what_happens_exact": "Explains space planning decisions, such as moving the crockery unit to make the room feel wider and using specific colors/materials to create an illusion of space."
+          },
+          {
+            "segment_name": "The Outro",
+            "timestamp_start": "30:59",
+            "what_happens_exact": "Final reveal of the Murphy bed mechanism and call to action for comments."
+          }
+        ]
+      },
+      {
+        "video_id": "QTfNoFVtYzY",
+        "video_title": "cardboard Temple making",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title, this appears to be a [DIY Craft Tutorial/Time-lapse]"
+      },
+      {
+        "video_id": "WFZPoa_Pg0w",
+        "video_title": "80 Small Living Room Design Ideas",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title, this appears to be a [Slideshow/Photo Compilation]"
+      }
+    ]
+  },
+  "power_phrases": [
+    {
+      "phrase": "Space planning is very important",
+      "context": "Used repeatedly in home tours to justify layout changes that make small homes feel bigger."
+    },
+    {
+      "phrase": "Rental friendly / Rented apartment",
+      "context": "Used to assure viewers that the hacks (like peel-and-stick wallpaper or command hooks) won't lose them their security deposit."
+    },
+    {
+      "phrase": "Zero budget / Budget friendly",
+      "context": "Used to hook the mass audience who wants luxury aesthetics without the high cost."
+    },
+    {
+      "phrase": "Storage carved out",
+      "context": "A specific phrase used by architects/designers to show how they found hidden space in small Indian apartments."
+    },
+    {
+      "phrase": "Maintenance free / Easy to clean",
+      "context": "A crucial trust marker for Indian households concerned with dust and daily upkeep."
+    }
+  ],
+  "product_pitch_technique": "The 'Problem-Solver' Integration: They rarely just show a product. They first demonstrate a specific annoyance (e.g., rugs slipping, messy wires, lack of storage) and then introduce the product as the specific tool that solved that annoyance. For decor items, they use the 'Haul' format where price and quality are discussed transparently (e.g., 'It's lightweight but looks expensive')."
+}

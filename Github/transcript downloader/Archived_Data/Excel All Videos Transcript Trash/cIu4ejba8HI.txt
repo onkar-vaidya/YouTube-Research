@@ -1,0 +1,1266 @@
+0:00 Hello viewers, a CF Foundation January 20, 20, 26, which is also an exam, is targeting
+0:14 a chapter of the chapter of the chapter. Actually, in this chapter, the chapter of the chapter is
+0:24 14, the measure of central tendency and dispersion, is the one that we are reviewing.
+0:32 In this whole chapter, this is a very big chapter, but this is a very big chapter,
+0:38 but it is the reason behind it, because of this number of questions are also very big.
+0:43 In this chapter, the measure of central tendency and dispersion is the one that we are reviewing.
+0:51 So, this chapter is the measure of central tendency and dispersion, it is known as the
+0:57 one that we are going to cover two parts, one measure of central tendency and one dispersion.
+1:03 So, I will tell you all about the measure of central tendency, what is the topic of measure of central tendency?
+1:10 In measure of central tendency, you have to read, that is the same, which you read in school level,
+1:19 9, 10, 11, 12, then a medium topic, this is also known topic, mod, a topic.
+1:25 Medium, related to some or not, what I will decide for some time, or after that,
+1:32 then your geometric mean, harmonic mean, these are the contents of measure of central tendency.
+1:41 In dispersion, you have range, what I will do is, individual,
+1:48 individual, individual, individual, individual, individual, individual,
+1:53 about, mean, individual, about, medium, individual, about, mod, or a class, standard,
+1:58 individual, all the topics are very big, so, the total overall coverage of this chapter is
+2:05 about the topic of the log bug, which we will talk about in one video,
+2:10 it is not possible for one hour, I will cover 3 videos, 3 hours in 3 hours.
+2:17 So, the first one hour slot, or you guys, I am making this video for you.
+2:21 In this, obviously, the first topic, mean, or arithmetic mean, or average,
+2:31 we will cover.
+2:36 Basically, the formula we have to read in the mean, both x bar is equal to,
+2:43 summation of x upon n, this formula, we have to apply it,
+2:47 when we have a question, that the data is available,
+2:51 it is not frequency, individual data is given, so, this is our basic formula,
+2:57 direct method, in any case, it is called, mean, or,
+3:01 there are two other methods, one is shortcut method, that is the a plus,
+3:05 summation of d upon n, and one more is,
+3:10 the step division method, that is, a plus, summation of d upon n into i,
+3:16 and in this, in both the formula, in the lower two formula,
+3:21 in which one is the shortcut method, and this is a step division method,
+3:26 this is a direct method, in which I will talk about,
+3:29 if you talk about the CF foundation exam, then the CF foundation exam,
+3:33 because of this, this is called a calculator,
+3:37 so, how to get a question, how to give a big digit,
+3:40 you can use direct method, and do it,
+3:44 in shortcut method, this step division,
+3:48 that is, assume, and d, deviation,
+3:53 summation d, this is the d written deviation,
+3:57 d is actually x minus a, and here,
+4:02 this is the d, this is x minus a upon i,
+4:05 okay, you can remember the formula for knowledge,
+4:08 or in a very rare case, there is a question made,
+4:13 in which, when you have to write this formula, then it is different,
+4:16 otherwise, you will always prefer, first of all,
+4:19 if you want to calculate a mean,
+4:22 now, if you have to write a shortcut method,
+4:26 or this step division, then this is a different issue,
+4:29 and because of, you have less time,
+4:33 then, whatever work you will do,
+4:37 the method, which can be done very quickly,
+4:40 you will prefer, still, we will discuss some of the questions,
+4:45 now, and this second variety,
+4:52 means, if we also see frequency in the x table,
+4:58 then, the formula of x, is the summation of f,
+5:05 so, the summation of f, is the summation of f,
+5:09 this is the meaning of the summation of f,
+5:12 that, in x table, we have to multiply the frequency,
+5:15 this is the question given in which,
+5:17 we get, x table and f table,
+5:19 we have to describe the data,
+5:22 here, we have to multiply the x table,
+5:25 and we have to multiply it,
+5:27 this formula is the direct method,
+5:29 here, the shortcut method and the step division method,
+5:32 but, you will work from here,
+5:35 and because of this revision class,
+5:38 in a very deep way, I will not be able to talk about it here,
+5:40 in regular class, the shortcut method,
+5:42 step division method, if I write it all,
+5:45 if you are an existing student,
+5:48 then, you can understand this,
+5:50 the question is very simple,
+5:53 as I am telling you a question,
+5:55 I am telling you, a question has come,
+5:58 the question is a little targeted,
+6:00 so, you will understand the exact,
+6:02 the trend, which is going on,
+6:04 or the example,
+6:05 the example, which is coming,
+6:06 is the possibility of coming,
+6:08 so, I have written,
+6:09 this is given some numbers,
+6:10 like, it is written 7,
+6:11 9,
+6:12 12,
+6:13 then, x is written,
+6:15 then, 4,
+6:16 then, 11,
+6:18 and 5,
+6:20 now, this is said,
+6:21 this is the number,
+6:22 7, 8, 2, 3, 4, 5,
+6:24 6, 7,
+6:25 this is the number,
+6:26 this is the mean,
+6:27 you will not be able to find the mean,
+6:28 you can understand,
+6:29 if we are able to find the mean,
+6:30 then, we cannot find the mean,
+6:31 because of a quill,
+6:32 it is known,
+6:33 this is the mean given,
+6:35 this is the mean given,
+6:37 and this is given,
+6:38 the mean given,
+6:39 is given, 9,
+6:40 and you now,
+6:41 it is said,
+6:42 in the question,
+6:43 you have to find the value of x,
+6:44 it is very simple,
+6:46 it is very simple,
+6:47 that if we have the formula,
+6:49 we will study the formula,
+6:51 what will we do,
+6:52 we will understand,
+6:53 that is the summation,
+6:54 actually,
+6:55 so, let us understand,
+6:56 let us do this,
+6:57 7 plus,
+6:58 9 plus,
+6:59 12,
+7:00 we will understand,
+7:01 4 plus,
+7:03 11 plus,
+7:04 5,
+7:05 because of,
+7:06 we cannot understand,
+7:07 so,
+7:08 how much is 9 plus,
+7:09 16,
+7:10 16 plus,
+7:11 12 will be,
+7:12 your,
+7:13 28,
+7:14 28 plus,
+7:15 4 will be 32,
+7:16 32,
+7:17 you will have to,
+7:18 16,
+7:19 so,
+7:20 this will be,
+7:21 48,
+7:22 I think, so,
+7:23 48 plus,
+7:24 x,
+7:25 divided by,
+7:26 and,
+7:27 how much is 7?
+7:29 So, here,
+7:30 you will give,
+7:31 9,
+7:32 so, 9 is equal to,
+7:33 48 plus,
+7:34 x,
+7:35 divided by 7.
+7:36 So, here,
+7:37 you will find,
+7:38 7 into 9 will be,
+7:39 63,
+7:40 is equal to,
+7:41 48 plus,
+7:42 x is equal to,
+7:43 it will be,
+7:44 63 minus,
+7:45 48,
+7:46 now,
+7:47 x will be,
+7:48 63 minus,
+7:49 48,
+7:50 now,
+7:51 x will be,
+7:52 63 minus,
+7:53 48,
+7:54 so, here,
+7:55 x will be,
+7:56 you will find,
+7:57 you will find,
+7:58 48,
+7:59 50,
+8:00 15 will be,
+8:01 I think,
+8:02 so,
+8:03 if there is,
+8:04 15,
+8:05 I think,
+8:06 if there is,
+8:07 15,
+8:08 I think,
+8:09 this is our right answer,
+8:11 it is all right.
+8:12 Yes,
+8:13 if,
+8:14 if,
+8:15 so,
+8:16 one is very simple,
+8:17 the question is,
+8:18 you cannot find it in this way.
+8:20 So, if,
+8:21 if,
+8:22 if,
+8:23 individual data is,
+8:24 you have applied this formula,
+8:25 it can be related to,
+8:26 you can come,
+8:27 you have seen,
+8:28 and,
+8:29 the second is,
+8:30 if there is a frequency,
+8:31 if,
+8:32 if,
+8:33 if,
+8:34 we can handle the frequency data,
+8:35 here,
+8:36 let's see,
+8:37 the question,
+8:38 here,
+8:39 it is written here,
+8:40 I have come
+8:41 in another exam,
+8:42 I will talk about it.
+8:44 I have come
+8:45 again in June,
+8:47 2014,
+8:48 and,
+8:49 in November, 2018,
+8:50 you can see,
+8:51 there is a stable,
+8:52 and a stable,
+8:53 and a stable,
+8:54 x and a stable,
+8:56 you have given the data,
+8:58 246,
+8:59 246,
+9:01 10,
+9:03 again,
+9:04 here,
+9:05 this is the same question,
+9:06 that,
+9:07 you have given a value,
+9:08 a little unknown,
+9:09 P plus 5,
+9:10 you have given it,
+9:11 and,
+9:12 you have a frequency,
+9:13 you have 3,
+9:14 2,
+9:15 3,
+9:16 1,
+9:17 and 2.
+9:18 After this,
+9:19 you have to multiply,
+9:20 f and x table,
+9:21 if you have to take,
+9:22 you have to take,
+9:23 because,
+9:24 you can see,
+9:25 here,
+9:26 you can see,
+9:27 summation fx.
+9:28 summation fx means,
+9:29 you can multiply f and x.
+9:32 When you multiply f and x,
+9:34 you can multiply f and x,
+9:36 you can multiply f and x,
+9:38 and,
+9:39 then,
+9:40 here,
+9:41 1,
+9:42 you will have to use,
+9:43 3,
+9:44 4,
+9:45 4,
+9:47 6,
+9:48 6,
+9:49 7,
+9:58 and,
+10:01 Now, when we multiply 2p plus 10, then we will get the sum of this sum, which we
+10:10 will get from the summation fx.
+10:12 So, this summation fx is going to be the sum of the sum, let us see.
+10:16 6 plus 8, 14, 14 or 18, 32 plus 10, 42 plus 10, 52, 2p plus 52, e s will be the sum.
+10:30 Again, you will check if something wrong happens.
+10:33 And if we sum the sum of the frequency, then 3 plus 2, 5 plus 3, 8 plus 1, 9 plus 2, 11.
+10:42 So, the sum of the f value will be the sum of the value of the sum.
+10:47 And after this, if we multiply the sum of the sum, x bar is equal to the sum of the sum of the
+10:55 sum, divided by summation f, this will be the sum.
+11:00 So, from here you will get x bar is equal to, the sum of the sum of the fx is 2p plus 52,
+11:07 divided by the sum of the sum of the sum, f is your 11.
+11:13 So, from here, the sum of the sum of the sum of the sum, if I am going to say this,
+11:18 then I will write, mean given, mean is 6 actually.
+11:21 So, means given, you are right, this is the sum of the sum, I did not say.
+11:25 So, given, mean x bar is equal to 6.
+11:29 I cannot give the sum of the sum of the sum, so 1 value is unknown.
+11:33 So, mean, you have to define the sum of the sum of the sum, so this sum of the sum of the sum is equal to 2p plus 52,
+11:40 divided by 11.
+11:42 If you multiply it with the sum of the sum of the sum of the sum, then you will get 6 and 21, double 6.
+11:49 So, this sum of the sum of the sum of the sum of the sum, is equal to 2p plus 52,
+11:56 2p plus 52.
+11:58 So, now you will do 6, 6 minus 52 is equal to 2p.
+12:04 So, if you multiply 6, 6 times by 5, 2 if you multiply it by 5, 2 is equal to 2p,
+12:10 then you will get the sum of the sum of the sum of the sum of the sum.
+12:16 Okay, let's move on.
+12:23 If we talk about another category, the exam is a question for such an AIM, but in the
+12:36 book, ICI study material, you will also show this pattern.
+12:40 Which pattern do I talk about?
+12:41 I will not solve it, but I will give you a stop idea.
+12:44 Group data will be given in which the class interval will be given and frequency will be given.
+12:51 So, if the class interval is given, 0,2,10, the class interval is very traditional, the class interval
+12:57 is very similar, 10,20,20,30,30,40 or 40,50.
+13:06 And if you give some frequency, 5,2,3,1,4, this is also a frequency.
+13:12 So, you have to do something new for this.
+13:17 What do you want to do?
+13:18 This class interval is already given.
+13:21 What will you do?
+13:22 This class interval will be given in mid-value.
+13:24 If you take this class interval, if you take this class interval,
+13:30 then you can give this interval to the exam.
+13:34 And keep in mind that this is mid-value.
+13:36 Take this time.
+13:38 Take a big attention and mid-value.
+13:41 Because now, the class interval is given in 0,10,10,20,20,30,
+13:45 means that the class is over there, the next one is the same.
+13:49 This is the end of the 10,20, this is the end of the 20, this is the end of the 30, this is the end of the 30.
+13:57 So, in this way, this continuous series,
+14:03 discontinuously, we can also give the same series.
+14:05 So, from the point of view, you will take mid-value.
+14:07 0,10,10,5, 10 or 15,10 or 20,20,20,20,20,20,30,30,30,40,30,30,30,
+14:17 and here, there is 40,50,40,50,40,40,50,40,50.
+14:22 After all these mid-value, when you get x-table and f-table,
+14:26 then you can make it like a question to the previous question.
+14:29 You can make an f-table, f-table means that f and f are multiplied.
+14:35 If I do this, then this will be 25, 15 into 2,30,
+14:40 25 into 3,75, this will be 35, this will be 180, I think 180.
+14:49 And what will you do?
+14:51 You will understand all the effects, all the frequency will be understood.
+14:54 All the effects, this will be the solution of the solution of f,
+14:57 and this solution of f, what will you divide these two?
+15:01 And how will you answer this?
+15:03 This is the basic question of the meaning.
+15:06 But the exam comes, all this.
+15:08 So, we will make this.
+15:09 After this, the importance of the meaning is,
+15:12 in the meaning's question,
+15:22 the most important thing in the meaning,
+15:24 if I say that the exam is found,
+15:27 it is a fundamental term of the term of the term.
+15:31 The term of the term of the term of the term is very simple.
+15:34 This is n1 into x1 bar plus n2 into x2 bar.
+15:39 If there are two categories,
+15:41 if there are more categories, you can increase the sequence.
+15:44 If there are two categories, then you can increase it.
+15:49 In this way, you will understand that the term of the term is a formula.
+15:55 Now, the only related question,
+15:58 I am going to tell you one very simple question.
+16:01 I am going to tell you the question of the exam.
+16:04 When the meaning salary is 40 female workers,
+16:08 then the name of the company has come before the company.
+16:11 So, n1 and x1 bar will consider for the company.
+16:15 And if we talk about the company,
+16:19 then we will consider n2 x2.
+16:22 So, in the question, the field hall is written in its sheet.
+16:25 So, n1 is the 40 female worker,
+16:29 then we talk about the 40 female workers.
+16:32 In this 40 female workers,
+16:35 the average salary is given to them,
+16:38 5200 rupees per month,
+16:40 5200 rupees per month,
+16:43 5200 rupees.
+16:46 Now, the plus is n2,
+16:49 for the 60 male workers,
+16:52 their average salary is 6800 rupees per month.
+16:58 Divide it by 40 plus 60.
+17:03 n1 plus n2.
+17:05 You can see here,
+17:07 the entire employee of the 100 employees,
+17:11 40 female or 60 male,
+17:14 in the entire area,
+17:16 we will go to the combined average salary.
+17:20 If you are a calculation,
+17:22 the combined average salary is the entire salary of the entire worker.
+17:29 There is another question,
+17:36 let us see here,
+17:37 in the question of the number of workers,
+17:40 I am looking at a more than 1,
+17:43 in the combined average salary,
+17:46 n1 and x1 bar
+17:48 and n2 and x2 bar,
+17:50 we have given a value of 1.
+17:53 Either we have given x1 bar or x2 bar.
+17:58 And x bar is given.
+18:00 So, if x bar is given,
+18:02 and x1 bar and x2 bar,
+18:04 we have given a value of 1.
+18:06 And that is the same question,
+18:08 that will be made in the same formula.
+18:11 Let me see in the question of this type.
+18:15 When you have a question,
+18:18 the average of 5 quantities is 6.
+18:21 Total quantity is 5.
+18:26 Now, the average of 5 quantities is 6.
+18:28 Total quantity of the average is 6.
+18:32 The average of 3 of them is 8.
+18:40 In that 5,
+18:42 there are 3 people of average 8.
+18:45 So, the formula we have distributed
+18:48 in the 5 people in 2 categories.
+18:51 The total is 3 plus 2.
+18:54 And here, the x bar is the whole of the x bar.
+18:58 The whole 5 people of average 8.
+19:02 So, the average of 5 quantities is 6.
+19:05 So, the 6 of them is 6.
+19:08 Now, the average of 3 people is 6.
+19:12 The average of 3 people is 6.
+19:15 So, the average of 3 people is 6.
+19:18 The average of 3 people is 6.
+19:21 The x 1 bar and x 2 bar are 2 people.
+19:24 This is the average of 3 people.
+19:27 So, the average of 2 people is 8.
+19:30 So, the average of 2 people is 6.
+19:32 The average of 2 people is 6.
+19:36 So, this will happen.
+19:38 You can delete the x 2 bar here.
+19:40 The average of 2 people is 6.
+19:42 If I do a very simple calculation,
+19:45 24 plus 2 times of x 2 bar divided by 5.
+19:52 For example, if 5 is a multiplier,
+19:55 then 5 into 6 will be 5 into 6.
+19:57 So, 30 is equal to 24 plus 2 times of x 2 bar.
+20:05 Even, 30 minus 24 is equal to 2 times of x 2 bar.
+20:14 So, the x 2 bar is equal to 3.
+20:21 The x 2 bar is equal to 3.
+20:26 The x 2 bar is equal to 3.
+20:31 So, in this way, you can not delete the mean of one category.
+20:38 In the mean, the correct mean question sometimes gets to see.
+20:52 But, it is very rare to see it sometimes.
+20:59 So, I am not doing the correct mean question.
+21:03 Then, let us go to our topic, median.
+21:09 So, median is known as the position of the average.
+21:15 The position of the average means that you will also be given the rate of the average.
+21:19 You have to take the center position, the mid position,
+21:23 that is why the median is called.
+21:25 So, if you want to take center position, then you have to take center position.
+21:28 When you arrange data,
+21:35 and you will have to do the same.
+21:40 So, when you arrange data, then you have already given the same.
+21:43 In an increasing order or decreasing order, then there is no problem.
+21:47 But, if the data is not arranged, then you will do the same thing,
+21:53 that you will arrange the data.
+21:56 As I am giving you a simple question.
+22:00 And, if you come to the same question, then you will not be able to think about it.
+22:06 The simple thing is that if we have given the data to 5, 7, 13, 18, 19, 25,
+22:17 then I have arranged the data and increasing order.
+22:20 If you do not arrange, then you will arrange it for the first time.
+22:25 But, there is something I have given in this.
+22:28 The data I have given, the odd case,
+22:31 1, 2, 3, 4, 5, 6, 7, 7,
+22:35 So, whenever you have an odd case, then what to do?
+22:39 The 3 data left side, the 3 right side,
+22:42 the child's child is the same median,
+22:44 because the center of position is called the median.
+22:48 The center of position is called the median.
+22:52 The median is written as MD, in some books,
+22:56 there are some books written as MD.
+22:59 Now, you have to understand this.
+23:01 If you write something left or something from the odd case,
+23:06 but, if you write something from the same case,
+23:09 then, for example,
+23:11 25, 7, 9, 14, 18,
+23:16 20, 27, this is how I have given it.
+23:20 I have given it 8.
+23:22 When n is equal,
+23:24 then, all these are not exactly the same.
+23:26 4 left side, 4 right side,
+23:27 so, the child's child will not be able to do anything.
+23:29 So, answer 0.
+23:31 In this, we take 3 left side,
+23:33 3 right side,
+23:35 and if you have 2 values in the middle,
+23:37 1, 9, and 1, 14,
+23:40 then if you have 2 values in the middle,
+23:42 then how will we get the average?
+23:45 How will we get the average?
+23:48 So, when you take the average,
+23:49 then, what is the median?
+23:51 The median is equal to
+23:53 9 plus 14 by 2,
+23:56 the median is 9 plus 14 by 2.
+24:00 So, the median is 9 plus 14 by 2,
+24:03 we will add both of them and make half of it,
+24:05 this is the median.
+24:07 So, this is a very simple way to get the median.
+24:11 And,
+24:14 the median is related to the question,
+24:18 it is also a very simple way to get the median.
+24:21 This is the kind of question.
+24:23 If you have tried to confuse something,
+24:26 then, you can make this in question.
+24:29 x,
+24:30 x by 2,
+24:32 x by 3,
+24:34 x by 5,
+24:36 how much is the rate?
+24:37 4.
+24:38 If it is the median, then,
+24:39 then, you have to calculate x.
+24:41 Now, if it is the 4th rate,
+24:43 then, the median will be given to you.
+24:45 If the median is not given to you, then,
+24:46 then, it will not be given to you.
+24:47 If the median is not given to you, then,
+24:48 then, the answer will be,
+24:49 in the terms of x.
+24:51 So, the median will be given to you.
+24:54 So, the question is given to the median,
+24:56 10, and you are saying,
+24:58 what will be the x?
+24:59 So, let us do one thing.
+25:04 In this, we do this,
+25:05 one left side,
+25:06 one right side.
+25:07 The average is between 2.
+25:09 When you have two data,
+25:10 then, the median is equal to
+25:12 x by 2,
+25:15 x by 3,
+25:16 x by 2,
+25:18 x by 3,
+25:19 divided by 2,
+25:21 x by 2,
+25:22 plus x by 3,
+25:23 divided by 2.
+25:24 So, what are the values of these two?
+25:27 What will we do?
+25:28 We will add and make them.
+25:30 So, you have given the median to you.
+25:33 We will do this.
+25:35 The median is equal to 10.
+25:38 You will get x by 2,
+25:40 plus x by 3,
+25:45 x by 2, plus x by 3.
+25:47 You have to shift the divided by 2.
+25:50 So, the Lcm will be up.
+25:53 This will be up.
+25:55 Let us keep the lower two.
+25:57 From the Lcm 6,
+25:59 then, you will get 3x plus 2x.
+26:04 Now, what will happen here?
+26:05 You will multiply the two points here.
+26:07 You will multiply it with 10.
+26:09 So, you will get 20 times of
+26:12 5x upon 6.
+26:15 You will get 2 points here.
+26:17 You can multiply it.
+26:19 You can scale it.
+26:21 You can scale it.
+26:23 You can scale it.
+26:25 If you scale it,
+26:27 it is equal to 5x.
+26:29 x is equal to 120 divided by 5.
+26:33 You will get 20 times of 6 equal to 2.
+26:38 You can scale it.
+26:41 In the median pattern,
+26:44 we should always remember
+26:47 what the data range is.
+26:49 And, I am telling you a pattern of a median.
+26:53 But, in this way,
+26:55 I have not seen many rare examples.
+26:57 I have seen them twice.
+26:59 You will get x table,
+27:01 and you will get a frequency table.
+27:03 And, you will get a median of that.
+27:06 So, you are very simple.
+27:08 You have to arrange the data of x table.
+27:11 Suppose, you have to arrange the class
+27:15 for time machine.
+27:17 What do we do?
+27:19 I will give you the x table in direct direct.
+27:21 I will arrange it.
+27:23 So, you can write it as
+27:25 25,
+27:27 15.
+27:29 And, I will give you the f table.
+27:31 Here, 3, 2, 1, 2, 4, 3.
+27:35 You can give it to anything.
+27:37 f table is not in increasing order.
+27:41 It means it will be not.
+27:43 Sorry, f table is not in increasing order.
+27:48 f table is in random order.
+27:50 It will be fine.
+27:51 But, remember,
+27:52 if you shift the value of x,
+27:54 if you shift the value of x,
+27:56 then obviously,
+27:58 the frequency will be shifted with it.
+28:00 Now,
+28:02 you have to keep this value
+28:04 and arrange the data in the median of that.
+28:07 And,
+28:08 then,
+28:09 you have to make a f table.
+28:12 You will also be told that
+28:14 you will remember that
+28:16 when you make f table,
+28:18 you will not make f table.
+28:20 You will not multiply f or x.
+28:22 Now, you will make a c of table.
+28:23 What is c f?
+28:25 Cumulative frequency.
+28:27 Cumulative frequency is the same.
+28:29 If you calculate the frequency,
+28:31 then the first value is the frequency of 3.
+28:33 If you add value 2 to the next value,
+28:35 then it will be 5.
+28:37 If you add value 1 to the next value,
+28:39 then it will be 8.
+28:41 If you add 4 to the next value,
+28:43 then it will be 12.
+28:45 And, you can add the data in this way.
+28:49 Now, you can add the data in this way.
+28:53 So, if you add c of table,
+28:55 when you make a f table,
+28:58 then you will get the last value,
+29:00 then it will be capital N.
+29:02 What is capital N?
+29:04 This is the frequency of f.
+29:06 This is the same capital N.
+29:08 Here, you see,
+29:10 3 plus 2,
+29:11 5 plus 1,
+29:12 6 plus 2,
+29:13 8 plus 4,
+29:14 12 plus 3,
+29:16 15.
+29:18 So, all the frequency values
+29:20 are here.
+29:22 Now, even if it is a auto,
+29:24 it seems like a formula.
+29:26 I can tell you that formula is
+29:27 median is equal to
+29:29 capital N plus 1,
+29:33 divided by 2 at term.
+29:36 What is the meaning of this?
+29:38 What is the meaning of this?
+29:40 So, capital N plus 1 by 2 at term is,
+29:42 this means,
+29:43 median is equal to 2.
+29:45 Capital N value is 15.
+29:47 Plus 1,
+29:49 15 plus 1,
+29:51 divided by 2 at term.
+29:54 15 plus 1 divided by 2 at term.
+29:58 So, median is,
+29:59 median is equal to 15 plus 1 by 16 by 2,
+30:02 8 will be termed.
+30:04 So, what do people do in the hierarchy?
+30:06 Let's see some of these 8 in the option.
+30:08 The 8 that is put in the option
+30:10 is to make an answer.
+30:12 Actually, the answer is not 8.
+30:14 8 will be termed.
+30:15 Now, how do we define the 8 term?
+30:17 I am telling you.
+30:18 The 8 is here.
+30:20 The 8 is here.
+30:22 The 8 is here.
+30:24 The 8 is greater than 3 to the 3.
+30:27 The 8 is greater than 5 to the 5.
+30:31 The 8 is greater than 6 to the 6.
+30:34 The 8 is equal to 8.
+30:36 Sir, you will say,
+30:38 you are not good at it.
+30:40 You are not good at it.
+30:41 You are not good at it.
+30:43 You are not good at it.
+30:45 So, when the 8 is equal to 1,
+30:48 then you are not good at it.
+30:50 Or you are more good at it.
+30:52 So, the value of 8 is 4.
+30:54 But you do not make a big mistake in the hierarchy.
+30:57 Because 4 is frequency.
+31:00 The value of the X table is 12.
+31:03 So, the 12 will be the median.
+31:05 How can you get 5 to the same?
+31:07 It is very easy.
+31:08 If a person comes to a question with X or F table,
+31:10 then you can make a half-minute.
+31:12 The third category,
+31:14 whenever we talk about a topic,
+31:17 then we will talk about three categories.
+31:19 The third category is always like a group data.
+31:22 So, what happens in a group?
+31:24 The class interval,
+31:26 D, Roten, Ten, Ten, Twenty, Twenty, Twenty-Thirty.
+31:28 When we come to this type of a question,
+31:30 the way the median is taken is L plus N by 2 minus C upon F into I.
+31:39 This is the way you write the formula of the median.
+31:43 And what is important in this formula?
+31:47 The N by 2 is the same as the first rule.
+31:50 The first rule is the first rule.
+31:53 We have to apply the N by 2 question first.
+31:57 So, the formula is taking a look at the formula.
+31:59 The N is the same as the formula.
+32:01 It is the same.
+32:03 If the formula is E1,
+32:05 and the order is also,
+32:06 the capital N is also the same.
+32:08 The formula is very good.
+32:10 So, what is the L in this formula?
+32:14 What is F?
+32:15 C and I?
+32:16 I don't understand what is the 4th.
+32:18 I have applied some D.
+32:20 F is the same.
+32:22 F for F for F frequency.
+32:25 L for the lower value.
+32:27 But what is the C?
+32:28 So, let us just say that we have a question in this.
+32:31 A question comes,
+32:32 this will be very clear.
+32:34 How do you get the median in all the questions?
+32:37 In question, class interval and frequency of a small table is made.
+32:45 Class interval Y is simple, 0, 10, 10, 20, 20, 30, 30, 40 and 40, 50.
+32:57 Now, frequency is also the same.
+32:59 So, we are taking this number of questions.
+33:02 And,
+33:03 we have to check the class interval in the increasing order.
+33:09 So, the class interval is in the increasing order.
+33:12 You have to make the CF table.
+33:14 The CF table has a value of 2.
+33:17 The next 3 will be 2, 3, 5.
+33:20 If there is 5, then it will be 10.
+33:22 If you do 4, then it will be 14.
+33:25 And then it will be 15.
+33:27 If you look at the frequency of all the questions,
+33:30 you will know that this is also 15.
+33:34 And, after this, if we write formula,
+33:41 then I wrote formula.
+33:43 I said that the most important thing in this is to calculate the N-Bad.
+33:50 Now, N is the equal to E,
+33:52 and the order is the value of N here.
+33:55 N is the equal to 15, this is the equal to 15 by 2.
+33:59 This is the equal to 15 by 2.
+34:03 Minus.
+34:06 So, 15 by 2 is 7.5.
+34:09 The first thing is to understand the role of N-Bad.
+34:12 This is the equal to 7.5.
+34:15 Now, this is 7.5.
+34:17 Where will we get the CF table?
+34:20 In CF table, we have 10 by 5.
+34:23 And, we have 10 by 5.
+34:27 So, in front of it, you see frequency 5 degree.
+34:31 And, class interval is 20-30.
+34:36 Now, class interval is 20-30.
+34:39 So, the biggest value of 20-30 is 20.
+34:43 Frequency 5.
+34:47 So, frequency is 5.
+34:49 The C, which is the most important thing in this case,
+34:53 is the C written on the top of the C.
+35:00 So, cumulative is the number of points that we have to take.
+35:04 We have to take 10.
+35:05 If we take 10, we have to take 10.
+35:07 We have to take 5.
+35:09 So, this time, the probability is that the F value and C value are 5.
+35:14 So, this is the value of 20-30.
+35:17 So, this is the value of 20-30.
+35:20 So, this is the value of 20-30.
+35:23 This is the value of 10.
+35:26 And, this is the calculation of the F value.
+35:29 It is very simple.
+35:31 It is 7.5.
+35:32 From 7.5, we have to take 5.
+35:34 So, 2.5.
+35:37 If we multiply 10 by 2, then it will be 25.
+35:40 If we divide 25, then the F is 5.
+35:43 And, we will divide 28 by 25.
+35:46 So, we have to get 25 answer.
+35:49 So, from this way, you can take the median.
+35:52 If you have given a discontinuous series in question,
+35:56 generally, the answer in the exam or in the book,
+35:59 they are given discontinuous.
+36:01 You are converting it into continuous.
+36:04 So, the answer you get, will be like this.
+36:07 So, just remember that you have given discontinuous or continuous.
+36:11 After that, if we talk about the median,
+36:21 after the median, you have to get a topic.
+36:31 This is the mod.
+36:35 You have to do something.
+36:39 It is very simple.
+36:41 The definition of mod is the same.
+36:43 We print the mod in general.
+36:45 The value that will be the most popular,
+36:48 we make it mod.
+36:50 So, as you can see, you will say that mod is the same.
+36:59 So, the series, you can see that
+37:03 there is a 3.
+37:06 The rest is the same.
+37:08 The Z is equal to 3.
+37:11 Now, what is the Fonda?
+37:13 If you can keep a suspense in question,
+37:19 put 2 values.
+37:21 I am giving you 2, 5, 3, 7, 9, 3, 8, 4.
+37:29 Come on.
+37:32 I am putting 7.
+37:34 So, you will say that 3 is the same.
+37:38 3 is the same.
+37:40 And 7 is the same.
+37:43 So, if 3 is the same and 7 is the same.
+37:46 Then, who will be able to make the mod?
+37:49 So, options are like this.
+37:51 The option is 3.
+37:52 The option is 7.
+37:54 The option is 5.
+37:58 The option is both 3 and 7.
+38:03 So, you will come here.
+38:05 You can do the work with it.
+38:07 3 and 7 is not a competition.
+38:09 3 is saying that I will be the mod.
+38:11 I will be saying that I will be the mod.
+38:13 Both are equal number of times.
+38:15 Both are equal number of times.
+38:17 So, what should we do?
+38:19 So, both are talking about the series.
+38:22 If you want to average,
+38:23 then, 8 and 7 are equal.
+38:25 Do it by 2.
+38:27 Like, we used to do it in the media.
+38:29 So, this will be wrong.
+38:31 If you answer it, then answer 5.
+38:33 If you answer 5, then 3 and 7 is equal.
+38:37 Then, 5 is equal.
+38:38 We have played the game with the mod definition.
+38:40 What is the mod definition?
+38:42 What is the value that is the most important?
+38:45 So, you don't make 5 the answer.
+38:48 So, if you have a big answer in 3 and 7,
+38:52 then how do you get the idea of this?
+38:55 Let me tell you.
+38:57 The value is big or the value is small.
+39:00 That is not what it means.
+39:02 It means that the value of the mod is the most important.
+39:05 So, if you look at it from this,
+39:07 then 3 and 7 are the most important.
+39:09 So, answer is both 3 and 7.
+39:11 But, one very important thing here,
+39:14 which is in the exam.
+39:16 If you do all the 2,
+39:19 then you do 2 times.
+39:20 You do 5 times.
+39:22 You do 7 times.
+39:23 You do 3 times.
+39:24 You do 9 times.
+39:25 You do 7 times.
+39:26 So, you will make all the mod.
+39:28 No.
+39:29 In that case, we can say that the mod of this data
+39:33 is not possible or we can't find the mod.
+39:37 So, to do the same,
+39:39 you have to choose the medium or medium.
+39:41 You have to choose the mod.
+39:43 This means,
+39:44 there are 2 different mod definitions.
+39:48 If you can make a unique mod,
+39:52 then you can make a unique mod.
+39:54 Or you can make a similar model.
+39:56 This means, there are 2 mod possibilities.
+39:58 Try mod, quad mod,
+40:00 there are not many mod.
+40:02 The exam is held in the exam.
+40:04 But, you should understand.
+40:05 If you have any data,
+40:08 in any series,
+40:10 in a group of data,
+40:12 there are many numbers,
+40:14 which are very many times,
+40:16 which are very many times.
+40:18 You can make a medium or medium.
+40:20 You can make a mod.
+40:22 After a month,
+40:24 if this is the form of X or F,
+40:28 then if the form of X or F,
+40:30 then the discrete data will be,
+40:32 which will be given,
+40:34 5, 3, 6, 8, 2, 4.
+40:37 The frequency will be 10, 12, 17,
+40:41 11, 5,
+40:44 7.
+40:46 Now, here,
+40:48 the most frequent frequency is 17.
+40:50 If the frequency is 17,
+40:52 the rest is very far away from the rest.
+40:54 10, 12, 17.
+40:56 So, in front of this,
+40:58 the 6, 6, 6, 6,
+41:00 the X table is called the open mod.
+41:02 Now, you will say that,
+41:04 many times,
+41:08 the option is 17.
+41:12 And,
+41:14 the frequency is 17.
+41:18 And, the option is 17.
+41:20 Let's take a look at the 17.
+41:22 So, remember that,
+41:24 it is 17.
+41:26 17 will be 17.
+41:28 17 is the most frequent.
+41:30 The value in front of me is,
+41:32 the X is the answer to it.
+41:34 Okay?
+41:36 So, do not do this small mistake.
+41:38 The third category is,
+41:40 group data,
+41:42 the class interval is,
+41:44 the formula of Z is equal to L plus,
+41:46 this is the formula of the median.
+41:50 So, L plus,
+41:52 after that,
+41:54 F1 minus F0,
+41:56 divided by 2 times of F1 minus,
+41:58 F0 minus F2 into Y.
+42:02 This is the Z value.
+42:04 If Z value is L plus F1 minus F0,
+42:08 upon 2 times of F1 minus F0 minus F2 into Y,
+42:10 in this case,
+42:12 F1 is F0 and F2 is F1.
+42:18 F1 is the highest frequency or largest frequency.
+42:24 Large frequency or the highest frequency is the most.
+42:30 F1 first, F0,
+42:34 obviously,
+42:36 F1 is the first,
+42:38 F1 is the highest frequency.
+42:40 F0 is the highest frequency.
+42:42 F2 is the highest frequency.
+42:44 F2 is the highest frequency.
+42:46 F1 is the highest frequency.
+42:48 So,
+42:50 if you look at this small thing,
+42:52 you can see the simple thing.
+42:54 You can make a very easy question.
+42:56 I am keeping you in front of me.
+42:58 If we have a class interval,
+43:00 and there is a frequency,
+43:04 so, class interval is 0 to 10,
+43:14 10, 20,
+43:18 20, 30,
+43:20 30, 40 or 40,
+43:24 50.
+43:26 Frequency is 5,
+43:28 29,
+43:32 4.
+43:34 So, you see, the highest frequency is 9.
+43:36 And if the highest frequency is 9,
+43:40 then in front of 9, the class interval is 20,
+43:42 we will use this to solve the question.
+43:44 So, in 2030,
+43:46 if the small value is 20,
+43:48 then L is 20,
+43:50 L is 20.
+43:52 And what happens after this?
+43:54 L is 20.
+43:56 The formula is equal to Z is equal to 20.
+44:00 Plus,
+44:02 now,
+44:04 20 and 30,
+44:06 if we have a tank,
+44:08 then we will have a tank.
+44:10 So, you have to understand what is F1 and F0?
+44:14 Then, you have to understand the formula.
+44:16 2F1 minus F0 and F2.
+44:18 How will we write this?
+44:20 This is very easy.
+44:22 What will we make about F1?
+44:24 So, this is F1 minus.
+44:26 F0 means its upper value.
+44:28 2.
+44:30 So, by 2 times of F1 means 2 times of 9,
+44:32 minus F0 means 2.
+44:34 Minus F2 means its lower value.
+44:38 So, this will be 3 into 1.
+44:40 Now, you can calculate the Z here.
+44:44 You can calculate it very easily.
+44:46 You can calculate the Z here.
+44:48 This is a special thing.
+44:50 I will explain it quickly.
+44:52 I will forget it.
+44:54 So, this is what we will explain.
+44:56 Sir, if 9 is here,
+44:58 in the second position,
+45:00 the most frequent is this.
+45:02 So,
+45:04 I had changed the value.
+45:06 Let us change the value.
+45:08 I had 12th place.
+45:10 Suppose, 12th place is 12th.
+45:12 So, the most frequent is 12th.
+45:14 And if the most frequent is 12th,
+45:16 then this was F1.
+45:18 This was F0, this was F2.
+45:20 But if we give some question,
+45:22 the most frequent is the upper value.
+45:24 So, this is F1.
+45:26 The lower value will be F0.
+45:28 F2 will be F0.
+45:30 But F0 is not F0.
+45:32 So, if it is not F0,
+45:34 then it will be 0 in the table.
+45:36 But if it is a question,
+45:38 then it will be 0.
+45:40 If it is not like this,
+45:42 then it is not applicable.
+45:44 So, this is the basic fundamental of mod.
+45:48 Mods have a lot of problems.
+45:50 This is the problem of solving this problem.
+45:52 So, I told you that
+45:56 you have seen the most common exam
+46:00 pattern of mod.
+46:02 It is very common.
+46:04 But, it is very common for mod.
+46:06 Mods are the lowest.
+46:08 And there is a lot of problems.
+46:10 The mod that you have read
+46:12 is related to this mod.
+46:14 It is related to this mod.
+46:22 In a very similar example,
+46:24 relation between
+46:28 mean, median and mod
+46:33 This is a very similar example,
+46:36 relation between mean, median and mod
+46:38 What relation is in mean, median mod?
+46:43 And this is a direct question
+46:46 about what is the mean, median mod relation?
+46:48 So, you are telling this standard form
+46:51 which is the mean, median mod
+46:54 is equal to
+46:57 3 times of mean, median
+47:00 This is the mean, median mod is equal to
+47:03 3 times of mean, median
+47:07 This is the example
+47:11 of a core form
+47:15 which is equal to 3 times of mean, median
+47:19 of mean minus 3 times of median
+47:22 And this is the vector
+47:26 of the mod
+47:27 which is the shift
+47:29 3 times of median
+47:31 So, 3 times of median
+47:33 minus mod is equal to
+47:36 3 times of mean
+47:38 and this is the time when 1 times
+47:41 of mean is equal to 3 times of mean
+47:43 So, 4
+47:46 The option of this form will be in the form of this form.
+47:52 So you know that you have remembered the form of this form and given some other form in the exam.
+47:59 And you will not be able to recognize the form of this form.
+48:03 And we have ticked it or given it.
+48:05 Or any wrong option.
+48:07 You can also give a mean-medium-mortar relation to this form.
+48:11 You should not be able to understand it.
+48:16 In this form, it is given directly to the form or given.
+48:21 Or given some related questions.
+48:25 So first, I have told you that this form will be given directly to the form.
+48:30 Second, if you tell me in the form of this form,
+48:33 that the mean-medium and mortar relation will give 2 things.
+48:39 Suppose you will give a median, that this is a median 7,
+48:42 mortar 4, that is a mean-medium-mortar relation.
+48:47 Or you will give a median, that this is a median, that is a mod-mortar relation.
+48:51 For three, you should not give 2 things.
+48:54 You should not give the 3rd one.
+48:56 And you all watch my video every day.
+49:01 It will be a common thing.
+49:04 You all must have felt that you will get a lot of ticked.
+49:08 What is the difference between a fast and a normal one?
+49:13 I will cover the video after a fast and fast study.
+49:18 I will cover the video after a fast study.
+49:21 I will cover the major of centred tendency and the disperse.
+49:24 And here I will make a video and read it in a very relaxed mod.
+49:29 I prefer that you read it in a very relaxed mod.
+49:33 I will talk about it in a very calm manner.
+49:35 The reason is that the comments of the students in the mass are the same.
+49:42 As well as the video, if you are reading my regular class,
+49:49 then you are feeling that your father is very bad.
+49:52 Because your mind is almost sitting.
+49:55 You want me to take a photo and review it.
+49:59 But I have to take care of it.
+50:01 I think the students of the institute are not studying,
+50:06 they are preparing for the same mass of the foundation.
+50:10 The mass base is very big.
+50:13 They are the worst cases.
+50:16 So, dear, they need more support.
+50:21 And the students who want to do a photo,
+50:26 we are putting video in YouTube.
+50:28 You are putting video in 1.5 ksp or 2ksp.
+50:32 You can do this video with 2ksp.
+50:35 You will feel that the teacher is very normal and is very good at it.
+50:38 So, please speed up your needs.
+50:41 I like reading this very much.
+50:45 I like living a revision class.
+50:48 In a recorded class,
+50:50 there are many kids, many children, many people.
+50:53 They don't even talk about basic things.
+50:55 They have a good heart, they have a good feeling.
+50:58 They have a good feeling.
+51:01 They want to give them full support.
+51:04 They have a very cool and relaxed mood.
+51:07 They can tell you the same thing, they can write,
+51:10 so please, children.
+51:13 There is no speed in studying.
+51:16 There is no speed in studying.
+51:18 There is no need for fundamental things.
+51:21 There is no need for every category.
+51:24 If you read a lot of people,
+51:28 you can become a child.
+51:31 I have understood this for some time.
+51:34 I had no idea that I would not understand anything.
+51:37 I had a very long time to learn about this.
+51:40 We meet people like this.
+51:42 There is no train, no plane, no bus.
+51:48 We are not going to work.
+51:51 We will take all the people from the same speed.
+51:55 We have realized that
+51:59 the kids who studios watch the same thing,
+52:02 there is no group of kids anymore,
+52:05 9 to 10, 1 finished at the same time,
+52:08 we have never read each other.
+52:11 Yes it is fine, let the other ones continue.
+52:16 Just one thing,
+52:19 teaching slow and bops,
+52:21 I have read all the things that you have read.
+52:23 Every point is understood by the teacher.
+52:26 Dear, this is the matter.
+52:28 I have told you two questions in the mean mean and mod.
+52:32 Two categories, two ways of the question.
+52:34 What will be the direct formula?
+52:36 You will have to recognize in four options.
+52:39 Relation, formula, and not just relation.
+52:42 What is the mean mean and mod?
+52:44 It can change the form.
+52:46 You have to know the number of the word.
+52:48 The second form is to make the entire form.
+52:50 You will also recognize it.
+52:52 You will have to work hard.
+52:54 And you will also write it in the exam.
+52:56 Right?
+52:57 Three times of median minus two times of mean is equal to mod.
+53:02 So, how much will you write?
+53:04 You understand what I am saying?
+53:06 That is the same thing.
+53:07 You can write it like this.
+53:11 The third one, I will refer to the first form.
+53:15 Because in this, two questions are made.
+53:19 If there is a difference between mean and median is seven.
+53:25 That means, the diameter is Seven.
+53:29 yl with difference between mean and mean is seven.
+53:32 What difference between mean and mod?
+53:36 What difference between mean and mod?
+53:39 So, what do you think about moving your!'
+53:43 This means or medium difference is 7, it is 7, it is 7, it is 21.
+53:48 What will be the difference between medium and medium?
+53:52 They say find the difference between medium and medium.
+53:56 Okay, so in this way you will see this pattern.
+54:01 The medium and medium is the relation.
+54:03 Apart from this, there is a topic and we have,
+54:08 as you can see, there are some questions, I will tell you about them.
+54:14 For an exam, I will also keep them in front of you.
+54:19 The one who is called mean, means suppose,
+54:23 the data of someone, means suppose in class, 25 is to entertain you.
+54:28 Now I have checked everything and given them all the mean.
+54:32 All the mean, suppose, it is equal to 60.
+54:35 For example,
+54:36 all the children, I have a question,
+54:40 I have two questions, please give them the bonus.
+54:44 I have given them all the numbers.
+54:46 So, if you give them all the marks,
+54:49 then you will have to add all the data to the new mean.
+54:53 You have to do the number of,
+54:55 you have to do the number of,
+54:57 you have to do the old means,
+54:59 you have to do the same,
+55:00 if you do the same,
+55:03 you have to do the same.
+55:06 If you do the same,
+55:09 you will have to add all the data to the old means.
+55:13 So, if you do the same,
+55:16 you will have to add all the data to the old means.
+55:20 You have to do the same,
+55:22 in the observation,
+55:24 you will have to do the same.
+55:26 So, in this way,
+55:29 you can understand this easily.
+55:32 After this medium mod, I have said that I will do a dispersion part in this measure of center tendency.
+55:41 Two things, one is geometric mean, it is very dangerous to get a exam, if you multiply both the two numbers, then you will do power 1 by 2.
+55:51 Yes, you have found out a lot, power 1 by 2 means root.
+55:57 If we have three numbers, then multiply both the three and do power 1 by 3.
+56:07 If we have four numbers, multiply both the four and do power 1 by 4.
+56:14 If we have five numbers, multiply both the five and do power 1 by 5.
+56:18 How can you do this? How can you do geometric mean?
+56:25 There are many questions, you will see the number, the number of both the three numbers, you will see the number of three numbers.
+56:33 Now, you say, we do not have to do power 1 by 3.
+56:36 Maali ji has given us the question, that 3,9,27 power is geometric mean.
+56:47 So, if we have to get geometric mean, geometric mean of 3,9,27, I have also taken a value that is very important,
+56:57 but there is no question in the exam, how can we make it, geometric mean of 3,9,27.
+57:03 So, if we go straight, then it means, we multiply 3,9,27 power and do power 1 by 3.
+57:10 You say, this will be done, because we need to run the computer, it is 3,3,9,3,3,2,3.
+57:48 So, in that case, we will do simple things, in that case, in that case, the value of this, I will give you an example.
+58:00 Suppose, you have to get 2,3,4, suppose, 2,3,4 is geometric mean of 2,3,4.
+58:08 So, what will we do? 2,3,4,4,4,1 by 3.
+58:14 Now, we have 24 power 1 by 3, you will say, I have 24 power 1 by 3, you do not get it.
+58:19 Even in the calculator, there is no button, which can be removed from 24 power 1 by 3.
+58:24 So, this is 24 power 1 by 3, we have done it.
+58:32 However, in the regular class, in our Excel, I have written that, I have written,
+58:38 Power 1 by 3, Power 1 by 4, Power 1 by 5, Power 1 by 6, if you remember, you can write,
+58:47 that shortcut, that trick, you will do it from the calculator.
+58:50 Otherwise, there is a simple way, which can be used every time, every time,
+58:55 you can make some examples.
+58:56 But, 24 power 1 by 3, you can ask, you will say,
+59:00 if you reach, then you will say, it will be removed in 4 options, will be answered.
+59:03 Answer, will be answered.
+59:06 You will write, will be 3.52, will be 2.83, will be written,
+59:12 from the next value, will be written, will be 1, will be 4.79,
+59:17 will be 1.92, will be 7, will be written.
+59:23 So, these values, you will give, what to do?
+59:28 24 power 1 by 3, you can not do it from the calculator,
+59:33 think, that if you answer, 3.52, then why to take 3.5?
+59:41 Power 3, 24 should be written.
+59:44 8 power 1 by 3, if you do not remove it, then you understand,
+59:49 because 2 power 3 will be 8, if 2 power 3 comes,
+59:55 2 power 3 comes, then what will be 3, if 8 power 1 by 3 comes,
+60:00 then that is it, 3.52, will be written from the calculator,
+60:07 24 or 23.99 or 24.00, will be found,
+60:12 so, 1 is not written, it is not written in common sense,
+60:15 because if I only have 3.5, then it is very far,
+60:18 I have only 3, if I have 3, 3 into 3,
+60:21 then it will be 3.3, then it will be 4.79,
+60:24 if I have 4.79, then it will be 4.94,
+60:28 then it will be 4 into 4 into 4,
+60:30 then it will be very high from 24,
+60:32 1.92 is a prox,
+60:34 1.92 is less than 2,
+60:37 2 power 2 comes from 8,
+60:39 so, 1.92 power 2 comes from 8,
+60:43 it is not possible that 3 comes,
+60:46 3.7 comes,
+60:48 3 cannot come,
+60:49 so, 2.8 is something,
+60:51 maybe I have given 2.8,
+60:54 2.8,
+60:55 whatever 2.7 is something,
+60:56 2.7 is something,
+60:58 let me tell you,
+60:59 what will be the cube of 2.7,
+61:02 if 2.7 is 24, then that is the answer,
+61:06 in this way, you can check the answer,
+61:09 the geometric mean,
+61:10 it is a simple question,
+61:13 geometric mean,
+61:15 we will do a little bit of a video
+61:18 about the measure of central tendency,
+61:21 and then we will do a video
+61:23 about the difference between 3 and 3,
+61:25 and overall,
+61:26 I will talk about the related factors,
+61:28 I will put in 3 classes,
+61:30 then it is connected,
+61:33 so,

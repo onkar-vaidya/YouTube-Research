@@ -1,0 +1,1334 @@
+0:00 Hello friends, today's revision video, see a foundation in January, 2026, is a topic
+0:08 of regression.
+0:09 In the previous video, I covered correlation.
+0:14 This is the only chapter of the second part.
+0:17 If I talk about ICAI study material, then this chapter is in 17 and there were two
+0:24 thôiaktώ tiles, for example correlation.
+0:27 We can also compare to this again,وت is my decision.
+0:32 C 잠깐만 months about тов nih Alle seni
+0:34 çeśn такие tešni kMre What is the progress of that language issue?
+0:38 Mussa asked, Reckilinsons are�.
+0:39 Aminu?
+0:39 Memongi or Revives
+0:40 opes
+0:41 Ok then surprised says gaikpis
+0:42 ue schitake 2022
+0:43 Mer join
+0:45 p That means we are giving you a
+0:47 generals будем
+0:49 mer vasinya
+0:51 accommodation
+0:53 regression line of y on x and regression line or regression equation of x on y. You may
+1:02 say y depend on x, japhir x depend on y. So, if there is a two data, a two quantity
+1:13 data is related to that. So, they can also talk about the line. Means, you have to depend on y,
+1:20 or the y is going to be an experiment. Now, what happens is that for this, you first
+1:28 have to know the standard form. So, I will tell you the regression line of y on x,
+1:33 I will tell you some standard form. So, regression line of y on x is equal to,
+1:40 if y on x is the y star to be called, y is equal to b x plus a. And, this y on x is
+1:55 equal to y star to y. So, x on y star to x is equal to y plus a.
+2:02 Now, what happens is that, this b here, here we have regression equation of y on x,
+2:18 so, we will call it b y x. And, when regression equation of x on y will be called
+2:25 b x y. So, what is this b y x? b y x is regression coefficient of y on x. Or b x y
+2:34 what is b x y? b x y is regression coefficient of x on y. So, regression coefficient
+2:41 is 2, 1 y on x and 1 x on y. And, very carefully, read the summary, because,
+2:49 many coefficients are being talked about, in our syllabus. Now, regression coefficient of
+2:56 y on x, which is b y x. And, regression coefficient of x on y, which is b x y. This is
+3:02 the combination, which is known as, very amb
+3:16 I am writing in the form, but the importance is, so second form is, y minus y bar is equal
+3:23 to b y x into x minus x bar. y minus y bar is equal to b y x into x minus x bar.
+3:36 Sir, what is y bar? Obviously, the y table will be, what is x bar? x table will be
+3:45 equal to, y is equal to, y is equal to, y is equal to, y minus y bar. So, if you remember
+4:05 the form, if you remember, then just the second form will be, you will remember. And in this
+4:12 third form, we have to remember, this is the form, y minus y bar is equal to, r into sigma
+4:23 upon sigma x into x minus x bar. And, basically, either, y is equal to r into sigma x upon
+4:36 sigma y into y minus y bar. Now, what is the important thing? What is the important thing?
+4:46 The r is, you must have to know the name, this is the Carlapirson coefficient of correlation.
+4:55 And, that is why, as I have started making this video, I have told you that, if you want to understand this regression,
+5:03 then clear the correlation of the correlation. If you do not know about the correlation, then
+5:10 close this video. First, you see the correlation video carefully. Now, you have two formula y on x
+5:17 bar. Left side, two formula x on y on the right side. If I compare these two, then you
+5:24 can also understand that this b y x is, r into sigma y by sigma x, r into sigma x, r into
+5:33 sigma x, r into sigma x upon sigma y. So, if we compare b y x and b y x by, so, two
+5:55 formula x is equal to four formula x, b y x by, b y x by, r into sigma y upon sigma x.
+6:02 So, this logic is ready now. So, if you want to remove b y x, then you can also read this formula.
+6:09 From here, this is the whole thing. And, if you compare this one with b x y, then this one
+6:17 will be r into sigma x upon sigma y. Now, if we multiply these two, if we multiply these
+6:32 two, then we multiply these two. If I multiply, then I will multiply the left side
+6:47 by multiplying the right side by multiplying the left side. So, I will get b y x into
+6:54 b x y is equal to, here it will be r into two, then it will be r into two. And, if you
+7:04 understand this, then these two will be understood. How will it be? There is one sigma y above,
+7:09 one sigma x below, one sigma x above, one sigma y below. And, when it is above,
+7:14 if we multiply these two, then you can understand that this sigma x, sigma y, sigma
+7:21 y, sigma. So, from here you get one formula r into r into root over of, root over of, b y
+7:31 x into b x y. And, because of r into root over, positive, negative, negative, that is why,
+7:39 in front of you, we have to put plus minus 2 into root over. Means, in any question's solution,
+7:45 there is a positive and there is a negative. Now, you will talk about positive and there is a
+7:51 positive. So, always remember that in any question, if b y x is a positive, then b x y
+8:01 will be positive. If both positive, then obviously, multiply it will be positive
+8:08 in root, and when they multiply it will be positive, then the final answer will be positive.
+8:14 First thing, the second thing is that if b y x and b x are negative, if it is negative,
+8:23 then it will be positive. So, multiply it will be positive in root, then you will
+8:30 calculate it from here, then positive will be positive. But, in the final answer,
+8:36 you will get minus 1. Means, minus 1 will be the answer of the answer. Means, in 4 options,
+8:43 you will get the same positive, same positive, same positive, same negative, you will get that
+8:48 negative. You have to do solution, because these two negative, negative will be
+8:52 positive. But, multiply it and when they are root, then the answer will be negative.
+8:59 Now, you will say, if b y x and b x y are positive, then how will it be? Then,
+9:06 then how will it be? Then, then, how will it be plus or minus? So,
+9:11 it is not possible, it is possible, if you have done something like this, then you will get
+9:25 negative. Means, there is no problem in the world, which b y x and b x y are one positive
+9:30 and one negative. If there is a positive and one negative, then you understand that
+9:35 you have got a wrong idea in making it. Either there are two positive or there are
+9:39 two negative. So, if there is a positive and one negative, then the role is over. I am
+9:44 thinking, this is the time. Okay, so, see, the things that are important, the things that
+9:49 are important, I have highlighted and I am writing this in the box and writing this star
+9:54 star. One thing is important, see, this star I have written here, this is important,
+9:59 formula, see, this is a three formula, this is the high important thing, okay,
+10:05 I have written star, this is the formula, three things are important, okay. So, sir,
+10:11 it is all important, there is a way, it is all important, all things are important,
+10:15 to talk about the faults, who will give you time here, I will give you time, I will give you time.
+10:20 All things are important. Now, whatever I have said,
+10:25 b y x and b x y are two positive or two negative, there is one positive,
+10:28 there is one negative, there is no negative, it is also an exam,
+10:31 there is a lot of exam, so, every time, the exam is over,
+10:37 it can come, it is very popular, it is important to talk about the faults of the big work,
+10:43 now, one thing is, if you have a question, there is a second note,
+10:50 if you have a value of b y x, it is small, that is 0.
+10:58 And b x y is also small, so, the dam show, you are making it right,
+11:04 because if you have a value of b, you will have a value of 1,
+11:07 that is, this is the case, yes, if b y x and b x y are both small,
+11:12 if you have a value of 1, then if you have a value of 1,
+11:16 then if you have a value of 1, then you will have a value of 1,
+11:19 if you have a question, you have solved it and you have seen that b y x
+11:26 and 1 is big, and b x y is also big,
+11:31 so remember, this is not a summary, because in which r 1 is big,
+11:35 you will multiply both, and see the root, and this is 100%,
+11:39 it is wrong, that is, what is wrong with you, you solve that question,
+11:43 that is, printing mistake, you have made a mistake in the question,
+11:46 but the matter is a big problem, okay, this cannot happen,
+11:52 that is, if b y x and b x y are both small, then dam show is correct,
+11:57 if b y x and b x are both small, then dam show is wrong,
+12:01 100%, and now in your mind, that thought will come,
+12:06 that what is wrong, that b y x and b x y are the same,
+12:10 so if b y x is big, and b x y is small,
+12:16 and it can be built, so here is the case,
+12:21 and here is the case, and here is the case,
+12:23 and here is the case, that b y x is small,
+12:29 and b x y is big, so there is a big problem,
+12:33 so this situation can happen,
+12:35 in this, our solution can be correct,
+12:38 our solution can be wrong, it will depend on r,
+12:43 so this will be the case, if r value is small,
+12:48 then you are correct, if r value is big,
+12:51 then your solution is wrong,
+12:53 you have done something wrong, the matter is wrong,
+12:56 remember this, what is it, if b y x and b x are both small,
+12:59 without asking, you can believe that your solution is correct,
+13:03 100%, if b y x and b x are both big,
+13:08 then without asking, you are making mistake,
+13:11 asking r, the point of asking r,
+13:14 whenever b y and b x are both small,
+13:17 then you have to ask r,
+13:20 that b y is our right solution,
+13:22 if r value is small, then the answer is not correct,
+13:24 your calculation is correct,
+13:26 if r value is big, then your solution is wrong,
+13:29 this is the solution,
+13:31 now let us move on,
+13:33 how many types of varieties can be asked,
+13:37 I try to cover every variety of varieties,
+13:40 I will do 45 minutes,
+13:42 so that we can make a lot of different types of varieties in the video,
+13:46 so one is more important,
+13:51 I mean I am going to believe that every variety of varieties
+13:55 is coming,
+13:58 that you will give two regression lines,
+14:01 and you will say, both regression lines,
+14:04 that is, two regression lines will be questioned,
+14:06 and you will say,
+14:07 you will give two regression lines,
+14:09 write, I will give you a question,
+14:12 I will give you a question,
+14:14 which is written,
+14:15 x plus y equal to 1,
+14:17 now this is not the case,
+14:19 this is the regression line of y on x,
+14:21 this is the regression line of x on y,
+14:23 okay, we do not have any meaning,
+14:25 and the other regression line is,
+14:27 x minus y equal to 1,
+14:29 so again,
+14:31 do not know,
+14:33 which x on y and which y on x,
+14:35 so when we do not know,
+14:36 which regression line of x on y,
+14:38 which regression line of y on x,
+14:40 if we do not know,
+14:42 then we do not know,
+14:43 if we will ask questions,
+14:45 find x bar and find y bar,
+14:47 that is, x minus y equal to 1,
+14:49 if we say,
+14:50 we do not have any meaning,
+14:52 which regression line of y on x,
+14:54 and which regression line of x on y,
+14:57 first thing is clear,
+14:59 now,
+15:00 how will we take the x bar,
+15:02 here,
+15:03 let us listen,
+15:04 both regression lines,
+15:06 both equation,
+15:07 you will solve,
+15:08 elimination method,
+15:09 substitution method,
+15:10 cross multiplication method,
+15:11 I had told you one short term,
+15:13 when we were reading the written class,
+15:14 so if we do not ask,
+15:16 then one way,
+15:17 what option can you check,
+15:18 because,
+15:19 both regression lines,
+15:21 the x on y,
+15:23 which comes,
+15:24 that is x on y,
+15:25 which comes,
+15:26 that is y on y,
+15:27 which comes,
+15:28 that is x on y,
+15:29 and that is y on y,
+15:30 that is y on y,
+15:31 that is,
+15:32 the value of x bar in 4 options,
+15:33 that will be given,
+15:34 where can you keep it,
+15:36 on x on y,
+15:37 on y,
+15:38 so,
+15:39 if x and y are given,
+15:40 then both equation will be satisfied,
+15:42 the way I give you the option,
+15:44 I am 0 and 1,
+15:45 one option is,
+15:46 this one is 1 and 1,
+15:48 this one is 1 and 0,
+15:51 and this one is,
+15:52 this one is,
+15:53 minus 1 and minus 1,
+15:57 so, now,
+15:58 let us see what is the condition,
+15:59 it is happening in this.
+16:01 I think,
+16:02 let us just keep it,
+16:04 let us see the options.
+16:06 if,
+16:07 if,
+16:08 if,
+16:09 if,
+16:10 if,
+16:11 if,
+16:12 if,
+16:13 if,
+16:14 if,
+16:15 if,
+16:16 if,
+16:17 if,
+16:18 if,
+16:19 if,
+16:20 if,
+16:21 if,
+16:22 if,
+16:23 if,
+16:24 if,
+16:25 if,
+16:26 if,
+16:27 if,
+16:28 if,
+16:29 If you have to solve it, you can't solve it then option check.
+16:31 The x is the same, the x is the same, the y is the same, the y is the same, the first important thing.
+16:35 The second important thing, you will give two regression lines.
+16:39 If you don't tell me that which regression line is Mayonic, then which regression line is the same.
+16:43 You shouldn't be a little bit of a word, which one is Mayonic, which one is the same, which one is Mayonic, then you solve it.
+16:49 It is a very good example.
+16:53 Okay, I don't know what will happen.
+16:58 I read a lot of topics, that this is a very good example.
+17:03 But what will happen if you read it?
+17:05 Okay, so one more thing is to get a question.
+17:10 If you have two regression lines, then what is the intersection point?
+17:15 This is the intersection point.
+17:18 This is the mean of x and mean of y.
+17:22 The first one is the righty.
+17:24 The second one is very simple.
+17:27 You will give two regression lines in a question.
+17:31 I will write that 1 regression line is 3x plus 2y is equal to 26.
+17:43 And 1 regression line is equal to 31.
+17:53 Okay, this is it.
+17:56 So if we have 3x plus 2y is equal to 26.
+18:01 And 6x plus y is equal to 31.
+18:03 If we have two regression lines.
+18:07 So, you are saying from two regression lines,
+18:11 the coefficient of correlation between x and y.
+18:16 So, coefficient of correlation between x and y is the meaning of,
+18:20 that is, carlapiers and coefficient of correlation.
+18:24 So, how will we take it out?
+18:26 You have to do the first thing, that if you don't have a question,
+18:30 which regression line is y and x and which regression line is x and y.
+18:34 You have to take a little bit of a test.
+18:36 You can do it in the air.
+18:37 I will not explain it in the air.
+18:39 I will write it in the air.
+18:40 I will write it in some way.
+18:41 I am writing it in some way.
+18:42 I am saying, this is the first one, y and x.
+18:44 So, you have to do this.
+18:46 If you do it in the air, it will be a time.
+18:49 No, you have to do it in the air.
+18:50 You will write it.
+18:51 You will get it from the air.
+18:52 It will take 5 seconds or 10 seconds.
+18:54 Try it in the air.
+18:57 So, if you have a regression line of y and x,
+19:00 then you have to consider the other one as a regression line of x and y.
+19:04 If you have to consider the first one, y and x, then you have to do it in the air.
+19:09 If you consider the first one, then how will you do it in the air?
+19:12 2y is equal to 1.
+19:15 Minus 3x plus 26.
+19:17 This will be the same.
+19:18 3x shift over right side.
+19:20 26y.
+19:22 So, this is the same.
+19:23 y is equal to 2.
+19:24 Minus 3 by 2x plus 26 by 2.
+19:27 This will be the same.
+19:29 Now, this will be the same.
+19:34 You compare it.
+19:36 You compare it.
+19:38 The first form was y equal to bx plus 6.
+19:43 What was the name of b?
+19:45 What was the name of b?
+19:47 If y and x were to talk about this, then this name was byx.
+19:49 That was byx.
+19:51 So, if you consider it as a big thing, then you get byx.
+19:55 Minus 3 by 2.
+19:57 Minus 3 by 2.
+19:58 Look at its nature.
+19:59 How is it?
+20:00 Sorry.
+20:01 How is its nature?
+20:02 Its nature is negative.
+20:04 Yes sir.
+20:05 First part is that byx is negative.
+20:07 Second part is minus 3 by 2.
+20:09 That means this one is bigger than 1.
+20:11 Yes.
+20:12 Minus 3 by 2.
+20:13 This is the minus of 1 by 1.
+20:15 How will you do it?
+20:16 I will talk about the magnitude.
+20:18 Minus is the only 3 by 2 to see the magnitude of 1 by 1.
+20:21 It is very small.
+20:22 It is the same.
+20:23 It is the same.
+20:24 Minus 3 by 2.
+20:25 It is the same size as 1 by 1 by 1 by 2.
+20:27 Look, there are many small things.
+20:30 If you have come to the mind, you told me that it is minus 3 by 2.
+20:33 Minus 3 by 2 is the same as 1 by 2.
+20:35 Minus 3 by 2 is the same as 1 by 2.
+20:37 Listen to it slowly.
+20:39 Minus 3 by 2.
+20:40 Minus 3 by 2.
+20:42 Minus 3 by 2 is the magnitude of 1 by 2.
+20:44 It is the same as 1 by 2.
+20:45 Minus 3 by 2 is the magnitude of 1 by 2.
+20:47 Okay.
+20:48 Now, what have we learned about the first one?
+20:51 Bionics.
+20:52 Let us see the second one with a 1 by 1.
+20:54 If we take a 1 by 1, you get a bionics.
+20:57 If I take a 1 by 1, I will make a 1 by 2.
+21:00 Let us see the 1 by 1.
+21:02 This is the 6 by 6.
+21:04 It is equal to minus y plus 31.
+21:06 This is the magnitude of the equation.
+21:08 x is equal to minus 1 by 6 y plus 31 by 6.
+21:12 This is the equation you are going to get.
+21:16 What is the equation you are going to get?
+21:18 What is the equation you are going to get?
+21:20 You will get your x is equal to b y plus 1 by 1.
+21:26 The first form is called as a little bit earlier.
+21:29 And this is the number of b y.
+21:33 If you compare the number of b y, then you will get b x y by 1 by 6.
+21:36 Look, this is the magnitude of the equation.
+21:38 I was talking about b y x and b x y.
+21:40 You will get both the magnitude of the equation.
+21:42 You will get both the positive.
+21:44 You cannot get one magnitude or positive.
+21:48 You have seen it.
+21:50 You are going to get both the magnitude of the equation.
+21:52 Now tell me the magnitude of the equation.
+21:54 The first one was equal to 3 by 2.
+21:57 And the second one is equal to 1 by 6.
+22:03 If you compare the second one, then you will get 100% of the equation.
+22:08 But if you compare the second one, then you will get a damn sure.
+22:13 The whole solution is written in this way.
+22:16 But if someone is bigger than one and someone is smaller than one, then I will say,
+22:21 I will make a decision.
+22:23 R.
+22:25 So, the decision will be R.
+22:27 Look, how will R come?
+22:29 Look, how will R come?
+22:31 R is equal to plus minus root over of b y x into b x y.
+22:37 This is your R equal to b y x into b x y.
+22:43 So, this is the first thing that the number of plus minus is minus.
+22:50 Just because of careful, if b y x and b x y are both negative, then the answer is also negative.
+22:57 Now root over.
+23:00 I know how many b y x is.
+23:01 Minus 3 by 2.
+23:02 And b x y minus 1 by 6.
+23:04 Check, the number of plus minus minus is plus.
+23:07 So, this is called R equal to the number of plus minus.
+23:10 People do the same thing.
+23:12 And the value of R is equal to root over 3 to 1 by 4.
+23:17 And 1 by 4 is equal to root over 1 by 2.
+23:19 1 by 2 is minus 0.5.
+23:21 Look, the answer is small.
+23:23 If R is equal to minus 0.5, then it means plus minus 1 is minus 1.
+23:26 I mean, the whole solution of our whole is correct.
+23:29 It is the end of the solution.
+23:30 So, the number of plus minus 1 is correct.
+23:33 This is the first equation.
+23:35 Y and X, the second one is the equation.
+23:37 X and Y.
+23:38 So, sir, if the whole thing goes wrong,
+23:41 then we will change the entire card,
+23:44 which we have x and X.
+23:46 And we will take 1 by 1.
+23:48 And we take 1 by 1 by 1 by 1.
+23:50 So, sir, what time will it take?
+23:52 It does not seem like it.
+23:54 Because the thing I am writing, people who are transferring it
+23:57 and they think that if I take this,
+24:00 then this is a line of f at a time.
+24:01 In one second, b y is equal to b.
+24:03 If I take this, then b x y is equal to f at a time.
+24:06 So, look at the number of f at a time.
+24:08 So, this practice, you know regular class question.
+24:11 I have also done this in class.
+24:13 I am telling you again and again.
+24:15 No, sir, there is no confidence.
+24:17 So, keep doing it.
+24:19 Don't do it in the air.
+24:21 What happens, more or less?
+24:23 You will not come to score at the same time.
+24:26 You will get 7-7% of the time.
+24:28 You will get less time.
+24:29 You will get more time.
+24:31 So, what will happen to your score?
+24:34 Don't say that you will get so much time.
+24:36 You will not get 40-7% of the time.
+24:38 If you have not made 40-7%,
+24:41 if we have become so much time,
+24:43 then you will get a lot of time.
+24:45 You will get a lot of time.
+24:47 You will get more time from the 4th to the 5th.
+24:50 Speed is good.
+24:53 Okay?
+24:54 You can find out in this way.
+25:00 How to take R?
+25:03 Sometimes, this exam is not done in the same way.
+25:07 It means that you have just said that you will get a fine B-Y-X and a fine B-X-Y.
+25:12 So, this is done.
+25:13 You get B-Y-X?
+25:14 You will get an option.
+25:15 B-Y-X is so much, B-X-Y is not.
+25:18 Right?
+25:19 I will never say anything.
+25:21 So, if you have learnt this thing,
+25:24 then how will you get a good job?
+25:27 Similarly, this is the equation of 2 regression lines.
+25:31 What does it mean?
+25:34 Which equation is Y on X?
+25:37 So, you know, if you ask which equation is Y on X?
+25:41 Yes or this can be asked.
+25:42 Which equation is Y on X?
+25:45 Which equation is Y on X?
+25:47 Or which equation is Y on X?
+25:49 If you ask,
+25:50 then you will see the same thing in the screen.
+25:53 You have to take one of your numbers,
+25:55 one of your numbers,
+25:57 and solve B-Y-X and B-Y.
+25:59 If you have raised B-Y-X and B-Y-X,
+26:01 then you understand that this is wrong.
+26:03 Which I have taken Y on X,
+26:05 that is Y on X.
+26:07 Which I have taken Y on X,
+26:09 that is not Y on X.
+26:11 And that is also a benefit.
+26:13 If you ask,
+26:14 which one is Y on X?
+26:15 Then who is Y on X?
+26:16 The second one will be the answer.
+26:18 Let me tickle the answer.
+26:19 Which I have taken Y on X,
+26:22 that is not Y on X.
+26:24 The second one is Y on X.
+26:26 The second one is the answer,
+26:27 that is, which one is Y on X?
+26:29 Which one is Y on X?
+26:30 So, you take Y on X from your size,
+26:33 and take one of your numbers.
+26:35 And this procedure is done.
+26:37 You will be able to make it right.
+26:40 Which one is Y on X?
+26:42 It will be wrong.
+26:43 It means,
+26:44 how to make it wrong?
+26:46 If I am talking about B-Y-X and B-Y-X,
+26:48 then it will be wrong.
+26:49 If both of you have not raised Y,
+26:52 then you should check the R on X.
+26:55 If the R has increased, then it will be wrong.
+26:57 Then, let me tickle it.
+27:01 As I am giving you another question,
+27:03 I am giving you a question,
+27:05 I am giving you a question,
+27:06 a second one,
+27:07 so that you can practice this word.
+27:09 And the answer is correct.
+27:10 I have already said this before,
+27:12 I have said this before,
+27:13 in the exam,
+27:14 you will see the pattern with the 100% guarantee.
+27:20 So,
+27:21 what is left now?
+27:23 A question like,
+27:24 how to pass?
+27:36 So, this question is written.
+27:42 7X
+27:43 minus 3Y
+27:46 minus 18 equal to 0.
+27:50 Or have 4X
+27:52 minus Y
+27:53 minus 11 equal to 0.
+27:59 Now, what is the answer to this?
+28:01 I have to understand.
+28:02 What is important to understand?
+28:04 So, what is the answer to this?
+28:06 What is the answer to this?
+28:08 The answer is,
+28:09 find the value of B-Y-X and B-Y.
+28:11 Now, you have not told me what is left now?
+28:15 What is left now?
+28:17 If you have a good visual experience,
+28:21 then you will never know
+28:23 that the first Y-O-NX
+28:26 is the second Y-O-NX.
+28:28 What is the difference in that case?
+28:31 That here,
+28:32 the Y-O-NX
+28:33 will be divided into the same,
+28:34 the same,
+28:35 and the same.
+28:38 In the case of this,
+28:39 I will go to the exam.
+28:40 See, I do not know.
+28:41 I am not even solving the air.
+28:43 I will not write it.
+28:44 I want to solve the air
+28:45 and make it in my own way.
+28:47 No, I will do it for you.
+28:50 I will take the first Y-O-NX.
+28:53 Sir, what is the answer to this first Y-O-NX?
+28:56 What is the answer to this?
+28:57 Yes.
+28:58 The first Y-O-NX
+29:00 is found in the majority question.
+29:02 It is not a guarantee.
+29:04 I said,
+29:05 the first Y-O-NX is found in the majority question.
+29:07 100% guarantee.
+29:08 Now,
+29:10 if the first Y-O-NX
+29:12 is not the first Y-O-NX,
+29:13 then I will write it.
+29:14 This means,
+29:15 7X
+29:16 minus 18
+29:17 equal to
+29:18 minus 3Y
+29:19 I will send it to the right side.
+29:21 So,
+29:22 if I send it to minus 3Y
+29:23 to the right side,
+29:24 then this will be 3Y.
+29:26 So,
+29:27 now,
+29:28 I will write Y.
+29:29 3Y is equal to
+29:30 7X minus 18.
+29:32 If I write Y in the same way,
+29:34 then I will write Y
+29:36 equal to 7 by 3X
+29:38 minus 18 by 3.
+29:40 7 by 3X minus 18 by 3.
+29:42 And,
+29:43 from this point,
+29:44 you will understand
+29:45 that this 7 by 3 is the same
+29:47 as the BYX.
+29:48 How to tell the nature?
+29:50 It is good,
+29:51 it is bad,
+29:52 it is bad.
+29:53 How to tell the nature?
+29:55 It is good,
+29:56 it is bad,
+29:57 it is bad.
+29:58 How to tell the nature?
+29:59 It is the positive.
+30:00 Sir,
+30:01 the first thing is positive.
+30:02 So,
+30:03 if the BYX is positive,
+30:04 then the BXY
+30:05 will have to be positive.
+30:06 Or,
+30:07 it will have to change.
+30:08 Now,
+30:09 the second one is
+30:10 7 by 3 is the same.
+30:11 7 by 3 is the same.
+30:12 7 by 3 is the same.
+30:13 Now,
+30:16 let us say
+30:17 this one is
+30:19 this,
+30:20 we will take this.
+30:21 This is
+30:22 X1Y.
+30:23 Let X1Y is this.
+30:24 And,
+30:26 if this is X1Y,
+30:28 then we will
+30:30 make X in this.
+30:32 And,
+30:33 when we make X in this,
+30:34 then we will get
+30:35 4X is equal to
+30:36 Y plus 11.
+30:38 This will be
+30:40 X is equal to
+30:41 1 by 4 times
+30:42 of Y plus 11 by 4.
+30:45 Now,
+30:48 if we compare this,
+30:50 this will be X is equal to
+30:51 BXY
+30:52 into Y
+30:53 plus A.
+30:54 If we compare this,
+30:55 obviously,
+30:56 what will be
+30:57 the BXY value?
+30:58 Will you get BXY?
+31:00 Will you get BXY
+31:02 1 by 4?
+31:03 Sir,
+31:04 we got the thing.
+31:05 We got the
+31:06 both the positive.
+31:07 It means that
+31:08 all the negative things
+31:09 are correct.
+31:10 And,
+31:11 this is the only answer.
+31:12 BXY is
+31:13 the option.
+31:14 And,
+31:15 it is correct.
+31:16 But,
+31:17 don't
+31:18 get over-excited.
+31:19 Do you know
+31:20 what is wrong?
+31:21 What is the
+31:22 other thing?
+31:23 I said
+31:24 if BXY
+31:25 were small
+31:26 then,
+31:27 no one
+31:28 needs to check
+31:29 whether it is
+31:30 good or bad.
+31:31 But,
+31:32 if BXY
+31:33 were big
+31:34 then,
+31:35 we will make a decision.
+31:36 R
+31:37 will decide.
+31:38 So,
+31:39 here,
+31:40 you do this.
+31:41 R is equal
+31:42 to
+31:43 root over
+31:44 of
+31:45 BX
+31:46 into BXY.
+31:47 First, check
+31:48 if
+31:50 it is not good.
+31:51 It is not good.
+31:52 It is
+31:53 only good.
+31:54 It is
+31:55 good.
+31:56 It is good.
+31:57 It is good.
+31:58 It is good.
+31:59 It is good.
+32:00 It is good.
+32:01 It is good.
+32:02 It is good.
+32:03 It is good.
+32:05 In
+32:06 R.
+32:11 Root
+32:13 toe
+32:14 Ch يع
+32:15 R1
+32:24 There is
+32:27 not good.
+32:29 Roy
+32:29 said
+32:34 Suppose, the second person is a Y on X, then we can make a mistake.
+32:38 Let's try again.
+32:40 How will the other person be able to get the wrong answer?
+32:43 Okay, this is confirmed as the first one is the same question, Y on X.
+32:47 And the second one is the same question, Y on X on Y.
+32:50 So, what I have said is that, there is no such question.
+32:53 We have to know that which one is Y on X or which one is Y on X on Y.
+32:56 So, when we have to know that which one is Y on X or which one is Y on X on Y,
+32:59 we can know it like this.
+33:02 Okay, now what we do?
+33:04 Now we do this that we do this, that we can make a wrong answer.
+33:19 This is the first one, that is, 7X minus 3Y minus 18.
+33:24 And the second one was, what was the fourth one?
+33:33 4X minus Y minus 11 equal to 0.
+33:36 4X minus Y minus 11 equal to 0.
+33:39 See how the wrong person will be able to get the wrong answer,
+33:43 we will show you the last one.
+33:45 So, the first person, in your mind, is 1 on Y on X on Y.
+33:51 Now, Y on X is the right answer, I am showing you the wrong answer,
+33:55 we will not get the wrong answer.
+33:56 Suppose, if we take this, Y on X, obviously.
+34:00 So, if you take the first person, what will you have to do with X on Y?
+34:05 You will have to do X on Y.
+34:07 If you do X on Y, then it will be like this, 7X is equal to 3Y plus 18.
+34:12 7X is equal to 3Y plus 18.
+34:17 What are you doing?
+34:19 Let us do X.
+34:21 3Y is 7Y plus 18 by 7.
+34:25 Y is equal to 3Y is 7, so it is a small value.
+34:29 And 3Y is 7Y is a small value, so what is its name?
+34:33 B, what is its name?
+34:35 Tell me, tell me.
+34:36 This X, you have done it, this B will be XY.
+34:40 Remember, BY is called BXY corner.
+34:43 How much will it be?
+34:44 It is called minus 3Y, 7.
+34:46 This is minus 3Y, 7.
+34:48 Now, if you look here, look, it looks like this, it is going very well.
+34:53 It is going very well, positive, positive, positive, and small.
+34:56 Let us see the other.
+34:57 If you will select Y from here, then this will be 4X minus 11 equal to Y.
+35:03 Right?
+35:05 Because you have taken Y on X.
+35:07 This will be Y equal to 4X minus 11.
+35:11 You compare it, so what will be 4?
+35:14 This will be BY.
+35:16 This will be 4X minus 11.
+35:19 And you will feel that this is fine, no one sees it, one by one, one by one.
+35:24 It will not work, you will have to take it from the first R.
+35:28 So, you have to go to R, ask R, so R will be R.
+35:32 R is R, R is R, R is R, BY is X into BXY.
+35:34 So, R is R is 3 by 7 into 4.
+35:37 Look here, R is equal to J, do not do it, calculate the amount of demand.
+35:41 12 by 7.
+35:42 By 12 by 7, numerator is big, denominator is small.
+35:45 So, the numerator is big, denominator is small, it will be stopped.
+35:48 So, R is bigger than R, and R is bigger than R.
+35:51 So, this is all the things that are visible in our calculation.
+35:54 That is, we have taken one by one, it is wrong, Y on X.
+35:57 That is wrong, it is wrong, it is X on Y.
+35:59 You understand the example, how will it be?
+36:02 So, you will solve it, you will be able to make the right mistake, answer, what is the answer, what is not.
+36:12 Now, if we, if we understand, that,
+36:17 I have already talked about this, let me repeat once more,
+36:22 that in question, 2 regression line will be given, 2 regression equation will be given.
+36:26 It is very good, it is also given, that which one is Y on X, which is X on Y.
+36:31 So, now, identify, you know, how to explain it, how to do it.
+36:36 Now, the question is very good, one is very good, the exam is over, the question is,
+36:41 you have said that, what is X on Y on X, how to write, 3 X plus 2 Y equals to 100.
+36:50 You have said that, you have said that, this is X on Y.
+36:54 Now, if this is X on Y, if this is X on Y, then you are right,
+36:59 you can take it, BXY, you can take it out.
+37:02 Okay? So, if this is BXY, then you will take it,
+37:06 then you will do X on Y, so, this means that, 3 X is equal to minus 2 Y plus 100.
+37:11 So, here, X is equal to, it will be minus 2 by 3 Y plus 100 by 3.
+37:17 And, by doing this, here, the minus 2 by 3, this minus 2 by 3, what will happen,
+37:22 what will happen, what will happen, you say, this minus 2 by 3, your BXY,
+37:26 this will happen, BXY, this will happen, BXY will happen.
+37:32 Okay, so, the simple fact, BX is asked, BXY asks, if it has been told,
+37:38 that which line is this, then there is no problem.
+37:41 But, you know, BX and BXY, which were given by the last question,
+37:45 it also goes up, as we have taken a wrong, see, the whole time,
+37:49 what is the whole way of knowing, what is the whole way, what is the whole thing,
+37:52 what is the whole thing, if you have taken the first one X on Y from the wrong,
+37:57 then, how much is BXY from this, from this, from this, from this, from this,
+38:01 you have taken Y on X, it was 4, it was 4, it was 4, it was 4,
+38:05 now, as you know, it is wrong, this whole calculation is wrong,
+38:09 so, you have to do it twice, this regular class,
+38:12 I have also told you, you have to understand, that it has become wrong,
+38:16 it has to be 1, 100, it has to be said, so, Y on X,
+38:19 then, do it, 3 by 7, the difference is 7 by 7,
+38:22 as if you have to do 7 by 3, this will become BX,
+38:25 and as if it is 1, 100, this will become 4,
+38:31 which is the difference between 1 by 4 and 1 by 4,
+38:34 means, B, Y on X, that will become BXY,
+38:37 so, you can start the whole process of the equation,
+38:41 that is, you have made it once, you are making it wrong,
+38:45 in both cases, your time is not enough,
+38:48 if you are understanding me carefully and listening to me carefully,
+38:51 and the whole thing,
+38:56 okay, now, you have a question,
+39:00 I am just reading, that, BX and BXY
+39:04 are coming from the concept of meeting,
+39:07 is BX and BXY coming from the arithmetic meeting,
+39:10 is BX and BXY coming from the geometric meeting,
+39:14 is BX and BXY coming from the harmonic meeting,
+39:17 is it right answer,
+39:19 that BX and BXY are also from the geometric meeting,
+39:23 is it also from the formula, R is equal to R root over R,
+39:26 BX into BXY, there is a PGP chapter,
+39:28 there are some of them,
+39:29 if you take a multiviral route, then what is it called,
+39:31 geometric meeting, it is a very interesting example,
+39:33 this one, it is a very simple line,
+39:35 very simple,
+39:37 now, see, you have a question and you ask,
+39:39 this is, I am just listening to you,
+39:42 I am just,
+39:43 this question is not a problem,
+39:45 it is a big one,
+39:47 BXY has given a question,
+39:50 and BXY has given,
+39:51 and it is saying that,
+39:52 take a coefficient of determination,
+39:54 that is, if you remember,
+39:57 what is the coefficient of determination,
+40:00 then, then, it is two seconds,
+40:02 by BX and BXY,
+40:04 we will multiply it,
+40:05 we will take a route,
+40:06 let's take a route,
+40:07 then, we will get the R,
+40:08 what is the requirement of this,
+40:10 what is the requirement of this,
+40:11 coefficient of determination,
+40:12 that is, if BXY and BXY
+40:14 multiply it,
+40:15 if you take a route,
+40:16 then, R is the requirement of this,
+40:17 coefficient of non-determination,
+40:20 then, it will also be done,
+40:21 so, now,
+40:23 a very simple question,
+40:25 that you,
+40:27 this is the popular,
+40:29 look, I am covering the variety,
+40:30 I am covering all the popular variety,
+40:32 you will have a very simple question,
+40:34 it will say,
+40:35 X bar,
+40:36 that is, X is the mean,
+40:37 53.2,
+40:38 this is the order,
+40:39 it is the mean,
+40:40 it is the mean,
+40:41 it is the mean,
+40:42 27.9,
+40:43 this is the order,
+40:44 now,
+40:45 BYX value,
+40:46 is the mean,
+40:47 1.5,
+40:48 BXY value,
+40:49 is the mean,
+40:50 0.2,
+40:51 this is the mean,
+40:52 4 value,
+40:53 what is the requirement of this,
+40:54 if the value of X is 60,
+40:56 then,
+40:57 I will take a route,
+40:58 then,
+40:59 you have to listen to the first thing,
+41:02 that,
+41:03 when you find,
+41:04 then,
+41:05 you will have to find,
+41:06 you will have to find,
+41:08 then,
+41:09 you will have to take BY,
+41:11 you will have to take BY,
+41:13 you will have to take BY,
+41:15 you will have to find,
+41:18 then,
+41:20 when you take BY,
+41:22 then,
+41:23 you will use the regression line
+41:25 of Y on X,
+41:28 and if,
+41:29 you have given BY,
+41:31 and you have to take X,
+41:32 then,
+41:33 you will have to take a line of X on Y,
+41:36 then,
+41:37 you have to understand,
+41:38 if,
+41:39 Y on X is given,
+41:40 then, what will be done,
+41:41 then,
+41:42 what will be done,
+41:43 then,
+41:44 let us take Y,
+41:46 then,
+41:47 I said,
+41:48 regression line of Y on X,
+41:49 now, you say,
+41:50 regression line of Y on X,
+41:51 you said,
+41:52 which question,
+41:53 then,
+41:54 which question,
+41:55 regression line of Y on X,
+41:56 then,
+41:57 you will have to see the data,
+41:58 here,
+41:59 there is a number of Y on X,
+42:00 then,
+42:01 you will have to make a formula,
+42:02 and it will be the first one,
+42:03 then,
+42:04 you will have to make a formula,
+42:05 there is a second and third formula,
+42:06 there was a formula,
+42:07 which,
+42:08 BY X or BXY,
+42:09 it is going to be the formula,
+42:11 yes,
+42:12 there is one more important thing,
+42:13 I will tell you,
+42:15 in this question,
+42:16 you will have to give the exam,
+42:17 you will have to give,
+42:18 BY X or BXY,
+42:19 if,
+42:20 it is given,
+42:21 so,
+42:22 now,
+42:23 you can take it out,
+42:25 you can multiply it with R,
+42:26 you can multiply it with R,
+42:27 but,
+42:28 you will not have to read R,
+42:29 because,
+42:30 you can see,
+42:31 BY X or BXY,
+42:32 what was the formula?
+42:33 R was the important thing,
+42:35 the third formula,
+42:37 there was a third,
+42:38 you will have to give it a sigma X or sigma Y,
+42:39 and it is not given,
+42:40 you will have to understand that,
+42:42 oh,
+42:43 sigma X or sigma Y,
+42:44 that means,
+42:45 this formula,
+42:46 it will be the third,
+42:47 the first one will be,
+42:48 there will be a positive positive positive positive path,
+42:49 so,
+42:50 Y minus Y bar,
+42:52 is equal to,
+42:54 BY X into,
+42:57 X minus,
+42:58 N bar,
+42:59 you will have to give it a formula,
+43:00 So now we have to find y to use the y on x to make the regression line of y on x
+43:07 we will use the y on x.
+43:09 If you can see, the number of times is not needed.
+43:13 You have to know which form we will use.
+43:17 So, you go y minus, you have to take the value of y bar.
+43:21 So, the value of y bar is 20 to 1.9.
+43:24 This is the value of y bar is 20 to 1.9.
+43:27 B by x is 20 to 1.5.
+43:29 So, what will be the b x y?
+43:31 You will not get any work.
+43:33 Okay.
+43:36 And x minus x bar is the value of x bar.
+43:40 You have 53.2.
+43:42 53.2.
+43:43 Now, you can understand from here, that it is very simple.
+43:47 You have two unknowns in the equation or one and y.
+43:51 So, you have to take the y here.
+43:54 You have to take the y, which is 20 to 1.9.
+44:00 So, you can see the value of x is 20 to 1.9.
+44:03 So, it is going to be 20 to 1.9.
+44:06 So, you have to take the y, which is 20 to 1.9.
+44:12 So, you have to take the y.
+44:15 And x is 20 to 1.9.
+44:19 So, you have to take the y.
+44:22 here, so here you have to be here, so here you have to be here, so here you have to be here,
+44:29 so this is the way you can get the answer.
+44:34 Just keep in mind, if you have to find the value of y, then we need to find the value of y and x.
+44:39 If we had to find the value of x, then we would find the value of x on y.
+44:43 And the form in the three forms, which form is it depends on how the data is.
+44:48 Now, let us take a look at the value of y and x.
+44:52 Now, let us talk about the value of y and x.
+45:00 Let us talk about the value of y and x.
+45:08 The question in this, if you write a regression line of y and x,
+45:14 let us see, this is the value of y and x, the value of y and x is given to you,
+45:18 to do the calculation of the value of x and x on the paper.
+45:22 So, here you have to write y and x.
+45:26 This is the value of y and x, y equals to x plus 2.
+45:29 This is a question of many.
+45:32 Actually, y is equal to 1 into x plus 2.
+45:37 Now, what does 1 into x plus 2 means that x is equal to 1?
+45:41 So, x is equal to 1, what is this?
+45:44 What is this? What is this?
+45:46 This is the value of y and x.
+45:48 How is this value?
+45:50 You will compare it from the first form.
+45:52 Now, this value is equal to y.
+45:54 Let us see if I have written the value of y and if I do not know, then I have written it.
+45:57 Now, the coefficient of correlation of the carl is equal to 0.5.
+46:03 Now, you have to take the square divided by sigma x square.
+46:09 You do not have to take the square from the other side.
+46:12 You do not have to take the square from the other side.
+46:14 You have to take the square from the square and the square from the square.
+46:17 So, you should have shown that,
+46:25 what is the point of the word R?
+46:28 B y is visible, B x y is visible, sigma y is visible,
+46:32 sorry, B y is visible, R is visible, sigma y is visible.
+46:34 What is the connection in this?
+46:36 Today, I have told you in this class,
+46:39 what is the connection in this?
+46:41 There is a connection in this.
+46:43 Let me tell you, the value of r is equal to,
+46:47 let me tell you.
+46:50 No, R is not.
+46:51 Let me tell you, the formula is on the top.
+46:53 Think, B y is equal to R into sigma y upon sigma x.
+46:59 If you do not remember this,
+47:01 then you should have written the formula for a while before.
+47:04 Remember, if you feel that,
+47:07 or that the most weak formula is,
+47:09 then you should have the formula first.
+47:11 You have to prepare the whole first,
+47:13 you have to fight in the fight,
+47:15 then what will happen to the household?
+47:17 The real point is,
+47:21 but you should.
+47:23 So, B y is equal to,
+47:27 I have not eaten,
+47:30 I have not eaten.
+47:31 R is equal to 0.5.
+47:33 0.5 is equal to 1 by 2.
+47:35 Now, sigma y by sigma x is equal to,
+47:37 I have given the sigma y by sigma x by sigma x,
+47:39 and I will not eat both,
+47:40 but I will eat both.
+47:41 If 1 by 2 is equal to,
+47:43 1 by 2 is equal to,
+47:45 sigma y by sigma x.
+47:46 But, I do not have sigma y by sigma x,
+47:48 I do not have sigma y by sigma x by square,
+47:50 I will square it,
+47:51 and if you square it,
+47:52 then you will get 4.
+47:53 So, 4 will go to,
+47:54 sigma y by square,
+47:55 and sigma x by square.
+47:57 This is your 4.
+48:01 This is your 5th circle.
+48:07 Okay, so,
+48:08 from this way, you can get the answer.
+48:11 See, you have written the formula,
+48:13 if you are remembering all the points,
+48:15 or you are understanding from the distance,
+48:17 then how to get the answer?
+48:19 You can get the answer very quickly.
+48:23 Now, I will talk about some parts,
+48:26 in the field of field,
+48:27 you can get the answer.
+48:29 The answer is very important,
+48:31 that if both regression lines,
+48:36 regression line of biomex
+48:38 and regression line of x1,
+48:40 if both regression lines are perpendicular,
+48:42 that is, between 90 degrees,
+48:44 that is, if both regression lines are
+48:46 perpendicular,
+48:47 that is, the perpendicular will be big.
+48:48 One regression line,
+48:49 can be said in a biomex,
+48:50 one can say,
+48:51 one can say,
+48:52 if both regression lines are
+48:53 one, one can say,
+48:54 if both regression lines are
+48:55 one, one can say,
+48:56 if both regression lines are
+48:58 perpendicular,
+48:59 if both regression lines are perpendicular,
+49:00 then you will understand that,
+49:02 both these two,
+49:03 x and y,
+49:04 that are two data,
+49:05 there is no correlation between them,
+49:07 they are 0.
+49:09 Okay,
+49:10 the coefficient of correlation is 0.
+49:11 Let us get the answer.
+49:12 If both the x and y
+49:13 and y and x are
+49:14 both coinciding,
+49:16 both are on the other side,
+49:17 why are they on the other side,
+49:19 then you can say,
+49:21 that theta or 0 is equal to
+49:22 0, then theta is equal to
+49:23 1, theta is equal to 2,
+49:24 so in this case,
+49:25 r is equal to 0,
+49:27 and r equal to plus 1,
+49:29 if theta is equal to 1,
+49:30 then r equal to minus 1,
+49:31 then what will be the answer,
+49:32 plus 1,
+49:33 so if the two lines are coincident,
+49:35 then find the value of r,
+49:36 that is,
+49:37 what will be the value of r,
+49:38 then the answer will be plus 1.
+49:40 So, just a small thing,
+49:41 you don't remember
+49:42 that it is very exam-like,
+49:43 it is very exam-like.
+49:44 Okay?
+49:45 Now, let me tell you a little more
+49:47 about the coefficient that I have come here,
+49:49 I will tell you in a very big way.
+49:50 The question is,
+49:51 that
+49:52 Regulation coefficients are,
+49:55 so first,
+49:56 we should have a demand,
+49:57 Regulation coefficient,
+49:59 or that
+50:00 correlation coefficient,
+50:02 correlation coefficient will be,
+50:04 r,
+50:05 car lapiers,
+50:06 coefficient of correlation,
+50:07 but if the regression coefficient will be,
+50:09 then who will have b, y, x,
+50:10 or b, x, y?
+50:11 So, this is the regression coefficient.
+50:13 The regression coefficients, b, y, and x, y,
+50:16 which is dependent,
+50:18 which is dependent,
+50:19 which is affected,
+50:20 which is not,
+50:21 you can do this,
+50:22 just ask me,
+50:23 you can give me that answer,
+50:24 you will get the answer,
+50:26 this is the regression coefficient,
+50:28 the b, x, and b, x and b, y
+50:29 are independent of change of origin,
+50:32 change of origin
+50:34 is not a difference from those in the individual.
+50:35 Change of origin,
+50:36 for all the observations,
+50:37 there are fixed values,
+50:38 or all the observations are fixed values,
+50:40 So, change of origin, change of origin, regression coefficient does not work.
+50:45 But change of scale, change of scale depends on the change of scale.
+50:52 This question is now noted as the example of this question.
+50:57 How to out of the following which are effects, which one affects regression coefficient?
+51:02 Jeśli quantif percussion does affect the change possible.
+51:05 Change of origin under the independent.
+51:09 Except here there is blood.
+51:17 All those Sufflü abolition worth more than 150 although it does not affect the change of origin.
+52:00 dependent or independent from the unit of measurement.
+52:06 The correlation coefficient r is the coefficient of correlation.
+52:13 Unit of measurement is dependent to the independent.
+52:16 Unit of measurement means the data is measured in the term, the term measure, the kilogram
+52:21 is measured in this gram.
+52:22 This is not related to this.
+52:23 We get the same as the usual.
+52:27 So, here it is dependent.
+52:30 Now, let me show you a simple thing.
+52:34 Till now, I have not seen the result of the measurement.
+52:36 I will not tell you this time.
+52:39 I will take you a little bit.
+52:42 The last one was in the form of r.
+52:45 The form of r was n into summation xy minus
+52:49 summation x into summation y divided by, then root can be the two things.
+52:55 1 was n into summation x square minus summation x whole square.
+53:01 1 thing was over root over 1 over the summation y square minus summation y whole square.
+53:13 Now, you must understand that if I give this formula a two times,
+53:28 if I write the above of the sum of r into summation xy minus summation x into summation y,
+53:40 then I will give you a numerator.
+53:42 If I give a numerator and a numerator, then I will give a numerator and a numerator.
+53:46 1 into summation x square minus summation x whole square.
+53:50 1 is the number of times of this.
+53:51 Let me tell you about the second.
+53:53 I will keep the above of the sum of r into summation xy minus summation x into summation y divided by,
+54:04 n into summation y square minus summation y whole square.
+54:11 If I give a numerator and a numerator, then this is the first formula.
+54:18 This is the formula of b and x square.
+54:23 And the second formula is b and xy square.
+54:26 I can say that I will multiply both of them and root.
+54:29 If you want, you can see that if I am not able to trust you.
+54:34 What can I do? If I multiply this b and xy by this b and xy by this,
+54:41 then I will get r formula.
+54:42 So, we also say that r is equal to root over of b by x into b and xy.
+54:48 So, both of them, so, till now, I have not come to the question of the exam,
+54:53 whether it is a extra variable and if it is a b or x, then I will give it a extra variable.
+55:00 If you want to see it, then you have to make a table of kv or kk.
+55:06 If you have made r for this, then this is the only thing to keep in mind.
+55:11 Okay?
+55:14 Let me show you something else.
+55:18 I am keeping in mind that whatever our regression line of y is x,
+55:24 and whatever our regression line of x is x,
+55:28 these two things are in this.
+55:31 So, what is the y and x?
+55:33 Let me write this first form.
+55:34 The y is equal to bx plus a, which is the b of y.
+55:39 This is bx, you know, all bx.
+55:43 And the x and y is the form, which is x and y,
+55:48 is the form of x is equal to by plus a.
+55:52 The b of y is the b of xy.
+55:56 So, you have to remember that you have to remember that you will call it slope of the line,
+56:07 or regression line of y on x.
+56:11 So, the slope of the beta is the same, which is called byx.
+56:15 This byx is called the slope of this.
+56:19 Okay?
+56:20 So, this byx will be called the slope of byx.
+56:24 But here, it is fine here, how much is it left?
+56:28 How much is left here?
+56:30 This byx is the slope of this.
+56:33 Y on x.
+56:34 But the x on y is the slope of this, which is called the slope of b line,
+56:41 or regression line, or regression equation of x on y.
+56:45 So, the slope of this is called byx.
+56:48 So, if byx is here, you will definitely be b,
+56:51 the left side of byx,
+56:53 if you are talking about the slope of the beta,
+56:55 then byx is the slope of this.
+56:58 1 by bxy is not there, this is the one by bxy,
+57:02 or the one that bxy is going to be counted.
+57:05 Okay?
+57:06 So, this way, you can understand that
+57:09 how the slope can be counted.
+57:13 Okay?
+57:14 So, this is the slope of this.
+57:16 Okay?
+57:17 1 thing and this is the slope of this.
+57:19 The constant is the slope of this.
+57:21 What is the slope of this?
+57:22 The constant is the slope of this.
+57:23 So, the constant is the slope of this.
+57:26 You can say that this is the intercept,
+57:29 the state line or regression line on the y axis.
+57:34 Just listen to it.
+57:36 This is not the case, this is not the case,
+57:38 but this is the point of attention.
+57:40 What is this?
+57:41 Okay?
+57:42 What is this?
+57:43 Intercept.
+57:44 The y axis, regression line, y axis,
+57:46 is the point where you cut it.
+57:49 Okay?
+57:50 So, I am giving you a practice for this.
+57:54 So, from my perspective, you will be able to make all these.
+57:57 As a question, you should remember,
+58:00 you have forgotten that you have not forgotten me.
+58:03 I am giving you a question.
+58:05 I have come to an exam,
+58:07 it has not come in 2024.
+58:09 You will be very confident in this chapter.
+58:12 You will be very confident in this,
+58:14 that there is a limited variety of exams for the exam.
+58:18 As you can see, sigma x is 1.30.
+58:24 Sigma y is 2.50.
+58:29 And the question is called covegian 6y.
+58:32 Covegian 6y is given by minus 2.15.
+58:36 What is the meaning of this?
+58:38 R coefficient of correlation.
+58:40 So, if I have covered this much of the question in the previous video,
+58:44 but if you remember formula 2 seconds,
+58:47 and if you do not remember formula,
+58:50 then you have found out again,
+58:52 then you have asked your brother,
+58:54 first you should be a formula.
+58:56 What was the formula?
+58:58 R was the formula,
+58:59 R was the formula,
+59:00 covegian 6y.
+59:01 Divided by root over of variance of x.
+59:05 Inter root over of variance of pi.
+59:08 Here, R is equal to this formula.
+59:11 So, you write covegian 6y divided by root over variance of x.
+59:15 What is your name? sigma x.
+59:17 And what is root over variance of x?
+59:20 So, this root over variance of x is sigma x.
+59:23 This is sigma x.
+59:25 This is sigma x.
+59:26 You can also get the answer.
+59:28 Covegian 6y is minus 2.15.
+59:31 Divided by sigma x is 1.30.
+59:37 And into 2.50.
+59:43 So, you just understand that
+59:46 what will be the calculation of R value?
+59:49 Okay, I have a calculator here.
+59:52 There is no file, you can calculate it.
+59:55 So, the answer to calculate this is,
+59:57 how is the answer going to be negative?
+59:59 I think this is minus 0.66.
+60:01 Check it.
+60:02 I will read it in the book,
+60:04 I will have a copy of it.
+60:05 So, I have written a positive 0.66.
+60:08 But I think the answer should be correct.
+60:11 So, let us see how much the total correlation of this equation is.
+60:15 I have done the revision of this equation.
+60:17 You can understand that the regular class is not the same.
+60:20 But, how effective the revision class is?
+60:24 You can understand that the general regular class is full of trends.
+60:27 This revision class has also covered 90 percent of the things.
+60:33 So, let us see in the next video,
+60:36 some more or some new topic,
+60:39 some more new chapter.
+60:41 Thanks.

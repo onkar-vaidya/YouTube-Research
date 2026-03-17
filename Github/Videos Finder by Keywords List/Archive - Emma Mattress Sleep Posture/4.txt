@@ -1,0 +1,656 @@
+[
+  {
+    "id": "2Dn-9dKTCuA",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "Gq4PWWTGOow",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "7lBYnU6dN9M",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "x3NriPJZXl4",
+    "status": "Likely Sponsored",
+    "evidence": "Title mentions 'Emma Mattress Trial', description lists contact for 'Collab & Business Promotions'.",
+    "score": 60
+  },
+  {
+    "id": "kz4uez3GMto",
+    "status": "Sponsored",
+    "evidence": "Description contains discount code 'HOME20' and mentions 'GET UPTO 55% DISCOUNT'.",
+    "score": 100
+  },
+  {
+    "id": "_582Ud6sQlY",
+    "status": "Sponsored",
+    "evidence": "Description says 'We got Emma Matress' and 'Use our Coupon Code AC15'.",
+    "score": 100
+  },
+  {
+    "id": "4BHB3OJUDAc",
+    "status": "Sponsored",
+    "evidence": "Description contains discount code 'ADF55' and mentions 'Pongal Sale is live'.",
+    "score": 100
+  },
+  {
+    "id": "EmmrOuLonkY",
+    "status": "Sponsored",
+    "evidence": "Description contains discount code 'QU55' and affiliate link.",
+    "score": 100
+  },
+  {
+    "id": "RzQjkoa2Y6c",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "0vku5wKfsrg",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "uOkY0ZFvZHY",
+    "status": "Sponsored",
+    "evidence": "Description contains discount code 'WHELPDALE' and affiliate link.",
+    "score": 100
+  },
+  {
+    "id": "dufPDVxL5Ew",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "cvPltpSpbiE",
+    "status": "Affiliate",
+    "evidence": "Description says 'Please use my link while buying' with Amazon link.",
+    "score": 90
+  },
+  {
+    "id": "hzSRTd6O8Vg",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "zu6-LS9xOcQ",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "kr9po6K3fLw",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "c7WwIXP5T-Q",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "f0ncbtKJ5II",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "p7yXRP2gpcA",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "xDgVnoPCgms",
+    "status": "Sponsored",
+    "evidence": "Description contains discount code 'NIS50' and mentions 'festival Sale is live'.",
+    "score": 100
+  },
+  {
+    "id": "LpZgvtR8JZ8",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "K7VoKICtOn0",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "ebJwbAZau0E",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "EoItPlWHhqE",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "af_-SjwtBD0",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "wTaRMl7HVc4",
+    "status": "Affiliate Spam",
+    "evidence": "Video description is a list of Amazon affiliate links/keywords.",
+    "score": 90
+  },
+  {
+    "id": "TWMirc8nt4k",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "Esqi1DmBeRs",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "HpKbKEdyrH8",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "49k3dKoJ4h0",
+    "status": "Sponsored",
+    "evidence": "Title contains discount code 'XAN20' and mentions 'Shop the Emma Sleep SALE'.",
+    "score": 100
+  },
+  {
+    "id": "cI5NAxzOszw",
+    "status": "Sponsored",
+    "evidence": "Brand collaboration video 'Mithila Palkar x Emma Sleep'.",
+    "score": 100
+  },
+  {
+    "id": "08wrgRN6LXU",
+    "status": "Commercial/Ad",
+    "evidence": "Video from retailer 'EZ Living Interiors' promoting their product collection.",
+    "score": 100
+  },
+  {
+    "id": "GW7K2KS5ckE",
+    "status": "Commercial/Ad",
+    "evidence": "Video from retailer 'EZ Living Interiors' promoting their product collection.",
+    "score": 100
+  },
+  {
+    "id": "zsqaiuWGbfs",
+    "status": "Commercial/Ad",
+    "evidence": "Video from retailer 'Sedlak Interiors' promoting custom sofas.",
+    "score": 100
+  },
+  {
+    "id": "P4FvtM9DK4A",
+    "status": "Likely Affiliate",
+    "evidence": "Review video with 'Top 5' format, likely contains affiliate links in full context.",
+    "score": 60
+  },
+  {
+    "id": "iP93yG4GjJY",
+    "status": "Sponsored",
+    "evidence": "Description contains discount code 'SJSTRUMVD' and mentions 'SHOP EMMA SLEEP's MASSIVE VALENTINES DAY SALE'.",
+    "score": 100
+  },
+  {
+    "id": "8CAFtNqpYHU",
+    "status": "Affiliate",
+    "evidence": "Description contains a shorturl link to the product.",
+    "score": 80
+  },
+  {
+    "id": "Gr-ShBPXzuE",
+    "status": "Likely Sponsored/PR",
+    "evidence": "Unboxing video by Yahoo Australia, likely PR sample.",
+    "score": 60
+  },
+  {
+    "id": "JOjvC8DEAuQ",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "IX8z-im2Xho",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "HONOsH4vKEo",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "p40PqsDRhOo",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "G6nBCwm6J3k",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "t7h15BSQcJI",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "WxRvFShMHgE",
+    "status": "Affiliate",
+    "evidence": "Description contains 'Buy it here' link marked as '(affiliate link)'.",
+    "score": 90
+  },
+  {
+    "id": "j2iZVC4KIi0",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "HWCHegmJvE4",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "9oGwBHPOq-A",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "QiOg8ZnzcIk",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "iV695B4ZtnA",
+    "status": "Likely Sponsored",
+    "evidence": "Title mentions '100days free Trail Guarantee', typical of sponsored influencer content.",
+    "score": 50
+  },
+  {
+    "id": "1TBBQngCdCY",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "SQYDeH6QFNU",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "reJN5a4pWJU",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "4lNYBslCdpc",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "78CsoFQFqr0",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "7Wfim-b4qSo",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "U4CHI_F5BQ4",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "xye2dRnQHOM",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "m2ScX701ylo",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "6jrDT-sZIoU",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "X318J1D0EEc",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "X-cWnf7rDDc",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "ZvIDhMw6AKE",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "CKfMT89lP5o",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "Qxal0pwbb34",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "Ut4WwRaZBwQ",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "5Y4fmMlLC6U",
+    "status": "Commercial/Ad",
+    "evidence": "Video from retailer promoting 'Our Ambassador bed'.",
+    "score": 100
+  },
+  {
+    "id": "ADF3Ml6aDEc",
+    "status": "Sponsored",
+    "evidence": "Description contains discount code 'YTLOUISE10' and affiliate link.",
+    "score": 100
+  },
+  {
+    "id": "ZK_2flyh_P4",
+    "status": "Commercial/Ad",
+    "evidence": "Brand video from Keter promoting their sofa.",
+    "score": 100
+  },
+  {
+    "id": "Bi74RSyY5Ps",
+    "status": "Sponsored",
+    "evidence": "Title contains 'AD', description contains discount code 'KERRYWHELPDALEBD'.",
+    "score": 100
+  },
+  {
+    "id": "pArnda9FEyA",
+    "status": "Sponsored",
+    "evidence": "Description contains discount code 'BEAARBOLEDA'.",
+    "score": 100
+  },
+  {
+    "id": "ofP0GKsCldc",
+    "status": "Commercial/Ad",
+    "evidence": "Furniture store ad for 'meblenorth'.",
+    "score": 100
+  },
+  {
+    "id": "Bgy8RM2EKRw",
+    "status": "Commercial/Ad",
+    "evidence": "Video from retailer 'Priceworth' promoting a sale.",
+    "score": 100
+  },
+  {
+    "id": "nPoA62fghx4",
+    "status": "Commercial/Ad",
+    "evidence": "Video from retailer 'Priceworth' promoting a sale.",
+    "score": 100
+  },
+  {
+    "id": "f2FMdg_pz58",
+    "status": "Commercial/Ad",
+    "evidence": "Video from retailer 'EmmaMason.com' promoting furniture collection.",
+    "score": 100
+  },
+  {
+    "id": "6iyWwxePAeI",
+    "status": "Commercial/Ad",
+    "evidence": "Brand video from 'Pottery Barn Kids'.",
+    "score": 100
+  },
+  {
+    "id": "1HQMMomMqEI",
+    "status": "Affiliate/Review",
+    "evidence": "Review site 'kopkompassen.se' testing product, likely affiliate.",
+    "score": 80
+  },
+  {
+    "id": "H0PY1rfziDE",
+    "status": "Affiliate/Review",
+    "evidence": "Review site 'bedstesovn.dk' with direct product links.",
+    "score": 80
+  },
+  {
+    "id": "okppij_Vov0",
+    "status": "Affiliate",
+    "evidence": "Description explicitly lists 'Affiliate Links'.",
+    "score": 100
+  },
+  {
+    "id": "R_nReNUOyh8",
+    "status": "Commercial/Ad",
+    "evidence": "Video from retailer 'Sleepfast.nl' promoting Emma mattresses.",
+    "score": 100
+  },
+  {
+    "id": "KVhKCHEwzWk",
+    "status": "Affiliate",
+    "evidence": "Description explicitly states links are 'Affiliate-Links'.",
+    "score": 100
+  },
+  {
+    "id": "1o4xvXkkMbY",
+    "status": "Commercial/Ad",
+    "evidence": "Video is a TV commercial ('TV reclame').",
+    "score": 100
+  },
+  {
+    "id": "zUWNFw-WeLg",
+    "status": "Affiliate/Review",
+    "evidence": "Review site 'bedstesovn.dk' with product links.",
+    "score": 80
+  },
+  {
+    "id": "Y3ZeuJVxB7E",
+    "status": "Sponsored",
+    "evidence": "Description contains discount code 'TABBYBELLHOME'.",
+    "score": 100
+  },
+  {
+    "id": "XjBgt4TlxzU",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "9MZHM3NsbTY",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "5a_9D94ppfE",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "bPpMTDf-lXg",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "lTVvMCQwNp0",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "n8jB2NLnY-8",
+    "status": "Sponsored",
+    "evidence": "Description states mattress was provided free of charge ('kostenfrei die Matratze zur Verfügung gestellt').",
+    "score": 80
+  },
+  {
+    "id": "2nbl5w_bcl0",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "eC5yQ27_Dkg",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "XmXm-ggGLfg",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "RuAr5bocqAE",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "1YPtY0LBAOQ",
+    "status": "Sponsored",
+    "evidence": "Video marked as 'Dauerwerbesendung' (Permanent Commercial) and discusses free product offer.",
+    "score": 100
+  },
+  {
+    "id": "QlprlcDqFeE",
+    "status": "Sponsored",
+    "evidence": "Video marked as 'Dauerwerbesendung' (Permanent Commercial).",
+    "score": 100
+  },
+  {
+    "id": "VOFjMbFkJA4",
+    "status": "Sponsored",
+    "evidence": "Description mentions 'Kooperation mit Emma Matratzen' (Cooperation with Emma Mattresses).",
+    "score": 100
+  },
+  {
+    "id": "nzpWBxCynTU",
+    "status": "Affiliate",
+    "evidence": "Description contains Amazon Affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "PvyfLgZmG5M",
+    "status": "Sponsored",
+    "evidence": "Description contains discount code 'Schlafmütze30'.",
+    "score": 100
+  },
+  {
+    "id": "jAFCAQ5QZEU",
+    "status": "Affiliate",
+    "evidence": "Description asks to support by buying via provided links.",
+    "score": 90
+  },
+  {
+    "id": "lloTBHO8D5Y",
+    "status": "Commercial/Ad",
+    "evidence": "Brand channel 'Emma Matratze' explaining their refurbishment process.",
+    "score": 100
+  },
+  {
+    "id": "tpNmOsEA_Kk",
+    "status": "Sponsored",
+    "evidence": "Description contains discount code 'ASWIN60' and states 'This includes Paid Promotion'.",
+    "score": 100
+  },
+  {
+    "id": "UMvR67MmASU",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  },
+  {
+    "id": "wgA0R6JWclo",
+    "status": "Commercial/Ad",
+    "evidence": "Video from furniture store 'Emma's Design'.",
+    "score": 100
+  },
+  {
+    "id": "dAAT6w_sw-k",
+    "status": "Commercial/Ad",
+    "evidence": "Video from 'HUSKY Furniture'.",
+    "score": 100
+  },
+  {
+    "id": "1MVTrQHXzYc",
+    "status": "Affiliate Spam",
+    "evidence": "Description contains 'BUY IT ON SALE' with Amazon affiliate link.",
+    "score": 90
+  },
+  {
+    "id": "byYERz3EReI",
+    "status": "Sponsored",
+    "evidence": "Description contains sponsored link for Swagbucks ('Earn free cash... if you use my link').",
+    "score": 100
+  },
+  {
+    "id": "4kTx3HFk88Q",
+    "status": "Sponsored",
+    "evidence": "Description contains sponsored link for Swagbucks ('Earn free cash... if you use my link').",
+    "score": 100
+  },
+  {
+    "id": "Acq3GhKqLRg",
+    "status": "Commercial/Ad",
+    "evidence": "Description contains sales email and 'If you are interested in our products'.",
+    "score": 100
+  }
+]

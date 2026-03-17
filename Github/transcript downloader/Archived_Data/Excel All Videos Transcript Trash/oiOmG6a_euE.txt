@@ -1,0 +1,544 @@
+0:00 Hello friends, now in this video, this foundation is for January 20, 2026, for example,
+0:12 we will talk about chapter 5, permutations and combination.
+0:17 But in today's video, we will talk about the permutations, in the next video, we will talk about the combination.
+0:24 I will cover the complete chapter in two videos, in today's video, we will target permutations.
+0:31 Permutations or combination, if we have to read this chapter, first we have to prepare a tool, which will help us in understanding this chapter.
+0:42 We need a tool called tool for the chapter's calculation and the name of the tool is Toreal.
+0:48 So what is Toreal? First, this is the material.
+0:52 The material is made from an actor, that means you have to multiply some numbers.
+0:59 And how do we represent this? The size of the material is equal to the size of the material, the size of the material is equal to the size of the material.
+1:41 As I am saying, if we talk about the factorial 5, then the simple solution is that we have to start from 5 to 4, 3, 2, and then multiply from 1 to 1.
+1:55 So, we have to take the number of factorials, which means that we have to start from the size of the material, and write them down to the final number.
+2:03 If we ask you the value of the factorial 5, then you can tell us the value of the factorial.
+2:08 Similarly, if the factorial 7 is 7, then you can write the factorial 7 into 6 into 5 into 4 into 3 into 2 into 1.
+2:18 If you multiply it, then I think it is 0.40, 540, 540, 440.
+2:26 If we break it into 7 into 6, and you can see, we can write the factorial 5 into 5 into 6 into 5 into 4 into 3 into 2 into 1.
+2:46 So, we can write this as well, that we write the number of the 7 into 6, 5, 4, 3, 2, 1.
+2:55 Similarly, we can stop the factorial in the beak.
+3:00 That is, we can adjust the factorial according to our own size.
+3:04 If I am talking about a standard form, then the factorial N is equal to the size of the N, obviously, if the factorial 5 is 5, then the size of the N is equal to 5.
+3:41 Then, you can write N minus 1 after writing N.
+3:45 You can write N minus 2.
+3:47 If the number of the next is not written, then write N minus 3 into factorial.
+3:52 If you write N minus 3 into factorial, then you can write this as the total of the next one.
+4:00 Next, I can write this as well.
+4:05 If you want, you can do this as well.
+4:07 The factorial N is equal to N, then N minus 1.
+4:11 If you write this as the factorial, then the N minus 2 will be equal to N minus 2.
+4:18 If I want to write, then I can write this as the factorial N is equal to N into factorial N minus 1.
+4:26 The factorial N minus is equal to N minus 2.
+4:28 If I want to write as the factorial, then write it as the factorial N minus 1.
+4:37 If you write as the factorial, then write as the factorial N minus 1.
+4:42 So, from this way, you can discuss the definition of the function as the factorial N minus 1.
+4:48 The question which is in the case of ICI study material is a question.
+4:55 We will cover a special example of this question.
+4:58 There is a question which is called ICI study material.
+5:02 It is called Factorial 9 divided by 536.
+5:05 It is very simple.
+5:07 Factorial 9 is 9 into 8 into 7 into 8.
+5:10 You can do this by 9, 8, 7, 6, 5, 4, 3, 2, 1.
+5:16 You multiply it by 6, 5, 4, 3, 2, 1.
+5:19 It will be better if you multiply it by 6.
+5:21 If you have placed the 6, 5, 4, 3, 2, 1, and not the other.
+5:27 It is divided by 6.
+5:29 You will see it from the bottom.
+5:31 You will see it from the bottom.
+5:33 You will have 9 in 3 and multiply it by 9.
+5:36 Another question is the same.
+5:38 Factorial 10 is 10 by Factorial 7.
+5:42 Factorial 10 is 10, 9, 8, 7, 6, 5, 4, 3, 2, 1.
+5:47 You multiply it by 10 into 9 into 8.
+5:52 What else to do?
+5:54 You multiply it by 10 by Factorial 7.
+5:57 It should be with the commons.
+5:59 It should be with the commons.
+6:01 You multiply it by 10, 9, and 8.
+6:05 You can solve it in a very simple way.
+6:08 You can solve it in a very simple way.
+6:11 You can just say it.
+6:14 Another simple question is related to the factorial.
+6:17 If we give a question,
+6:21 Factorial N plus 1 is equal to 30 times of Factorial N minus 1.
+6:28 So you are solving N.
+6:33 You have two ways to solve the object.
+6:38 You can solve it and take it out.
+6:40 The other way is that you can check the option.
+6:45 N is the value of the object.
+6:47 You can see the options here.
+6:49 What is N?
+6:50 This is the value of N.
+6:52 This is the method.
+6:54 The option will be given to you.
+6:56 You can choose the value of N.
+7:00 You can see that I have already answered the first one.
+7:03 If you have a 5,
+7:05 if you have a 5,
+7:07 then this is the answer.
+7:09 If you have a 5,
+7:12 then this is the option.
+7:15 This is Factorial 6.
+7:18 You can see the value of Factorial 6.
+7:21 If you have a 6,
+7:23 then this is Factorial 4.
+7:25 I have found a hint from the right side.
+7:27 I can tell you the difference between the two.
+7:30 The total is a 6 to 5.
+7:33 So the total is 6 to 5.
+7:36 So the total is 6 to 5.
+7:39 So you can also save time.
+7:42 I will solve the details and give you time.
+7:47 I will give you all the answers.
+7:50 I will give you all the answers.
+7:53 I will give you all the answers.
+7:56 I will give you all the solutions.
+7:59 I will give you all the solutions.
+8:02 You can also have them.
+8:06 The important thing is the answer.
+8:11 It is a very basic thing.
+8:14 You may not have to understand the Factorial 5.
+8:18 This is a positive hint.
+9:20 You can search in Google or whatever you want to get.
+9:27 We have some limitations.
+9:29 We have to cover all the details in a hour's video.
+9:32 We can't find any details in this video.
+9:35 We have to know about it for a long time.
+9:39 If you want to know your curiosity,
+9:44 then definitely search after the exam.
+9:47 I will tell you about it.
+9:49 But don't forget to watch this video.
+9:51 It is called a virtual zero.
+9:55 If you know that it is a virtual zero,
+9:58 then you will not get a negative or a fractional value.
+10:03 Let's see how to get back to the first part.
+10:06 We will come to the permutation topic.
+10:09 What does permutation mean?
+10:14 If you say Hindi Ram, then it means Kramachal.
+10:18 I will tell you about it.
+10:20 It can explain the Hindi name better.
+10:22 English-media-mala-stwend means Kram.
+10:26 We are also learning English-media.
+10:28 We are not able to understand English-media.
+10:30 But this is not English.
+10:32 It means Kram is the order.
+10:34 It means sequence.
+10:36 As you know, I have three strands.
+10:38 One is Kram B and the other is Kram C.
+10:40 If I put three strands,
+10:42 and I say that you can keep your sequence in a way.
+10:46 It means that you can keep your sequence in a way.
+10:48 That's the permutation.
+10:52 You can say that you can keep CB and SAB.
+10:54 You can keep BAC and SAB.
+10:56 You can keep BCA and SAB.
+10:58 You can keep TAB and SAB.
+11:00 You can keep TAB and SAB.
+11:02 So, in this way,
+11:04 we will get the sequence in different ways.
+11:08 The sequence is so much that we can keep the sequence in a way.
+11:12 If we say that
+11:14 there are three students, A, B and C names.
+11:16 They can arrange them in a way that way.
+11:18 So, this permutation will be very difficult.
+11:20 And they are talking about their arrangement and sequence.
+11:24 It is really good.
+11:26 It is a basic permutation.
+11:28 It is just a combination.
+11:30 There is a difference between sequence matter.
+11:32 There is a difference between pairing or grouping.
+11:36 So, as I say,
+11:38 I am wearing white color shirt and black color pants.
+11:42 So, you will say that it is a combination of black and white.
+11:44 So,
+11:46 when I will study a combination,
+11:48 then you will get a better English name.
+11:50 A combination.
+11:52 It is a combination of Hindi names.
+11:54 Okay.
+11:56 Now, let's come to our question.
+11:58 As I have written a question,
+12:00 I will show you the study material of this sort of a solid example.
+12:04 I am taking this study material and taking it in the whole revision video.
+12:06 So, if I say that I am taking this study,
+12:08 how many,
+12:10 how many,
+12:12 three letter words,
+12:14 NB form from the letters of the word,
+12:16 the word will be given to you.
+12:18 Suppose, you have given a word,
+12:20 square, sq, ua, r e.
+12:22 So,
+12:24 the spelling of this is understood by the Dhan.
+12:32 You see, in this total,
+12:34 there are two letters,
+12:36 three, four, five, six.
+12:38 But, in the question, I have written a question,
+12:40 I am not writing a question, I am telling you,
+12:42 listen carefully.
+12:44 How many three letter words can be found?
+12:46 Three letter words, first,
+12:48 there are six letters,
+12:50 you will have to use them.
+12:52 You cannot use them.
+12:54 There are six letters.
+12:56 There are three different words.
+12:58 So, as I said,
+13:00 there are ABC,
+13:02 there are six letters,
+13:04 you can use them.
+13:06 You can use them.
+13:08 Now, if I change their sequence,
+13:10 they will change the sequence of the word.
+13:12 It will make a new word.
+13:14 It can make a new word.
+13:16 It can make a new word.
+13:18 So, first of all,
+13:20 there is no use of six letters.
+13:22 If I had to use six letters,
+13:24 then, if I have to use six letters,
+13:26 then, I have to use six letters.
+13:28 I have to write a question,
+13:30 I have already read it.
+13:32 If you have a blank,
+13:34 then, you can read it.
+13:36 So, don't watch the revision video.
+13:38 On YouTube,
+13:40 or on some of our videos,
+13:42 the revision video of any teacher's revision,
+13:44 you already know the basic things.
+13:46 And we are finishing it.
+13:50 And we are doing it.
+13:52 We are doing it.
+13:54 Now, we will say,
+13:56 I don't know the basic things.
+13:58 So, you will have to watch the regular class video.
+14:02 I will tell you about six p6.
+14:04 This is 5.6.
+14:06 Here, there were three A, B, C.
+14:10 I said that I have used three.
+14:12 I have made a different word about the sequence.
+14:14 So, I could have said 5.3.
+14:16 And I said 3.3.
+14:18 I have 3.2.1.
+14:20 6.7.
+14:22 6.7.
+14:24 If I have to use six in the square word,
+14:26 I will write 6 p6.
+14:28 But, if I have to use any team here,
+14:30 I will write 6 p3.
+14:32 And 6 p3 means,
+14:34 if I am going to tell you about the short calculation,
+14:36 I will write 6 p3.
+14:38 I will write 6 p3.
+14:40 I mean, I will write 6 p3.
+14:42 I will write 5 p3.
+14:44 I will answer your one-quad.
+14:48 Okay?
+14:50 And,
+14:52 I will write this word in the square.
+14:54 I will tell you in the square.
+14:56 I will tell you that I have made a different word of 4 letters.
+15:00 If I have to change the sequence of 6 letters,
+15:04 I will write 6 p4.
+15:06 I have made a different word of 5 letters,
+15:08 I have made a different word of 6 p5.
+15:12 I have to write 6 p6.
+15:14 I have to write 6 p6.
+15:16 And, 6 p6 means,
+15:18 I will write 6 p6.
+15:20 If I have to write 6 p6,
+15:22 I will read the byte in that case.
+15:24 In this, we have a total element in which we have to use R element in n.
+15:31 It is true that n is the big or the big part of the element.
+15:38 If you have 5 elements, then you can use 5.
+15:42 Or you can use 5.
+15:44 You can use 4 or 5.
+15:46 You can use 3 or 5.
+15:48 You can use 2 or 5.
+15:50 You can use 0 or 5.
+15:53 So, one of the most simple conditions is that n is the big part of the formula.
+15:57 Today, the cases are more than that.
+16:00 This is not the biggest.
+16:02 Now, n is the big part of the formula.
+16:04 Actually, the factorial n upon factorial n minus R.
+16:07 So, if I take this 6p3, if I take it from formula,
+16:11 So, if you take it from formula, then you take it from formula.
+16:15 So, what will happen here?
+16:17 6 will go.
+16:18 And the r will go from 3 to 3.
+16:21 This will go from 5 to 6 upon factorial 6 minus 3.
+16:25 So, the factorial will go from 6 to 6.
+16:30 And the factorial will go from 6 to 3.
+16:37 Now, this is the 6p3.
+16:40 The factorial will go from 6 to 5 into 4 into factorial 3.
+16:46 The factorial will go from 5 to 4 into 3.
+16:50 So, you have to calculate the factorial by 6 into 5 into 4.
+16:55 This is the 3p3.
+16:57 Okay?
+17:00 If you calculate the factorial by 6 into 4 into 3,
+17:03 Then you have to calculate the factorial by 6 into 4 into 4 into 4 into 4 into 4 into 5 into 4 into 4 into 5 into 4.
+17:06 If you have to solve this factorial, then the formula will go from here.
+17:11 And you take it from the formula.
+17:13 So, you won't need to solve the entire thing.
+17:16 If you calculate 6p3, then you can calculate the 4 into 6 into 5 into 5 into 4.
+17:19 And you can calculate the Mystery number by once this metaphor for example.
+17:22 val at dir readyg 10 is 12 p4.
+17:25 You don't need to do the formulas.
+17:26 You make all the equal inductive formed into N,
+17:28 You make all 10.
+17:30 you are not needed to compete between numbers 24 to 6.
+17:34 Now, seriously!
+17:35 You start about 16 year olds.
+17:37 You have to opt for 12 to start the fourth time in 16 year olds.
+18:09 So, this is the 5th person and we have to put them in line.
+18:16 Now, we have A, B, E, D and E. We have to do this.
+18:21 Now, we have to change their sequence.
+18:24 How many different ways of changing the sequence?
+18:27 So, if these 5 people have to change their sequence.
+18:31 How many different ways can they change their position?
+18:35 The 5 people are passing.
+18:37 What would happen with 90 words in 5 p5?
+18:48 How would this practice has a changing effect?
+18:53 All these 5, P, F, P5 are equal to doubling.
+18:56 Also, this technical practice has to be な.
+19:00 If you re aan act like this for 5 and its 5 times, we talk correctly.
+19:10 Because of patient change in this way it can automatically change what you like.
+19:20 Like if we re aan act like this, it can meet other positive thoughts of those already launched over time.
+19:30 We have to award the first and third prizes to be awarded at an engineering fair in which 13 exhibits have been entered.
+19:43 So, we have to give the total of 13 prizes to the total, but we have to give the award to someone.
+19:50 You can understand how many different ways can the prizes be awarded?
+19:55 How many prizes can be given? Because the prize is only 3.
+19:58 And the prize that is available is 13.
+20:08 So, everyone can't get the prize. Some people will start the competition and they will get the prize.
+20:14 You can get the prize for 3 people. For example, you can get the prize for the prize.
+20:57 You can get the prize for the prize for the prize.
+21:04 If you have the prize for the prize, you can get the prize for the prize.
+21:11 If you have the prize for the prize, you can get the prize for the prize.
+21:18 You can get the prize for the prize for the prize.
+21:59 You can get the prize for the prize for the prize.
+22:06 If you have the prize for the prize, you can get the prize for the prize.
+22:17 You can get the prize for the prize for the prize.
+22:27 You can get the prize for the prize.
+22:37 You can get the prize for the prize for the prize.
+22:45 You can get the prize for the prize for the prize.
+22:55 You can get the prize for the prize.
+23:05 You can get the prize for the prize.
+23:15 If you have the prize for the prize, you can get the prize for the prize.
+23:25 You can get the prize for the prize.
+23:35 You can get the prize for the prize.
+23:43 You can get the prize for the prize.
+23:53 You can get the prize for the prize.
+24:33 The prize for the prize for the prize.
+24:43 The prize for the prize.
+24:53 The prize for the prize.
+25:03 You can get the prize for the prize.
+25:13 The prize for the prize.
+25:23 You can get the prize for the prize.
+25:33 The prize for the prize.
+25:43 The prize for the prize.
+25:53 The prize for the prize.
+26:03 The prize for the prize.
+26:13 The prize for the prize.
+26:23 You can get the prize for the prize.
+26:33 You can get the prize for the prize.
+26:43 The prize for the prize.
+27:03 The prize for the prize.
+27:13 The prize for the prize.
+27:23 The prize for the prize.
+27:53 The prize for the prize.
+28:03 The prize for the prize.
+28:13 The prize for the prize.
+28:23 The prize for the prize.
+28:33 The prize for the prize.
+28:43 The prize for the prize.
+28:53 The prize for the prize.
+29:03 The prize for the prize.
+29:13 The prize for the prize.
+29:43 The prize for the prize.
+29:53 The prize for the prize.
+30:03 The prize for the prize.
+30:13 The prize for the prize.
+30:23 The prize for the prize.
+30:33 The prize for the prize.
+30:43 The prize for the prize.
+30:53 The prize for the prize.
+31:01 The prize for the prize.
+31:11 The prize.
+31:21 The prize.
+31:29 The prize.
+31:39 The prize.
+31:49 The prize.
+31:59 The prize.
+32:09 The prize.
+32:19 The prize.
+32:29 The prize.
+32:39 The prize.
+32:49 The prize.
+32:59 The prize.
+33:09 The prize.
+33:19 The prize.
+33:29 The prize.
+33:39 The prize.
+33:49 The prize.
+33:59 The prize.
+34:09 The prize.
+34:19 The prize.
+34:29 The prize.
+34:39 The prize.
+34:49 The prize.
+34:59 The prize.
+35:09 The prize.
+35:19 The prize.
+35:29 The prize.
+35:39 The prize.
+35:49 The prize.
+35:59 The prize.
+36:09 The prize.
+36:19 The prize.
+36:29 The prize.
+36:39 The prize.
+36:49 The prize.
+36:59 The prize.
+37:09 The prize.
+37:19 The prize.
+37:29 The prize.
+37:39 The prize.
+37:49 The prize.
+37:59 The prize.
+38:09 The prize.
+38:17 The prize.
+38:27 The prize.
+38:37 The prize.
+38:47 The prize.
+38:57 The prize.
+39:07 The prize.
+39:17 The prize.
+39:27 The prize.
+39:37 The prize.
+39:47 The prize.
+39:55 The prize.
+40:17 The prize.
+40:27 The prize.
+40:37 The prize.
+40:47 The prize.
+40:57 The prize.
+41:07 The prize.
+41:17 The prize.
+41:27 The prize.
+41:37 The prize.
+41:47 The prize.
+41:57 The prize.
+42:07 The prize.
+42:17 The prize.
+42:27 The prize.
+42:37 The prize.
+42:47 The prize.
+42:57 The prize.
+43:07 The prize.
+43:17 The prize.
+43:27 The prize.
+43:37 The prize.
+43:47 The prize.
+43:57 The prize.
+44:07 The prize.
+44:17 The prize.
+44:27 The prize.
+44:37 The prize.
+44:57 The prize.
+45:07 The prize.
+45:17 The prize.
+45:37 The prize.
+45:47 The prize.
+45:57 The prize.
+46:07 The prize.
+46:17 The prize.
+46:27 The prize.
+46:37 The prize.
+46:47 The prize.
+46:57 The prize.
+47:07 The prize.
+47:17 The prize.
+47:27 The prize.
+47:37 The prize.
+47:47 The prize.
+47:57 The prize.
+48:07 The prize.
+48:17 The prize.
+48:27 The prize.
+48:37 The prize.
+48:47 The prize.
+48:57 The prize.
+49:07 The prize.
+49:17 The prize.
+49:27 The prize.
+49:37 The prize.
+49:47 The prize.
+49:57 The prize.
+50:07 The prize.
+50:17 The prize.
+50:27 The prize.
+50:37 The prize.
+50:47 The prize.
+50:57 The prize.
+51:07 The prize.
+51:17 The prize.
+51:27 The prize.
+51:37 The prize.
+51:47 The prize.
+51:57 The prize.
+52:07 The prize.
+52:17 The prize.
+52:27 The prize.
+52:37 The prize.
+52:57 The prize.
+53:07 The prize.
+53:17 The prize.
+53:27 The prize.
+53:37 The prize.
+53:47 The prize.
+53:57 The prize.
+54:07 The prize.
+54:17 The prize.
+54:27 The prize.
+54:37 The prize.
+54:47 The prize.
+54:57 The prize.
+55:07 The prize.
+55:17 The prize.
+55:27 The prize.
+55:37 The prize.
+55:47 The prize.
+55:57 The prize.
+56:07 The prize.
+56:17 The prize.
+56:27 The prize.
+56:37 The prize.
+56:47 The prize.
+56:57 The prize.
+57:05 The prize.
+57:15 The prize.
+57:25 The prize.
+57:35 The prize.
+57:45 The prize.
+57:55 The prize.
+58:05 The prize.
+58:15 The prize.
+58:25 The prize.
+58:35 The prize.
+58:45 The prize.
+58:55 The prize.
+59:05 The prize.
+59:15 The prize.
+59:25 The prize.
+59:35 The prize.
+59:45 The prize.
+59:55 The prize.
+60:05 The prize.
+60:15 The prize.
+60:25 The prize.
+60:35 The prize.
+60:45 The prize.
+60:55 The prize.
+61:05 The prize.
+61:15 The prize.
+61:25 The prize.
+61:35 The prize.

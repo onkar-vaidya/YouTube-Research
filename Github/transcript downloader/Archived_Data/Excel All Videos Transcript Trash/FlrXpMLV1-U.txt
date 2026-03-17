@@ -1,0 +1,932 @@
+0:00 Hello friends, in this video we will review the Cauchy chapter
+0:07 of the exam oriented and we are going to review the study material based on it.
+0:13 First of all, we will understand the performance of Cauchy's
+0:18 and the items in this will discuss it and then we will solve all the practical questions of the study.
+0:24 Let's start with Cauchy's performance.
+0:30 First of all, Cauchy's manufacturing entity is a particular period.
+0:40 It can be a month, quarter or even a year.
+0:44 First of all, it is a direct material from the consumer,
+0:47 it is called raw material cost.
+0:49 Its formula is opening stock plus purchases minus closing stock.
+0:54 There is another thing that we will discuss about it now.
+0:58 Then it is connected to the direct labour cost and then it is connected to the direct expense.
+1:03 The sum of all these items is called the prime cost.
+1:07 I am assuming that you have read this video once and this is just an exam oriented revision.
+1:13 Now the raw material of the direct material is called the production of the work that is used in the production of the work.
+1:19 Its cost is there.
+1:20 In direct expense, royalty, power and fuel, all these things are used.
+1:25 Now you have read all these things.
+1:27 But the exam oriented revision is also doing.
+1:30 After that, in the prime cost, the end-aerex expenses are added in the factory overhead.
+1:37 So we will reach the gross factory cost.
+1:40 In the gross factory cost, we have to do the opening stock of work in progress,
+1:44 to minus closing stock of work in progress.
+1:46 We have reached the net factory cost.
+1:49 In the net factory cost, we add QRAP, E++ and S, which is minus.
+1:57 Q means quality control cost, R means research and development cost,
+2:03 A means administrative overhead but related to production.
+2:10 And P means primary packing.
+2:13 All these things are added and the recovery of the scrap or byproducts,
+2:19 or any miscellaneous income, we do it.
+2:22 We reach the cost of production from the plus to the plus.
+2:27 In the product, which is produced in this particular period, in its cost.
+2:32 In this, the cost of opening stock of goods is added and the closing stock of goods is added.
+2:41 So we reach the cost of goods sold.
+2:44 In other words, the cost of the sale in this particular period is added.
+2:48 In that, the general nature of the administrative overhead,
+2:52 marketing overhead, which we call selling overhead, distribution overhead,
+2:57 we reach the cost of sales from them.
+3:01 Now, let's ask one thing, which comes in the unit points,
+3:07 I will discuss all these points.
+3:10 There are no such items that are not in the cost sheet.
+3:14 There is no cost in the abnormal cost.
+3:18 Like cost pertaining to COVID or cost associated with employees due to sudden lockdown
+3:26 or some of the government's subsidies or some other income,
+3:32 profit or loss on sale of investment, asset, etc.
+3:36 There is no cost sheet in any of the penalty, fine, damage, damage,
+3:40 this is not in the cost sheet.
+3:42 I will give you some more examples.
+3:45 Income tax is never in the cost sheet.
+3:48 There is no cost of donation.
+3:51 Now, there is no cost of interest on loan.
+3:58 There is no cost of cash discount.
+4:04 There is no cost in the cost sheet.
+4:11 This is not the cost sheet.
+4:16 This is the interest in other finance costs.
+4:22 Now, we will review another concept,
+4:26 what items are in the headings of the concomitant?
+4:29 This is very important.
+4:31 First item, what is in the raw material consumed?
+4:36 How is this direct material cost calculated?
+4:39 Opening stock plus purchases minus closing stock is equal to raw material consumed.
+4:46 The raw material is collected in the cost of raw material.
+4:50 It is freight inward insurance directly attributable to procurement.
+4:57 If we are trying to purchase raw material,
+5:02 we can only purchase raw material from the supplier's place
+5:09 to the premium.
+5:12 The premium is the raw material in the cost of purchase.
+5:16 Trade discount is deducted.
+5:19 Rebates deducted.
+5:21 If we are paying for a tax or a GST,
+5:26 and we are not going to get credit, we are going to add raw material cost.
+5:33 Now, we will talk about employee cost labor cost.
+5:38 What is the good thing about this?
+5:40 We will come from the villages and sell.
+5:43 Over time, we will come from the villages,
+5:46 bonus or ex-gratio agreement.
+5:49 Employers who contribute to the welfare funds,
+5:53 or similar funds, will also be able to purchase this.
+5:57 If we get other benefits,
+6:00 such as medical benefits, subsidized food,
+6:03 leave travel, concession, retirement benefits,
+6:06 if we are giving away our factory,
+6:09 then this is the direct cost of the company.
+6:12 The most interesting thing is direct expense.
+6:14 We will buy it in which we will buy it.
+6:16 It is the cost of utility such as power and fuel,
+6:19 royalty, higher charges paid for specific equipment,
+6:24 fees for technical assistance,
+6:27 molds, patterns or patents cost,
+6:31 product specific designing or drawing-key cost,
+6:34 product specific software cost,
+6:37 or any other expense,
+6:40 which is a particular product or service directly attributable.
+6:45 This is the description of our prime cost.
+6:49 What is in factory or rate?
+6:50 Let us look at its list.
+6:51 In the practical questions of the entire chapter,
+6:53 this is the only knowledge that will work.
+6:55 Consumables, stores and spares,
+6:58 depreciation of plant and machinery,
+7:00 leads rent of production assets,
+7:02 that is, our production assets,
+7:04 machinery, all the rights,
+7:06 that we will get all the points in the question.
+7:08 Repair and maintenance of plant and machinery,
+7:10 factory building, indirect employee cost,
+7:13 relating to production activity,
+7:15 drawing and designing cost,
+7:17 drawing and designing department cost.
+7:19 If it was a specific word,
+7:21 if it was a specific word,
+7:23 if it was a specific product specific,
+7:25 drawing and designing cost,
+7:27 product specific,
+7:28 direct expense would be added.
+7:29 If it is a drawing and designing department,
+7:31 then factory would be ready.
+7:32 Insurance of plant and machinery,
+7:34 factory buildings, stock of raw material and WIP.
+7:37 This point is also a comment.
+7:39 There are two types of insurance.
+7:41 One raw material is the time for procuring and insurance.
+7:44 The one raw material is in the cost of raw material.
+7:46 And the stock of raw material is in our gooddowns.
+7:49 The other one is insurance.
+7:51 The insurance premium will be in factory or rate.
+7:55 Jigs, fixtures and tools cost.
+7:59 Tool room, engineering and maintenance department,
+8:01 cost or pollution control,
+8:03 related cost will be in factory or rate.
+8:05 Let's talk about this.
+8:07 What is in the AOH?
+8:09 This AOH is a general nature.
+8:11 The cost of goods sold is in the past.
+8:13 Depreciation and maintenance of building for nature.
+8:16 Celery of administrative employees and accountants,
+8:20 directors and secretaries,
+8:22 rent rates, insurance,
+8:24 lighting office expense,
+8:26 printing stationery cost,
+8:29 office supply cost,
+8:31 legal charges, audit fees,
+8:33 corporate office expense,
+8:35 directors fees,
+8:36 remineration and commission and meeting expense.
+8:39 All the points should be taken care of.
+8:41 All the admin costs are in business.
+8:43 What is in selling overhead?
+8:45 The product or service related to sale costs are in selling overhead.
+8:50 Like the salary and bridges related to sales department,
+8:54 rent depreciation, maintenance and other cost relating to sales department,
+9:00 advertisement, website for online sales, market research.
+9:05 And then secondary packing,
+9:10 which is available on the product,
+9:13 is also selling in distribution overhead.
+9:15 Now, in distribution overhead,
+9:18 wages of employees engaged in distribution of goods,
+9:22 transportation and insurance cost relating to distribution
+9:26 and depreciation hiring charges of distribution vehicle,
+9:31 delivery vehicle.
+9:33 And then also, in distribution overhead.
+9:36 Now, friends, we will take care of practical questions of this topic.
+9:40 Study meds,
+9:42 will take care of illustration 1.
+9:47 The following data relates to manufacture of standard product
+9:50 during the month of April,
+9:52 has been a month's cost sheet.
+9:55 Now, you see, it is only raw material word.
+9:58 It has no opening stock word,
+10:00 no purchase, no closing stock.
+10:02 So, it is considered raw material consumer,
+10:05 we will post it in the cost sheet.
+10:07 See this.
+10:08 This raw material is considered raw material,
+10:11 it is written directly as a number.
+10:13 So, the second item of the offer is the second item.
+10:15 So, this is the direct purchase.
+10:17 About direct expense, there is no information about it.
+10:20 So, it is a prime cost.
+10:24 The next data is,
+10:26 machine hours worth 10,000 hours.
+10:29 That is, in one month,
+10:31 it is 10,000 hours machine work.
+10:33 Now, this data is given by machine hour rate 8 rupees per hour.
+10:37 What does it mean?
+10:38 I am telling you.
+10:39 It means that if a machine hour factory work,
+10:43 a machine work in a complete factory,
+10:46 then, overhead income in the company of AAD.
+10:51 This is the meaning of this line.
+10:53 Machine hour rate 8 rupees.
+10:56 If a machine takes 1 hour,
+10:58 then, it will be a factory overhead income.
+11:00 And in April,
+11:02 it is a machine hour work in 10,000 hours.
+11:04 So, every hour, it will be a factory overhead income.
+11:06 So, it will be a factory overhead income in 10,000 hours.
+11:10 So, in the prime cost,
+11:12 it will be a factory overhead income.
+11:14 It will be a factory overhead income in 10,000 hours.
+11:16 This is the price.
+11:18 Now, this amount.
+11:20 It should have been a gross factory cost.
+11:23 But,
+11:24 it is not an opening closing WIP.
+11:26 So, this cost, this gross factory
+11:28 has become a net factory cost with a cost of 7,7 cents.
+11:30 And there is no QRP of a company in this issue.
+11:34 Quality control, research and development,
+11:37 administration, overhead rating to production,
+11:39 primary, packing, scrap.
+11:41 So, this net factory cost of a cost of production is also made.
+11:45 Now, in your answer,
+11:46 it is called a cost of production.
+11:48 It is 3,000,000.
+11:49 Next, buy this,
+11:51 buy this,
+11:52 this is your admin overhead,
+11:55 administration overhead,
+11:56 35,000 rupees.
+11:58 It is written in the bracket in general.
+12:00 So, this cost of production is made after the cost of goods sold.
+12:04 And selling overhead for 5 rupees is made after the cost of goods sold.
+12:08 Now, this question is produced by units.
+12:11 It is given 4,000 units.
+12:13 And units sold 3600 units.
+12:16 It means that the 400 units that are closed stock.
+12:20 So, what do we have to do in such questions?
+12:23 This cost of production is the cost of the produced units.
+12:28 That is, the cost of 4,000 units.
+12:31 In this, we have to decide the value of the stock that is not closed.
+12:35 We have to decide the value of the stock that is not closed.
+12:38 So, how do we do the value of the closing stock of the finished goods?
+12:41 It is a formula.
+12:42 We divide the cost of production by the production quantity.
+12:47 And multiply it by the closing stock quantity.
+12:50 So, you have to divide the cost of 3,500,000 in the cost of production.
+12:55 You will divide it by the cost of 4,000 units and multiply it by the cost of 400 units.
+13:00 So, this value of the stock will be 35,000.
+13:02 So, the value of the closing stock of 35,000 is the value of 3,500,000.
+13:06 So, the value of the sold units will be 35,600,000.
+13:11 This is called the cost of goods sold.
+13:15 And in that, you have to add the total of 35,000 in the admin overhead.
+13:21 This is called the selling overhead.
+13:24 It is written that it is written as 5 rupees per unit.
+13:26 Sometimes, selling overhead is given in the unit.
+13:29 So, it is written as the sale quantity.
+13:32 So, if you multiply it by the cost of goods sold by the cost of 5 rupees to 3600 units,
+13:36 then this will be 18,000 amount.
+13:38 So, in the cost of goods sold,
+13:41 you will have to add the sale overhead in the AOMG and sell it.
+13:44 Or, you will have to add the cost of sales.
+13:46 This is your illustration.
+13:49 Two things are asked.
+13:50 For the cost of a unit, you will have to divide it by the cost of 3,600,000 in the cost of a unit.
+13:56 And for the profit, you will have to write the sales for the profit.
+14:00 So, the selling price is 25,000 in the unit.
+14:02 And the sale quantity is 3600.
+14:04 So, you will have to do 3600 into 125.
+14:07 You will have to find out the sale of the unit.
+14:09 The sale will be 4,500 and the cost of sales will be minused.
+14:13 So, the profit will be minused.
+14:15 Similarly, the illustration will be divided into two.
+14:18 This is also a basic question.
+14:20 The following information has been obtained from the records of ABC Corporation for the year for the month June.
+14:27 The first June is the date of June 30th.
+14:31 This is the opening stock and closing stock of raw material.
+14:35 So, you know in the performance, raw material will be done in the consumption.
+14:39 The cost of work in progress is opening.
+14:43 This is also a plus minus in the growth factory.
+14:47 This is the cost of stock of finish goods.
+14:52 The opening and closing are the cost of production and minus.
+14:57 This is the purchase of raw material during the year.
+15:01 So, the raw material will be done in the time of the time of the month.
+15:05 The spade is directly labored.
+15:09 The factory overhead is done after the purchase of the train costs.
+15:13 The admin overhead bracket is written related to production.
+15:17 This is the one that is plus in the cost of the new factory.
+15:21 QRAP is the A friend.
+15:24 This is not general nature.
+15:26 This is the one that is plus in the factory cost.
+15:29 The selling overhead is given to 25,000 directs.
+15:33 This is the cost of goods sold.
+15:35 And the sales are given.
+15:37 So, you have to make a basic cost sheet.
+15:39 So, let's go with the answer.
+15:41 This is the one that comes with raw material.
+15:43 This is the opening stock, closing stock and purchase.
+15:47 So, the opening stock plus purchase minus the closing stock will be consumed.
+15:53 Then, the direct labor will be available in the performance.
+15:57 This is the cost of the new factory.
+15:59 There is no information about direct expense in the question.
+16:01 But these two will become prime costs.
+16:05 The factory overhead is given to you after the first month.
+16:09 You have to take this for a week.
+16:11 The factory overhead is given to you after the first month.
+16:15 After the first month, the opening will be plus in the opening.
+16:19 And the closing will be minus in the closing.
+16:23 This is the net growth factory cost.
+16:27 It is also a opening wapp plus, closing wapp minus.
+16:29 It is a net factory cost.
+16:31 After the net factory cost, the number of QRP is increasing.
+16:35 QRP is only in A via the overhead.
+16:37 The production will be available in the next month.
+16:41 So, 50,000 directs should be added here.
+16:43 Now, where is the production of the cost?
+16:47 So, this is the cost of production.
+16:49 It is given to you after the opening stock of finished goods plus.
+16:53 The closing stock of finished goods minus.
+16:55 The price is given.
+16:57 So, you have reached the cost of goods sold.
+16:59 After the cost of goods sold, the only item I got is the question.
+17:01 What is selling over it?
+17:03 So, selling over it is 25,000.
+17:07 The cost of sales is 8,800,000.
+17:09 And the sales were given to you after the opening.
+17:11 So, profit has come.
+17:13 You have to balance it.
+17:15 This is question number 2.
+17:17 Very easy basic question.
+17:19 Next question conceptually is very important.
+17:23 This question is important to me.
+17:25 You have to understand that in this question,
+17:27 some 30 items were given.
+17:29 More than 30.
+17:31 Where will the items in which items are given to you?
+17:35 This question will be the best device for us.
+17:37 First of all, let's start.
+17:41 It is a cost sheet of 1 year.
+17:43 Or else, it will be given to you.
+17:45 The raw material is made on the market.
+17:47 This raw material is consumed at the time of the market.
+17:49 It will be plus.
+17:51 The GST is given above.
+17:55 It is given to you.
+17:57 It is given to you.
+17:59 So, when GST is given,
+18:01 you have to check whether you are getting credit.
+18:03 If you are getting credit,
+18:05 then you will get the money back.
+18:07 So, in such a case, you ignore the GST.
+18:10 And if you are not getting credit,
+18:13 then we will leave it in the raw material cost.
+18:15 So, this is written as eligible for input tax credit.
+18:18 That is why we will ignore it.
+18:20 The freight inward is placed at the time of purchasing the raw material.
+18:26 That is why we will place it in the consumer.
+18:29 Vigia speed to factory worker means direct labour.
+18:33 Contribution to employees,
+18:37 provident fund and ESIC,
+18:39 will also be added in direct labour.
+18:41 The assumption is that it is for the benefit of employees.
+18:45 Production bonus paid to factory worker.
+18:47 This is also for the benefit of employees.
+18:49 That is why we will place it in direct labour.
+18:52 Royalty paid for production is in direct expense list.
+18:56 First of all, the conceptual revision started in class.
+19:00 Amount paid for power and fuel.
+19:02 This is also the expense of utilities.
+19:05 This is also the expense of direct.
+19:08 Then, Amount paid for molds and patterns.
+19:11 This is also a direct expense.
+19:13 But pay attention to it.
+19:14 It is a expense of Rs. 8,96,000.
+19:17 And it will take 2 years.
+19:19 So, it should be spent for 1 year.
+19:21 So, it should be divided by 2.
+19:23 This is also a direct expense.
+19:25 But, it should be divided by 2.
+19:27 Don't forget.
+19:28 Job charges paid to job workers.
+19:30 This is also a direct expense.
+19:32 That means, this work is done by someone outside.
+19:36 It is involved by someone outside.
+19:39 It is involved by someone else.
+19:41 Through that, you have made this product.
+19:43 But, because they are not far away from you,
+19:45 then it is not in direct labour.
+19:47 It is in direct expense.
+19:48 Stores and spares consume factory overhead.
+19:52 Our list was in.
+19:53 Depreciation is an indirect expense.
+19:56 That is, overhead.
+19:58 The depreciation of factory building will be made of factory overhead.
+20:01 AOH, administration overhead, general nature.
+20:05 Plant and machinery will be made of factory overhead.
+20:08 Delivery will be made of selling and distribution overhead.
+20:11 Sellery paid to supervisor.
+20:14 Supervisor is the product that is not made of.
+20:17 And, the salary will never be direct expense.
+20:20 The salary overhead is.
+20:21 And, the supervisor is the supervisor of factory overhead.
+20:24 That is why, this is the factory overhead.
+20:27 Repair maintenance is always overhead.
+20:30 Plant and machinery is related to factory overhead.
+20:33 Sales office building is related to selling and distribution overhead.
+20:37 Vehicles used by directors are in the form of administrative overhead.
+20:42 Because, the director also gives benefit to that.
+20:45 That administration overhead is in general.
+20:47 Insurance premium is overhead.
+20:50 If plant and machinery is related, then factory overhead.
+20:54 Factory building is related to factory overhead.
+20:57 If raw material and WAP stock is of stock, then factory overhead will be.
+21:02 Next item.
+21:04 Expense paid for quality control check.
+21:06 So, this QRAAP, which is our list.
+21:09 QRAAP, which is made of net factory cost.
+21:13 That is, QRAAP.
+21:15 Sellery paid to quality control check staff.
+21:18 This is the same treatment. QRAAP is Q.
+21:21 Research and development cost.
+21:24 QRAAP is R.
+21:26 All these net factory costs will be in the process.
+21:29 Expense paid for pollution control.
+21:31 And engineering and maintenance, this is the factory overhead.
+21:35 Expense paid for administration of factory work.
+21:38 Very important. This item confuses.
+21:41 Administration of factory work.
+21:43 This is the QRAAP, which is A.
+21:47 Administrative overhead relating to production.
+21:51 Sellery paid to functional managers.
+21:53 This is the heading.
+21:54 It is the head of functional managers.
+21:56 It is the head of three types.
+21:58 The sales and marketing work.
+22:00 This is the selling and distribution overhead.
+22:02 Finance and accounts.
+22:04 Administrative overhead general.
+22:06 Production control.
+22:07 Very important.
+22:08 These are the students confused.
+22:10 This treatment will be.
+22:12 AOH relating to production.
+22:14 That is, QRAAP is A.
+22:16 Both.
+22:17 20 second point.
+22:20 Sellery paid to general manager.
+22:23 All the work.
+22:24 That is why AOH general.
+22:26 Packing cost paid for primary packing.
+22:28 So this QRAAP is P.
+22:31 And redistribution is secondary packing.
+22:34 That is why this selling and distribution overhead will be.
+22:37 And then interest and finance cost for non equity.
+22:41 Non equity means loan.
+22:42 So this one has to ignore.
+22:44 Nothing to do.
+22:45 This costs of sale.
+22:47 Cost of sale.
+22:49 Not to be sold.
+22:50 Feast paid to auditor legal advisor, independent director.
+22:54 All this.
+22:55 All this.
+22:56 Now administrative overhead general nature.
+23:00 Performance bonus paid to sales staff.
+23:03 This is selling and distribution overhead.
+23:05 And then all this.
+23:07 Opening stock and closing stock.
+23:09 This will be relevant in place.
+23:11 And minus.
+23:12 And amount realized by selling of scrap and wastage.
+23:17 This is your QRAAPS.
+23:20 This is not so.
+23:21 This is minus.
+23:22 In factory cost.
+23:23 Then cost of production.
+23:25 You will get it.
+23:26 All the points of treatment have been made.
+23:28 Thank you.
+23:30 And these friends.
+23:32 Let's discuss MCQs.
+23:34 In cost sheet preparation.
+23:38 Costs.
+23:40 What basis do they classify?
+23:42 Ansar beta functional cost.
+23:44 This is our factory overhead admin.
+23:47 And selling.
+23:48 Already sub functional classification.
+23:50 Which of the following does not form part of prime cost?
+23:55 So prime cost.
+23:57 These three are not made of beta.
+24:00 Costs of packing.
+24:01 That's why this is Ansar beta.
+24:03 This cost is in the raw material.
+24:07 This is in raw material.
+24:09 And this is in direct labor.
+24:12 Then.
+24:13 A limited received an order.
+24:15 For which it purchased a special frame for manufacturing.
+24:18 What will it mean?
+24:19 In special frame.
+24:21 So it will mean direct expense.
+24:23 Sellary paid to plant supervisor.
+24:26 Now it was read.
+24:27 It will be found in factory overhead.
+24:29 Depreciation of director laptop.
+24:31 So when the director is being sold.
+24:32 So AY general will be there.
+24:34 So A Ansar beta.
+24:36 A company has made a lab.
+24:39 To comply standards.
+24:41 So what will the company's purchase of lab staff?
+24:44 So lab is generally the part of quality control.
+24:49 That's why quality control is also available.
+24:51 Now the auditor will give fees.
+24:54 They will take it.
+24:55 Auditor's fees administrative cost.
+24:57 The factory staff of the store.
+25:00 Where will the salary be?
+25:01 This is also a factory overhead.
+25:03 Cainteen expense for factory workers.
+25:06 If the company is a cainteen.
+25:09 So this is also a company's purchase.
+25:11 Factory workers have cainteen expense.
+25:14 This is also a factory overhead.
+25:16 And if the company pays royalty.
+25:20 So royalty is always direct expense.
+25:22 That's why direct expense will be made.
+25:24 So this is it.
+25:26 So your illustrations will be read practical questions.
+25:32 Now the practical questions of the cost sheet.
+25:35 Technical questions.
+25:37 They are given in exercise in study mate.
+25:39 They will solve the pay number 6.23.
+25:41 This is the first question number one.
+25:44 Let me tell you the first concept.
+25:46 If you have a cost head in your question.
+25:50 If you have given it from the beginning.
+25:53 Like cost of goods sold.
+25:55 Or cost of sale.
+25:56 Or factory costs.
+25:58 Or prime cost.
+25:59 Or cost of production.
+26:01 This type of data has been given from the beginning.
+26:03 So you have to understand that there will be a more upper item missing.
+26:07 Labour or factory overhead or raw material cost.
+26:11 There will be a lot of missing.
+26:13 To solve such a question.
+26:15 You have to learn reverse calculation.
+26:18 Reverse calculation means.
+26:20 If you have to reach raw material from cost of goods sold.
+26:23 For example.
+26:24 So you would have to get the cost of goods sold.
+26:27 You would have to get the cost of goods sold.
+26:31 And whatever you would have to do with the minus.
+26:33 You would have to do all that.
+26:35 There are two questions.
+26:36 I will explain them in detail.
+26:39 This is the question.
+26:42 The books of other manufacturing company present the following data for the month of April.
+26:48 In this, Labour cost is Rs.7,500.
+26:51 And this is the 75% of the factory overhead.
+26:54 That is, the direct labour is equal to 175% of FOH.
+27:00 If the direct labour is Rs.7,500.
+27:03 So you tell me.
+27:05 How much of a factory overhead is there?
+27:08 If the 5,500 is divided by 175%.
+27:12 So FOH's figure will be Rs.10,000.
+27:17 After that, it is given.
+27:18 Cost of goods sold is Rs.56,000.
+27:22 So the word in this is called excluding administrative expense.
+27:26 This is just to confuse.
+27:28 Because administrative expense should not be included in the cost of goods sold.
+27:32 So I will call it the cost head.
+27:36 If this is what you have to do, then do not get the hint.
+27:39 That there will be some extra thing missing.
+27:42 Inventory accounts showed the following opening and closing balance.
+27:45 So this is the opening and closing of the raw material.
+27:48 The raw material is opening and closing balance.
+27:51 WAP is opening and FG is opening and closing is also being given.
+27:57 Other data has been given.
+27:58 The figure of selling expense is given.
+28:00 This is the issue of COGS.
+28:02 General and admin expense is also given.
+28:05 The issue of COGS is given.
+28:06 Offers sales is given.
+28:07 It is Rs.75,000.
+28:08 The requirement of the question is,
+28:10 Value of material is purchased.
+28:12 And then cost sheet.
+28:15 So for value of material,
+28:17 You will have to start the cost of goods sold with reverse calculation.
+28:21 Then your raw material consume balancing figure will be saved.
+28:24 I will explain the answer to you.
+28:30 You will have to start the cost of goods sold with reverse calculation.
+28:35 So the cost of goods sold is Rs.56,000.
+28:38 Then you will do the reverse calculation.
+28:41 So remember that the cost of production of the concept
+28:45 Plus the opening stock of finished goods.
+28:47 Minus the closing stock of finished goods is equal to the cost of goods sold.
+28:51 Now if you want to reverse, what will you do?
+28:54 Cost of goods sold plus the closing stock.
+28:58 Minus the opening stock is equal to the cost of production.
+29:01 This is a example for you.
+29:04 So the cost of goods sold is started.
+29:07 And you should get the question.
+29:09 The closing stock of finished goods is Rs.19,000.
+29:12 Plus this will be Rs.56,000.
+29:14 See this.
+29:16 Then you will have the cost of production.
+29:19 Now what was the cost of production?
+29:22 QRAPS.
+29:25 Quality control, research and development.
+29:28 But there is nothing in this question.
+29:30 So that is why the cost of production will be the net factory cost.
+29:34 What was the cost of the net factory cost?
+29:37 Gross factory cost plus opening stock of WAP minus
+29:40 Closing stock of WAP is equal to net factory cost.
+29:43 Reverse the closing stock of WAP plus
+29:46 Opening stock of WAP minus.
+29:49 So this will be Rs.4,500 plus and this is Rs.5,000 minus.
+29:54 See this.
+29:57 So you will have the cost of growth factory cost.
+30:02 This is the cost of growth factory cost.
+30:04 If you invest in the growth factory cost, you will have the price of the price.
+30:08 So I have explained it to you now.
+30:11 You would have to note that the cost of production will be Rs.10,000.
+30:14 This will be the price of the profit of the purchase of the product.
+30:17 After the profit of the product,
+30:19 Direct labour, direct expense will be reached in the raw material consumed.
+30:30 Direct labour is Rs.17,500 and this is in the raw material consumed.
+30:33 Now if you want to reach raw material then in raw material consumed
+30:38 you will do closing stock of raw material plus opening stock of raw material minus raw material.
+30:44 This is your closing stock of raw material, this is the opening stock of raw material.
+30:51 Closing stock plus and opening stock minus raw material minus raw material.
+30:56 And after this question, there is a question in the question.
+30:59 So how will we show this in the series?
+31:01 So the cost of goods sold will be reached.
+31:03 And the cost of goods sold only is 2 items to be added.
+31:07 In the question, a general and admin institution is raised by Rs.1000
+31:10 and the selling expense is Rs.35.
+31:12 The cost of sales will be reached and the sales will be given in the question.
+31:16 So profit balancing will be reached.
+31:21 Let's move on to the next question.
+31:24 In this question, I will explain the concept of inventory valuation involved.
+31:31 From the following details you are required to prepare monthly cost sheet of other industries.
+31:37 Opening stock is seen in the raw material, WIP, Tharala,
+31:42 Finish goods quantity will be opened in the opening stock of Rs.10,000
+31:45 and its valuation will be Rs.960.
+31:48 Closing stock is given in raw material, WIP, finish goods quantity will be
+31:52 We have to remove the value and the concept of this question.
+31:57 After that raw material is made up of a figure of a cheesed,
+32:01 GST is made up of a figure and the input text is available,
+32:05 So we have to ignore it.
+32:08 The wages paid to production work are directly made up of the labour.
+32:12 Expenses paid for utilities, utilities are sometimes called as power and fuel.
+32:17 So this will make direct expense.
+32:21 Office and administration overhead will be generated over the administrative overhead,
+32:27 which is provided by the cost of goods.
+32:29 Traveling allowance paid to office staff will be generated by the AOS,
+32:33 which will be provided by the cost of goods.
+32:37 Selling expense, selling and distribution overhead.
+32:41 Whenever you have given this machine hour work and machine hour,
+32:45 then you will multiply them in the future and then the factory overhead will be generated.
+32:49 So 21,600 into 8 rupees.
+32:53 172,800 will be your factory overhead.
+32:57 Now look here, the units sold are sold,
+33:00 160,000 and the units produced are sold, 194,000.
+33:04 Here is a concept, friends.
+33:06 Sometimes you should know the quality reconciliation of the finished goods.
+33:11 In which the opening stock and production of the debit side
+33:17 or sales quantity or closing stock is one side.
+33:21 This is the quantity.
+33:23 Opening stock you can see that you have given 10,000.
+33:27 So this is written 10,000.
+33:29 Production you are telling this is 194,000.
+33:32 I have written this.
+33:33 Sales is 160,000.
+33:36 Now if you take the balancing figure,
+33:39 then your 44,000 is a closing stock balancing figure.
+33:43 This is written as a cost of sale.
+33:45 After buying a cost of sale, you will get a cost of sale.
+33:49 So these are the answers.
+33:51 The cost is simple and the performance is very simple.
+33:54 So opening stock plus purchase of raw material
+33:58 minus closing stock of raw material will be consumed.
+34:02 This question is taken by the figure.
+34:06 Look here, this is given by the purchase.
+34:10 Opening stock of raw material plus closing stock minus.
+34:14 70, this is 142,000.
+34:17 Raw material consumed.
+34:19 Then the figure in the direct labour question was given.
+34:22 36,000, 64,000.
+34:24 It is taken.
+34:25 And I told you about the utility.
+34:27 Power and fuel.
+34:28 That is, if you will get direct expense, then it is taken.
+34:31 So this figure is 189,600.
+34:34 Your prime cost is your.
+34:36 Your prime cost is your own.
+34:38 If you want a factory or a cheque, then you can multiply the machine hours and MHR from 172 to 800.
+34:45 In that, we do opening WAP plus, including WAP minus.
+34:49 So we get the neck factory cost.
+34:51 Opening WAP figure is given in question.
+34:53 Closeing WAP figure is given in question.
+34:55 The neck factory cost is reached.
+34:57 Then you need a QR ap.
+35:00 Quality control, research and development administration were it relating to production.
+35:05 And with that primary packing.
+35:07 But friends, it is not in this question.
+35:10 That is why the neck factory cost was made.
+35:13 Then we will do opening stock and finish goods.
+35:16 This opening stock and finish goods are given.
+35:19 It is given in 9,700.
+35:20 It is given in 9,700.
+35:22 Now it is said that we will do closing stock and finish goods minus.
+35:25 Now I have understood that
+35:28 this is 144,000 closing stock quantity.
+35:32 So it is 144,000 closing stock quantity.
+35:36 How will we get its value?
+35:38 It has a formula.
+35:40 The cost of production is divided into production quantities.
+35:46 You can find it on the cost of production.
+35:49 Then you will multiply it from the cost of closing stock.
+35:53 Your closing stock value will be reduced.
+35:55 So the same thing that we applied here.
+35:57 This was the cost of production.
+35:59 I am telling you clearly.
+36:01 This cost of production was.
+36:03 The cost of production is divided into production quantity.
+36:08 So the cost of production will be around 94.73.
+36:11 That is 94.73.
+36:13 It will be 44,000 multiply by the cost of goods.
+36:15 This is the value of closing stock.
+36:18 It will be sold out of the cost of goods.
+36:21 After the cost of goods,
+36:23 you will have to sell these two items in the same question.
+36:26 The AOA general and selling are over.
+36:28 These two are AOA general and selling are over.
+36:33 You will have to sell the cost of goods.
+36:35 Now your question says that a company wants to profit from sales.
+36:41 If we want to get a 100% sales,
+36:44 then profit is 15.
+36:46 Profit is 15.
+36:47 Profit is 15.
+36:49 So it means total cost will be around 85.
+36:52 So this one crore is 89,000 to 80.
+36:56 This figure is 85.
+36:58 If we multiply it by 85,
+37:01 then sales will be around.
+37:03 This divided by 85 and 200.
+37:07 This figure will be the sales.
+37:09 Then profit balancing will be around.
+37:11 So this is how this question will be made.
+37:14 Let us discuss the third question.
+37:17 A Limited Company has a capacity to produce
+37:20 1 lakh units of product every month.
+37:22 This is a capacity in the end.
+37:24 Its cost is a factory cost.
+37:28 Its factory cost at different levels of production is a standard.
+37:32 How will we read this?
+37:34 If a company works in a capacity of 10% or if only 10,000 units are made,
+37:41 then the factory cost will be around 400.
+37:43 If the company is making 20,000 units, then it will be around 390.
+37:47 Likewise, if the company is making 1 lakh units per month, then it will be around 300.
+37:52 So the cost of the unit will be around 300.
+37:56 You know why?
+37:58 Because fixed cost is absorbed in more quantity.
+38:01 The fixed administration expense is 1 lakh 50,000.
+38:06 And fixed marketing expenses is 2 lakh 50,000 per month.
+38:10 And the variable distribution cost is 30 rupees per unit.
+38:15 These are the fixed expenses.
+38:18 And this variable will be available on the unit.
+38:21 And all the administrative and selling expenses.
+38:24 Now this is the main point of the question.
+38:27 The company can sell 100% of its output at 500 rupees per unit.
+38:32 Provided it incurs following expenditure.
+38:35 This means that it can sell 100% of its output,
+38:39 meaning 100% capacity, that is 1 lakh units.
+38:43 In Hindi, this means that the company can sell 1 lakh units at 500 rupees.
+38:48 If the company will buy this 4 lakhs, then they will have to buy this 4 lakhs.
+38:53 They will have to pay 30 rupees per unit.
+38:56 And they will have to pay a lot of the first and second prices, which are available on 1 lakh rupees.
+39:01 They will have to pay a lot of prices on 1 lakh rupees.
+39:03 And they will have to buy a lot of refreshments on 1 lakh rupees.
+39:07 And they will have to sponsor a TV program, which will have to pay 20 lakhs.
+39:11 If they will buy this 4 lakhs, then they will go and get 1 lakh units.
+39:17 And that too 500 rupees.
+39:19 And the second option is that it is 2 lakhs.
+39:22 It can sell 30 thousand units at 500 rupees per unit without incurring any of the expense referred to in A to D.
+39:37 That is, the company can sell 30 thousand units at 400 rupees per unit.
+39:44 What do you want to make?
+39:45 To make a course sheet, which is a total cost of profit,
+39:49 30 percent option and 100 percent option.
+39:52 It is a very easy and competitive course sheet.
+39:55 Look at this answer.
+39:57 30 percent will have 30 thousand units at 500 rupees per unit.
+40:01 Now, remember that in 30 percent, our factory cost was 380 rupees.
+40:07 And in 100 percent, in 310 rupees, the factory cost started.
+40:11 380 into 30 thousand 114 lakhs.
+40:15 In this, 310 into 1 lakh units, 310 lakhs.
+40:20 And then, the fixed expenses, the one that was given to you,
+40:23 this one is the one that was given to you.
+40:25 I will also design this here.
+40:28 If this one is given to you, then in two cases,
+40:31 1.8 lakhs, 2.3 lakhs, or 30 rupees per unit.
+40:34 2.8 lakhs in both the options, 2.8 lakhs in both the options.
+40:38 And in 30 rupees per unit, I will have 30 to 30 thousand and this one is the one that will have 30 to 1 lakhs.
+40:46 And the four aggressive expenses, they will only have to pay 1 lakh in total.
+40:52 Then, the special cost of this one is 4 rupees.
+40:55 This option will not be given to you.
+40:58 Look at this answer.
+40:59 So, total cost of sales will be so much.
+41:01 After that, how will we write our sales?
+41:04 This option will cost 550 rupees per unit.
+41:08 So, 515 to 30 thousand.
+41:10 This option will cost 5100 rupees per unit.
+41:12 So, 5100 into 1 lakhs.
+41:14 This is the sales.
+41:15 The balancing figure will be the profit of both the options.
+41:18 The more profit the option will be.
+41:22 Now, the next question is the study method.
+41:26 This is a simple question.
+41:28 We should only know items.
+41:30 Because we should know the treatment.
+41:33 After that, the cost sheet is a preformer.
+41:35 So, the example point of view is the question.
+41:37 Just do the same with each item's treatment.
+41:40 It is not necessary to make the entire question.
+41:42 It is a very good question.
+41:44 But the items' treatment is necessary.
+41:47 The following figures are extracted from the trial balance of GK company on 31st March.
+41:58 So, this inventory data is written on the stock.
+42:04 It is written on the debit side.
+42:06 So, the opening stock of FG is in the cost of production.
+42:10 The time to remove the raw material is in the time of the raw material consumed.
+42:15 The opening stock of the WIP is in the cost of the gross factory.
+42:19 The plant and machine building that is given to the plant.
+42:25 This is not an expense.
+42:29 This is the balance of asset.
+42:31 The depreciation of asset will be overhead.
+42:35 So, I am explaining about the office appliance.
+42:39 I have given 7000-400 balans.
+42:41 I have given additional information that
+42:44 charge 5% on the office appliance.
+42:47 So, calculate 5% per annum.
+42:50 The depreciation of this item will be
+42:53 in the EOH.
+42:56 The plant and machinery of the plant is given to the plant.
+43:02 The depreciation rate is given to the plant.
+43:05 So, 10% of the depreciation rate will be
+43:09 the factor of the building.
+43:12 The depreciation rate of the building is given to the plant.
+43:14 But the 3 uses are the buildings.
+43:17 So, the depreciation of the building will be
+43:19 the EOH and EOH are equal to 8-1-1.
+43:23 And the depreciation rate is 4%.
+43:26 So, charge 4% by 4% and distribute it to the EOH and EOH in the 3.
+43:33 8-1-1 in the EOH treatment.
+43:37 Let's talk about the sales.
+43:40 So, sales and sales return.
+43:42 These two will be in the net off and will be in the last of the cost sheet.
+43:46 The material will be in the time of the raw material consumed.
+43:51 The freight will be in the time of the raw material consumed.
+43:55 But the raw material will be in the time of the raw material consumed.
+44:01 The direct employee cost is given to the plant.
+44:07 The indirect employee cost.
+44:09 The indirect employee cost means that it is over-earned.
+44:11 And if you don't write anything about the overhead,
+44:13 then you should consider it a factor.
+44:15 So, the scope will be FOH.
+44:17 Factory supervision will be the factor overhead.
+44:21 The repairs and the factory upkeeping expense will also be the factor overhead.
+44:25 Heat light power will be given to the current treatment.
+44:28 8-1-1 in the EOH and EOH.
+44:33 It will be given to the EOH and EOH.
+44:36 So, I will write that in the way.
+44:39 Let's come to the next point.
+44:41 Rate and Texas is a scabivoy treatment.
+44:45 8-1-1 in FOH and EOH.
+44:48 We have to distribute the EOH.
+44:50 After that,
+44:54 the miscellaneous factory expense will also be the factory overhead.
+44:59 Sales commission will be selling in distribution overhead.
+45:03 Sales travelling will also be selling in distribution overhead.
+45:08 Sales promotion will also be selling in distribution overhead.
+45:10 Distribution department's salary will also be selling in distribution overhead.
+45:16 Office salaries and expenses will also be the general of EOH.
+45:21 Interest on borrowed funds is very important.
+45:25 This will be written after the cost of sale.
+45:29 There is no overhead.
+45:31 It will be written after the cost of sale.
+45:33 But if the cost of sale is very high,
+45:35 then ignore it.
+45:38 This is a closing stock.
+45:40 FG's closing stock will be the cost of production.
+45:44 The raw material will be the time to consume raw material.
+45:48 This is the growth factor of the cost of the manufacturing.
+45:51 Outstanding expense of direct labour will be the plus of the employee.
+45:56 This indirect employee will be the plus of FOH.
+46:01 Interest on borrowed funds after the cost of sale.
+46:07 Sorry.
+46:10 So this is the treatment of all points.
+46:14 In the case of the scenario,
+46:16 I will tell you the main important point of the treatment of all points.
+46:20 This raw material is consumed.
+46:22 This raw material is consumed directly.
+46:25 The cost of the power of the price of the cost is 13,000 kg,
+46:28 into 8 rupees, this will be the direct expense of the product.
+46:31 Because the power and fuel of the product is the direct expense of the product.
+46:34 The expense of diesel consumption is also directly available.
+46:38 You know the sales of the vehicle in the vehicle is direct labour.
+46:42 The growth and fuel of the vehicle is also direct labour.
+46:48 Hiring charges paid for heavy earth machines.
+46:51 This is also a direct expense of the vehicle.
+46:54 This is a specific hiring charges.
+46:58 Hire charges paid for cars for official purpose.
+47:02 So this will be the AOH general.
+47:05 Reimbursment of diesel cost will also be the AOH general.
+47:11 And this is written 5 percent.
+47:14 So 5 percent will not be the AOH general.
+47:17 But the important thing is that this 5 percent,
+47:21 which will calculate,
+47:23 is the hiring charge or diesel cost.
+47:28 Both of them will calculate after adding them.
+47:33 Maintenance costs paid for weighing bridge.
+47:36 Of weighing bridge, it is at a waste of time.
+47:38 So this purchase will be in the distribution overhead.
+47:41 Distribution overhead to be more specific.
+47:46 AMC means the involvement in the charge.
+47:48 CCTV camera.
+47:51 The weighing bridge CCTV camera is at a waste of time.
+47:55 This is selling and distribution overhead.
+47:58 And the factory premises,
+48:03 its CCTV camera is at a waste of time.
+48:05 So this will be the figure of the factory.
+48:09 Prabbling rounds and deer-ness allowance of sales managers.
+48:13 Sales manager is selling and distribution overhead.
+48:16 And then this point is useless.
+48:20 In this sector, you can solve the MCQ's arhams.
+48:25 So here you can solve the course sheet study material
+48:28 with exam oriented division.

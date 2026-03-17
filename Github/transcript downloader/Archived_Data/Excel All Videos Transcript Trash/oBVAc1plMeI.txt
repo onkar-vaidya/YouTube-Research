@@ -1,0 +1,1097 @@
+0:00 Hello students, today we will do a video about this foundation January 2026
+0:10 Today we are doing another cover of chapter 14, Part 3
+0:15 Before you get this chapter, you get 2 parts and you get 3rd and last parts
+0:23 Today we are going to talk about standard deviation
+0:33 It is almost guaranteed that you will get the standard deviation
+0:41 You get the standard deviation from the sigma and the formula you get is equal to root over of summation of x minus x bar square whole divided by n
+0:59 Obviously this formula will come when you are showing that there is no frequency in the question or individual data
+1:09 But another formula is that you can apply for individual data
+1:17 That is root over of summation of x square upon n minus summation of x upon n
+1:24 If you look at it from a big picture, you will understand that summation of x square upon n and summation of x upon n is 2
+1:34 If you look at it from a big picture, you will understand that summation of x upon n is 2
+1:41 What is this value? This value is your mean
+1:45 This mean will be shown in the formula and the mean will be shown in the lower formula
+1:55 So here is mean and here is also mean
+1:57 The summation of x upon n is called mean
+2:00 These are children if there is no frequency in our question for individual data
+2:06 Discrete data and group data are frequency in both the data
+2:10 If there is frequency in our formula, I will write this formula a little bit and modify it
+2:15 Sigma is equal to root over of summation f into x square upon summation of x upon n
+2:24 Now you can write the summation f as capital L
+2:27 minus summation of f x divided by summation f of whole square
+2:33 If you look at it from a big picture, this summation f x upon summation f is the mean of this
+2:39 Now you get a name to see variance
+2:46 So variance is sigma square
+2:49 That is the variance of standardization of variance
+2:54 And if you talk about another important thing, coefficient of standard deviation
+2:59 So coefficient of standard deviation is sigma divided by mean into 100
+3:06 This is the answer in percentage
+3:09 So we get the same thing in the question
+3:12 This is a very simple example of a question
+3:15 If you have a simple question, find the standard deviation
+3:20 Standard deviation of data is 2, 3, 5 and 7
+3:27 There is no need to say that data is in the increasing order
+3:29 There is no need to arrange it in any order
+3:32 And you don't need to arrange it
+3:34 Let's do one thing
+3:35 Let's do 7 here and do 3 last
+3:37 I will not bother with that answer
+3:39 You have x table
+3:43 This is data is 275 or 3
+3:46 You have to make one table and make it x square
+3:50 4, 49, 25 or 9
+3:57 Now you can understand both
+3:59 Now you can take a big care of the summation
+4:01 If I do this in x, then the sum of x table will be
+4:07 That will be 7, 3, 10 and 5 to 17
+4:12 And in the same way, if I do this in x square
+4:16 So I will get the summation in x square
+4:20 50, 25, 74, 74 or 478
+4:28 And it will be 87
+4:33 Now we start with formula
+4:35 Sigma is equal to root over of
+4:39 summation x square by n minus
+4:43 summation x by n is equal to
+4:46 So sigma is equal to the root over of
+4:50 87 by 4 minus 17 by 4 is equal to
+4:59 If you calculate the root in the root
+5:02 Then this whole calculation
+5:05 will be given to you
+5:08 You will get 87 by 4
+5:11 21.75 minus
+5:15 17 by 4 will be
+5:17 4, 4, 16, 4.25
+5:20 What is square?
+5:22 So the mean will be 4.25
+5:24 The mean is 4.25
+5:27 If we calculate the number of times
+5:29 We will get sigma is equal to
+5:33 root over of
+5:35 If I do this in minus
+5:37 21.75
+5:39 I will do 4.25
+5:42 I will do 4.25
+5:45 I will do 18.0625
+5:51 If I do this in minus
+5:55 21.75
+5:58 I will get 3.6875
+6:01 If I do this in sigma
+6:03 I will do this in minus
+6:06 So this will be variance
+6:08 And the variance will be
+6:11 Your answer will be 3.6875
+6:14 But if I do this in minus
+6:16 sigma will be
+6:17 Your 1.92
+6:20 Approx
+6:22 So your answer is sigma
+6:24 And you can get sigma square
+6:26 You can get sigma square
+6:28 You should not get sigma square
+6:30 The root of the standard
+6:32 is reduced so sigma is
+6:34 That is variance
+6:36 If you ask a coefficient of
+6:37 Standardization
+6:39 So formula is sigma
+6:40 Up on mean in 200
+6:42 So sigma is here
+6:44 1.92
+6:46 Mean is here
+6:49 Here is mean 4.25
+6:51 So this is divided by 4.25
+6:54 into 100
+6:56 So if I calculate
+6:58 and show you
+7:00 1.92
+7:02 divided by 4.25
+7:04 into 100
+7:06 So you will get
+7:08 45.something
+7:10 176 percent
+7:12 Approx
+7:13 So in this way
+7:14 You can ask any
+7:16 The calculation can be
+7:18 Either standard deviation
+7:20 or variance
+7:22 I will explain
+7:24 some questions for you
+7:26 and explain
+7:28 If you have a question
+7:30 If you have a question
+7:32 x or f table
+7:34 So if you have a
+7:36 f table
+7:37 then you can make a
+7:38 f table
+7:39 5 into 2
+7:40 10 will be 3 into 4
+7:41 12 will be 4 into 3
+7:42 12 will be 6 into 2
+7:43 12 will be 2 into 1
+7:44 2 will be 2 into 1
+7:45 1 into 3 will be 3
+7:46 After fx table
+7:47 you will have to make a
+7:48 fx square
+7:49 So what will be
+7:51 in fx square
+7:52 The value of fx is 10
+7:54 and this is the value of x
+7:55 We will multiply these
+7:56 5 into 10 to 50
+7:58 12 into 3 will be 36
+8:00 Then 12 into 4 will be 48
+8:03 12 into 6 will be 72
+8:06 If we do 2 into 2
+8:07 then 4 will be
+8:08 3 into 1 will be 3
+8:10 This way
+8:12 we will get fx square
+8:14 If you will do a total
+8:15 then fx square
+8:16 is 230
+8:17 If you do fx table
+8:19 then you get 51
+8:21 and if you do all the frequency table
+8:24 then you get 15
+8:26 This way
+8:28 When you get a table
+8:29 then you get a formula
+8:31 Sigma is equal to root over
+8:32 fx square
+8:33 upon f minus
+8:34 fx square
+8:35 fx square
+8:36 So you get
+8:38 fx square
+8:39 What will be the value of fx square
+8:41 2,1,3
+8:42 Fx square
+8:43 Fx square
+8:44 Fx square
+8:46 Fx square
+8:47 Fx square
+8:48 Fx square
+8:50 Fx square
+8:51 Fx square
+8:52 Fx square
+8:53 Fx square
+8:54 When you will calculate the value
+8:56 then you will see on the screen
+8:57 the value is calculated
+8:58 This value is 51 by 15
+9:00 This value is 3.4
+9:02 We will talk about here
+9:04 3.4
+9:05 And 3.4 is the mean
+9:08 When you will calculate the value
+9:10 Sigma is 2.64
+9:12 This is 2.64
+9:13 Variance
+9:15 If we take the root
+9:16 then 1.64 is the mean
+9:17 and 1.64 is the standard
+9:19 standard
+9:20 Then variance
+9:22 After that
+9:23 I have also calculated the coefficient of standard
+9:25 I have calculated
+9:26 1.64
+9:29 divided by 3.4
+9:31 You will be able to get
+9:33 47.7%
+9:35 Now
+9:37 I have calculated 2
+9:38 for you
+9:39 1 single
+9:40 x
+9:41 and 1 x
+9:42 1 is the value of class interval
+9:44 If you have given class interval
+9:46 and given frequency
+9:47 then you have to
+9:49 take the middle value of class interval
+9:51 If you have to take the middle value
+9:53 then it will become
+9:54 a stable
+9:55 Then the stable
+9:57 will be given
+9:58 a stable already
+9:59 Then the game
+10:01 is to play
+10:02 like you have given
+10:03 a question
+10:04 Because the class interval
+10:08 will be a table
+10:09 like you will get
+10:11 a stable
+10:12 and you will get
+10:13 a stable
+10:14 and after getting a stable
+10:15 there will be no
+10:17 table of class interval
+10:18 So children
+10:20 you can make a question
+10:21 by making a standard
+10:22 variance
+10:23 and calculate
+10:24 This has a very good
+10:26 variety of examples
+10:28 I will talk about it
+10:29 from you
+10:30 This coefficient of variation
+10:32 is a very important role
+10:34 in composing
+10:35 So you have to
+10:38 give a question
+10:40 which is a example
+10:41 that you will say
+10:42 that
+10:43 in 2 beds
+10:45 there is no one in 1 beds
+10:47 There is a one bed
+10:49 There is a total
+10:50 average score
+10:51 in the full tournament
+10:53 But the standard deviation
+10:55 of the bed
+10:56 and the second one
+10:59 in the full tournament
+11:00 the average score
+11:01 changed the name
+11:02 and I have
+11:03 said that
+11:04 the average score
+11:05 is 55
+11:06 but its
+11:07 standard deviation is 7
+11:09 So now you will
+11:11 ask
+11:12 which bed
+11:15 is more consistent
+11:16 The question
+11:17 is this example
+11:18 which bed
+11:19 is most consistent
+11:20 So this is
+11:22 the situation
+11:23 or
+11:24 as I have given
+11:25 a example
+11:26 which bed
+11:27 is most consistent
+11:29 Sometimes
+11:31 the profit of 2 companies
+11:32 will give
+11:33 the average profit
+11:34 This is the
+11:35 standard deviation
+11:36 and its profit
+11:37 So you will
+11:39 give the average
+11:40 and standard deviation
+11:41 and the company
+11:43 will say
+11:44 which company is
+11:45 more solid
+11:46 If the bed
+11:48 is less consistent
+11:49 then which bed
+11:50 is most consistent
+11:51 Sometimes
+11:52 the bed is less
+11:53 and the bed is less
+11:54 and the bed is less
+11:56 So in such a situation
+11:58 you have not written
+11:59 that you have
+12:00 taken the mean,
+12:01 the median, the mod
+12:02 So in such a situation
+12:04 the biggest
+12:05 of the comparison
+12:06 is
+12:07 that
+12:08 the coefficient of variation
+12:09 which
+12:10 coefficient of variation
+12:11 will be more solid
+12:12 Obviously
+12:13 the variation is
+12:14 less
+12:15 which is
+12:16 less
+12:17 which is not
+12:18 much
+12:19 with the stability
+12:20 So you
+12:21 will
+12:22 take the coefficient of variation
+12:24 and the bed is less
+12:25 The formula
+12:27 is less than
+12:28 200
+12:29 And so
+12:30 you will take the
+12:31 coefficient of variation
+12:32 and the second bed is
+12:34 less than
+12:35 200
+12:36 So here
+12:38 you will get
+12:40 the coefficient of variation
+12:43 3 divided by
+12:45 50
+12:46 into 100
+12:49 And
+12:50 here you will get
+12:51 the coefficient of variation
+12:53 the second one
+12:54 7 divided by
+12:56 55
+12:57 into 100
+12:58 And
+13:01 the coefficient of variation
+13:04 will be
+13:05 6%
+13:08 50 or
+13:10 6%
+13:12 And
+13:13 the coefficient of variation
+13:15 will be
+13:16 7 into
+13:19 500
+13:21 Obviously
+13:24 700 by
+13:25 55
+13:26 We are at
+13:27 12%
+13:28 The
+13:29 coefficient of variation
+13:30 is 12.72
+13:31 So
+13:32 1%
+13:33 The
+13:35 coefficient of variation
+13:36 is 12.72
+13:37 Obviously
+13:38 the variation
+13:39 is
+13:40 less than
+13:41 the
+13:42 coefficient of
+13:43 variation
+13:44 is
+13:45 less than
+13:46 the
+13:47 coefficient of variation
+13:48 or
+13:49 the bed is
+13:50 less than
+13:51 the
+13:53 voiced
+13:54 typo
+13:55 d
+13:56 is
+13:57 less than
+13:58 the
+13:59 voiced
+14:00 typo
+14:01 d
+14:02 I
+14:03 think
+14:04 that
+14:05 is
+14:06 valid
+14:08 and
+14:08 valid
+14:09 and
+14:09 valid
+14:09 and
+14:11 valid
+14:12 is
+14:13 valid
+14:14 and
+14:14 variance
+14:17 is
+14:18 valid
+14:19 The consistent is B in comparison.
+14:22 I said that the batsman is good or bad?
+14:25 Here the consistency is good.
+14:27 The consistency is different.
+14:29 Who is a batsman?
+14:31 You can say that the average is better than the average.
+14:35 The batsman is not good or bad.
+14:38 Who is good or bad?
+14:40 The uniform is performing in a uniform.
+14:43 The uniform is a uniform.
+14:45 The one who is more in the performance is not variation.
+14:48 The difference is that the difference is not in the performance.
+14:51 The difference is that the difference is not in the performance.
+14:54 It is a consistency.
+14:56 Okay.
+14:58 Let's take a look here.
+15:00 What else can be the difference?
+15:03 The standard version is one or two.
+15:07 Combine the standard version.
+15:09 The difference is that the difference is not much.
+15:12 The difference is that the difference is not much.
+15:14 There are 25 certain times.
+15:17 There are 50 certain times.
+15:20 I am giving you the formula.
+15:23 Combine the standard version of the total number of batsman.
+15:26 n1 into sigma 1 square plus n2 into sigma 2 square plus n1 into d1 square plus n2 into d2 square plus n2 into d2 square.
+15:36 So, you will say n1 n2 is very common in the term n1 n2.
+15:43 n1 n2 is the number of people in the category of n1 n2.
+15:51 Suppose, there are some girls in class.
+15:53 So, n1 n2 is the number of girls.
+15:56 What will be sigma 1?
+15:58 The number of boys in the category of their standardization is the score.
+16:05 Sigma 2 is the score of girls.
+16:08 What is d1 d2?
+16:10 So, say d for difference is the deviation.
+16:13 This is the difference.
+16:14 So, you are mentioning that,
+16:16 d1 is x bar minus x1 bar.
+16:20 And d2 is x bar minus x2 bar.
+16:25 So, what is x bar?
+16:27 x bar is your term.
+16:30 x bar is your term.
+16:32 You have already explained the measure of center tendency and dispersion in the first part.
+16:39 x1 bar is the score of all the boys and x2 bar is the average.
+16:46 So, this d1 d2 will have to be taken like this.
+16:50 But, I will tell you that the x bar is the term.
+16:55 It is n1 n2,
+16:57 x1 bar plus n2 n2,
+17:00 x2 bar is the term divided by n1 plus n2.
+17:04 So, if you want to make a term for the standardization,
+17:07 first of all, you have to make a term for x bar.
+17:10 So, you have to make a term for x bar.
+17:13 You have to make a term for the term for the term for x bar.
+17:47 And d1 d2 must not be taken normally with this And d2 must be taken for x bar,
+17:54 then d1 d2 must not be taken then d1 d2 must not be taken.
+17:56 Okay, so many now.
+17:59 Now, of course, you have limited standardization,
+18:03 the capacity is 25將 likes and you are adding highlights.
+18:07 D2 d2, for example you have to show di倌 your rНАЯf point of use
+18:12 b regresi planes etc.
+19:16 So, the first standard number is 10, the first standard number is 20.
+19:23 This is a variety of popular.
+19:30 Apart from this, you get a lot of simple questions.
+19:35 A variety is very popular.
+19:38 It is a very common question.
+19:40 I have called it coefficient of standardization.
+19:43 It is a coefficient of variation.
+19:45 Its formula is sigma upon meaning 200.
+19:49 It has been seen that you will get sigma direct data, mean you will get direct data and coefficient of standardization.
+19:56 So, in this situation, you have to keep sigma and value of n's.
+20:01 Sometimes, you will not get sigma's value direct.
+20:05 You will get variance of sigma.
+20:10 So, how will you make sigma from variance?
+20:12 If you have given variance, then you will get a root of standardization.
+20:17 And if you have given a standardization, then you will get a standardization.
+20:23 If you want to make variance, then you will get a standardization.
+20:27 So, overall, sigma and mean will be given in the 2nd grade, you will get a standardization and divide it into 200.
+20:33 How can you get the answer from this?
+20:37 Now, there is a very important question.
+20:42 Remember, the mean, the x bar, you can say that change of origin is also affected and change of scale is also affected.
+20:59 Change of origin means that if you do any data plus in all data,
+21:04 or you manage all the observations, then obviously change in mean.
+21:09 In this class, there is a source 20.
+21:13 I have taken the average from 60.
+21:15 If I give the number bonus to all the students, then all the 10 students increase.
+21:20 So, the previous means will increase, then the new means will be increased.
+21:24 If I reduce the 5 months of all students, then the previous means will also reduce the 5 months.
+21:31 Meaning, the mean is that change of origin is affected, dependent, plus and minus, it increases.
+21:39 As well as change of scale is also affected.
+21:43 Change of scale means that if we multiply everything in observation, divide it, change some percentage,
+21:50 then change of scale is also affected.
+21:54 So, the mean is that change of origin is dependent on both of the changes of scale.
+22:00 But the standard division is that, it does not increase.
+22:11 Change of origin does not increase.
+22:14 That is, I have added 5 numbers in all the observations, if I manage any number in all the observations, then it will not increase in sigma.
+22:22 But change of scale is affected.
+22:28 Change of scale means that if we multiply all the numbers, divide them, then change them.
+22:34 So, the standard division is dependent on the change of scale, dependent on the change of origin.
+22:43 And the origin of origin is not dependent, independent.
+22:49 That is, important is that the mean is that which is change of origin and which is exchange of scale is affected.
+22:55 Which is dependent, which is dependent, then the answer does.
+22:57 Chairman is dependent on both of them.
+23:01 Standard division, only, change is dependent on other parts of the scale.
+23:07 Ands change of origin.
+23:09 Now, after that, after returning to Alaska, there is a Liam��yaff exhibition there.
+23:14 It's a historical detailed 부� scale.
+23:17 Some more variety.
+23:18 우리나라
+23:20 cker question
+23:23 or travel
+23:31 very
+23:40 exchange
+23:42 or SD. QD for Cartel Division, MD for Mindition, SD for Standardition. In Tino Machia relation
+23:51 of that, basically, as you will be able to hear the relation between mean, median and
+23:55 mod. So, like mean, median and mod, in relation to the relation, we talked about it.
+24:00 VCR relation between QD, MD, HD. So, QD, MD or SD, the ratio of that is 10 to 12 to 15.
+24:12 So, QD, MD or HD ratio is 10 to 12 15. Its very simple question comes, first
+24:23 the relation is not given, what is the relation between QD and MD. So, in a QD, MD relation,
+24:28 you can see it in many forms, it can be changed, just like 10 by 12. So, QD by MD will
+24:36 be your, if you cut it from 2, then 5 by 6. Then, you will see it, 6 times of QD.
+24:43 It is equal to 5 times of MD. 4 options will also be written wrong. So, like this,
+24:50 you will see in the SD relation, you will see, you will see QD and HD relation. And what
+24:55 is done again? You will see, you will see, you will see, you will see, you will see, you will see,
+25:00 So, in this FANDA, you will see, QD, MD, HD relation, you will also see, it is a very important
+25:06 example. So, in this case, we talked about a very important pattern, which comes in
+25:13 a very good example and very good, you will understand it very well. So, because of this
+25:20 chapter, there are two parts, one is measure of central tendency and one is dispersion. So,
+25:26 in this case, I will talk about measure of central tendency. Measure of central tendency
+25:35 will talk about the basis of the measure of central tendency. So, we will talk about the means,
+25:38 median, mod, quartile, decal, percentile, geometric mean, harmonic mean, in the whole
+25:46 way, we will talk about the measure of, in this, how is the question coming? That you
+25:53 will write straight straight, if the relation between x and y, will give some relation,
+26:01 will give the value of 2x plus 3y minus 7 equal to 0. So, any relation of x and y will
+26:06 also give the value of x and y. This equation can be written in any form, that is,
+26:11 2x is a kind of y, y, y, y, y, y, y, y, y, y, so you will also have a equation,
+26:18 which will give it a 100 y. And it will say that if the mean of x is 5, then 5, then 5, then
+26:24 mean of y. As you have heard the word mean, you should understand that mean word is,
+26:29 means measure of central tendency. So, you will say that median of y is,
+26:35 is, the final median of x, median word is, standard measure of central tendency,
+26:40 the word is, mod, so x value, the value of y, the value of y, the value of x, the value of y,
+26:48 the value of y, the value of x, the value of x, the quartile, decal, percentile, geometric mean,
+26:52 harmonic mean, in every way, we can say something, this is all the word,
+26:55 you should understand that measure of central tendency, the word is,
+27:28 minus 7 equal to 0. Now, you can say that, the x is the same,
+27:35 the same, the same, the same, the same, the same, the same, and the same,
+27:39 the third thing we can do, mod, for 2 times of x, mod plus 3 times of pi, mod,
+27:48 minus 7 equal to 0. So, here, you can also say that, the same, the same,
+27:52 x is the same, the same, the same, the same, the same, the quartile, decal, percentile,
+27:57 geometric mean, harmonic mean, that is, the whole measure of central tendency,
+28:01 can be written for every name. Now, this question is, this is the symbol of,
+28:06 the word is, x and y, there is a check relation, the word is, if,
+28:12 x is, mod, we have to fill it, let us see, x is, mod, the word is,
+28:17 y, mod, let us not do anything, x is, we have to keep the x, mod,
+28:23 and the y, the same, y, mod, that is it. So, if I put it in question,
+28:30 that if, median of x is 3, then find, median of y. So, if,
+28:40 median of x is given, then we have to put, median of y, then you can make a
+28:45 fact, now it is, what I have made, let us look at the property.
+28:52 Let us, ultimately he set the machine on this point, and, what is translation of
+29:00 this. So, let is, let us get 1 point, the condition says many's,
+29:03 fundamental percentage and that is why that law can all prove, but even f,
+29:09 k, so K and k, that is the total cost, B
+29:13 of median of y is equal to this minus 7 and this is plus 6, it will be minus 1, right
+29:20 side will be minus 1, so median of y is equal to 1 by 3, this is the answer. So,
+29:26 any value of x will be given and the value of y will be given or the value of x will be given
+29:30 and the value of x will be given. Now, the whole measure of center tendency is if the
+29:35 story is such that if I talk about the measure of center tendency, then the measure of dispersion
+29:41 is called as the number of the measure of dispersion, for measure of dispersion, I am writing
+29:53 very short, but I am writing the whole thing that MOD means the measure of dispersion is
+29:58 called as the number of the measure of dispersion. So, measure of dispersion, what is the name
+30:05 of the range, cotter deviation, mean deviation, about mean or about median or about mod and
+30:12 a extreme notation. So, when all these names come, then we have to understand the question
+30:18 that this measure of dispersion is the question. In this, you have to give this question
+30:23 to the measure of dispersion, suppose I am making this question here, if 2x plus 3y is equal
+30:30 to 0, so x and y will give a relation to each other. And this time, if range of x is
+30:40 5, then find the range of y is the answer. So, if you give range of x, range of y is
+30:47 the answer, then you have to give range of y by the range of x, in both cases, you do not have to do this
+30:54 measure of center tendency. If you give range of x by the range of x, then the y will
+30:59 come, y will come, no, it will not happen. So, if range of cotter deviation, mean deviation
+31:06 or standard deviation, you have to do this work. If you have to give range of dispersion
+31:12 then what will you do? If you have to give this relation, then you have to convert it.
+31:19 I will have to give dispersion to y by the range of y by the range of y by the range of 3y is equal
+31:26 to minus 2x plus 7. Okay, this will be 3y equal to minus 2x plus 7.
+31:33 Now, it will become y is equal to minus 2 by 3 into x plus 7 by 3. Here it will be.
+31:46 When we compare it to y is equal to mx plus c, one is standard for remember y is equal
+31:53 to mx plus c. So, this m value is minus 2 by 3, this m value is minus 2 by 3.
+32:00 And m value is minus 2 by 3, you can see this is negative, you can see positive.
+32:10 So, you have to give a formula to the range of y is equal to this m i is the magnitude into
+32:19 range of x. So, if the range is the range of x, if you have to give a standard deviation
+32:26 then you will write standard deviation of y is equal to magnitude of m into standard deviation
+32:31 of x. The meaning is equal to m's magnitude into m's of x.
+32:39 So, no one is called, you have to consider the measure of dispersion.
+32:46 That y is equal to this. You can consider it as a formula. If you have to define y as equal to x,
+32:54 then you will define y as equal to this. If you have to define y as equal to x, then you will define y as equal to this.
+32:58 No, you can do it, it is also a matter of time. You have to change the last one.
+33:04 But if you consider my way, then you will define y as equal to x, y as equal to y as equal to x.
+33:09 You always have to do the same thing. Always keep y as equal to this.
+33:14 Always keep this formula on the left side and make the right side.
+33:19 Now, you have to define y as equal to this.
+33:22 You have to define y as equal to this.
+33:27 So, in this case, you have to define y as equal to m, which is the minus 2 by 3.
+33:35 So, minus 3 by 2 by 3 is the magnitude of magnitude and the range of x is given in the question.
+33:40 So, you have to define y as equal to 5.
+33:43 So, this is the magnitude of minus 2 by 3 is the magnitude of 2 by 3.
+33:46 So, in 2 by 5, the final answer will be 10 by 3.
+33:51 The final answer will be 10 by 3.
+33:53 This is the magnitude of the magnitude.
+33:57 So, you can get the magnitude of this.
+34:02 This variety is very important.
+34:05 It is very important to know.
+34:07 If you say variance, then variance is the first standardization.
+34:13 Then you will be able to get the second standardization.
+34:17 So, you have given a question like this.
+34:20 I will tell you the question.
+34:23 I will write it down.
+34:25 If mean of x is 50, mean of x is 50, then find the mean of x minus 50 upon 5.
+34:39 You say that it is not the same.
+34:42 So, you understand that the meaning of which we have to get this,
+34:46 you can name it as y is equal to x minus 50 upon 5.
+34:52 So, when it is not the same, then you will get some values in the terms of x.
+34:58 And because of mean, there is no conversion in this.
+35:03 No standardization will be converted into form.
+35:06 What will you do, Sida?
+35:07 You will write that x is 50, then the x is the same.
+35:14 So, the y is the same, the y is the same.
+35:17 You can do this, y is equal to x, which is the same.
+35:22 So, this will be x, then x is minus 50 upon 5.
+35:32 Now, if you will give x again, then you can get y again or y again.
+35:37 That is the mean of y actually.
+35:41 So, mean of y is equal to 50 minus 50 by 5, then this is 0.
+35:46 This is 0 and this is the answer.
+35:51 Now, we have to understand that this is a question.
+35:58 You will get a lot of questions in this way.
+36:01 There were many questions.
+36:04 You just have to remember that you are making a major of central tendency question
+36:10 about the dispersion.
+36:13 So, let us see the variety.
+36:16 Let us practice the question of the exam.
+36:19 If there are other two groups containing 40 and 30 observations.
+36:24 So, there are 40 observations in one group and there are 30 observations in one group.
+36:31 Have the arithmetic mean 50 and 60?
+36:34 That is, the first group has the mean of 50 and the second group has the mean of 60.
+36:43 Now, if you will say this in a question, then the combined mean.
+36:46 So, the combined mean is also to be taken out and the combined standard is also taken out.
+36:53 So, for the combined standard, the sigma 1 is given here.
+36:57 The sigma 1 is your 3 and the sigma 2 is your supposed 2.
+37:04 If you want to take the combined standard, then you will have to take the combined mean.
+37:09 So, let us first tell you the first thing that I have told you.
+37:12 First, what you will take is the combined mean.
+37:15 What is the number?
+37:16 N1 into x1 bar plus N2 into x2 bar whole divided by N1 plus N2.
+37:22 So, this is going to be x bar is equal to N1 have 40, x1 bar have 50, N2 have 30, x2 bar has 60 or whole divided by 40 plus 30.
+37:39 So, first you will take the x bar, it will be up to 2000 plus 1800 divided by 70.
+37:48 So, if I calculate this x bar, then it will be 2800 or 1800.
+37:54 That is the 3800.
+37:56 I will divide it by 70, then I will get it.
+38:01 54.28.
+38:03 So, 54.285 is going to be 286.
+38:08 I will get it.
+38:09 54.286 is coming.
+38:11 You can get another approach.
+38:13 54.2 or 54.283 is going to be 3.
+38:17 So, let us go.
+38:19 Let us first tell you the meaning of this.
+38:21 D1 and D2.
+38:23 So, D1 is the x bar minus x1 bar.
+38:28 And D2 is the x bar minus x2 bar.
+38:35 So, D1 is equal to this.
+38:40 This is the x bar.
+38:42 54.3 is going to be the process of this.
+38:44 2800.
+38:48 minus x1 bar will be 50.
+38:55 And D2 will be your 54.3 minus x2 bar.
+39:08 This is the x bar minus x2 bar.
+39:16 So, D1 will be the 4.3.
+39:21 And D2 will be the 5.7.
+39:26 I will get it in negative.
+39:28 Let us get it in negative.
+39:30 5.7.
+39:33 So, how do we get D1 and D2?
+39:40 Now, let us write the form of the minus standardization.
+39:43 Sigma is equal to root over of N1 into D1 square plus N2 into N2.
+39:51 D2 square plus N1 into sigma 1 square plus N2 into sigma 2 square whole divided by N1 plus N2.
+40:04 When we have value of this, we will answer the whole calculation.
+40:08 This will be sigma equal to root over of N1.
+40:14 N1 is your 40 or N2.
+40:19 40 into D1 square is 4.3 square plus N2.
+40:29 This is 30.
+40:32 And minus 5.7 square plus again 40 into sigma 1 square.
+40:40 And sigma 1 is 3.
+40:42 3 square will be the 3.
+40:45 Plus 30 into sigma 2 square.
+40:51 Sigma 2 square means sigma 2 is 2.
+40:55 And the whole divided by 40 plus 30.
+41:01 In this way, you can calculate this whole calculation.
+41:04 I will not calculate this.
+41:07 You can calculate this whole calculation.
+41:10 Here, we are looking at the square of minus 5.7.
+41:14 So, minus 5.7 square means this will be positive.
+41:17 This will be the value of positive.
+41:19 From minus 5.7 to sigma.
+41:24 And this whole calculation will be calculated by sigma.
+41:31 If we will answer the same thing, we will get the variance.
+41:36 So, I have decided to make a standardization in this question.
+41:43 Apart from this, we will do some more questions.
+41:47 See, this question is a good question.
+41:50 If the coefficient of quartile deviation is 1 by 4, then the value of Q3 upon 1.
+42:01 So, this is 1 by 4.7.
+42:03 You can see that this is 0.25.
+42:06 That means, we have not given this to the entanglement.
+42:09 If the coefficient of quartile deviation is 25%, then we will do the entanglement.
+42:16 So, the coefficient of quartile deviation is the quantity of Q3 minus Q1 upon Q3 plus Q1.
+42:23 I will write this as equal to 1 by 4.
+42:26 If I write this as equal to 1 by 4, then I write this as 25%.
+42:33 So, this is 1 by 4.
+42:35 Now, I will multiply this as equal to 4 times of Q3 minus Q1 equal to 1 times of Q3 plus Q1.
+42:46 If you do this for 4 times of Q3 minus Q4 times of Q1 equal to Q3 plus Q1.
+42:55 So, what will happen?
+42:56 4 times of Q3 minus Q3 upon 1 by Q3 minus Q1.
+43:00 If the minus 4 times of Q1 is given, then we will do the right side shift.
+43:05 This means, 4 times of Q1 plus Q1.
+43:09 If we do this for 4 times of Q3 minus Q3, then it means, 3 times of Q3 is equal to 5 times of Q1.
+43:18 You have understood that Q3 by Q1 is called Q1 by Q3.
+43:24 So, it is very clear to see, which value should we shift?
+43:27 If we do not do it very well, Q3 by Q1, then it will answer 5 times of Q3.
+43:32 Okay?
+43:33 This will answer 5 times of Q3.
+43:38 Now, after this, if we give you another question.
+43:49 This is a very good question.
+43:52 This is a very good question.
+43:55 Let us come to a very good example.
+43:56 If you ask a probable value, then you ask a approximate value.
+43:59 The probable value of mean deviation.
+44:01 You have to take the mean deviation.
+44:05 And you have given the value of Q3.
+44:08 40.
+44:10 Q1 has given the value of Q3.
+44:14 Now, Q3 and Q1 have given you, you have to take the mean deviation.
+44:19 So, first of all, you have taken the mean deviation.
+44:24 What is the mean deviation?
+44:26 Q3 minus Q1 upon Q3 plus Q1.
+44:30 If you have to take the mean deviation, then you can do it in 200.
+44:36 So, the mean deviation of the mean deviation will be,
+44:39 Q3 minus Q1, that is, 40.
+44:44 Sorry, sorry, coefficient of quantile deviation.
+44:48 I have a quantile deviation.
+44:50 This is Q3 minus Q1 by 2.
+44:52 Sorry, yes, you do.
+44:53 40 minus Q1, which is 15 divided by 2.
+44:57 So, if you talk about quantile deviation,
+45:00 coefficient of quantile deviation.
+45:03 So, 40 minus 15 is 25 by 2,
+45:06 then 12.5 by 2.
+45:08 Now, this quantile deviation is given.
+45:12 Okay, you can say 12.5 by 25 by 2.
+45:16 This quantile deviation is given.
+45:18 But, what we need was, what we need was mean deviation.
+45:22 So, if we need mean deviation, then I had mentioned earlier,
+45:26 QD or MD or HD, what is the relation?
+45:30 So, if we have QD or MD relation, then 10 is 2.
+45:35 So, QD or MD relation is 10 by 12.
+45:39 So, QD or MD relation will be 10 by 12.
+45:45 You see, QD is 12.5 by 2.
+45:49 So, this is 12.5 by 2.
+45:54 This is equal to 10 by 12.
+45:58 You can calculate MD here, mean deviation.
+46:00 Here, 12.5 by 2.
+46:06 Okay, 12 will be 10 by 12.
+46:11 Here, mean deviation is equal to,
+46:13 again 25 by 2 by 2.5 by 2.
+46:15 You can calculate it by 10 by 12.
+46:20 Here, you can calculate the mean deviation.
+46:22 So, you can calculate 5 by 5 by 2.
+46:24 Here, 5 by 2.5 by 2.
+46:27 2.1 by 2.6 times.
+46:30 Or, if 2.1 by 2.3 times,
+46:32 finally, 15.
+46:35 What is the answer?
+46:36 15.
+46:39 So, this way, you can make questions easily.
+46:46 I am giving you a question.
+46:51 I am giving you a very special example about this question.
+46:57 Which of the following measure of dispersion is based on absolute deviation?
+47:02 So, absolute deviation is the magnitude of the measure of the measure.
+47:08 So, the magnitude of the measure, we used to see in the formula,
+47:11 in the mean deviation.
+47:12 In the mean deviation about mean, mean deviation about median,
+47:15 and mean deviation about mod.
+47:16 Which of the same?
+47:17 In that,
+47:19 sigma by x minus x,
+47:24 or sigma of x minus median,
+47:27 these were the magnitude.
+47:29 And magnitude means absolute.
+47:32 Value layer.
+47:33 Absolute value means,
+47:34 that we consider the magnitude of the positive value of magnitude,
+47:37 we do not consider the sign.
+47:38 In the calculation,
+47:39 the answer is given in the option,
+47:42 a standard deviation, mean deviation,
+47:45 and a total deviation.
+47:46 Now, we understood,
+47:47 whose answer is the right answer?
+47:49 Mean deviation.
+47:51 Now, what is this?
+47:55 This is an example of the question.
+47:57 You can listen to this.
+47:59 The geometric mean is better measure than other.
+48:02 So, geometric mean,
+48:04 the other,
+48:05 and the mean,
+48:06 the way we consider it,
+48:07 the better it is.
+48:08 The options,
+48:09 when the data are given,
+48:15 in terms of,
+48:16 the first option is,
+48:17 ratio of the measure is given.
+48:19 Data ratio is given in the form of the measure of the measure.
+48:22 The option is also,
+48:23 the interval of scale is given.
+48:25 The second option is,
+48:26 both NB and the option D are given.
+48:28 Either A or D.
+48:29 So, the answer is given in the same way.
+48:31 Remember,
+48:32 the geometric mean,
+48:33 the measure of dispersion is given,
+48:35 when the data is given in the form of the measure of the measure.
+48:39 And,
+48:40 in this case,
+48:41 we have given you an example in the question.
+48:44 Write the rate of return,
+48:46 from three different shares,
+48:48 are 100 percent,
+48:50 a share is 100 percent,
+48:52 a return is given,
+48:54 a share is 200 percent,
+48:55 and a share is 400 percent.
+48:57 Now,
+48:58 the average rate of return is given.
+49:01 So,
+49:02 as he said,
+49:03 what people do for the average rate of return,
+49:05 they divide by three by three.
+49:07 They are meant to take a normal.
+49:08 But,
+49:09 you are meant to take a mean.
+49:10 What do you do here?
+49:11 You have to take geometric mean.
+49:12 Because,
+49:13 the data is given in the form of the measure of the measure of the measure of dispersion.
+49:22 Let us take the number of geometric mean.
+49:25 100,
+49:26 200 and 400.
+49:28 You multiply the three and what will be the power of 3 by 3?
+49:32 What will happen without the filter?
+49:35 So, A will come.
+49:36 And then,
+49:37 0, 0, 0, 0, 0, 0, 0, 0, 0.
+49:39 Power of 1 by 3.
+49:40 How can you understand this with this?
+49:42 That the power of 200 is the power of 3.
+49:45 And,
+49:46 the power of the measure is 1 by 3,
+49:47 which will cut the measure of 3.
+49:48 So,
+49:49 this time,
+49:50 will be 200 percent. So, this geometric mean will be taken care of, we will not take
+49:56 the geometric mean here. Okay, besides this, you have to do it in a question, in a
+50:03 case of a lot of questions, I have covered all the patterns in similar, a question
+50:10 which is the reciprocal of arithmetic mean of the observation? What is the
+50:15 reciprocal? Option A, harmonic mean, option B, hageometric mean, option C, both
+50:20 A and B are one and a half. So, you all know, I have also done this
+50:24 thing here, I have covered arithmetic mean, if we will do a reciprocal, then
+50:29 it is harmonic mean and when we do a reciprocal, arithmetic mean is
+50:34 arithmetic, arithmetic progression. So, arithmetic progression, if we
+50:39 do a reciprocal, if we do a reciprocal, then it is harmonic progression. Okay, and
+50:45 if we do a reciprocal, arithmetic and harmonic inverse relation.
+50:50 Okay, a very simple question, but it is very good that it is
+51:02 written that random variable X has uniform distribution, look at the
+51:13 wordings, look at the random variable X has uniform distribution on the
+51:20 interval minus 3 comma 7. So, minus 3 and 7 is given by the
+51:26 uniform interval, that is, you have the distance between all of them, the distance is
+51:31 divided by 2, but the distance between the data minus 3 and 7 is given.
+51:35 Now, this is the final mean of the distribution, I mean the whole data is
+51:40 given. So, you do not consider the whole data that minus 3 and 7 is given
+51:43 by the distance of the data, this 0 will be 1, 2, 3, 4, 5, 6, 7, here minus 1,
+51:50 minus 2, minus 3. So, this is not the case, minus 1, minus 2, minus 3,
+51:54 1, 2, 3, 4, 5, 6, 7. So, this is not the case, minus 3 and 7 is given
+52:00 by the whole list of the list. It is not a joke, sir, this is the uniform
+52:04 of the uniform, let us make X table, it will be in X table, minus 2, minus 1,
+52:08 0, 1, 2, 3, 4, 5, 6, it will be complete. Remember,
+52:14 let us play the two. After minus 1, minus 3, minus 3, minus 3, minus 1,
+52:19 1, 1, 3, 3, 3, 5, 4, 5, 6, 7. So, take this.
+52:24 Two, three, three. Nothing to do. Do not do anything.
+52:29 Take the minus 3 and 7 and divide it by two. Because, how
+52:33 you take the data, answer will be 1, that is two. Two is
+52:37 center, obviously. You can count from here. Two left side
+52:41 has a value of 1, 2, 3, 4, 5. And two right side has a 2, 3, 4, 5.
+52:46 So, you can count from here. And one more question,
+52:54 which is very simple. But, there are some examples.
+52:58 Now, see, a question is written, if each item is reduced by 15,
+53:03 that is, if a lot of items are reduced, how many data are
+53:07 not given? But, if a lot of data is given and
+53:11 reduce, then the arithmetic means. So, what will change in arithmetic means?
+53:20 The option is written, it is reduced by 15, which means
+53:24 arithmetic means, the new arithmetic means, that old arithmetic means
+53:28 will be reduced by 15. Option is increased by 15. Option is
+53:32 reduced by 10. So, you can understand it a little earlier.
+53:37 If you have any data in all the observations, any uniform,
+53:40 any particular constant, any data, you will
+53:43 minus. So, you will minus the old number in the new arithmetic means.
+53:50 Now, see, plus minus, multiplication, division,
+53:53 all the questions are written. As written, the mean of the data,
+53:56 some data is given. And, see, it is written in this,
+54:00 we have 6, 4, 1, 6, 5, 10, 3. What a mean of the data
+54:09 for an eyes five? All mean, we have 5.
+54:12 All mean 5. If all mean 5. If all mean 5.
+54:21 If all mean 5. So, you are saying, if all mean 5,
+54:29 and when each observation is added by 2. If all means 2,
+54:36 when each observation is added by 2. If you are saying,
+54:39 if you do not want to do this, do not write all the data
+54:44 in the first two, and then it will be reached by 6. If it goes to 4,
+54:49 then it will go to 6. If it goes to 1, then it will be 3, then it will be 8,
+54:52 then it will be 7, then 12, then 5, then after that,
+54:56 and divide by the number of data.
+54:58 This is not the case.
+55:00 If you are adding two in all the observations,
+55:03 then what is the use of the mean?
+55:05 In the old mean, add two in all the answers.
+55:07 The whole calculation is going to be done.
+55:09 If you write all the observations in the question,
+55:12 it is multiplied by three.
+55:14 If you write all the observations in the next question,
+55:17 it is multiplied by three in all the observations.
+55:19 And there is 20 items, they are mean five.
+55:22 Total is 20.
+55:25 Suppose there is 20 students in that class.
+55:27 I checked all the papers.
+55:29 Every day, five.
+55:31 No, I did not get 50 or 100.
+55:33 So, I will get 10 numbers of tests.
+55:35 And there is no use of any number of tests.
+55:38 So, take the number of tests.
+55:40 Every day, five.
+55:41 Now, I have to do three times with any number of tests.
+55:45 I have filled all the numbers.
+55:48 Okay?
+55:50 I have filled all the numbers of tests.
+55:52 I don't know how many tests I will get.
+55:54 I have filled all the numbers of tests.
+55:56 So, what will I do for the next question?
+55:58 I will divide all the numbers of tests.
+56:00 I will add them and fill the numbers.
+56:02 I will not need to do the whole calculation.
+56:04 The whole calculation was five.
+56:06 I will multiply all the data in three.
+56:09 So, I will multiply the data in three.
+56:11 I will multiply it in three.
+56:12 The whole calculation was five.
+56:14 I will multiply it in five.
+56:16 So, many questions in this variety.
+56:20 A very important sentence is a very important example.
+56:23 See, I am getting a lot of attention.
+56:26 You are getting a lot of attention.
+56:29 I am telling you all this once.
+56:31 In fact, you will see my videos.
+56:34 Every chapter's videos.
+56:37 I have tried all the things that are very important.
+56:42 The topic is, all the covers are there.
+56:45 I don't know what to do with the exam.
+56:47 I don't know what to do with the exam.
+56:50 I know God knows what to do with the papers.
+56:53 I have to study my work.
+56:55 I am always studying the topic.
+56:57 In revision class, I am able to cover as much as I can.
+57:03 I am trying to cover as much as I can.
+57:05 I am also very happy with the number of questions.
+57:07 I am not making any video on the stage of a very small village.
+57:10 I am trying to sit quietly.
+57:12 I am trying to sit quietly.
+57:14 I am trying to sit quietly.
+57:16 Right?
+57:18 So, when I was just making the video of the village's education,
+57:26 in the effective sense,
+57:29 I was making an informative video of entertaining look.
+57:35 I am not making such a video.
+57:37 I am trying to relax and relax very quietly.
+57:40 One child who has zero knowledge,
+57:43 even he has a video with me and he is sitting quietly.
+57:46 If he studies in a cold day,
+57:48 then he has a lot of questions or variety.
+57:51 There is a question.
+57:53 There is a lot of examples.
+57:55 I have written a summary of the deviation of a set of values
+58:01 from their arithmetic mean E's.
+58:04 Option is greater than zero.
+58:06 Option is less than zero.
+58:07 Option is equal to zero.
+58:09 First, there is no meaning of sentence.
+58:11 I have not understood what you are saying.
+58:13 I have said,
+58:15 algebraic meaning algebraic meaning
+58:18 positive, IH, IH, IH, IH, IH,
+58:20 we all have to consider the plus minus.
+58:23 algebraic means deviation of a set of values.
+58:26 Let me give an example.
+58:28 First, there is a value set of a set of values.
+58:30 Suppose, there is a value of 2, 5,
+58:33 7, 3.
+58:34 Let me take this number of 4.
+58:37 I don't know how much.
+58:39 Let me take this number.
+58:41 It is every set of values.
+58:43 It is a summation X upon N.
+58:45 I have written a value of a set of values.
+58:47 7, 3, 5, 5, 5, 2, oh my.
+58:50 7 divided by 4.
+58:52 I have come to a point.
+58:53 I have made a little more integer.
+58:56 I have not understood anything.
+58:58 I have to explain this.
+58:59 This is the 4.16, 4.25.
+59:03 If this is 4.25,
+59:05 then we will remove the x minus x bar.
+59:08 x is the means of x bar, I am taking the means of data from it,
+59:12 deviation means difference.
+59:14 So deviation means difference,
+59:16 so I will do 2 minus 4.25.
+59:20 I will do 4.25.
+59:23 I will do 7 minus 4.25.
+59:26 I will do 3 minus 4.25.
+59:28 Let's see how much is this.
+59:30 And I have not taken any magnitude.
+59:33 Let's call it algebraic sum.
+59:35 It means that whatever comes, it will come like this.
+59:38 4, 2 minus 4 minus 2.2 minus 2.25 will come.
+59:43 If I do 4.25, then 0.75 will come.
+59:48 If I do 4.25, then it will come.
+59:52 2.75.
+59:55 2.75.
+59:57 And if I do 4.25, then minus 1.25.
+60:05 If you have applied this,
+60:07 then you will understand that this is the positive number.
+60:11 It is coming from the equation.
+60:14 The number of 5, 5, 5, 5 is 3.5.
+60:18 plus 3.5.
+60:20 Let's do negative.
+60:22 If you do minus 1.25 and minus 2.25, then minus 3.5.
+60:27 And you are seeing that,
+60:29 this sum of summation of x minus x bar,
+60:32 the table is not here.
+60:34 You can see that, this is a positive number.
+60:37 So, it is not like this.
+60:39 This is the sum of x bar.
+60:42 This sum of x minus x bar is the sum of the sum of the sum of the sum.
+60:48 It is also a sigma.
+60:50 It means that, the sum of the deviation of the data from the Hermini is always 0.
+60:56 This is the sum of the deviation of the data from the Hermini is always 0.
+61:00 The sum of the algebraic sum of the deviation of the data from a set of value.
+61:05 algebraic sum means that,
+61:07 negative will be negative, positive will be positive,
+61:09 positive will be negative.
+61:11 It is not going to be negative.
+61:13 This table is always 0.
+61:14 You will say,
+61:15 if you take 5 numbers of 4 numbers,
+61:17 if you change this number,
+61:19 do something, do something.
+61:21 Take this number in x table,
+61:24 take the number of data,
+61:26 change the data sequence,
+61:28 and always 0 is the sum of x minus x bar.
+61:31 So, this complete chapter of the whole chapter,
+61:35 I have answered it in three parts.
+61:37 In the next video and with new chapter,
+61:40 bye bye.

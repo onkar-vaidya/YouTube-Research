@@ -1,0 +1,358 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The 'Reality Check' Hook (Pinterest vs. Indian Reality)",
+      "The 'Secret Reveal' Hook (Answering a common audience question)",
+      "The 'Social Proof' Hook (High demand/Requested by subscribers)",
+      "The 'Transformation' Hook (Before/After or Problem/Solution)"
+    ],
+    "exact_hook_examples": [
+      "You know how people often ask how does your home looks so put together? Well today I am finally sharing some of my home decor secrets...",
+      "Look at these two images... The kitchen is so beautiful. But you are forgetting that we live in India. If you clean these two times in a day...",
+      "I won't really be lying if I say that I have received over 500 comments for making a room tour. So here it goes...",
+      "Creating a minimal home is not just about having bare minimum things... It's about having a clutter free space that makes you feel peaceful.",
+      "A good home hacks will not be fun... Don't we all love a good home hack? So, today I have brought you 10 amazing home hacks."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The 'Relatable Aesthetic' Flow: Relatable Hook -> Context/Philosophy -> The Core Walkthrough (Categorized by Space/Item) -> Practicality/Maintenance Check -> Outro/CTA",
+    "video_breakdowns": [
+      {
+        "video_id": "WFZPoa_Pg0w",
+        "video_title": "80 Small Living Room Design Ideas",
+        "insufficient_data": true,
+        "inferred_structure": "Visual slideshow with music/lyrics, likely no spoken value."
+      },
+      {
+        "video_id": "AETUlH9Bx-0",
+        "video_title": "Indian Asthetic Room Tour \u2661\u2728pinterest inspired",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Mentions 500+ comments requesting this video (Social Proof) and shows a quick preview."
+          },
+          {
+            "segment_name": "The Core Walkthrough",
+            "timestamp_start": "0:26",
+            "what_happens_exact": "Detailed tour starting from the door, vanity, desk organization, and wardrobe."
+          },
+          {
+            "segment_name": "Practicality/Maintenance Check",
+            "timestamp_start": "6:35",
+            "what_happens_exact": "Admits she tries to organize but isn't always able to keep it perfect (Relatability)."
+          },
+          {
+            "segment_name": "Outro/CTA",
+            "timestamp_start": "7:38",
+            "what_happens_exact": "Quick subscribe call to action."
+          }
+        ]
+      },
+      {
+        "video_id": "rAop6jOAIdI",
+        "video_title": "Metal wall art & Home Decor items at cheapest price",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Promises 'cheapest price' and 'new designs' not seen elsewhere."
+          },
+          {
+            "segment_name": "The Core Walkthrough",
+            "timestamp_start": "0:48",
+            "what_happens_exact": "Interview with shop owner, rapid-fire showcase of items (lamps, wall art) with specific pricing."
+          },
+          {
+            "segment_name": "Practicality/Maintenance Check",
+            "timestamp_start": "6:31",
+            "what_happens_exact": "Discusses wholesale vs retail pricing and shipping across India."
+          },
+          {
+            "segment_name": "Outro/CTA",
+            "timestamp_start": "12:19",
+            "what_happens_exact": "Request to subscribe for more market updates."
+          }
+        ]
+      },
+      {
+        "video_id": "BQcSCdOtXGw",
+        "video_title": "15 Home Decor Secrets that no one tells you",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Addresses a specific question people ask her ('how does your home look put together?')."
+          },
+          {
+            "segment_name": "The Core Walkthrough",
+            "timestamp_start": "0:41",
+            "what_happens_exact": "Goes through 15 specific tips (liners, plant holders, hiding wires) demonstrating them in her own home."
+          },
+          {
+            "segment_name": "Practicality/Maintenance Check",
+            "timestamp_start": "11:54",
+            "what_happens_exact": "Discusses safety (elderly tripping on rugs) and cleaning (oil on stainless steel)."
+          },
+          {
+            "segment_name": "Outro/CTA",
+            "timestamp_start": "15:07",
+            "what_happens_exact": "Asks viewers to comment their favorite tip."
+          }
+        ]
+      },
+      {
+        "video_id": "yLpNZEwMlWs",
+        "video_title": "Kitchen Design: Layout, Materials & Dimensions",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Visual exercise: Shows a western kitchen vs. Indian reality (cleaning issues)."
+          },
+          {
+            "segment_name": "The Core Walkthrough",
+            "timestamp_start": "2:26",
+            "what_happens_exact": "Technical breakdown of 5 layouts, work triangles, materials (granite vs quartz), and lighting."
+          },
+          {
+            "segment_name": "Practicality/Maintenance Check",
+            "timestamp_start": "12:36",
+            "what_happens_exact": "Debates Built-in Hob vs Cooktop specifically for Indian cooking styles (water cleaning)."
+          },
+          {
+            "segment_name": "Outro/CTA",
+            "timestamp_start": "17:46",
+            "what_happens_exact": "Summary and link to previous video."
+          }
+        ]
+      },
+      {
+        "video_id": "6rOyNNBM1YA",
+        "video_title": "On HIGH demand *MEESHO* Home Decor Haul",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Mentions 'High Demand' and shows a preview of the pile of products."
+          },
+          {
+            "segment_name": "The Core Walkthrough",
+            "timestamp_start": "1:29",
+            "what_happens_exact": "Unboxing items one by one, commenting on packaging, quality, and price (e.g., 'Only 130 rupees')."
+          },
+          {
+            "segment_name": "Practicality/Maintenance Check",
+            "timestamp_start": "26:41",
+            "what_happens_exact": "Real-time realization of a mistake (ordered a shelf thinking it was a lamp) - shows authenticity."
+          },
+          {
+            "segment_name": "Outro/CTA",
+            "timestamp_start": "29:37",
+            "what_happens_exact": "Asks for comments on what category to film next."
+          }
+        ]
+      },
+      {
+        "video_id": "Ng3lIafDgUo",
+        "video_title": "BATHROOM MAKEOVER! \ud83e\udee7 shopping for decor",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "States the goal: Pinterest-inspired makeover, and lists the tasks (replace light, shower, etc.)."
+          },
+          {
+            "segment_name": "The Core Walkthrough",
+            "timestamp_start": "0:46",
+            "what_happens_exact": "Vlog style: Shopping at Mr. DIY, then the cleaning process, then installing shelves and organizing products."
+          },
+          {
+            "segment_name": "Practicality/Maintenance Check",
+            "timestamp_start": "7:14",
+            "what_happens_exact": "Talks about buying products with 'hard earned money' and the reality of finally achieving a dream bathroom."
+          },
+          {
+            "segment_name": "Outro/CTA",
+            "timestamp_start": "12:36",
+            "what_happens_exact": "Final reveal and request for feedback."
+          }
+        ]
+      },
+      {
+        "video_id": "RZ986zJzf9U",
+        "video_title": "My Minimal 2BHK Indian Home Tour",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Defines her philosophy of minimalism (mindfulness over just 'less stuff')."
+          },
+          {
+            "segment_name": "The Core Walkthrough",
+            "timestamp_start": "0:45",
+            "what_happens_exact": "Room-by-room tour: Entryway, Living Room (Rubber plant), Kitchen, Dining (distraction-free), Guest Room/Office."
+          },
+          {
+            "segment_name": "Practicality/Maintenance Check",
+            "timestamp_start": "2:22",
+            "what_happens_exact": "Addresses the 'controversial' white couch in an Indian household and how she maintains it."
+          },
+          {
+            "segment_name": "Outro/CTA",
+            "timestamp_start": "12:19",
+            "what_happens_exact": "Reitarates that a home is about feeling, not fancy decor."
+          }
+        ]
+      },
+      {
+        "video_id": "FWsj7_eh_wA",
+        "video_title": "Eco friendly Ganpati Decoration",
+        "insufficient_data": true,
+        "inferred_structure": "DIY Tutorial with music and visual steps, minimal speech."
+      },
+      {
+        "video_id": "7yw0XkCc3rc",
+        "video_title": "10 Mind Blowing Home Decor and Organizations Hacks",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Relatable statement: 'Don't we all love a good home hack?'"
+          },
+          {
+            "segment_name": "The Core Walkthrough",
+            "timestamp_start": "3:49",
+            "what_happens_exact": "Demonstrates 10 hacks: Cardboard dividers, wooden spoons for pickles, fridge magnets, S-hooks for mops."
+          },
+          {
+            "segment_name": "Practicality/Maintenance Check",
+            "timestamp_start": "9:25",
+            "what_happens_exact": "Water saving hack: Reusing vegetable wash water for plants (Sustainability angle)."
+          },
+          {
+            "segment_name": "Outro/CTA",
+            "timestamp_start": "16:43",
+            "what_happens_exact": "Reads out previous comments to build community connection."
+          }
+        ]
+      },
+      {
+        "video_id": "7Mhg3P2i_dw",
+        "video_title": "Post Diwali Home Reset | Storage Hacks",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:41",
+            "what_happens_exact": "Relatable feeling of post-festival tiredness and the need to clean up."
+          },
+          {
+            "segment_name": "The Core Walkthrough",
+            "timestamp_start": "1:13",
+            "what_happens_exact": "Detailed process of packing decorations, untangling lights, and storing items in labeled boxes."
+          },
+          {
+            "segment_name": "Practicality/Maintenance Check",
+            "timestamp_start": "9:38",
+            "what_happens_exact": "Hack for removing wax from candle stands using hot water (Problem/Solution)."
+          },
+          {
+            "segment_name": "Outro/CTA",
+            "timestamp_start": "18:09",
+            "what_happens_exact": "Philosophical reflection on returning to routine after festivals."
+          }
+        ]
+      },
+      {
+        "video_id": "ukWCsST7ow8",
+        "video_title": "Home Decor Items & Interior Wall Panels Market in Delhi",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Visual montage of unique items (clocks, panels) to grab attention."
+          },
+          {
+            "segment_name": "The Core Walkthrough",
+            "timestamp_start": "1:47",
+            "what_happens_exact": "Shop tour with owner 'Aman', showcasing paintings, wall panels, and artificial plants."
+          },
+          {
+            "segment_name": "Practicality/Maintenance Check",
+            "timestamp_start": "7:15",
+            "what_happens_exact": "Explains UV coating on planters to prevent color fading in sunlight."
+          },
+          {
+            "segment_name": "Outro/CTA",
+            "timestamp_start": "29:56",
+            "what_happens_exact": "Contact details and call to visit the store."
+          }
+        ]
+      },
+      {
+        "video_id": "RkPpjUQZJ94",
+        "video_title": "5 Common Bedroom Design Mistakes",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Warns viewers about wasting money on mistakes ('Something is missing')."
+          },
+          {
+            "segment_name": "The Core Walkthrough",
+            "timestamp_start": "0:59",
+            "what_happens_exact": "Lists mistakes: Door placement, Bed direction, Bed height for seniors, King vs Queen size."
+          },
+          {
+            "segment_name": "Practicality/Maintenance Check",
+            "timestamp_start": "3:21",
+            "what_happens_exact": "Specific advice for senior citizens (bed height 18-20 inches) and cleaning under the bed."
+          },
+          {
+            "segment_name": "Outro/CTA",
+            "timestamp_start": "8:26",
+            "what_happens_exact": "Asks viewers to share their design mysteries in comments."
+          }
+        ]
+      }
+    ]
+  },
+  "power_phrases": [
+    {
+      "phrase": "But you are forgetting that we live in India.",
+      "context": "Used to debunk western design trends that don't work with Indian dust/cooking."
+    },
+    {
+      "phrase": "Bought with my own hard-earned money.",
+      "context": "Used to build trust and relatability, showing they aren't just sponsored."
+    },
+    {
+      "phrase": "Totally worth it / Paisa vasool",
+      "context": "Used in hauls to justify a purchase, specifically for budget items."
+    },
+    {
+      "phrase": "Pinterest inspired",
+      "context": "Used to set the aesthetic expectation immediately in the hook."
+    },
+    {
+      "phrase": "Most awaited video",
+      "context": "Used to create a sense of community and demand."
+    },
+    {
+      "phrase": "Indian cooking style",
+      "context": "Used to explain why certain appliances (like built-in hobs) might be difficult to clean."
+    }
+  ],
+  "product_pitch_technique": "The 'Resource-Provider' Approach: They rarely say 'Buy this.' Instead, they say 'I found this solution for my problem,' or 'I use this personally.' In market tours, they interview the shop owner to say the price, distancing themselves from the direct sale. Links are passively mentioned as being in the description box for convenience, not obligation."
+}

@@ -1,0 +1,234 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The Pain & Promise (Identify Struggle -> Offer Affordable Solution)",
+      "The Bold Volume Claim (Specific Number + Challenge)",
+      "The Relatable Scenario (Visualization of a common problem)",
+      "The Seasonal Urgency (Festival approaching + Time constraint)"
+    ],
+    "exact_hook_examples": [
+      "Say goodbye to clutter and say hello to organized efficiency.",
+      "In one video, you will be able to show you 100 meesho home decor items... I can bet on this.",
+      "There are many questions that our bedroom is small. So how to plan it? ... We will discuss about everyone.",
+      "If there's anybody who knows what we really look like without any filters... it's this bathroom.",
+      "Buy new decorations every year is not practical, since they can be expensive... In today's video, I will share creative ways to repurpose everyday household items.",
+      "Imagine walking into a small apartment that looks beautiful on the surface... And yet, something feels off."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The Value-Stack Formula: Relatable Hook -> Rapid-Fire Value Blocks (Tips/Items/Steps) -> Trust Anchor (Personal Experience/Honesty) -> Visual Payoff (Reveal)",
+    "video_breakdowns": [
+      {
+        "video_id": "F_RtJyPtO_0",
+        "video_title": "Quick ,Easy & Beautiful Diwali Decoration Ideas",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Relatable Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Greeting, acknowledging Diwali is close, promising 'last minute' and 'easy' ideas for those not ready."
+          },
+          {
+            "segment_name": "The Value Stack",
+            "timestamp_start": "0:35",
+            "what_happens_exact": "Rapid showcase of lanterns, runners, and garlands with styling tips (e.g., using lotus hangings, sofa covers)."
+          },
+          {
+            "segment_name": "The Trust Anchor",
+            "timestamp_start": "1:52",
+            "what_happens_exact": "Mentions she has shared products before, links in description, and emphasizes personal preference for quality."
+          },
+          {
+            "segment_name": "The Visual Payoff",
+            "timestamp_start": "8:13",
+            "what_happens_exact": "Shows the final 'pretty sitting space' created with the products and lights."
+          }
+        ]
+      },
+      {
+        "video_id": "bp8ccuL_rP0",
+        "video_title": "10 Mind Blowing Home Decor and Organizations Hacks",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Relatable Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Addresses clutter, asks rhetorical question ('Don't you love a good hack?'), promises 10 mind-blowing tips."
+          },
+          {
+            "segment_name": "The Value Stack",
+            "timestamp_start": "0:36",
+            "what_happens_exact": "Step-by-step execution of hacks: DIY cardboard organizer, wooden spoon for pickles, fridge magnets, S-hooks for mops."
+          },
+          {
+            "segment_name": "The Trust Anchor",
+            "timestamp_start": "13:04",
+            "what_happens_exact": "States she has 'practically tried and tested all these hacks' in her own home."
+          },
+          {
+            "segment_name": "The Visual Payoff",
+            "timestamp_start": "13:10",
+            "what_happens_exact": "Asks viewers for their favorite hack and reads out recent subscriber comments to build community."
+          }
+        ]
+      },
+      {
+        "video_id": "s_otiJSe2fc",
+        "video_title": "Meesho 100 Home Decor Items",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Relatable Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Challenges the viewer ('I can bet on this') that no other video shows 100 items, creating exclusivity."
+          },
+          {
+            "segment_name": "The Value Stack",
+            "timestamp_start": "3:50",
+            "what_happens_exact": "High-speed showcase of items (cake stands, frames, vases) with quick styling examples for each."
+          },
+          {
+            "segment_name": "The Trust Anchor",
+            "timestamp_start": "11:13",
+            "what_happens_exact": "Admits to returning items that were too small or didn't meet expectations, establishing honesty."
+          },
+          {
+            "segment_name": "The Visual Payoff",
+            "timestamp_start": "87:27",
+            "what_happens_exact": "Asks viewers to comment the exact count of products shown for a giveaway entry."
+          }
+        ]
+      },
+      {
+        "video_id": "XM4jYYWUgtI",
+        "video_title": "10'x10' Small Bedroom Interior Design",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Relatable Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Addresses the specific constraint (10x10 room) and promises a comprehensive guide including costing."
+          },
+          {
+            "segment_name": "The Value Stack",
+            "timestamp_start": "0:30",
+            "what_happens_exact": "Technical breakdown of layouts, bed sizing (proportion rule), ceiling design, and color selection."
+          },
+          {
+            "segment_name": "The Trust Anchor",
+            "timestamp_start": "5:23",
+            "what_happens_exact": "Explicitly states 'this is not sponsored video' when recommending paint colors."
+          },
+          {
+            "segment_name": "The Visual Payoff",
+            "timestamp_start": "6:37",
+            "what_happens_exact": "Provides a detailed tentative costing breakdown (2.5L to 4.5L) for the viewer to budget."
+          }
+        ]
+      },
+      {
+        "video_id": "PjJTp-rsC-E",
+        "video_title": "Last Minute Diwali Decoration Ideas",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Relatable Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Highlights the problem of buying expensive new decor every year and offers a repurposing solution."
+          },
+          {
+            "segment_name": "The Value Stack",
+            "timestamp_start": "0:59",
+            "what_happens_exact": "DIY tutorials: Adding lace to coasters, weaving jute mats, decorating lampshades, and marble-printing candles."
+          },
+          {
+            "segment_name": "The Trust Anchor",
+            "timestamp_start": "5:08",
+            "what_happens_exact": "Explains her personal habit of storing old wax/containers to reuse, showing frugality."
+          },
+          {
+            "segment_name": "The Visual Payoff",
+            "timestamp_start": "8:38",
+            "what_happens_exact": "Full room tour showing all the DIY items styled together in the living and dining areas."
+          }
+        ]
+      },
+      {
+        "video_id": "muPoCpvdk2g",
+        "video_title": "10 Small Apartment Layout Mistakes",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Relatable Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Visualizes the feeling of a space being 'off' despite looking good, identifying 'layout mistakes' as the enemy."
+          },
+          {
+            "segment_name": "The Value Stack",
+            "timestamp_start": "1:11",
+            "what_happens_exact": "Lists mistakes (pushing furniture to walls, ignoring vertical space) and immediately offers the 'Fix'."
+          },
+          {
+            "segment_name": "The Trust Anchor",
+            "timestamp_start": "9:38",
+            "what_happens_exact": "Philosophical advice: 'Your apartment should feel like you... not a hotel.'"
+          },
+          {
+            "segment_name": "The Visual Payoff",
+            "timestamp_start": "10:09",
+            "what_happens_exact": "Encourages the viewer to let their home evolve with them and asks for engagement."
+          }
+        ]
+      },
+      {
+        "video_id": "3ctv3B16khs",
+        "video_title": "Ganpati decoration making 2024",
+        "insufficient_data": true,
+        "inferred_structure": "Likely a time-lapse or music-only DIY video based on lack of spoken transcript."
+      },
+      {
+        "video_id": "GTv4GANWRCQ",
+        "video_title": "2 Easy Ganpati decoration ideas",
+        "insufficient_data": true,
+        "inferred_structure": "Transcript contains cooking instructions ('Add flour'), likely a data error or irrelevant content."
+      },
+      {
+        "video_id": "YYuTnR6CBXA",
+        "video_title": "Most Beautiful Bedroom Decoration",
+        "insufficient_data": true,
+        "inferred_structure": "Likely a visual montage with music."
+      }
+    ]
+  },
+  "power_phrases": [
+    {
+      "phrase": "Zero budget / Zero cost",
+      "context": "Used to hook viewers who want to decorate without spending money (DIY videos)."
+    },
+    {
+      "phrase": "Practically tried and tested",
+      "context": "Used to build authority and trust that the hacks actually work."
+    },
+    {
+      "phrase": "Not sponsored",
+      "context": "Used when recommending specific brands (like paints) to prove unbiased advice."
+    },
+    {
+      "phrase": "Mind blowing",
+      "context": "Hyperbolic adjective used in hooks to generate excitement."
+    },
+    {
+      "phrase": "Say goodbye to clutter",
+      "context": "Addresses a major pain point immediately to retain retention."
+    },
+    {
+      "phrase": "Hidden enemy",
+      "context": "Used to personify abstract design mistakes to make them feel urgent to fix."
+    },
+    {
+      "phrase": "Desi / Indian Kitchen",
+      "context": "Cultural grounding to make the content relatable to the specific demographic."
+    }
+  ],
+  "product_pitch_technique": "The 'Solution-First' Integration: Products are never introduced as standalone items to buy. They are introduced as the 'missing piece' to a specific problem (e.g., 'I needed to sleep better' -> Mattress, 'I need to organize spices' -> Jars). For hauls, the pitch is 'Volume + Styling'—showing how the item looks in a real home setup immediately after unboxing, validating the purchase."
+}

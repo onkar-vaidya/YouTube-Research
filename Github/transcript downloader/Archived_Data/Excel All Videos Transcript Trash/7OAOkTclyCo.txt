@@ -1,0 +1,2750 @@
+0:00 We had said that this area is an area of the management.
+0:07 I have not come to the question of the control.
+0:12 But I am going to take you to the area where you can see it.
+0:16 The area of the control is also an area of the original.
+0:19 What will the original do?
+0:21 It can be said that this is the top management.
+0:25 This is their responsibility.
+0:27 If you check the right switer, then he will check it.
+0:30 Or if you want to check the security management or programming management.
+0:36 This way you can not get a command.
+0:38 There was a C final in the first two or three times.
+0:41 The C final was also more requested by the auditorium.
+0:45 And the small topic is also a command.
+0:48 If you have a big topic, then you have a single topic.
+0:50 This is a top management topic.
+0:52 There are four topics.
+0:54 The question of the five number.
+0:56 The security of the quality assurance is also a small topic.
+1:01 So there are five marks of the topic.
+1:03 The example of this is a final.
+1:05 So that is the scenario.
+1:07 Let us come to the application control.
+1:10 We have to check the application control.
+1:12 We have to check what is the boundary control, input processing, output, communication and database.
+1:19 We had read the boundary control.
+1:21 And what we had started with the input control.
+1:23 In the input control, we have told you.
+1:25 There are four control in the input control.
+1:27 One is source document control, one is data coding control, one is batch control and one is validation control.
+1:33 And we have studied the source document, data coding control and batch control.
+1:37 This is the only way we have understood.
+1:38 The source document control is basically a source document.
+1:41 We have to exercise the proper control on it so that it does not get stuck in the source document.
+1:46 We know that the source document is called voucher.
+1:48 If there is a kind of a gradient in voucher, then ultimately what will we do with the input?
+1:53 We will do error.
+1:54 So the control of source document is basically theme.
+1:57 One is the pre-numbered and pre-printed source document.
+2:02 The use of source document in sequence and periodically examine the source document.
+2:07 One is the source document pre-printed and it should be the sequence number.
+2:11 You also must use it as a sequence.
+2:13 And examine the regular basis of the source document.
+2:16 There is no use of source document.
+2:18 It is a data coding control.
+2:20 If we were using data coding control, we were using data coding error.
+2:23 We have divided the data coding error into two parts.
+2:25 We have transcribed error, transphosition error, transphosition error.
+2:28 We have transcribed the error in our transcribed.
+2:31 We have transcribed the error in our transcribed.
+2:33 There are three, addition, truncation, substitution.
+2:36 So the addition is an addition.
+2:38 If truncation is an addition, then 1 is minus.
+2:40 Then substitution is only by 1.
+2:42 Then substitution is put into the other one.
+2:45 So the addition should be subtracted from the substitution.
+2:48 Then the transphosition was given in the transphosition.
+2:50 There was a single transphosition, multi-part transphosition.
+2:52 If the adjacent character, the other character, if he is here,
+2:55 then the single transphosition, transphosition, position change.
+2:58 The position changes.
+3:00 If there is another position, then there will be multiple transphosition.
+3:04 I have read you a batch control.
+3:08 I have told you that there are two processes of two types of machines.
+3:12 One is online real time and the other is batch.
+3:14 What happens in batch machines?
+3:16 The one that will be in the same transaction will be converted into a batch.
+3:20 After batch is done, the entire batch will be in the same process.
+3:22 This is to ensure that the transaction in the entire batch is correctly, very de-equirately.
+3:28 The only process is to ensure that the batch control is implemented.
+3:34 The total of the batch control is calculated in total.
+3:38 There is a financial total, which is called a batch total.
+3:40 There is a hash total and a record count.
+3:43 The number of records in the batch is not as much as the transaction is required.
+3:47 The number of records is not as much as the total of the total.
+3:51 The number of records will be reduced.
+3:53 This means that the financial monetary amount is a threshold.
+4:04 The non-Eervices property will help to correct the stock market's pensar.
+4:11 Hence the initial htog and the physical network will be phải instruments after 3 years.
+4:17 and then we will control both the worship and see if the worship is complete or not.
+4:23 We will come to the validation control.
+4:25 We will prepare a very special thing for you.
+4:27 Because I have to explain you a concept.
+4:28 You will understand the concept first.
+4:30 We will talk about the validation control.
+4:32 First of all, let us understand the concept here.
+4:35 First, input variation control or simply validation control.
+4:39 Input variation control or simply validation control.
+4:44 Input variation control or simply validation control.
+4:56 Let me explain the concept here.
+5:01 I will explain the concept of database.
+5:03 I will explain it in chapter number 3.
+5:05 Let me explain it in the page.
+5:07 Let us understand the concept of database.
+5:09 Database is a database.
+5:13 Database is a collection of files.
+5:16 Database is a collection of files.
+5:20 The collection of files is a collection of files.
+5:23 We know that the most popular database model is RADBMS.
+5:28 RADBMS is a relational database management system.
+5:32 Relational database management system.
+5:36 RADBMS is a database management system.
+5:39 What is the name of database?
+5:41 It is stored data in the form of a table.
+5:46 For example, I am preparing a customer database.
+5:49 Now I am preparing a customer data.
+5:53 I am preparing a customer data.
+5:54 Now look what is happening here.
+5:56 I will store the database on the table.
+5:58 Now, let us see the column.
+6:01 The serial number is here.
+6:04 Here is a customer name.
+6:06 Here is the customer address.
+6:09 Here is a customer contact number.
+6:11 Here is a customer number.
+6:13 So serial number 1.
+6:14 The number of calls for example XYZ.
+6:16 It has got the address.
+6:17 It has got a contact number.
+6:19 serial number 2.
+6:20 For example PQR, it has got the address.
+6:23 It has got a contact number.
+6:25 The serial number 3, for example ABC.
+6:28 Here it has got the address.
+6:30 Now look here.
+6:32 This is a small cell.
+6:35 This cell is called a freed.
+6:38 What do you mean a freed?
+6:39 This is individually called as the freed.
+6:41 A freed is called as the freed.
+6:43 Where you insert a data value here.
+6:46 Where you insert a data value.
+6:48 So, the freed is nothing but a collection of characters.
+6:51 Collection of character.
+6:54 Collection of character.
+6:56 You put a character here.
+6:58 Name freed, name freed, always carry alphabetic character.
+7:01 Name freed never can be a number.
+7:03 Someone's name is not a three-phone.
+7:05 Name is alphabetic.
+7:07 Serial number is the field of your own.
+7:10 This serial number is the field of your own.
+7:12 Here, we have a numeric value.
+7:14 Here, we have a numeric value.
+7:16 Address.
+7:17 Here, you can also come here as an alphabetical.
+7:19 You can also come here as numeric.
+7:20 You can also come here as a special symbol.
+7:22 If you know, contact number is always the alphabetical value.
+7:25 So, individually called as the fields.
+7:27 What will be the field of the individual?
+7:29 There are many fields of field.
+7:31 There are many fields of field.
+7:33 Here, there are many fields.
+7:35 Serial number, name, address.
+7:37 This is a record.
+7:39 What is it?
+7:40 It is a record.
+7:41 This is a customer's record.
+7:43 This is the second customer's record.
+7:45 This is the third customer's record.
+7:47 This is the exy-z record.
+7:49 This is the PQR record.
+7:51 This is the ABC record.
+7:53 The table is the row of the record.
+7:55 But the record is nothing but collection of fields.
+7:58 So there is a record of a soldier's record.
+8:03 See, the estантable there are 3 customers.
+8:07 This is the keyboard called Pavel.
+8:09 This is the table on your file.
+8:12 This is the file called File.
+8:15 We have the file.
+8:16 We've already designed the file.
+8:17 We've already used File X X 1 records to hit File X 1.
+8:20 But, the sixth
+8:26 For example, we have a form here.
+8:31 We have a form here.
+8:33 We have a form called name, field, address, field, subject, object.
+8:38 What is your future item?
+8:41 What is the name, field?
+8:43 We have a file.
+8:46 We have added the file to the file.
+8:50 We have added the file to the file.
+8:53 This is a file.
+8:55 There are many students' records in that file.
+8:57 There are many fields in every record.
+8:59 Are you getting the point?
+9:00 There are many fields in the form of x-train.
+9:02 The form of x-train has been recorded.
+9:04 There are four fields.
+9:05 We have to fill up four fields.
+9:07 The serial number, name, address, contact number.
+9:10 There are many records in the form of a file.
+9:13 And there are many files in the form of a file.
+9:16 And the database is nothing but collection of files.
+9:20 If you look at the form of x-train, there are many fields in the form of x-train.
+9:25 There are many records in the form of x-train.
+9:27 And there are many files in the form of x-train.
+9:29 Are you getting?
+9:30 So, here, if I will tell you the final database of x-train.
+9:35 The first database is the file.
+9:38 The record is the file.
+9:40 The field is the file.
+9:42 The character is the bits.
+9:46 What is the most similar?
+9:48 The character is nothing but collection of bits.
+9:51 Collection of bits.
+9:53 You can see here, in the character A2Z, A2Z, A2Z, 029.
+9:57 What is all this?
+9:58 It is a collector.
+9:59 A, B, C, D, which is made up of our set-up bits.
+10:03 What is the field?
+10:04 What is the field?
+10:05 Collection of characters.
+10:06 Collection of characters.
+10:09 What is the record?
+10:11 Recording is nothing but collection of fields.
+10:13 What is the record of the field?
+10:16 What is the file?
+10:18 Collection of records.
+10:20 What is the record of the field?
+10:23 What is the file?
+10:24 What is the database?
+10:25 Collection of files.
+10:27 So, what is the file?
+10:29 What is the database?
+10:30 So, the bit is the individual item.
+10:35 The unit is the smallest component.
+10:38 The smallest component.
+10:40 The unit is 0 or 1.
+10:44 So, many bits of collector, many hj reign, very easy to see.
+10:48 Record or files of many records are needed.
+10:52 And you said, in the picture, knowledge of several documents,
+10:54 how several小 parts should be mentioned in the comic book?
+10:58 We can see by using the individual item, which are available at the system.
+11:00 So, at the bottom of the screen, usage position is very different.
+11:03 For example, on the right side of the screen,
+11:04 you can see many writing information,
+11:05 including all the details with the equal형.
+11:06 Rep bath.
+11:07 Or in the multiple鳳pr Fineations,
+11:09 or remaining interpolation are just left.
+11:10 perquè pistcue that we are making is not written properly.
+11:12 Pero we can also tell.
+11:13 Now, we will explain the database of the database.
+11:15 This is also in our syllabus.
+11:17 Let me explain it to you.
+11:19 Now, let me explain the meaning of this.
+11:21 Now, let's take page number 12.
+11:23 Page number 12 is here.
+11:25 Page number 12 is here.
+11:27 In this sheet,
+11:29 Page number 12 is here.
+11:31 Now, you will see the database of the database.
+11:33 You will see the database of the database.
+11:35 What is the database?
+11:37 This is a collection of files.
+11:39 What is the collection of?
+11:41 What is the collection of?
+11:43 What is the collection of?
+11:45 Character.
+11:47 Now, let's see the next page.
+11:49 The account code is head and group.
+11:53 The account code is 11001.
+11:55 The account data travelling expenses is group head expenses.
+11:59 11002 account code is the account data printing expenses.
+12:03 Which group is the expenses?
+12:05 Here, the account code is here.
+12:07 Here, the account code is repaired.
+12:09 Which one will be the expenses?
+12:11 Exports.
+12:13 What is the individual in this case?
+12:15 Fills.
+12:17 What is the link to a lot of fields?
+12:19 What is the link to a lot of fields?
+12:21 File.
+12:23 What is the link to a lot of fields?
+12:25 Database.
+12:27 Now, let me explain the meaning.
+12:29 The collector of bits.
+12:31 Fills.
+12:33 File is a collection of records.
+12:35 And database is a collection of files.
+12:37 Are you getting comfortable?
+12:39 Now, let's see.
+12:41 The input variation is being studied.
+12:43 Where is the input variation?
+12:45 Now, let's see what is the importance of this input variation control?
+12:49 The input variation control is being discussed.
+12:53 The input variation control is being discussed.
+12:55 The input control is being discussed.
+12:59 So, the input really is an input variation control gesprochen control grams.
+13:03 The data which has given us the dash of inputs that are not valid or valid.
+13:09 These are the 3 opportunities to be introduced later on.
+13:12 Number 3.
+13:14 What is the field integration?
+13:16 What is the field integration?
+13:18 The field integration.
+13:20 The field sigma f1 translates to autorutation andar.
+13:23 And the F3 dt0, nm периod where all the points are meaningless.
+13:27 and it is a file interrogation.
+13:30 So, the three things that we have to do is
+13:33 a free interrogation, a record interrogation and a file.
+13:36 So, what is the meaning of the file?
+13:39 What is the meaning of the record? What is the meaning of the file?
+13:41 The field is set of the corrector, the recording is nothing but a set of fields.
+13:44 And the file is set of the corrector.
+13:46 So, in the input validation, we will do the three interrogations.
+13:48 The field value is added.
+13:50 The field is a small column.
+13:52 Here, you are adding a value.
+13:54 So, this will enquire that the tram says
+14:06 no better than a free interrogation.
+14:08 But nothing is possible to define the r twice.
+14:12 This is the first and last information added to the structure.
+14:17 The question is separated from the free interrogation.
+14:21 The question that came before the final is our experience.
+14:25 I will highlight it.
+14:27 You should also take care of it.
+14:28 Because the asynchronous attack came after the last time.
+14:31 That was before the final.
+14:33 If any question is asked in history,
+14:36 if the final question is asked,
+14:37 then this question is going to be made in the comments.
+14:39 Focus on it.
+14:40 I am feeling that the question is not the right answer.
+14:44 The question is not the right answer.
+14:47 Because the current area we are reading is not the right answer.
+14:50 The entire area of the final was the right answer.
+14:54 Information, system, control and audit.
+14:56 The question that came before the exam was
+14:58 I will highlight it in the questions.
+15:00 Now I will explain it to you.
+15:02 I am explaining it.
+15:03 So, I am telling you the answer.
+15:05 What is the free interrogation?
+15:06 What is in the free interrogation?
+15:08 Let's make a list.
+15:09 Let's make a list of all the papers.
+15:11 Let's make a list of all the papers.
+15:13 I will explain it in detail.
+15:15 The limit check will be first.
+15:17 The first is limit check.
+15:19 One is picture check.
+15:21 One is picture check.
+15:23 Limit check.
+15:24 One is valid code check.
+15:26 Value code check.
+15:28 Value code check.
+15:32 Value code check.
+15:34 Next is limit check.
+15:36 Picture check.
+15:37 Value code check.
+15:38 check, digit check, erythmatic check, erythmatic check, erythmatic check and then cross check.
+15:49 This is the check of 6 types.
+15:52 In pre-interuation, check of 6 types.
+15:56 Let me take a look.
+15:58 First, the limit check, the picture check, valid code check, digit check, erythmatic check and one cross check.
+16:06 In pre-interuation, check of 6 types, erythmatic check, valid code check, digit check, erythmatic check and one cross check.
+16:12 To remember this, write a formula on the side.
+16:15 Write a formula on the side.
+16:17 Here, pdA, pdM is the personal d, pdA is the VLC player.
+16:24 PdA is the VLC player.
+16:27 So, pdA and VLC are the pictures.
+16:32 PdA is the picture check, d is the digit check, a is the erythmatic check, erythmatic check, valid code check, valid code check, limit check, and c is the cross check.
+16:48 So, pdA is the VLC player.
+16:51 Here, pdA is the VLC player.
+16:57 So, p for picture check, d for digit check, pdA is the erythmatic check, v is the valid code check, l is the limit check and c is the cross check.
+17:06 But what is the meaning of this?
+17:08 Limit check.
+17:09 What is the limit check?
+17:11 You can see many times.
+17:13 The system is known as the pen number, the pen number is 10 digit.
+17:19 When there are 5 alphabets in the beginning, the next 4 is the digit, the next is the alphabet.
+17:25 If you don't go to the character of the guy, then you will not accept it.
+17:29 He will stay there.
+17:30 He will stay there, then he will stay there, then he will stay there.
+17:33 Now, you will see, if there is a bank account site, and the number of bank accounts is the solar digit.
+17:39 If you go to the 7th digit, then he will not accept it.
+17:42 There are so many mobile numbers in India, all 10 digit numbers.
+17:45 If you leave the 9th digit, then your mobile number is 10 digit.
+17:49 The 11th digit does not accept it, that is, the limit check.
+17:52 The limit of the field will check.
+17:54 And the extra character will not be given to you in that field.
+17:56 You will check your own variation.
+17:58 This extra character cannot be here, because there are 7 characters already.
+18:02 So, let's see.
+18:04 You have given a double double, then you have accepted it.
+18:07 You have returned it, then you have done something wrong.
+18:10 You have not taken the next character.
+18:11 I have added an extra character somewhere.
+18:13 Let's check it.
+18:14 This is the limit check.
+18:15 So, you will check the predefined limit.
+18:16 What will you do?
+18:17 You will check the predefined limit.
+18:19 You will check the predefined limit.
+18:21 You will check the predefined limit.
+18:23 This is the limit check.
+18:24 The next is the picture check.
+18:26 I will add the capture code.
+18:28 You can add the capture code here.
+18:31 You are adding the character here.
+18:33 You can see that the character is not valid for that field.
+18:36 Is it not valid for that field?
+18:39 If it is not valid for that field, it will not be valid for that field.
+18:43 Because this image cannot be here.
+18:45 If you want to add an alpha-bottie, you can add an emery.
+18:48 You can see that the emery is not here.
+18:50 You have to add a p here.
+18:52 If you add a p here, you can't add an a.
+18:54 You can't add an emery here.
+18:56 You can check the picture with the capture and the auto.
+19:00 Now you can check the picture with the capture code.
+19:02 Next is the valid code check.
+19:04 You can find a code here.
+19:06 If I add a GST number here, the Alexa button is here.
+19:09 You click the services and check the GST database.
+19:12 If the code is not valid, you can find the GST code.
+19:16 So, the value check will be valid for that field.
+19:19 You can see that you have added value in the field.
+19:23 If the code is present on the field,
+19:25 you can add a predefined limit.
+19:27 You can see that the user has a password.
+19:34 Now, when you add two things, your CRO number is data birth.
+19:38 Your name will be noticed in the bag.
+19:42 So, the name will be checked.
+19:45 This is the name of the CRO number.
+19:48 So, the code will be checked.
+19:50 The code will be available.
+19:52 You will have to register your code.
+19:55 You can enter the CRO number and select the check and then show it.
+20:00 Let us look at your folder.
+20:02 So, this is a document which tells the rumor which is done by thechw Mighty asked.
+20:06 We did a rumor didw Which is now written in the soil that we got the name of the 2nd grader.
+20:16 So, the queries are pencil says the final left of the dictionary.
+20:21 If the pattern is coming, it means that the code is varied or the code is in varied.
+20:27 So, the digit check, where the control digit is used, the control digit is used.
+20:31 So, the control digit will be used.
+20:33 Now, the control digit will be used on the prefix, or the suffix, or in between the character, in between the character.
+20:43 This is your digit check and control digit.
+20:45 Here you will see the digit check.
+20:47 The arithmetic check means that, if you are using someone's total, you will also check it in some way, and you will also check it in some way.
+20:54 And you will see that you are not able to verify, for example, as we have a table here.
+20:58 You are also making a table here, and you are making a table here.
+21:04 So, the total will be here and you will see the total here and you will see both the results.
+21:10 You will also check the result.
+21:12 If you calculate 100% of 5% of the numbers, then it will calculate the numbers of 5.
+21:18 If 5% is 95%, then how much will it be 100%?
+21:22 It will verify that what is the calculation for arithmetic?
+21:26 It is arithmetic check.
+21:27 And the cross check, that is the data, the data that is stored in different files.
+21:34 The data that is stored in different files, you will see that the data is added in this file,
+21:39 then you will see that the data is correct or not.
+21:45 What is the cross check?
+21:46 So, the data that is stored in the free, you will see that the data is stored in the free,
+21:52 you will see that the check is correct or not.
+21:56 And the check in the free, is in the VLC player.
+22:00 The picture check, the example capture code, the digit check, the control digit,
+22:05 the pre-fix or suffix or in between the characters, the PDA, the AEMO, the arithmetic check,
+22:10 the two ways to check the calculation, it is not a big deal.
+22:13 The VLC player, the VEMO, the valid code check, the code that is stored in the free,
+22:17 the pre-defined data is the pre-defined table.
+22:20 The code that is stored in the table is not stored in the free, the data is not stored in the free,
+22:24 the valid code check, the VLC, the LEMO, the limit check, the pre-defined limit will be
+22:59 the free interrogation.
+23:01 And what is the full form of the free interrogation?
+23:03 The VLC player in the PDA is in the PDA, the picture check, the PDA is in the digit check,
+23:09 the AEMO, the arithmetic check, the VLC, the valid code, the LEMO, the limit check,
+23:14 and the CEMO, the cross check.
+23:17 So, the time is up, we have to study in detail.
+23:19 And I have told you what to do, and see.
+23:25 And I am going to make the free interrogation to the free interrogation.
+23:29 The PDA is in the digit check, the PDA is in the arithmetic check, the V is in the valid code check,
+23:37 the LEMO, the limit check, the C is in the cross check.
+23:40 So, after that, we have to do the required interrogation.
+23:42 But the required interrogation is 3 points.
+23:44 The required interrogation is 3 points.
+23:46 The 3 points are 3 points.
+23:47 We are going to erase the VLC, the voluntary interrogation scheme.
+23:50 So, we are going to erase the VLC.
+23:51 The V is in the valid sign, the V is in the valid sign, the R is in the reasonableness verification,
+23:56 the reasonableness verification, the reasonableness verification, the reasonableness check is correct.
+24:03 And the S is in the sequence check.
+24:06 Sequence check.
+24:08 Sequence check.
+24:09 The reasonableness check and the sequence check, the V is in the valid code, the 3 points are in the valid sign,
+24:16 the reasonableness check and the Zegonion.
+24:49 The value specified in the thread, the thread is appropriate,
+24:55 if I have given the date, date, month and year, date, month and year,
+25:01 then I have given the date, 32, month and year, 12, and year, 2019.
+25:06 So, we will tell you that the date, the date, the value specified in the thread,
+25:10 the value is not in the valid sign, this is the reasonableness check.
+25:13 And the sequence check means, if the physical records are recorded,
+25:16 then the logical records should also be in the entry of the sequence.
+25:19 If you put the record number 1, then 2, then 3, then 5, then you will check,
+25:25 then you will tell you where the 4 is in the sequence check.
+25:28 So, the physical records are being put in, then the logical records are being entered,
+25:32 what should be done, the sequence should be done.
+25:34 If there is any miss in the middle, if there is any invoice or any other miss,
+25:38 then you will be able to judge that it is not entering properly,
+25:41 because there is no record here, the sequence is not appropriate.
+26:14 So, the thread is proper for that sign, and in the sequence check,
+26:18 if the physical record follows a required order, matching with the logical record,
+26:22 then what is the physical record, the logical record,
+26:24 then the sequence should not be in the sequence, this is your VRS.
+26:29 What is the valid sign, the register must be checked and the sequence check.
+26:32 But, we have done the next row, 5 interrogation.
+26:35 What is the third row, 5 interrogation.
+26:37 I will show you the third row, then you will know.
+26:40 The first row is VARGEN usage.
+26:42 The first is VARGEN usage.
+26:44 Next row is before and after image logging.
+26:47 Before and after image logging.
+26:51 Before and after image logging.
+26:54 Next row is internal and external labeling.
+27:00 Internal and external labeling.
+27:03 Next row is parity check.
+27:05 After that file security,
+27:12 file authorization and maintenance authorization.
+27:19 File authorization and maintenance authorization.
+27:31 This is the version usage before and after image logging.
+27:38 Internal and external labeling parity check.
+27:41 File security and file updates and maintenance.
+27:45 VBIP file.
+27:48 VBIP file.
+27:50 File2.
+27:51 VBIP file.
+27:52 VBIP file.
+27:56 VMA.
+27:58 V godsจะ PHP2.
+28:01 SO will be beber eligibility.
+28:13 and file security.
+28:18 But actually, file interrogation means,
+28:21 file interrogation means,
+28:24 file interrogation means,
+28:26 that the correct file is,
+28:28 the updated file is the same processing,
+28:33 the same processing is the same,
+28:35 and no old file processing is not gone.
+28:38 You have to ensure that the file
+28:41 is not gone.
+28:44 So, the first thing you will do is,
+28:47 you will update the file,
+28:50 when we update something,
+28:52 we will update the file,
+28:55 it must be saved with a new version number.
+28:58 We call it a new version number.
+29:01 No, the new version of the tele is not gone.
+29:04 It has been gone for 11.0.
+29:06 You can see that in your system,
+29:09 you will see that the new version of the tele is here.
+29:12 You can see that the new version is here.
+29:15 We call it a new version of the tele.
+29:18 It is the third version of the tele.
+29:21 So, use the version.
+29:23 Use the version number.
+29:25 Use the version number.
+29:27 When your file is updated,
+29:30 it must be saved with a different version number.
+29:33 You can see that the file is sent to the present.
+29:36 There is no new version.
+29:39 Use the version number.
+29:42 You should ensure that the latest file must be taken for updating.
+29:46 Next, we will talk about the after image login.
+29:50 You can see that the file is being sent in processing.
+29:54 If you are taking the file in processing,
+29:57 then you can capture the before image.
+30:00 You can compare both the files that were sent in processing.
+30:04 There are no other files.
+30:07 There is no before image.
+30:09 What will happen?
+30:10 You will log the before image.
+30:13 You will log the after image.
+30:15 You will see that the file processing is done properly.
+30:20 There is no before image and after image.
+30:23 There is an internal and external labeling.
+30:26 You can see the labeling.
+30:28 There are four calculators here.
+30:31 I will show you the external labeling.
+30:34 There are several CDNs.
+30:37 There are several CDNs.
+30:40 I will check which CDN is in.
+30:43 I will show you the internal labeling.
+30:46 There are two different data.
+30:49 There are two different data.
+30:52 There are two different data.
+30:55 There are two different data.
+30:58 You can see the internal labeling.
+31:01 There is a pender.
+31:04 There is a pender.
+31:06 There is a pender.
+31:08 I will show you the skandis now.
+31:10 I will show you the name of the pender.
+31:13 I will show you the name of the pender.
+31:16 Select the device and then use it.
+31:18 I am doing a Wi-Fi on.
+31:21 If you are on your hotspot and your device.
+31:27 So what you said is not the name of this device.
+31:31 So your device name will show me.
+31:33 But if you want then you can change the device name and show it to me.
+31:36 So let's call it internal labeling.
+31:38 You can change the name of the device internally and you can put an external level.
+31:42 That is internal and external labeling.
+31:45 So that you can ensure that the file is gone for processing.
+31:50 That file is gone for processing.
+31:51 So you have to put the level above it.
+31:53 That is called as the file integration.
+31:57 So what is the priority check?
+31:59 The priority check is not being discussed.
+32:01 We are not talking about the priority check.
+32:03 So much is discussed.
+32:04 The data transmission is taught.
+32:06 The file is used in transmission.
+32:08 We can use the priority check there.
+32:10 So that if there is an error in transmission
+32:14 what is the priority check?
+32:15 The error is given and the error is given.
+32:17 Because the priority check is not done for the technical.
+32:20 So the priority check is given.
+32:23 We use the priority check, which works with error correction and error detection.
+32:28 Next we have file security.
+32:30 Security will come up.
+32:31 Security will come up.
+32:32 What will happen?
+32:33 CIA.
+32:34 The file's CIA should be detected.
+32:36 It should not be disclosed to another user.
+32:38 It should not be modified by the other user.
+32:41 And it should be available to the user.
+32:42 Agent-1 required CIA should be detected.
+32:44 And a file update and maintenance iteration.
+32:47 The file is responsible for updating the file.
+32:49 The file is responsible for maintaining the file.
+32:51 It must be authorized from the appropriate person.
+32:53 It should be authorized by the person.
+32:55 It should be authorized to update the file.
+32:57 It should be authorized by the person.
+32:58 File, update, and maintenance iteration.
+33:00 But remember, this is an example.
+33:02 So what happened?
+33:03 What happened in VBIP file?
+33:04 What happened in VBIP file?
+33:05 Varjan usage.
+33:06 VBIP before email is after email logging.
+33:07 IBIP is internal and external labeling.
+33:09 PBIP is in PBIP.
+33:10 Perity check.
+33:11 File is in PBIP.
+33:12 File security.
+33:13 File, update, and maintenance iteration.
+33:15 We have to say three or four times.
+33:17 What happened in VBIP?
+33:18 Varjan usage.
+33:19 VBIP is in PBIP.
+33:20 Before and after email logging.
+33:21 IBIP is internal and external labeling.
+33:23 PBIP is in Perity check.
+33:25 File is in PBIP.
+33:26 File security.
+33:27 File, update, and maintenance iteration.
+33:29 We will talk about it later.
+33:31 Read the page.
+33:32 I have understood the labeling.
+33:35 The level is applied.
+33:37 We will talk about the level of the product.
+33:39 Let us talk about the level of the product.
+33:47 Before email logging.
+33:52 Let us talk about the last line.
+33:54 The last line.
+33:55 You can see that there is no file in the process.
+33:59 I will show you the second line.
+34:02 It is good.
+34:03 The second line is typical.
+34:05 You can understand that there is no file in the process.
+34:09 What will the system do?
+34:11 Before the process is done.
+34:13 You can maintain the file.
+34:15 You can ensure that the file is in the process.
+34:23 You can see the file.
+34:25 You can see the file.
+34:27 I will show you.
+34:28 I will show you.
+34:29 This is a feature of application.
+34:34 This is a feature of application.
+34:37 This is a feature of application.
+34:40 That provide reporting.
+34:43 That provide logging and reporting.
+34:48 That provide logging and reporting.
+34:51 It is a feature of application.
+34:54 That provide logging and reporting of...
+34:58 before and after image of a transaction.
+35:01 Before and after image of a transaction.
+35:06 Logging and reporting of before and after image of a transaction.
+35:13 Before and after image of a transaction,
+35:16 which log can be used,
+35:22 the log can be used to identify
+35:29 whether five has been processed correctly
+35:35 further, if any event happens,
+35:42 further, if any event happens,
+35:48 whereby the file is lost,
+35:55 if any event happens,
+35:59 whereby the file is lost or destroyed,
+36:04 it will help to identify the last state of the file.
+36:19 Where was the last state of the file?
+36:29 The last state of the file can be recovered,
+36:33 or the first process was this.
+36:36 This process was lost,
+36:38 so the file was not processed, it was destroyed.
+36:41 Then we will do the process again.
+36:43 We will do this.
+36:46 I have already mentioned the transmission code.
+36:49 I have mentioned the transmission error
+36:56 and the transmission error is controlled primarily by detecting error
+37:00 and correcting them through the pdcheck.
+37:02 In the pdcheck, when the transmission error is done,
+37:05 we will find out that it is fine.
+37:07 So, the pdcheck helps in,
+37:09 simply we can say,
+37:10 the pdcheck helps in detecting and correcting error.
+37:15 In case, data is moving in a transmission line.
+37:18 Now, we will write this line.
+37:19 Write the pdcheck.
+37:21 Pdcheck helps in detecting and correcting errors.
+37:28 Pdcheck helps in detecting and correcting error.
+37:33 When data is moving,
+37:38 when data is moving across a telecommunication line,
+37:42 when data is moving across telecommunication line or transmission line,
+37:47 then we will see the transmission line and transmission line.
+37:50 It is moving across a telecommunication line and transmission line.
+37:54 Let us have a transmission line and we will see one of the two.
+37:57 It is a transmission line.
+37:59 The transmission line is going through the pdcheck.
+38:03 Now, the file is not working.
+38:05 The file update is simple and simple.
+38:07 In CIEM, CIEM will come in the CIEC and I told you before.
+38:10 Now, look at the face.
+38:13 This technical part is not going to take time.
+38:16 If we get a simple part, we will get it from the third line.
+38:34 Input partition control, what was your 3 point?
+38:36 Field interrogation, record interrogation, file interrogation.
+38:39 What was the tagline we made?
+38:41 We are going to VLC player in PDA.
+38:44 PDA in VLC player.
+38:46 So what was P in picture check?
+38:48 D in D, digit check?
+38:50 1 in arithmetic check?
+38:51 V in varied code check?
+38:53 VLC, L in limit check?
+38:55 C in cross check?
+38:57 So this is the correct check.
+39:00 In record, we got VRS.
+39:02 V in varied sign?
+39:04 R in region of all check?
+39:06 S in sequence check?
+39:07 V in varied sign?
+39:09 R in region of all check?
+39:11 And sequence check?
+39:13 We are going to make V in varied sign?
+39:15 R in region of all check?
+39:17 We are going to make VIP file?
+39:19 VIP file?
+39:20 V in variance usage?
+39:21 We find before image and after image?
+39:23 Then we find before image?
+39:25 After image?
+39:26 I met internal and external leveling?
+39:28 It is then say internal external leveling?
+39:31 P in parity check?
+39:32 P in parity check?
+39:33 You get five points in parity check?
+39:34 File, maintenance and update and authorization.
+39:39 File, update and maintenance authorization.
+39:43 We have also mentioned that in the VARGE and VARGE,
+39:47 we have an internal external labeling,
+39:51 a parity check, file, security and a file,
+39:55 update and maintenance authorization.
+39:58 This is the complete control of our input control.
+40:02 Input control these are pre-ached data code,
+40:07 search task, database code.
+40:11 We shall send with sowsdocument.com ,
+40:14 redirected data code.
+40:18 происходит data code in the supervisor enabled soaring.
+40:31 Transcription error, Transcription error, Addition, Transcution, Subtribution, single
+40:37 Transposition, Multi-Pay Transposition, Multi-Pay Transposition.
+40:41 So in batch control, there are three total.
+40:43 What is the total?
+40:44 Batch total or financial total?
+40:45 Hashtotal record count.
+40:47 They say, batch total or hashtotal or record count?
+40:52 What is the total?
+40:53 Medicine control has further three.
+40:54 What is the feed integration?
+40:56 Record integration?
+40:57 Far integration.
+40:58 Look here.
+40:59 Picture check, varied code check, check digit, arithmetic check, cross check.
+41:02 It is recorded.
+41:03 The original one has checked, varied sign, sequence check.
+41:05 So, form will be all of these.
+41:06 All will be remembered.
+41:07 In Far integration, version usage, sorry, picture check will not be here.
+41:10 This is double.
+41:11 Let it be.
+41:12 This is a PIT check.
+41:13 Actually, the picture check is written here.
+41:14 Let it be written here.
+41:15 Let it be written here.
+41:16 Data file security.
+41:17 After that, simply file security.
+41:19 Let it be.
+41:20 International leveling.
+41:21 Before and after, email logging.
+41:22 File, update, and maintenance authorization.
+41:23 Or it will be remembered.
+41:24 PIT check.
+41:25 So, the VVAP file security, we have remembered it.
+41:26 So, here, version usage, file security, internal external leveling.
+41:30 Before and after, email logging.
+41:32 File, update, and maintenance authorization.
+41:34 Or it will be PIT check.
+41:35 So, it will be VVAP file.
+41:36 Or it will be remembered.
+41:37 Here, you will be able to understand.
+41:38 You have given this area, the relevant area, the important area.
+41:41 Don't miss it.
+41:42 Read it a little.
+41:43 Okay?
+41:44 Because the question is, you saw the data coding error.
+41:46 So, it can be asked by 2-3 questions.
+41:48 It can be asked by 5-3 questions.
+41:49 Okay?
+41:50 Let's move on.
+41:51 Now, let's talk about the concept topic.
+41:53 Application control.
+41:54 We have to have some point in application control.
+41:56 What was the point?
+41:57 Boundary control, input control, processing control, output control, database control, and communication control.
+42:04 We have read it till now.
+42:06 Which concept?
+42:07 Boundary and input.
+42:08 Next, we will read processing.
+42:09 What we will read?
+42:10 We will read processing.
+42:11 So, we will come into the process directly.
+42:12 The other two things, the area of reading, the area of the control.
+42:15 The area of the control.
+42:16 The same relevant question comes from there.
+42:18 I will tell you.
+42:19 Next page, the next page is directly here.
+42:21 The point number 4 is processing control.
+42:23 This is the example.
+42:24 This is the example.
+42:25 Pressing control.
+42:26 But, the 5 points in this, remember this.
+42:28 Refer and refer.
+42:29 R E F E R.
+42:30 Refer.
+42:31 R is in R.
+42:32 R is in R.
+42:33 R is in R.
+42:34 R 2 R 2 R 2 total.
+42:36 E is in R.
+42:37 Edit check.
+42:38 E is in R.
+42:39 Edit check.
+42:40 F is in R.
+42:41 F field initialization.
+42:43 F field initialization.
+42:45 We have worked through this.
+42:46 In our page.
+42:47 We have worked through this.
+42:49 E is in R.
+42:51 Exception report.
+42:53 Exception report.
+42:54 I am telling you in the formula.
+42:55 So, remember this.
+42:56 E is in R.
+42:57 Next page is the next page.
+42:59 Reasonableness verification.
+43:01 Reasonableness verification.
+43:03 Reasonableness verification.
+43:06 Reasonableness verification.
+43:08 Okay.
+43:09 Let us find out.
+43:10 One is run to run total.
+43:11 One is edit check.
+43:12 One is field initialization.
+43:14 One is exception report.
+43:15 And one is the next page.
+43:16 Reasonableness verification.
+43:18 In R where RFE is run to run total.
+43:19 Minotivated~~~
+43:23 tweeter xxn.
+43:28 We have got required ek
+43:32 tweeter.
+43:32 We have got a Hairtenación alleys
+43:33 E is applied again.
+43:34 We have this.
+43:34 Change the tree's name.
+43:37 Stinking tree.
+43:38 is orange lineces.
+43:39 It sends the tree to Monday.
+43:40 It sends an AND bell hazard away,
+43:42 or Bangalore letters.
+43:43 It finds a bit annoying.
+43:44 In first pre-weekmed.
+43:45 We have given changes to our Switcher.
+43:47 So, the original number is verification, e-mail, edit check, exception report and F-mail, filled in isolation.
+43:53 I will explain the note.
+43:55 Let me explain.
+43:57 The total number is total in the calculator.
+44:00 I have done 100 plus 200.
+44:04 I have done 200.
+44:06 So, the total value is here.
+44:09 What is the intermediate memory?
+44:11 The step that you are giving, it performs.
+44:13 So, the material is in the final state.
+44:16 What is the final state?
+44:19 The step that you are giving, the total number is in the intermediate memory.
+44:25 The step is in the middle of the procedure.
+44:28 The step is in the end of the procedure.
+44:31 This is not the final state.
+44:33 The temporary memory is in the end.
+44:35 When I will do the same, the final state is in the end of the procedure.
+44:38 Let us see the telemetry.
+44:40 楼楼楼楼楼�ודע hnig' press and jn, so you are using
+45:08 The language is based on the language of the language.
+45:10 Next is the edit check.
+45:12 Edit check is not given in our syllabus.
+45:14 You can find a famous technique in this.
+45:16 It is called the 11 digit check method.
+45:18 We used to play a mathematical game in childhood.
+45:21 You can think of a number.
+45:23 Minus it.
+45:24 Add it.
+45:25 Then tell us what is your name.
+45:27 You don't think of it.
+45:28 Like that.
+45:29 So we identify that number.
+45:31 What is it?
+45:32 It is a mathematical trick.
+45:34 Edit check is also the same.
+45:36 If you add a branch to the language, then it will add.
+45:40 It will add.
+45:41 It will divide.
+45:42 Then it will see the value.
+45:43 Then it will check that the processing is not done properly.
+45:46 Edit check is the same.
+45:47 The input validation is also done.
+45:50 The processing is also done.
+45:52 What I have also said is that the input validation is also done.
+45:57 And the processing is done.
+45:58 You will see the same.
+46:30 Then it will start again.
+46:32 Then it will say that the whole field must be start with zero value.
+46:37 The whole field must be start with zero value so that the processing is not done properly.
+46:41 Next is the exception report.
+46:43 If we know the exception report, then we will know that the processing is not done properly.
+46:47 What will we do?
+46:49 We will add it in a log.
+46:51 We will know that out of 50 transactions.
+46:54 These two processes are not done properly.
+46:57 Except for reporting, we will know that where the system process is not done.
+47:00 Where the transaction is failure or where the process is not done.
+47:04 There is a call of the exception reporting where the transaction is not properly processed.
+47:07 That are identified through a separate report.
+47:10 The system gives you the exception report and control.
+47:13 And the account is also controlled.
+47:14 The original verification is done.
+47:16 As I said, if the employee's PF is done by 15% of the person,
+47:22 then the total amount will be calculated by 15%.
+47:25 The original verification will be calculated by 15%.
+47:28 The total amount process is done.
+47:31 The original verification is not done properly.
+47:34 This is a simple point.
+47:36 As I said, I have already told you all the examples.
+47:39 You will see all the examples.
+47:41 We will talk about the next topic.
+47:43 Output control.
+47:44 Which?
+47:46 No, it is not necessary.
+47:48 If you want to do something, then you can do something.
+47:50 I am not focusing on anything.
+47:51 I am only focusing on the only thing to do.
+47:54 You can do it in the cart.
+47:56 You can do it in the cart.
+47:58 You can do it in the cart.
+48:00 You will get the best information.
+48:02 I am focusing on the point of the exam.
+48:04 It is relevant.
+48:06 Let's move on.
+48:07 The next topic is the output control.
+48:09 The next topic is the output control.
+48:10 You can also do the same thing.
+48:12 We have read the last example.
+48:14 We have all the questions in the final exam.
+48:16 You can do the output control too.
+48:18 You can do the output control too.
+48:20 You can read all this.
+48:21 I have read the second one.
+48:23 There is a file interrogation and a feed interrogation.
+48:25 You can do the next topic.
+48:27 The next topic is the output control.
+48:29 This is the question that will be caught.
+48:31 The whole control part is the frequently asked area.
+48:34 I am telling you what is the output control?
+48:38 The output must be distributed to an authorised person.
+48:44 The output should be distributed to an authorised person.
+48:46 No authorised person should access to the computer output.
+48:49 The first thing is that the authorised person should be distributed to an authorised person.
+48:55 He can access the person.
+48:57 No authorised person should access to the computer.
+49:01 Let's put the control in the form of an authorised person.
+49:03 What is the output control?
+49:05 The control control is a 6-point control.
+49:07 Let's see how I am understanding the problem.
+49:09 First of all, control over printing.
+49:11 Control over printing.
+49:13 Then control over retention.
+49:17 Control over retention.
+49:19 Next, take control over distribution.
+49:23 Control over distribution.
+49:25 I am telling you the same thing.
+49:27 Control over printing.
+49:28 Control over retention.
+49:29 Control over distribution.
+49:31 Then, I am going to put the back point in the form of an authorised person.
+49:33 The first thing is that the storage of sensitive forms.
+49:36 Storage of sensitive forms.
+49:39 Storage of sensitive forms.
+49:41 Next, logging of output program execution.
+49:47 Logging of output program execution.
+49:51 And then, spilling or giving.
+49:55 Spilling or giving.
+49:59 Spilling or giving.
+50:01 Q, secure.
+50:03 I am keeping it from the line.
+50:05 You can take care of the SLS.
+50:07 Let's see how to do it.
+50:09 Storage of sensitive forms.
+50:11 Logging or case putting.
+50:13 Control over printing.
+50:14 Control over retention.
+50:15 Control over distribution.
+50:16 We call it DRP.
+50:17 We call it a distribution retention.
+50:19 You can take care of it.
+50:21 Control over printing.
+50:22 Control over retention.
+50:23 Control over distribution.
+50:24 How will you remember?
+50:25 The rest of the SLS.
+50:26 Storage of sensitive forms.
+50:27 Logging of output program execution.
+50:29 And then spilling or giving.
+50:31 I am keeping it from the line.
+50:33 Now, I am going to put the output in 6-point.
+50:35 I have taken care of the 3-point byfragmentation.
+50:38 One is control over printing.
+50:40 Control over retention.
+50:41 Control over distribution.
+50:42 Next, the 3-point.
+50:43 Storage of sensitive forms.
+50:45 Logging of output program execution.
+50:47 And then spilling or giving.
+50:48 Now, remember.
+50:50 Now, remember.
+50:51 Just focus on that.
+50:52 The principle is control over printing.
+50:53 What does it mean?
+50:54 The printing area.
+50:55 The printing area.
+50:56 The printing area.
+50:58 The printer area.
+51:00 The printer area.
+51:01 The proper control must be exercised.
+51:02 Every one of the organisations.
+51:03 Should not be permitted to access that printing area.
+51:05 Printing area.
+51:06 No need to be accessed from anyone.
+51:08 The printer area.
+51:09 To be an Alexa.
+51:10 And the control over printing.
+51:12 How much print out?
+51:13 You can maintain a register.
+51:14 I have taken out the print.
+51:16 I have taken out the pen.
+51:17 I have taken out the pen.
+51:18 I have taken the pay back.
+51:19 I have taken out the pen.
+51:20 You have to remember that.
+51:21 Nothing is going on with printing.
+51:23 Nothing is getting printed.
+51:24 No need to be picked.
+51:25 No.
+51:26 The process of printing.
+51:27 What is on it?
+51:28 Controls.
+51:29 Before.
+51:30 Control over retention.
+51:31 which keeps the output to its own place.
+51:34 It keeps a responsible person,
+51:36 keeps the other lock-in,
+51:38 before distributing it,
+51:40 maintain a register,
+51:41 and then it will be distributed.
+51:44 Contollabra distribution,
+51:46 if we have a paper,
+51:48 we have made 50 copies.
+51:50 We distribute it here,
+51:52 and sign it,
+51:54 that we have made 200 copies from here,
+51:56 and we have not received 10 copies,
+51:58 so we have no idea.
+52:00 It has been given a 2-3 copy,
+52:02 and the extra one is not mine.
+52:04 And from there,
+52:05 we have sent the items,
+52:07 and I am also giving the items
+52:09 after we have sent it,
+52:11 so this is not your home,
+52:13 it is your own home,
+52:14 it is your own control over distribution.
+52:16 So when you will distribute the output,
+52:17 maintain a register,
+52:19 and sign it,
+52:21 so that the distribution of the output
+52:23 should be in a controlled way,
+52:25 then you have to have 3 points,
+52:27 Control over printing,
+52:28 and then you have to have a control over distribution.
+52:30 Then you have to have control over printing area,
+52:32 which is being retained,
+52:34 so that everyone does not access it,
+52:36 and the distribution should be also allowed,
+52:38 and what will you do now?
+52:39 Now, the technical point is,
+52:41 this is a simple point.
+52:43 Storage of sensitive form,
+52:45 but sensitive form is,
+52:47 like there is a checkbook,
+52:49 is there any stamp paper,
+52:51 or any letterhead,
+52:54 or any letterhead.
+52:56 So, if you take it,
+52:58 then you can generate a printout,
+53:00 and it can also be used for our issues.
+53:02 So, the stamp paper,
+53:04 letterhead,
+53:05 checkbook,
+53:06 and there is a dire sensitive form.
+53:07 So, the storage of sensitive form should be in a secure way,
+53:09 in this form,
+53:10 which is being output,
+53:11 which is being output generated,
+53:13 this is your secure way,
+53:15 this is the stamp paper.
+53:17 Then, the logging of output program execution,
+53:19 like how we log in to input program,
+53:22 how we log in to input program,
+53:24 otherwise, what we have added in the input,
+53:26 because, in the system,
+53:28 what is the output generated,
+53:30 and that is also to be logged in to input program.
+53:32 So, when did the output program execute?
+53:34 and where did the output generated?
+53:36 It's also to be logged in to the system,
+53:39 so that you can see,
+53:41 so that you can see,
+53:43 what is the output generated,
+53:45 as you can see,
+53:47 you will have to remember,
+53:48 the Gmail account,
+53:50 the download history from there,
+53:52 If you have a few more things to do, then you can download the history of the download.
+53:59 If you have to download the old data, then you can also download the log of the output program.
+54:06 Just like the input program, the system also maintains the log of output program.
+54:12 Listen, son, this is the 5th of your normal point.
+54:15 Now this is the technical point.
+54:16 Spooling, oblique, what is this?
+54:19 We will see the access to the organization.
+54:23 We use one printer.
+54:26 One printer is used normally for all the printing work.
+54:30 We have a system that is used in this.
+54:33 Normally, we use a switch.
+54:38 We connect all the printers to the system.
+54:45 This is the system that is used here.
+54:48 And this printer is used for all the printing work.
+54:51 Now, we use the busseller.
+54:54 First, you understand what is used here.
+54:57 Like any printout of 50-50 pages.
+55:01 Now, the printout of 50-50 pages will be shown here.
+55:04 The first one is the hard disk.
+55:07 It is stored in a temporary memory.
+55:10 It is stored in a temporary memory.
+55:13 It is stored in a temporary memory of the hard disk.
+55:16 First, the computer processes it.
+55:19 The speed of the printer is less.
+55:22 There is a difference between the printer and the computer.
+55:25 The speed of the printer is less.
+55:27 It will be shown in a printout.
+55:29 If you have given 50-50 pages, then it will be shown in a second.
+55:32 Listen to me.
+55:34 Now, this will not be shown in 30 seconds.
+55:36 So, the intermediate memory is stored.
+55:38 The hard disk has a temporary space.
+55:40 Then, the computer is empty.
+55:43 When it is empty, it will be able to spool it.
+55:46 It will be able to spool it.
+55:48 Now, the intermediate memory is stored.
+55:50 This may be subject to modification.
+55:52 Any person can modify it from here.
+55:54 This data can be changed from here.
+55:57 This is your spooling.
+55:58 This is a spooling software.
+56:00 This is a spooling software.
+56:02 So, the spooling software, what is it called?
+56:05 This is compensated by the speed of these two.
+56:07 The speed of the printer is less.
+56:10 This is spooling.
+56:12 If you are sending the printer here,
+56:14 if you are sending the printer here,
+56:16 then you will not be able to get 100-100 prints.
+56:18 What will happen here?
+56:19 It will be stored here.
+56:20 Why will you do it?
+56:21 You will come here first.
+56:22 Then you will come here.
+56:23 Then you will get a cut.
+56:24 Then you will get a cut.
+56:26 This is a mechanism.
+56:28 This is called spooling.
+56:30 So that the printing is not good.
+56:32 The printing is not good.
+56:34 The rich call is spooling and giving.
+56:36 If you want to store a spooling in a temporary memory,
+56:39 which can change in this, then you have to secure it.
+56:42 You will have to pay attention to it.
+56:43 If you put it in your printing,
+56:45 it is not printed.
+56:46 Then there is an icon in the bottom.
+56:49 If you click here, then you will tell you,
+56:51 this document is in queue.
+56:53 If you want it, then delete it.
+56:56 You will notice it.
+56:57 You can delete it.
+56:59 Now it has not been printed.
+57:00 But once it has been printed,
+57:02 then you cannot delete it.
+57:04 So what happened?
+57:05 The spooling software is spooling.
+57:07 It is in an intermediate memory.
+57:08 You can change it from there.
+57:09 You can delete it from there.
+57:11 So this is your spooling.
+57:12 And if you use a multiple computer,
+57:14 then what happened?
+57:16 What happened?
+57:17 What happened?
+57:18 Thank you, dear.
+57:19 Read the full book.
+57:22 Read the full book.
+57:23 Read the full book.
+57:24 You got an explanation.
+57:25 Here too.
+57:29 In application control,
+57:31 you have covered four areas.
+57:32 What are four areas?
+57:33 Boundary control,
+57:34 input control,
+57:35 processing control and program.
+57:37 Now we cover four areas in two minutes.
+57:39 Okay.
+57:40 Boundary control is one question.
+57:42 There is no question in Boundary control.
+57:43 What are the boundary control techniques?
+57:45 CBI has to be printed and passed.
+57:47 I had told you.
+57:48 In CBI cryptography,
+57:49 B in your biometric,
+57:51 I card,
+57:52 a pin and a password.
+57:53 Boundary control.
+57:54 There is an input area.
+57:56 There are four points in input.
+57:58 So the document control.
+57:59 Thank you.
+58:00 Data coding control,
+58:01 input variation control.
+58:02 So the document has three points.
+58:04 Pre-numbered and sequentially numbered
+58:06 soiled document,
+58:07 use of soiled document in sequence,
+58:09 and periodic examination of the soiled document.
+58:11 Next up is data coding control.
+58:13 Data coding error.
+58:14 There was a coding error.
+58:15 Two types of coding error.
+58:16 Transcription error,
+58:17 transposition error.
+58:18 In transcription,
+58:19 addition, truncation, substitution.
+58:20 In transposition, single transposition,
+58:22 multi-by-transposition.
+58:23 In batch control,
+58:24 three types of total.
+58:25 Financial total,
+58:26 hash total,
+58:27 record count.
+58:28 In validation control,
+58:29 there are three types of files.
+58:31 Feed integration,
+58:32 record integration,
+58:33 file integration.
+58:34 First,
+58:35 we have to get some feed,
+58:36 record,
+58:37 record file.
+58:38 So, file.
+58:39 Feed, record file.
+58:41 The feed was formed.
+58:42 We have a VLC player in the PDM.
+58:44 Picture check.
+58:45 So, here,
+58:46 picture check.
+58:47 D-Mogia, digit check.
+58:48 A-Mogia, arithmetic check.
+58:50 VLC, V-Mogia,
+58:51 varied code check.
+58:52 L-Mogia, limit check.
+58:53 C-Mogia, cross check.
+58:54 Here,
+58:55 V-RS.
+58:56 Varied sign,
+58:57 original ball, check,
+58:58 sequence check.
+58:59 Original ball, check, sequence check.
+59:01 Here, VBIP file.
+59:03 V-Mogia, version usage.
+59:04 V-Mogia, before image and after image logging.
+59:06 I-Mogia, internal and external labeling.
+59:08 App P-Mogia, parity check.
+59:10 File, file,
+59:11 file security.
+59:12 File,
+59:13 updation and maintenance authorization.
+59:15 Comparable,
+59:16 processing control.
+59:17 Refer.
+59:18 Prociting control,
+59:19 what was in the process?
+59:20 Refer.
+59:21 R-E-F-E-R.
+59:22 R-M, run to run total.
+59:23 E-M, edit check.
+59:24 F-M,
+59:25 F-M,
+59:26 F-D-N-S-R-A-S-E-M,
+59:27 Accessory port.
+59:28 R-Mogia,
+59:29 Regeneration verification.
+59:30 Regeneration check.
+59:31 R-E-F-E-R.
+59:33 R-M, run to run total.
+59:34 E-M, edit check.
+59:36 F-M, F-D-N-S-R-A-S-E-M,
+59:38 Accessory port.
+59:39 F-Mogia,
+59:40 sorry, R-Mogia Regeneration verification.
+59:41 Output control,
+59:42 3-3-5-5-D.
+59:43 Control over printing.
+59:45 Control over retention.
+59:47 Control over distribution.
+59:48 SLS.
+59:49 S-M, storage of sensitive form.
+59:51 Logging of output program executions.
+59:53 Cleaning.
+59:54 Control over printing.
+59:55 Control over retention.
+59:56 Control over distribution.
+59:57 ELFC,
+60:21 and one is the original version of the system.
+60:24 If the computer is available, then you can make 10 minutes break.
+60:26 10 minutes break.
+60:27 7-20 minutes.
+60:28 7-7 hours.
+60:29 We will cover all the processes.
+60:31 We will complete the area.
+60:33 There are two things.
+60:35 One is database control and the other is communication control.
+60:37 What is the problem.
+60:38 One is database control and the other is communication control.
+60:41 But first, we will have to control the communication control.
+60:44 But before we have to control the communication control,
+60:47 we will understand the concept of net working.
+60:49 Because the words you will get here,
+60:51 will not understand the word.
+60:53 Till you have not been familiar with the concept of net working,
+60:56 you will not be able to read the concept of net work.
+60:58 You will come here and tell me the concept of net working.
+61:02 You will see page number 19.
+61:06 Page number 19.
+61:07 You will see the network and communication system.
+61:11 Page number 19.
+61:12 I will show you page number 19, page number 20, page number 21,
+61:16 page number 22, page number 23.
+61:19 We have to work on the network and 24.
+61:22 So, till 24, we have to work on the concept of net working.
+61:26 And we have to work on the concept of net working.
+61:29 So, we will go through the process.
+61:31 We will go through communication control.
+61:33 Because the communication control is used in all the processes.
+61:35 You will go through the process here.
+61:38 Okay.
+61:39 Listen.
+61:40 The most important is the network and communication system.
+61:42 Tell me, what is the meaning of the computer network?
+61:45 Nothing but large number of interconnected computers,
+61:49 which are interconnected through a communication channel,
+61:52 which are interconnected through a communication channel.
+61:55 And basically, what is the purpose of joining it?
+61:59 Information sharing.
+62:00 What I said is information sharing and resource sharing.
+62:03 And resource sharing.
+62:04 So, the computer network, if I tell you about the computer network,
+62:08 then the computer network means,
+62:11 there is an interconnection of large number of communication data,
+62:14 or a number of communication devices, or computer devices.
+62:17 Large number of computer devices,
+62:20 many of the computer devices, or communication devices,
+62:23 are connected in the same way.
+62:26 They connect with a communication channel,
+62:29 they simply interconnect with each other through a communication channel.
+62:33 It is wired, it is wired, it is connected in some way.
+62:36 Basically, the resource sharing is the purpose of joining it.
+62:39 It is the resources sharing.
+62:41 Either maybe hardware resources, hardware resources,
+62:45 or software resources.
+62:48 And either maybe software resources.
+62:50 What does hardware work?
+62:51 Like, we are sharing a common printer.
+62:53 We are sharing a common printer.
+62:56 This is the one,
+62:58 which means, who will understand?
+63:00 So, this can be used as a printer.
+63:03 Or, there is a common server,
+63:05 there is a common server,
+63:08 there is a data file,
+63:09 Qraboot server is all the sudden.
+63:11 belt which means, this is the information.
+63:14 Either is access, either、 is accessed and,
+63:16 or is accessed.
+63:17 Take a tele software,
+63:18 put up and give down to the application server,
+63:20 the application takes place in this application,
+63:28 and makes it company.
+63:32 In 2019,
+63:33 Computer Network is a collection of computer and other hardware
+63:38 Interconnected by a communication channel that may be either a fiber of tea or wired network or wireless network
+63:45 That allow sharing of resources and information
+63:49 But now what I have told you, you got the whole online
+63:52 You got the whole online, you all got the same information
+63:55 Collection of computer and other hardware
+63:58 Interconnected by a communication channel that allow sharing of resources and information
+64:03 Where at least one processing, one device can send or receive data
+64:07 Two and from at least one process is adding in a remote device
+64:10 But now at least one process will remain
+64:13 Which will send a device, one device will send
+64:15 At least one device will send in the position of the device
+64:17 And the device will receive in one position
+64:19 Okay, that's okay
+64:20 A network is a group of devices connected to each other
+64:24 Do the last line, do the last line
+64:27 We can say a network is a group of devices connected with each other
+64:30 You can see all the different groups of devices
+64:33 Group of devices connected with each other
+64:35 Call it a computer network
+64:37 Okay, ahead
+64:38 Now what is the network and communication system?
+64:42 The digital and physical device and software
+64:44 Link the various pieces of hardware
+64:46 And transfer data from one location to another
+64:49 So network communication devices are now available
+64:51 Where a lot of physical devices are connected
+64:54 Where there are a lot of hardware
+64:56 And transfer data from one location to another
+64:58 Computer and communication equipment can be connected in network
+65:01 For sharing, voice, data, image
+65:04 Here you will get sound and video
+65:06 So this is all data
+65:07 Either in the form of sound, in the form of video
+65:09 In the form of image, in the form of voice, in the form of text
+65:12 So the other data is connected to transfer data
+65:16 A network link to or more computer to share data
+65:19 And resources such as printer
+65:21 Which I tell you
+65:22 Which is the network
+65:23 Your resources are connected to share in any way
+65:26 Like I said, there is a printer here
+65:28 Or for example, there is a server here
+65:30 There is a server here
+65:30 Or a printer
+65:31 Or a file
+65:32 Or an application
+65:33 All this is possible in sharing
+65:35 Which is possible in any way
+65:37 And network is possible
+65:38 So network means large number of interconnected computer
+65:41 And large number of devices
+65:43 Which are connected with each other
+65:44 Through a communication channel
+65:45 To share a particular resources
+65:48 Or information
+65:49 So, you see
+65:50 Now the enterprise must do the following for this
+65:53 Knowing the information need
+65:54 Before you ask any network question
+65:55 Before you go to your information
+65:57 Do the information require
+65:59 Organizing the information in the meaningful way
+66:01 Assuring information quality
+66:03 And providing software tool
+66:04 Okay, so you say
+66:05 This is not a real advantage
+66:07 Now we go to the IT and say
+66:09 We can analyze the network could be of two types
+66:11 Network can be two types
+66:13 That is where you come here
+66:14 We can analyze the network could be of two types
+66:16 But the network is of two types
+66:17 One is connected with the connected network
+66:20 Connection less network
+66:21 What will happen to the network?
+66:24 Connection oriented or connection less
+66:26 One second
+66:26 What is the meaning of the logic?
+66:29 Connection will be connected first
+66:31 And then connect to the network
+66:33 And then transfer the data
+66:35 But the connection less
+66:37 The next destination will be there
+66:40 Then it will be further
+66:41 Then it will be further
+66:42 Then it will be further
+66:43 Then it will be further
+66:44 And then it will reach the receiver
+66:45 So, the connection from the whole of the network
+66:47 And the receiver will not reach the receiver
+66:48 It will not be
+66:49 For example
+66:50 When I call you on mobile
+66:52 So what is this connection oriented network
+66:54 First of all, the device will connect to my device
+66:57 Then we will start to connect
+66:59 First of all, the ring will go
+67:00 If your phone is empty
+67:02 It is not busy
+67:03 The network will connect
+67:05 It will ring
+67:05 You will pick up the ring
+67:07 Then we will connect
+67:08 This is connected to the connection oriented
+67:09 First of all, the center device
+67:11 Connection with the receiver device
+67:14 But, the post-it network
+67:16 Post-it network
+67:16 This connection less network
+67:18 Sorry
+67:19 This connection less network
+67:21 If I am sending Delhi letter
+67:23 So, what will be done here
+67:25 The head of the rifle will go
+67:26 The next train will go there
+67:28 Then it will be further forward
+67:30 Then it will be further forward
+67:31 So, Delhi will reach there
+67:33 So, the connection is not established
+67:34 But, the route that is available
+67:36 The route will be further forward
+67:37 And it will be there
+67:38 First of all, the connection is not established
+67:40 This is the post-it network
+67:41 For example, the connection less network
+67:43 Which is the telecom network
+67:44 For example
+67:47 Sorry
+67:48 What will be your connection oriented network
+67:50 Read it
+67:51 Read it
+67:51 In the connection oriented
+67:53 Where in a connection first establishes
+67:55 Where connection first establishes
+67:57 And then data is exchanged
+67:59 Like it happens in case of telephone network
+68:01 Telephone network is first
+68:02 Standard device
+68:04 First device is connected to the first
+68:06 First, second is connected to the first
+68:07 And after connecting, we will start exchanging the data
+68:11 Which is connected less
+68:12 Where no prior connection is made
+68:14 Before the data exchange
+68:16 Before the data exchange
+68:17 No prior connection is established
+68:19 Data which is being exchanged
+68:21 In fact, the complete contact information
+68:24 The recipe has the complete information
+68:26 And each intermediate destination
+68:29 It is decided
+68:30 How to proceed further
+68:31 Like it happens in case of the post-it network
+68:35 If we want to connect here
+68:37 There is no particular village
+68:38 Until then we will send a letter
+68:39 So, before that, it will be here
+68:41 It will be established from here
+68:42 It will be established from here
+68:43 Then it will be here
+68:44 Then it will be established from here
+68:45 So, what will be the destination of this way
+68:47 And then it will be there
+68:48 And ultimately, it will reach there
+68:49 Before the connection is established
+68:51 It will not be there
+68:51 This is the connection less network
+68:54 So, what happened in the connection network?
+68:56 Is it connected or not?
+68:58 Before the connection is established
+69:00 The firmware data will be transferred
+69:02 But here, no connection is established
+69:05 No prior connection is established in this case
+69:07 Just like in case of the post-it network
+69:09 Will be compatible
+69:11 Next, see the next step
+69:12 This is a separate channel called question
+69:14 This real world network
+69:15 It helps to model the computer network
+69:17 So, this network is not made by the computer network
+69:19 Each of these networks
+69:20 Each model to address the following issue
+69:22 I will read it
+69:23 Address to address the following issue
+69:26 No network is there
+69:27 This network has to address four different methods
+69:30 These four methods have to address
+69:32 Every real world network
+69:35 Must address the following issues
+69:38 They have to address these methods
+69:39 But there are two or three things already
+69:41 You know the routing
+69:43 You know the routing
+69:44 Where will you come from? Where will you come from?
+69:46 You have to establish the connection
+69:47 You know the bandwidth
+69:48 You know the bandwidth
+69:50 Yes, so, you all
+69:51 Information carrying capacity of a communication channel
+69:54 You can also remember the cloud network in KBS and BPS
+69:57 You know the region
+69:59 You know the region
+70:01 You can also tell the network of fault tolerance capacity
+70:03 How much effort can you make?
+70:05 You all are real from the start
+70:07 You all are already in the start
+70:10 You have to understand the routing of a bandwidth and a region
+70:12 But you have to understand the new system
+70:13 But you have to read it again
+70:15 In the routing, the process of the process of deciding
+70:18 How to communicate the data from source to destination
+70:21 So, here, there is a source of some destination
+70:24 The data will be routed from the way it is
+70:25 The data will be routed from the way it is
+70:27 What will be the routing?
+70:29 This is a bridge that you have to address first
+70:31 The network in which you have to address
+70:34 If you go anywhere from the letter
+70:36 Where will you go first?
+70:37 Where will you go first?
+70:38 This is established
+70:39 The route is established
+70:41 And it moves through that route
+70:43 And it reaches the destination
+70:44 So, you have to first route
+70:45 If this is a computer, it will go to the computer
+70:47 So, it will go here
+70:48 Then it will go here
+70:49 Then it will go here
+70:50 Or else, it will go here
+70:51 It will go straight here
+70:52 So, you have to first route
+70:54 That is the entire
+70:56 You have to establish
+70:57 That the source of the destination of the data will go first
+70:59 This is the first bridge that you have to establish
+71:00 What is the second?
+71:01 bandwidth
+71:02 It refers to the amount of data
+71:04 Yes, dear
+71:04 The amount of data
+71:05 Quantum of data
+71:06 Quantity of data
+71:08 Which can be sent across the network in a given time
+71:10 We will have KBS here
+71:12 So, KBS is on the data per second
+71:15 Or KBS is on the data per second
+71:17 Or Mb of data per second
+71:20 So, Mb of data per second will be transferred
+71:22 Or, Mb of data per second will be transferred
+71:24 Information carrying capacity of a communication channel
+71:27 Remember, dear
+71:28 Next is the next region
+71:29 What is the next region?
+71:30 The ability of the network to recover from any kind of error
+71:33 Fault tolerance capacity
+71:35 I had told you
+71:36 So, the capacity to recover from any error
+71:38 What is the capacity to recover from any error?
+71:41 But remember, these people were called
+71:43 Characteristics of cloud computing
+71:45 Raw material, WIP on demand
+71:47 Here, you have to do on demand, WEP
+71:49 On demand, R metha, R resiliency
+71:51 M metha, multi-density
+71:53 W metha, workload movement
+71:55 E metha, elasticity and scalability
+71:57 And P metha, paper-yooch
+71:59 P metha, paper-yooch
+72:00 Here, you have to see the resiliency of RM
+72:02 RM, which you have read
+72:03 You have to do raw material
+72:04 And that resiliency and multi-density
+72:06 Here, I had told you
+72:08 That the crowd is highly resilient
+72:10 If there is a fault
+72:11 You transfer your server
+72:13 To the server
+72:14 Or you transfer it to the server
+72:16 And no user knows the user
+72:19 What is the thing you do to the server?
+72:21 Rsey, Rsey
+72:22 And one thing is the content
+72:23 What is the content?
+72:25 I am explaining the content to you
+72:27 You can find content in the community
+72:29 You can find content in the community
+72:31 You see another feature of the network
+72:33 The reach, content
+72:35 What happens?
+72:36 If you have a lot of computers
+72:39 There are many computers in a network
+72:43 And all these computers
+72:46 Ultimately
+72:48 Ultimately
+72:49 They are using one channel
+72:51 They all use a single channel
+72:53 We have a single communication line
+72:55 And this communication line is completely connected
+72:58 Now we have to send it
+72:59 We have to send it
+73:01 We have to send it
+73:02 So when we have limited resources
+73:04 When you have limited resources
+73:07 When you have limited resources
+73:08 And you have to use multiple people
+73:10 You will have a competition
+73:12 You will have a competition? Yes or no?
+73:14 Now there are only one TV
+73:15 Two children
+73:16 Now they have to play for the remote
+73:18 No, there is only one TV
+73:20 There will be no screen
+73:21 You can see a ticket
+73:23 You can see the film here
+73:24 So they will not play
+73:25 So they will play
+73:26 So when you have limited resources
+73:28 When you have limited resources
+73:30 And if you have multiple
+73:31 That content arise
+73:34 Then you have to send it to the server
+73:35 I will send it to the data panel
+73:36 If you have limited data
+73:37 You have to send it to the server
+73:39 So the content arise here
+73:40 So for this content to manage you
+73:43 Normally we will do it in two ways
+73:45 One is in the content method
+73:47 One is in the content method
+73:49 And one is in the non-content method
+73:51 One is in the non-content method
+73:55 Here
+73:56 The content method means
+73:57 You should give them a complete
+74:00 Okay, you should complete them
+74:01 As soon as you call them
+74:03 And the one who can win will see you
+74:05 Understand
+74:06 So we will not say to fight here
+74:08 We will say here
+74:09 You should complete them
+74:11 The one who can send the data
+74:13 Okay
+74:14 In the non-content method
+74:15 The one who can say in the polling method
+74:18 And in the polling method
+74:19 What do you say?
+74:19 They will fix the order
+74:21 Who will do the use?
+74:22 The one who can say that
+74:23 Do one thing
+74:24 You will see the picture
+74:26 Give them the remote
+74:27 You will see it all
+74:28 So don't do it
+74:30 Okay
+74:30 The non-content
+74:32 You have fixed the order
+74:33 Or you will send this data
+74:35 And then you will send this data
+74:36 And then you will send it
+74:37 This is the content
+74:39 This is the content
+74:39 So you have to manage the content to manage the data
+74:42 Or you can leave the content method
+74:43 You can leave it to the company
+74:45 You can say
+74:46 What will happen to this?
+74:47 Okay, see
+74:48 If you have fixed the order in the non-content
+74:50 If you agree
+74:51 You have solved the slot
+74:53 If you don't do the work in the slot
+74:55 Then you have to do it
+74:56 That you will do it when the slot is over
+74:58 I think you are coming
+74:59 So this is the problem
+75:00 So in the content method
+75:01 The one who has to send the data
+75:03 He will send it
+75:04 And he will send the data in the office
+75:06 How is it possible?
+75:07 So the content is called non-content
+75:09 But you read here
+75:10 I will explain both the concepts
+75:11 This will be clear
+75:12 In the end
+75:13 It refers to the situation
+75:15 That arise
+75:16 When there is a conflict between some common resource
+75:20 What is it called?
+75:21 When there is a conflict between some common resource
+75:23 I have not explained all my concepts
+75:25 And what is given here is clear
+75:27 When there is a conflict for the common resource
+75:30 For example
+75:31 Network content could arise
+75:32 When two or more computer systems
+75:35 Try to communicate the same thing
+75:37 One time you have to send the data
+75:39 And I have to send the data
+75:39 Two computer systems
+75:40 So what will happen here?
+75:41 The content will arise here
+75:43 For this
+75:44 We talk about the contents control in communication control
+75:48 Communication control in communication control
+75:49 We talk about the channel access control
+75:51 Read it again
+75:51 Read it again
+75:52 I will link it with that
+75:54 Page number 49
+75:57 Read it again
+75:59 Read it again
+76:00 You can see here
+76:01 I will show you the channel access control
+76:03 Read it again
+76:05 Read it again
+76:06 Read it again
+76:09 What do you use?
+76:10 Note
+76:12 No computer
+76:12 If any computer is connected to a network
+76:14 What does it say?
+76:15 Note
+76:16 Terminal
+76:16 Or workstation
+76:18 It is mentioned
+76:23 It is doing
+76:24 So the contents can arise
+76:26 The contents will arise here
+76:28 So in this way
+76:30 We have to use the channel access control
+76:33 So that the contents are not there
+76:34 In a two way
+76:35 A content method
+76:37 And a non-content method
+76:38 Which we call as polling method
+76:40 Which we call as polling method
+76:42 So in the content method
+76:43 You leave them for contention
+76:46 Now if one person will do the excess
+76:48 What is the other person doing the depend?
+76:50 If you are weak
+76:51 I will not know
+76:52 If I am weak, you will not know
+76:53 So you will go there
+76:54 In this content method
+76:55 The non-content method
+76:57 The non-content method
+76:58 It does not arise for contention
+77:00 But what is it?
+77:02 What is it?
+77:02 It will be fixed in order
+77:04 It will be fixed in a crumb
+77:06 Which crumb will be sent there?
+77:08 Or the communication channel
+77:09 Which way will be to access?
+77:11 It will be fixed in a crumb
+77:12 As I have explained to you by the children
+77:14 If there is a common resource
+77:16 It can be a conflict
+77:18 It is a two way
+77:19 Or you leave them for a fight
+77:20 Or you divide them
+77:22 I will manage both of them
+77:24 Good boy
+77:25 In the next one
+77:25 You have mentioned
+77:27 So the contention method
+77:28 The non-content method
+77:29 I will go to the core rate
+77:31 I will go to the core rate
+77:32 Yes
+77:35 The data is sent before
+77:38 The data is sent before
+77:40 Which way can you access the channel?
+77:43 It is sent to multiple data
+77:46 So you will see
+77:47 Which powerfull can you access?
+77:50 Or which way is the data?
+77:52 Which means the data is first
+77:54 If you are giving more data
+77:55 So your penitence will be complete
+77:57 If someone is coming back
+77:59 Who will be there?
+78:00 Once the data is sent
+78:01 Then the data will be sent
+78:02 So that means it is not like that
+78:04 If you know what will happen in the non-content
+78:07 If I give 10 minutes slot
+78:09 If my 10 minutes is empty
+78:10 Then I will give the slot
+78:11 I cannot do anything
+78:12 But if I give the same slot
+78:15 Then I will complete my work
+78:16 Then what will happen?
+78:17 So that is why I will complete it
+78:18 Okay
+78:19 If you see a line
+78:20 If you see it here
+78:22 You can understand
+78:24 One thing is
+78:25 Each node is given in immediate right of access
+78:27 So you can access it
+78:28 If you access it, you can access it
+78:30 You can also use the immediate right
+78:31 And what you have used before
+78:33 You will complete it before
+78:34 Both are given in immediate right to access the channel
+78:37 Whether node use the channel successfully
+78:40 Depend upon the action of the other node
+78:42 As I said
+78:42 I will not be able to use it
+78:45 Other people who are competing with me
+78:46 You will depend on the action
+78:47 Wait a minute
+78:48 So how are you doing here?
+78:50 So tell me what is the 4 point here?
+78:51 One is routing
+78:52 One is bandwidth
+78:53 Regillience and one is done
+78:55 And RBRC
+78:56 Do like this here
+78:57 RBRC
+78:57 Do RBC
+78:58 Do R in R
+79:00 Do RBC
+79:02 R in routing
+79:03 And Regillience
+79:04 Be in bandwidth
+79:05 And C
+79:06 If you see a 4 number separate question
+79:08 Then keep it
+79:08 4 marks
+79:09 Separate question
+79:11 4 marks separate question
+79:13 If it comes
+79:13 Then the basic issue will come from this name
+79:16 RBRC
+79:16 Like this
+79:18 Okay
+79:19 So what is the 6 point here?
+79:21 What is the 6 point here?
+79:23 One is routing
+79:25 One is done
+79:25 Regillience
+79:26 B is done
+79:27 Bandwidth
+79:27 And C is done
+79:28 But it is compatible
+79:29 It is compatible
+79:30 Okay
+79:31 I am giving you self reading
+79:33 This next point is
+79:34 Benefits of component
+79:35 Because these are simple points
+79:36 Keep it in self reading
+79:37 If you read it in black
+79:38 If you don't see anything
+79:39 Then I will explain
+79:41 Keep it in self reading
+79:42 For example
+79:43 It is important
+79:44 I do not have a real one
+79:45 I am not talking about non-real one
+79:47 But here you have to read it
+79:48 Because I am not doing this
+79:49 I am taking the important topic
+79:51 Understand
+79:52 Because what is the benefits of the computer network
+79:54 It will come in your self reading
+79:55 You have to read it
+79:56 Then I am coming
+79:58 I am coming
+79:59 Network related concepts
+80:00 Network related concepts
+80:02 But what is the network related concept
+80:03 See this in the past
+80:05 First comes the important concepts
+80:07 First comes the packet
+80:09 Which people say is data packets
+80:11 Which people say is data packet
+80:13 First one thing you understand
+80:15 Different days
+80:19 Students enter the data transmission
+80:40 Let's say
+80:41 Adding the data to all thełec 걸�roc
+80:45 This is called data packets.
+80:47 The message is divided into small packets.
+80:51 And the packet is here,
+80:54 I am telling you by enlarging it.
+80:57 What happens in this packet?
+81:00 There are three areas.
+81:02 One is your source.
+81:03 One is your destination.
+81:07 One is destination IP.
+81:10 That means where it will go.
+81:11 One is your source.
+81:13 That means where it will go.
+81:15 And the other is your content.
+81:17 Just try to envelope.
+81:19 Just try to envelope.
+81:21 If you are a good envelope,
+81:23 what happens in envelope?
+81:25 In envelope, you see the envelope.
+81:27 You will find a tool and address.
+81:29 Where it will go.
+81:31 And what is the content in it?
+81:33 It is a document.
+81:35 It is an invoice.
+81:37 The data packet is there.
+81:41 It is known that it is called destination IP.
+81:44 It is called destination IP.
+81:46 It is written there.
+81:48 That is why,
+81:50 what happens in internet?
+81:51 There is a packet switching.
+81:53 I will explain it later.
+81:55 There is a packet switching.
+81:58 What is the meaning of packet switching?
+82:00 There is a source here.
+82:02 There is a source computer.
+82:04 There is a destination computer.
+82:06 It is going to send a data.
+82:08 It is gone.
+82:10 Now, many people are in the intermediate switch.
+82:12 Many people are in the intermediate switch.
+82:15 There are many networks.
+82:17 Many people are in the middle of the switch.
+82:19 Now, the switch is connected with each other.
+82:22 These different switches are connected with each other.
+82:25 This is connected.
+82:27 This is connected.
+82:28 There are number of paths there.
+82:30 They are number of paths.
+82:32 Now, they are passing through the path.
+82:34 Now, the message is there.
+82:37 What will be the message?
+82:39 It will convert into a separate packet.
+82:42 They will get the same route.
+82:45 The switches.
+82:47 If you are going from the same packet to the other side.
+82:51 You can get the same route from here.
+82:54 You can get the same route.
+83:57 The entire message that is known is that it is known where to go.
+84:01 When the internet is slow, when the internet is fast, it doesn't work.
+84:06 When the internet is slow, it used to open a screen.
+84:09 The packet was open, the packet was open, the packet was open.
+84:12 So, it used to open for 3-4 seconds, and it used to come in front of the screen.
+84:16 So, the packet is on the way, and the packet will be on the way.
+84:19 The message will be on the device, the packet will go, then it will go back to the accumulate,
+84:24 and then it will go back to the accumulate.
+84:26 The packet will be on the device, and the content that the packet will be on the device will be on the device.
+84:28 Thank you very much, keep watching the video.
+84:30 Please tell me, if you use the internet's system,
+84:33 or if you use the internet's system, then the message that your message is complete,
+84:38 then this message is converted into a small unit,
+84:41 then you will say the data packet.
+84:43 The data packet is just like an envelope, where you will find your destination IP,
+84:47 where you will go, ultimately, where you have come from.
+84:50 That is written in the account, and you will be writing it in the account,
+85:53 So, the multiple exchanges are available in different ways.
+85:57 So, the data will be transferred to different packets,
+86:01 and the other packets will be available in different ways.
+86:03 And this is the first thing that I don't know about it.
+86:06 I think that the entire message is being sent to me.
+86:08 But what happens is, the packet is divided.
+86:10 This is the technique that we call packet switching technique.
+86:13 Listen, everybody.
+86:15 Okay?
+86:16 Now, read these two concepts.
+86:17 The fundamental unit of the packet.
+86:20 You see, a diagram is being sent here.
+86:22 I have given it to the internet.
+86:23 Look, the entire data is being sent here.
+86:24 The entire data is being sent here.
+86:26 So, the data is being divided.
+86:28 So, the packet is being divided.
+86:29 Now, it is going to be sent here.
+86:30 You know, you have called it a packet.
+86:32 The fundamental unit of the data transmitted over the internet.
+86:36 When a device is sent to a message to another device,
+86:39 for example, the one that requested for the video to be sent here.
+86:43 It breaks the message into small pieces.
+86:46 It breaks the message into small pieces.
+86:49 It breaks the message into small pieces.
+86:52 It breaks the message into small pieces.
+86:54 So, the entire message is divided into small pieces.
+86:56 What we will do is, we will do the packets.
+86:58 So, this is the data packet.
+87:00 Now, I will explain it to you.
+87:01 Next, let's come to the next one.
+87:03 We will explain it to you in a concert.
+87:05 I will read it later.
+87:06 You will be able to do the concert.
+87:07 One is that, using a device in a network,
+87:09 it is called a repeater.
+87:10 What is a repeater?
+87:11 A repeater is called a RIP.
+87:13 You convert the signal in a strong signal.
+87:15 Now, when you send signal here,
+87:17 someone sends the signal here.
+87:19 etc.
+87:21 When the most lost signal is transmitted during long distances,
+87:25 this macro will be reduced with the signal,
+87:26 this signal will have a weak signal.
+87:28 This is the strongest signal, a weak signal.
+87:29 What we do?
+87:30 Let's send a repeater network through it,
+87:31 ��를 passing it closer to the repeater.
+87:32 He followed the real一樣 numbersperentially following the same number.
+87:34 With this,
+87:37 this mechanism will turn against weakness signals.
+87:39 The classic signal will be rotated by this signal,
+87:42 hits a stretchas and cientizes the signal.
+87:44 So, what will signal do?
+87:48 Signal will regenerate.
+87:51 Similarly, the same signal will generate,
+87:53 like in the beginning, it will be transferred.
+87:55 The signal of data is transferred,
+87:58 the signal will be reduced.
+88:00 The signal will be reduced.
+88:02 The signal will be reduced,
+88:04 and the data will be transferred.
+88:06 So, we use a repeater,
+88:08 once you put the weak signal into the strong signals.
+88:12 The repeater will regenerate the signal over the same network
+88:16 before the signal becomes 2 weeks or more.
+88:20 So, no signal will be reduced before it is transferred.
+88:23 What will it do?
+88:25 It will regenerate.
+88:26 They do not amplify the signal.
+88:28 They do not increase the signal.
+88:30 They do not increase the signal.
+88:32 What does it mean to amplify?
+88:34 It means it is the signal.
+88:36 Now, you understand?
+88:37 As I said, this is the amplifier.
+88:39 What do we call the amplifier?
+88:42 I am saying this to you.
+88:44 But, it is increasing the signal.
+88:46 So, this repeater will not amplify.
+88:49 This is the amplifier.
+88:51 This is the amplifier.
+88:52 What did the small signal convert to the bigger signal?
+88:55 This will not amplify.
+88:56 But, it will regenerate.
+88:58 It will regenerate.
+89:00 They do not amplify the signal.
+89:02 However, when the signal becomes weak,
+89:04 they copy the signal bit by bit.
+89:06 They copy the signal bit by bit.
+89:08 And regenerate at its original strength.
+89:11 The strength in the beginning was coming.
+89:13 The strength in the beginning was coming.
+89:15 From that point, the signal is regenerated.
+89:18 It does not amplify.
+89:20 I have given you all the information.
+89:23 I have made a diagram here.
+89:25 I am explaining it to you.
+89:26 So, it will be like this in the amplifier.
+89:28 It is not amplifying.
+89:29 It is regenerating.
+89:30 The signal that was reduced was regenerating.
+89:32 It is regenerating.
+89:34 The signal that was created with the signal in the original strength.
+89:37 So that the signal reaches the right angle.
+89:39 This is the right angle.
+89:41 When you see the network is weak,
+89:44 the signal is not fixed.
+89:46 Because the strength of the signal is not met.
+89:50 So, the signal will be good.
+89:52 The signal will come in the right angle.
+89:54 The signal that is clear is not explained.
+89:56 It is not explained without any interrupt.
+89:58 But, when the signal is reduced,
+90:00 then the signal will cut and be explained.
+90:02 It will be explained in a short time.
+90:05 This is your repeater.
+90:07 Next Hub.
+90:10 Let us explain one device here.
+90:13 This device is used here.
+90:15 Next Hub.
+90:16 The Hub is not something.
+90:18 If we have to connect one device to the other device,
+90:23 then what we want is a Hub.
+90:26 For example, I have to connect a server with a lot of computers.
+90:31 I have to connect a server with a lot of computers.
+90:34 So, I was making this device so that we connect it with the other device.
+90:37 But, what happens?
+90:39 We need a Hub.
+90:40 We will connect it with a Hub.
+90:42 Here, Hub will come in the Hub.
+90:44 The Hub is...
+90:46 What happens?
+90:48 This is Hub.
+90:49 So, from where all the devices connect.
+90:51 The input will be connected.
+90:52 Through the input, the output will be connected.
+90:54 The output will be connected.
+90:56 The connection will be connected.
+90:58 The output will be connected.
+91:00 If there is a device, then what will happen?
+91:05 You can see a system.
+91:07 You can see a small device.
+91:09 You can see a small device.
+91:11 But, all devices are plugged in.
+91:13 This is Hub.
+91:15 Yes.
+91:17 I will tell you the difference.
+91:19 I will explain it.
+91:20 I will explain it.
+91:21 I am coming back.
+91:23 I am coming back.
+91:24 I will tell you what will happen.
+91:26 I will take one thing.
+91:30 I have come here to work.
+91:32 I will put a concept in my mind.
+91:34 I will explain it.
+91:35 Then, what will happen?
+91:37 This simple network device.
+91:39 It is a very simple network device.
+91:41 That connects other devices to the network.
+91:43 It connects other devices to the network.
+91:45 And sends the packet to all devices connected to it.
+91:49 Like this.
+91:50 The packet will come.
+91:51 What will the packet do?
+91:53 Send all the connected devices.
+91:55 Actually, Hub did not work for free.
+91:57 Hub didn't work for free.
+91:59 Hub did not provide free flow.
+92:02 There is no rest息ation here.
+92:03 The thing is coming here.
+92:04 The packet is connected to the free.
+92:06 And send it to all devices.
+92:08 Send it to all devices.
+92:09 There is no free flow.
+92:10 It does not stop.
+92:11 When I switch it as I will, I will see.
+92:14 What will I do?
+92:15 Now, what is the problem?
+92:17 The packet is sending free.
+92:19 There is no rest息ation.
+92:20 It won't do the free train.
+92:21 There is no supply.
+92:22 There is no supply.
+92:23 Nothing like that.
+92:24 When you see the connected devices,
+92:26 We connect the internet connection to the app and connect the entire internet connection to the app.
+92:35 What is the meaning of this?
+92:37 All the computers are connected with one broad band.
+92:41 What do you want?
+92:44 I have to connect the 5 computer to one broad band.
+92:48 I am going to connect the 5 computer to the app and connect the 5 computer to the app.
+92:53 The wireless router is connected to the app.
+92:57 What will you do?
+93:00 You will connect the wireless.
+93:03 What is the use of the wireless?
+93:06 I am going to talk about this.
+93:08 So, what do you want to do?
+93:10 A simple network device that connects other network and sends packet to all.
+93:13 This is a multi-port repeater that connects multiple wires coming from different branch.
+93:19 If you connect the wires to the other branch, you will connect the entire data.
+93:21 You will have a digital filter data.
+93:23 You will have a digital filter data.
+93:25 This data does not work for filtering.
+93:27 Only send the data packet to all connected devices.
+93:31 Only send data packet to all connected devices.
+93:35 Edge, they do not have intelligence to find out the best path for the data packet.
+93:40 It leads to inefficiency and wastage.
+93:43 This is not a good device.
+93:45 You have to know what is the best route and what is the best route.
+93:47 We will talk about here.
+93:51 What is the best nesse.
+93:54 We will talk about information about all the data devices that the data packet sends from this Samsung password.
+93:58 We will talk about data.
+94:01 These who shared data loads, what can I tell we are just talking about the data.
+94:06 In these times, we got equal data.
+94:09 There is no big gap at all.
+94:12 Photography facilitates data level.
+94:15 This contains aんで-table data called simulation system and translates data into digital data.
+94:16 Now what is the bridge?
+94:18 Normally the bridge is connected to two channels.
+94:20 The bridge is connected to two channels.
+94:22 What is the bridge?
+94:24 What will the bridge do?
+94:26 The bridge will connect to two networks.
+94:28 Let's go to a local area network.
+94:30 Here is a local area network.
+94:32 I am doing the first step of the process.
+94:36 Here is a local area network.
+94:38 Here is another local area network.
+94:40 Here is another local D.R. nodes.
+94:44 Now if we have to connect two networks to the network,
+94:48 this is our local area network number 1.
+94:50 This is our local area network number 2.
+94:52 Now if you have to connect this network,
+94:54 we need a bridge.
+94:56 We need a bridge here.
+94:58 What will the bridge do?
+95:00 These two networks will work together.
+95:02 But the bridge is connected to two networks.
+95:06 When these two networks work together,
+95:10 what I have done is the same protocol.
+95:12 If they are working in the same protocol,
+95:14 if they are working in the same protocol,
+95:16 we need a bridge.
+95:18 If any data is coming from here,
+95:20 then we have to go here.
+95:22 If we have to go here,
+95:24 then we will go through the bridge.
+95:26 So the bridge is connected to two local areas.
+95:28 Which are working in the same protocol.
+95:30 Read it.
+95:32 The bridge is a communication processor
+95:34 that connects two local areas network working in the same protocol.
+95:38 The bridge is a repeater with extra functionality of
+95:40 entering the content by reading the make-up.
+95:42 I will give you the make-up.
+95:44 Here, the memory is called a destination.
+95:46 Here, the address of the source and destination.
+95:48 So where the source and destination is coming from?
+95:50 Where the source and destination will be coming from?
+95:52 What will they do?
+95:54 They will send it there.
+95:56 Where the memory is coming from?
+95:58 Actually, it means memory access control.
+96:00 Memory access control.
+96:02 Here, look.
+96:04 Make a disk on the right.
+96:06 Memory access control.
+96:08 Okay?
+96:10 Each device has its own make-up address.
+96:12 Memory access control.
+96:14 So what will they do to make it a source and destination?
+96:16 They will send it to the source and destination.
+96:18 I understand you.
+96:20 They will send it to the address of the source and destination.
+96:22 These are most often assigned by the manufacturer.
+96:24 Every mobile has a name.
+96:28 What is the name?
+96:30 I.M.E.I.E.
+96:32 Is it called I.M.E.I.E.I?
+96:34 Is it called I.M.E.I?
+96:36 If you don't get a build, then you can see all the details of the service.
+96:42 And that's the online one.
+96:44 So, every mobile has a number.
+96:46 It's a number.
+96:48 Because every computer has a unique number.
+96:51 It's an address.
+96:52 It's a manufacturer assigned by the manufacturer.
+96:54 It's a chassis number.
+96:56 It's an engine number.
+96:58 It's an engine number.
+97:00 Now, you can see that the driver is not the same.
+97:02 The unique number of cars that the manufacturer can see from there.
+97:06 It can't change.
+97:08 It's a different number.
+97:10 The manufacturer makes a specific number that the manufacturer gives to the manufacturer.
+97:14 The rich car is the make address.
+97:16 When it connects to a computer, the manufacturer will identify the device through the make address.
+97:20 I have put a message in the social network.
+97:23 Yes, the police knows how to get the device.
+97:26 How to get it?
+97:28 The person knows the IPC.
+97:30 Every system has its own separate IP and a make address.
+97:33 If the IP is connected to the internet, the IP address will be connected to the other cell.
+97:38 And if it's not connected, what will it be?
+97:40 The make address will be connected.
+97:42 So, the most of the things that the manufacturer assigned by the manufacturer is the N-Store Enils hardware.
+97:46 The chassis number is in the engine.
+97:49 When the driver is showing the hardware,
+97:53 the driver is showing the metal.
+97:55 You cannot image them.
+97:57 You cannot image them.
+97:58 The hardware will be connected to the chassis.
+98:00 The hardware will be connected to the chassis.
+98:02 The car's read-on-leaf memory and some other firmware.
+98:05 The manufacturer's registered identification number is the make address.
+98:10 The manufacturer's registered identification number is written here.
+98:15 The number of 3A, 34, 52, C, 469, 88 is the number.
+98:22 Next to it, we have switch.
+98:25 What's the difference between the hardware switch and the switch?
+98:27 The switch is the same.
+98:29 But, let's say, the network device connected to the multiple devices together.
+98:32 N-Filter packet.
+98:34 N-Filter packet.
+98:36 It's clear.
+98:38 It's clear.
+98:39 The hardware switch will not be filtered.
+98:42 But, what will it be?
+98:43 What will it be?
+98:44 The switch will be filtered.
+98:45 The hardware switch is the same.
+98:47 The hardware switch is not filtered.
+98:50 The switch is filtered.
+98:52 The best and the best in the device.
+98:54 Next router.
+98:56 You guys understand that.
+98:58 Wireless, wired, both the routers use it.
+99:00 A device that receives an analyze packet.
+99:02 The receive an analyze packet.
+99:04 And then, route them towards the destination.
+99:07 So, where the data is?
+99:09 You'll see.
+99:10 Where you have to go?
+99:11 You'll have to go there.
+99:12 You'll have to go there.
+99:13 Where you have to go to your destination?
+99:14 You'll have to go there.
+99:15 So, router.
+99:16 The route is routed.
+99:17 The traffic police are sleeping.
+99:18 The road is coming.
+99:19 You have to go there.
+99:21 You have to go there.
+99:22 You have to go there.
+99:23 You have to go there.
+99:25 You have to go there.
+99:26 The route is to work.
+99:27 This router will do that.
+99:28 Where the data is coming.
+99:30 You'll see.
+99:31 What is IP?
+99:32 What is IP?
+99:33 You'll see what is IP.
+99:34 You'll see where it is going.
+99:35 It will be connected with multiple devices.
+99:37 It will send that device to it.
+99:39 When the router is routed.
+99:40 It will be routed.
+99:41 I said this.
+99:42 The route is routed.
+99:44 Now, here, in some cases, the router will send a packet to another router.
+99:49 In other case, it will send the directory to it.
+99:51 If we are very old, we will go from the outer to the outer.
+99:54 If the diameter is from the machine, we will send the machine.
+99:57 If we are multi-bar outer, I told you that I had made a diagram here.
+100:03 You will find out that these are multi-bar outer.
+100:06 We will send these multi-bar outer, multiple streets.
+100:10 We will go to see where we will go.
+100:14 We will send them here.
+100:17 We will send them here.
+100:19 We will send them here.
+100:21 The router is running ahead.
+100:23 Till the ultimate destination reach there.
+100:26 The data is reached to the ultimate destination.
+100:28 We will give you a little more information.
+100:30 What is the router?
+100:32 After that, switch to the router.
+100:35 You can see the switch is connected to the different devices.
+100:38 This is connected to the network.
+100:40 This is not the device.
+100:41 It is connected to the network.
+100:43 The node is connected to the network.
+100:45 You can use it in the internet.
+100:47 You will need a multiple network.
+100:50 You need router.
+100:53 The bridge is similar to the other.
+100:56 This is similar to the other.
+100:58 This is the router and bridge.
+101:00 This is the bridge-only connect-similar network.
+101:02 This is also a similar network.
+101:04 You can see that I am making a diagram here.
+101:07 You can see the router's thickness.
+101:10 Here is the multiple network.
+101:15 Now, the network will go from here to here.
+101:22 We need router.
+101:25 This is the diagram.
+101:28 You can see that the router is like this.
+101:30 This is the diagram of the router.
+101:34 This is the symbol.
+101:36 This router will connect to the network.
+101:40 If you come from here, you will have to go to the network.
+101:44 If you come from here, you will have to go to the network.
+101:47 There are many networks.
+101:50 Where is the data?
+101:53 This is also connected to the similar network.
+101:57 Which are working on different protocols.
+102:02 The router is the router.
+102:07 This is the router.
+102:08 It is simply provided the direction.
+102:10 I am making this three.
+102:12 You can see the level of the router.
+102:14 This is the solution.
+102:16 The router is the router.
+102:18 It is used on a large level.
+102:20 It is used on a large level.
+102:22 This is the solution.
+102:24 The bridge is simply provided the network.
+102:27 This is the same protocol.
+102:29 This is limited.
+102:31 The bridge is connected to two networks.
+102:33 This is the network of multiple networks.
+102:35 The network of multiple networks is also used on a different protocol.
+102:38 This is a mouse.
+102:41 The router will connect to two networks.
+102:44 There is no device.
+102:47 There is no destination.
+102:50 No one will turn on router.
+102:52 There is another router.
+102:54 This is one network.
+102:56 There is another network.
+102:57 This is a router.
+103:00 The router can be sent here.
+103:02 This is the router.
+103:04 This is the router.
+103:06 This device is not connected to the device.
+103:09 This is not connected to the natural diet.
+103:11 Before we have to do something about the router,
+103:13 this router will be sent to it and then it will be sent to it.
+103:15 We will connect it to the router.
+103:16 The router will work to root.
+103:21 The rules of protocol are the same.
+103:23 We have no other rules of protocol.
+103:25 We have received the first mantra of protocol and protocol.
+103:29 So, what is the rule of running any device?
+103:32 What is the HTTP?
+103:34 What is HTTP?
+103:35 Hypertext transfer protocol.
+103:37 So, the internet runs on this protocol.
+103:39 Actually, the network is not connected to the communication.
+103:41 It is being governed, managed and maintained through some set of rules.
+103:45 These set of rules are called as protocols.
+103:47 Every network has a protocol.
+103:49 Internet has a protocol.
+103:50 We call it IP.
+103:51 Internet protocols are often called as protocol.
+103:53 So, protocol means, there are rules, set of rules.
+103:56 The communication is fully governed by the system.
+103:58 So, if you are working on a protocol,
+104:00 network will not be connected to the network.
+104:03 Who is the breach?
+104:04 The breach will be connected to the same protocol.
+104:06 But, if you are working on a protocol,
+104:09 then what is the need for that?
+104:10 The router.
+104:11 Wow!
+104:12 Wow!
+104:13 Whatever you are asking, there is no need.
+104:14 Next, let's talk about network topology.
+104:17 What is the point of network topology?
+104:20 It is topology.
+104:21 Someone has read it.
+104:22 Someone has read it.
+104:23 Someone has read it.
+104:24 I think it is on the school level.
+104:25 This is topology.
+104:26 What is topology?
+104:27 What is topology?
+104:28 It is topology.
+104:29 What is topology?
+104:30 It is topology.
+104:31 It is topology.
+104:32 I mean, how is their geographical design?
+104:34 The network is connected to the topology.
+104:36 What is their topology?
+104:37 Is it similar to that?
+104:38 It is the base topology.
+104:39 Ring topology, star topology,
+104:41 Mest topology.
+104:42 Okay.
+104:43 If it is topology,
+104:44 then nothing but the topology is
+104:46 geographical...
+104:47 Sorry,
+104:50 Geometric.
+104:51 Geometric diagram.
+104:53 Geometric diagram.
+104:54 How are they connected to Geometric?
+104:56 If it is a central computer,
+104:58 and all the nodes are connected to the central computer,
+105:02 then this is your star.
+105:04 In the form of a star.
+105:05 The star topology.
+105:06 If it is a common wire,
+105:09 and the common wire,
+105:11 then all the computers are connected to this.
+105:13 This is the bus topology.
+105:15 Just like a bus.
+105:16 It is sitting here.
+105:18 It is sitting here.
+105:19 It is sitting here.
+105:20 It is sitting here.
+105:21 So, this is the bus topology.
+105:22 Like that.
+105:23 If it is connected to this,
+105:25 then any kind of loop?
+105:28 There is a loop where there is ring topology,
+105:31 which one is ring topology?
+105:33 Okay.
+105:34 And, that is made of mMaster topology,
+105:36 where negation is the relation of multiple connections.
+105:38 Metap phosphol.
+105:42 This is the most difficult parts here.
+105:45 All nodes must be powerful and varied.
+105:48 All nodes have different directions by nuts.
+105:51 They are used for strong più sides.
+105:54 The other thing is that the network is available on the network.
+106:01 If the network is available on the network, then the other network is available on the network.
+106:08 This is the main requirement of the cable.
+106:12 So this is the four topology.
+106:14 The geometrical diagram is connected to the device.
+106:18 The picture is being made.
+106:20 If the loop is connected to the ring topology, then the loop is connected to the center of the star.
+106:29 Then the star topology and multiple connections.
+106:31 The other thing is connected to the star.
+106:33 So which one is the topology?
+106:34 The first one is simple.
+106:36 This is very simple.
+106:48 The star that involves the central unit, with a number of terminal connected to it,
+106:54 is only connected to a single length of cable connected to a well-computer.
+106:59 The extra length of cable is only connected to a formula loop.
+107:02 If the loop is connected to a single length of cable, then it is connected to a ring topology.
+107:07 The ring topology can be explained in two ways.
+107:09 This is how it is connected.
+107:11 Now the ring is connected.
+107:13 This is the way of the RIMTOPALO.
+107:16 Where you have connected all your data.
+107:18 So, what is the measurement?
+107:19 Each node is connected by a dedicated point to point link node.
+107:23 Each node has a different node.
+107:26 The data is connected by a different node.
+107:28 We use the difference in the data.
+107:30 So, what is the measurement network?
+107:32 The next is the charge network.
+107:34 So, let's talk about the next transmission mode.
+107:37 Now, how much can we see from the transmission mode?
+107:40 In the transmission mode, how much can we see from the transmission mode?
+107:44 In the transmission mode, there are three.
+107:47 There are three transmission modes.
+107:49 One is simplex, one is simplex, one is half duplex, half duplex and one is full duplex.
+107:56 One is simplex, one is half duplex and one is simplex.
+108:00 What happens in simplex?
+108:01 Here, there is only one way communication.
+108:03 The center device will send the receiver device to the receiver device.
+108:07 The receiver device will send the receiver device to the receiver device.
+108:11 The receiver device will not get the technology from the receiver device.
+108:14 For example, TV radio.
+108:16 This is simplex.
+108:17 The board is in front of the TV device, so you can hear it.
+108:20 You can't get any communication from it.
+108:22 The radio is the same. This is simplex.
+108:24 What happens in half duplex?
+108:25 The single channel in the center and receiver device.
+108:29 We can do it for both of us.
+108:31 But only one at once.
+108:37 One at once.
+108:39 Or send the receiver to the center or to the receiver device.
+108:42 There are many directions here.
+108:44 There are many directions here.
+108:46 But one at a time.
+108:48 But one at a time.
+108:50 For example, a walkie-talkie.
+108:53 For example, walkie-talkie.
+108:55 For example, if you use a young man like you,
+108:57 then you will say, over and out.
+109:00 Then you will say, over and out.
+109:03 So, the walkie-talkie.
+109:04 So, both of them are directions.
+109:06 Here, there is a single direction.
+109:08 Here, single direction.
+109:10 Single direction.
+109:12 No acknowledgement.
+109:14 No acknowledgement from the user.
+109:17 There will be no acknowledgement from the receiver.
+109:19 But here, there is only one direction.
+109:21 For example, you will understand the full duplex.
+109:24 What I am going to show here.
+109:25 What will happen here?
+109:27 Simultaneous.
+109:28 Both directions.
+109:29 Both directions.
+109:30 And a simultaneous communication.
+109:32 Simultaneous communication.
+109:35 Like mobile phones.
+109:37 Like mobile phones.
+109:38 Until I say, I will hide.
+109:40 I will say, you will hide.
+109:42 Both of them are the same.
+109:43 This is the full duplex.
+109:45 So, here, the full duplex is gone.
+109:47 So, three are gone.
+109:48 One is simple.
+109:49 One is half duplex.
+109:50 No, I understood.
+109:59 Now, I will finish this before I finish.
+110:07 I am going to show you.

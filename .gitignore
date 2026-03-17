@@ -3,3 +3,17 @@
 **/cookies.txt
 **/proxies.txt
 
+# Sensitive files
+**/.env
+**/api_keys.txt
+
+# Python
+**/venv/
+**/__pycache__/
+*.pyc
+
+# Node
+**/node_modules/
+
+# OS
+Thumbs.db

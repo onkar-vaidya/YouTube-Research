@@ -1,0 +1,258 @@
+{
+  "video_analyses": [
+    {
+      "video_id": "zpBj5Z1TbyU",
+      "comments_count": 1392,
+      "one_phrase_review": "Viewers are split between finding the 'military technique' miraculously effective or completely useless (especially for ADHD/insomnia), while many joke about the irony of watching a sleep tutorial at 3 AM.",
+      "repetitive_questions": [
+        "Does this work for people with severe anxiety/ADHD?",
+        "How do I stop thinking about 'don't think'?",
+        "Is there a technique to wake up in 2 minutes?",
+        "Does this work for side/stomach sleepers?",
+        "Do I have to do this for 6 weeks for it to work?"
+      ],
+      "pain_points": [
+        "Racing thoughts/Overthinking ('Don't think' makes me think more)",
+        "Physical discomfort (itching, cold hands/feet, needing to pee)",
+        "Sleep paralysis fears",
+        "Chronic insomnia not responding to techniques",
+        "External noise (neighbors, traffic)"
+      ],
+      "exact_quote_examples": [
+        "My ADHD: Haha nope",
+        "I tried this and at the same moment, a car in front of my house started screeching like crazy...",
+        "So the tip to go to sleep is to go to sleep...",
+        "I fell asleep before the video ended.",
+        "It's called 'Yog Nidra'. And it's an ancient Indian technique."
+      ],
+      "other_insights": "A significant portion of the audience identifies this technique as 'Yoga Nidra' or 'Shavasana' and feels the military branding is appropriation. There is a high demand for content specifically addressing ADHD sleep struggles."
+    },
+    {
+      "video_id": "AD6YTTb5WQY",
+      "comments_count": 986,
+      "one_phrase_review": "A highly grateful audience experiencing acute pain found immediate relief through the towel technique, though some complained about the 7-minute video length for a 'seconds' fix.",
+      "repetitive_questions": [
+        "Where is the video about the trap trigger point?",
+        "Does this work for a pinched nerve/herniated disc?",
+        "How often should I do this exercise?",
+        "What if I can't look up/down (specific directional pain)?",
+        "Can I do this with a resistance band instead of a towel?"
+      ],
+      "pain_points": [
+        "Waking up with a stiff neck ('slept wrong')",
+        "Gym injuries (overhead press, bench press, shrugs)",
+        "Pain radiating down the arm/numbness",
+        "Inability to turn head while driving",
+        "Sharp pain preventing sleep"
+      ],
+      "exact_quote_examples": [
+        "I woke up and literally was like shi broke my neck",
+        "Fix stiff neck in seconds in to a 7min video😂",
+        "I can’t thank you enough, holy cow .",
+        "It worked! I couldn’t even turn my neck! Now y feel less pain and Im functional :)",
+        "I was doing bicep curls today and i was on the last rep and suddenly i hear a POP in my neck"
+      ],
+      "other_insights": "There is a massive demand for a follow-up video specifically regarding 'Trap Trigger Points' which was mentioned but not fully covered. Many users are arriving at this video in a state of panic/acute pain."
+    },
+    {
+      "video_id": "T8EWxEBYt0c",
+      "comments": [
+        "Which type of pillow material is best (cotton vs foam)?",
+        "Should the pillow be hard or soft?",
+        "What is the best sleeping position for cervical spondylitis?",
+        "Can you make a video on frozen shoulder exercises?",
+        "How to cure neck hump/posture issues?"
+      ],
+      "pain_points": [
+        "Frozen shoulder pain at night",
+        "Numbness in hands/arms while sleeping",
+        "Vertigo/Dizziness associated with neck pain",
+        "Pain worsening after using a pillow",
+        "Habit of sleeping on the stomach causing pain"
+      ],
+      "exact_quote_examples": [
+        "Sir pillow soft hona chahiye ya hard",
+        "I am doing all these mistakes. The video is most useful",
+        "Please advise how to decide on the softness of the pillow incase of spondylitis",
+        "Sir please make a video on how to cure neck hump with exercise and even while sleeping",
+        "Ye sare tareqe mere nabi (PBUH) ne aj se 1450 saal phele bata deye thee"
+      ],
+      "other_insights": "The audience is very confused about pillow firmness (hard vs. soft) and material. There is a strong religious connection made by viewers regarding sleeping postures (Sunnah). High demand for content in English or with subtitles."
+    },
+    {
+      "video_id": "g_oE0nvWSj4",
+      "comments": [
+        "How to sleep 8 hours in 4 hours?",
+        "Is sleeping on the floor better?",
+        "How to wake up early/feel energetic with less sleep?",
+        "Is taking a hot bath practical in Indian summers?",
+        "What is the 'Sleep on button' technique?"
+      ],
+      "pain_points": [
+        "Waking up tired/lazy",
+        "Cannot afford AC/climate control (Indian heat)",
+        "Phone addiction before bed",
+        "Noise pollution preventing sleep",
+        "Overthinking at night"
+      ],
+      "exact_quote_examples": [
+        "India pay 14 hr working... only 5 hr sona parta hai",
+        "Bhai humare Indian gharo mai AC nahi hai isliye accha nind nahi aata hai",
+        "Hot bath in Indian Summer ☠️",
+        "Nobita phir itna kiu sota hai",
+        "Padhte padhte sona is best way"
+      ],
+      "other_insights": "The audience is skeptical about applying Japanese techniques (like hot baths and AC) in the Indian climate/economic context. There is a strong desire for 'productivity hacks' to sleep less but have more energy."
+    },
+    {
+      "video_id": "MSdqEhO1egc",
+      "comments": [
+        "Can you make this in English?",
+        "Can pregnant women do this?",
+        "What is the best time to do this (morning vs night)?",
+        "Can I do this after dinner?",
+        "What is the background music?"
+      ],
+      "pain_points": [
+        "Ads interrupting the meditation flow",
+        "Anxiety/Overthinking",
+        "Insomnia/Difficulty falling asleep",
+        "Exam stress (students)",
+        "Falling asleep during the meditation (unable to finish)"
+      ],
+      "exact_quote_examples": [
+        "Please remove the ads from the video.. or else this meditation isn't worth it. It's disturbing.",
+        "I felt like I was lost but now could find myself ❤️",
+        "Can you teach in english pls? Its very difficult to follow with subtitles.",
+        "I'm a jee aspirant my exam is in 100 days. I was dying with anxiety",
+        "Hare Krishna 🙏"
+      ],
+      "other_insights": "The 'Hare Krishna' chant resonates deeply with this audience. The biggest complaint is YouTube ads ruining the meditative state. High request for English versions."
+    },
+    {
+      "video_id": "hMmt9MjPbIY",
+      "comments": [
+        "Which mattress is best (Cotton vs Foam vs Latex)?",
+        "Is sleeping on the floor/hard surface good for back pain?",
+        "Can I sleep on my stomach with a disc bulge?",
+        "How to sleep with L4-L5/L5-S1 disc bulge?",
+        "Where is your clinic located?"
+      ],
+      "pain_points": [
+        "Sciatica/Leg pain radiating from back",
+        "Disc bulge (L4-L5, L5-S1)",
+        "Pain worsening in winter",
+        "Confusion about mattress firmness",
+        "Tailbone pain"
+      ],
+      "exact_quote_examples": [
+        "Sir konsa matress achha hai.. traditional pure cotton or modern foam mattress",
+        "M 4 saalo se se floor pe hi sota hu meri back kaafi badh gya",
+        "Can i sleep on charpai.. I have dis bulge at L4-L5",
+        "Sir sleep disc wale car drive kaise kare.",
+        "Ultta letna best hai"
+      ],
+      "other_insights": "Specific medical conditions (L4-L5, Sciatica) are mentioned frequently. There is a major debate and confusion regarding 'sleeping on the floor' vs 'mattress'."
+    },
+    {
+      "video_id": "kR06TszUIHQ",
+      "comments": [
+        "What if I am a stomach sleeper?",
+        "How do I stop myself from curling up/moving while asleep?",
+        "Does this work for scoliosis/kyphosis?",
+        "What pillows do you recommend?",
+        "Can this help with shoulder pain?"
+      ],
+      "pain_points": [
+        "Waking up with upper back/neck pain",
+        "Shoulder pain from side sleeping",
+        "Hunchback/Kyphosis",
+        "Insomnia due to pain",
+        "Difficulty changing sleeping habits (fetal position)"
+      ],
+      "exact_quote_examples": [
+        "I’ve been doing this because of a shoulder injury & poor posture but I’m glad to kno it’s really safe now.",
+        "Wow... I have a sway back and scoliosis and this is the most comfortable I have felt in bed.",
+        "Dead ass need like 4 or pillows lol knees, back, head and arm",
+        "How do strap myself in bed so I don't wake up in a curl?",
+        "The Bob and Brad bullshit in the beginning it’s annoying but these guys have the best content"
+      ],
+      "other_insights": "The audience loves the chemistry/humor of the hosts ('Bob and Brad'). Many viewers have specific spinal conditions (scoliosis, sway back) and are looking for validation that these positions are safe for them."
+    },
+    {
+      "video_id": "IlCyVaoLR4Y",
+      "comments": [
+        "How many times a day should I do this?",
+        "Will this get rid of the neck hump (buffalo hump)?",
+        "How long until I see results?",
+        "Is it normal to feel pain/dizziness at first?",
+        "Can seniors (70+) do this?"
+      ],
+      "pain_points": [
+        "Dowager's Hump / Neck Hump (major insecurity)",
+        "Poor posture from phone/computer use",
+        "Neck and shoulder stiffness",
+        "Feeling 'hunched over' or shorter",
+        "Burning sensation in muscles during exercise"
+      ],
+      "exact_quote_examples": [
+        "Y. T. W. L. ! Thank you Doctor Mandell!",
+        "I have a hump because of always looking downward so I do not trip with the cane",
+        "I am 16 and l am a girl. I have a neck hump. I feel insecure about it.",
+        "Wow those hurt and burned so good actually",
+        "Is it reversible because one surgeon says its not"
+      ],
+      "other_insights": "The 'YTWL' mnemonic is highly effective and memorable for the audience. There is a mix of aesthetic concern (hump appearance) and functional pain. A wide age range is present, from teenagers with 'text neck' to seniors with osteoporosis."
+    },
+    {
+      "video_id": "XDLgc_bry7g",
+      "comments": [
+        "Can pregnant women do this?",
+        "When is the best time (before/after dinner)?",
+        "What is the background music?",
+        "Can you remove the ads?",
+        "Is this safe for beginners?"
+      ],
+      "pain_points": [
+        "Ads interrupting relaxation",
+        "Heaviness in head after practice",
+        "Anxiety and stress",
+        "Insomnia",
+        "Physical limitations (broken hand, pregnancy)"
+      ],
+      "exact_quote_examples": [
+        "Please don't follow along if you are a beginner, I ended hurting up myself at 9:00",
+        "I stopped practicing to the video halfway because I was interrupted by 2 ads",
+        "Can a pregnant mother do this meditation?",
+        "Your voice relaxes my mind",
+        "Please share the link for music"
+      ],
+      "other_insights": "Similar to other meditation videos, the intrusion of ads is a major pain point. Viewers are very interested in the specific background music used. There is a safety concern regarding a specific move at the 9:00 mark."
+    },
+    {
+      "video_id": "Dijknl2nK5M",
+      "comments": [
+        "Can I increase height after 18/25?",
+        "Can you make a video on neck hump?",
+        "Are these exercises for both males and females?",
+        "Can people with back pain do this?",
+        "How to fix sinus issues?"
+      ],
+      "pain_points": [
+        "Short height (desperation to grow taller)",
+        "Neck hump",
+        "Sinus problems",
+        "Numbness in hands/arms",
+        "Incorrect posture causing pain"
+      ],
+      "exact_quote_examples": [
+        "Please make video on how to fix neck hump",
+        "Can I increase my height after 18 year??",
+        "Mam sinus ke liye kuch batayiye pls",
+        "This actually works. My shoulders got treated in just 7 days",
+        "Hight increase exercise batao please please please"
+      ],
+      "other_insights": "There is a significant portion of the audience obsessed with height increase, regardless of the video's main topic (posture). Viewers want specific timelines for results (e.g., 'Day 1, Day 2')."
+    }
+  ]
+}

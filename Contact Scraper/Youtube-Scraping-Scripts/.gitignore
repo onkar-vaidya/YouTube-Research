@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+
+# Output Data
+Output/
+*.csv
+*.json
+
+# Logs (if any outside Output)
+*.log
+
+# Misc / Archives
+misc/
+chromedriver.exe
+
+# OS
+.DS_Store

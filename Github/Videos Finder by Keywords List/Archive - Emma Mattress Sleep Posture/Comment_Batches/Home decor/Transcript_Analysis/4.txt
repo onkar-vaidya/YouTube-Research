@@ -1,0 +1,381 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The 'Relatable Constraint' Hook (Small space, Rented house, Middle class)",
+      "The 'Budget Flex' Hook (Specific low price, No cost, Factory rates)",
+      "The 'Transformation Promise' Hook (Extreme makeover, Before/After tease)"
+    ],
+    "exact_hook_examples": [
+      "As I have already communicated on community that I am going to transform this bedroom... I decided that this room needs a makeover very badly.",
+      "Do you have a small kitchen and dream of making it look organized, elegant and comfortable? Well, this video is for you.",
+      "This year I have already ordered all my Diwali decorations thanks to the Amazon Great Indian festival sale... where I got everything at amazing discounted prices.",
+      "In this video, I will show you how to make an outdoor wall... It is only 10,000 rupees.",
+      "I have bought so many home decor... starting price Only and only 90 rupees.",
+      "So I've been reading a lot of comments lately asking on how to style a small bedroom... Let me bust that myth real quick because my room is actually tiny."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The 'Relatable Transformation' Arc: Hook (Problem/Promise) -> Context (The 'Before' or The Plan) -> The Execution (Tour/Process/Unboxing) -> The 'Hero' Details (Specific Hacks/Features) -> The Payoff (Reveal/Summary)",
+    "video_breakdowns": [
+      {
+        "video_id": "oY0PAXa6hIU",
+        "video_title": "Middle Class Indian Bedroom Makeover in low Budget",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Host explains the 'bad condition' of the room and promises a makeover worth the wait."
+          },
+          {
+            "segment_name": "The Context",
+            "timestamp_start": "0:42",
+            "what_happens_exact": "Shows the iron wardrobe in bad condition and explains the plan to reorganize without removing items."
+          },
+          {
+            "segment_name": "The Execution",
+            "timestamp_start": "0:55",
+            "what_happens_exact": "Applying wallpaper to wardrobe, moving furniture to clear space, and applying wall stickers."
+          },
+          {
+            "segment_name": "The 'Hero' Details",
+            "timestamp_start": "3:39",
+            "what_happens_exact": "Showcases specific DIYs: A mirror frame made from cardboard/wallpaper and a hanging shelf from a cookie box."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "11:02",
+            "what_happens_exact": "Final reveal showing the transformed room with 'Before vs After' shots."
+          }
+        ]
+      },
+      {
+        "video_id": "t8GLgWL6Cp0",
+        "video_title": "Beautiful & Budget-Friendly Diwali Decoration Ideas",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Mentions the festive season and the Amazon sale discounts."
+          },
+          {
+            "segment_name": "The Context",
+            "timestamp_start": "0:44",
+            "what_happens_exact": "Starts with the Home Temple area, cleaning it before decorating."
+          },
+          {
+            "segment_name": "The Execution",
+            "timestamp_start": "1:12",
+            "what_happens_exact": "Placing Torans, Asans, and Diya stands. Honest review of product quality."
+          },
+          {
+            "segment_name": "The 'Hero' Details",
+            "timestamp_start": "6:34",
+            "what_happens_exact": "Focuses on a specific trending 'Urli set' and how to style it with water and flowers."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "10:07",
+            "what_happens_exact": "Final look of the entrance and balcony with lights on."
+          }
+        ]
+      },
+      {
+        "video_id": "jqjo1TFR2kE",
+        "video_title": "New Home 🏡 Living & Dining Room Decor",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Welcomes viewers to the new government accommodation and promises a dining area reveal."
+          },
+          {
+            "segment_name": "The Context",
+            "timestamp_start": "0:51",
+            "what_happens_exact": "Unpacking frames and explaining the furniture situation (cane sofa)."
+          },
+          {
+            "segment_name": "The Execution",
+            "timestamp_start": "2:18",
+            "what_happens_exact": "Setting up the bar cabinet, applying stickers to old furniture, and arranging the seating area."
+          },
+          {
+            "segment_name": "The 'Hero' Details",
+            "timestamp_start": "3:57",
+            "what_happens_exact": "Dedicates a corner to a 'Northeastern theme' with traditional hats and flutes."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "11:06",
+            "what_happens_exact": "Shows the 'After' look of the sitting and dining area."
+          }
+        ]
+      },
+      {
+        "video_id": "hssrQz5aVfM",
+        "video_title": "Extreme One Room House Makeover in less Budget",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Sets the emotional tone: 'No home is too humble to shine' and introduces the challenge."
+          },
+          {
+            "segment_name": "The Context",
+            "timestamp_start": "2:18",
+            "what_happens_exact": "Shows the washman family's struggle with space and clutter in a single room."
+          },
+          {
+            "segment_name": "The Execution",
+            "timestamp_start": "3:36",
+            "what_happens_exact": "Clearing clutter, building a countertop with leftover stone, and installing shelves."
+          },
+          {
+            "segment_name": "The 'Hero' Details",
+            "timestamp_start": "6:03",
+            "what_happens_exact": "Upcycling old buckets into stools using wallpaper and sponge for seating."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "16:39",
+            "what_happens_exact": "Final look reveal and the family's emotional reaction to the new space."
+          }
+        ]
+      },
+      {
+        "video_id": "fCmv8FjEeJM",
+        "video_title": "TOP 10 SMALL KITCHEN Interior Design Ideas",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Addresses the pain point of small kitchens and promises stylish solutions."
+          },
+          {
+            "segment_name": "The Context",
+            "timestamp_start": "0:35",
+            "what_happens_exact": "Starts with the foundational tip: Using light colors to reflect light."
+          },
+          {
+            "segment_name": "The Execution",
+            "timestamp_start": "2:08",
+            "what_happens_exact": "Goes through specific tips like using a mobile kitchen island and minimalist handles."
+          },
+          {
+            "segment_name": "The 'Hero' Details",
+            "timestamp_start": "6:36",
+            "what_happens_exact": "Focuses on using vertical space with magnetic holders and wall mounts."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "14:28",
+            "what_happens_exact": "Summarizes the impact of glossy surfaces and teases a part 2."
+          }
+        ]
+      },
+      {
+        "video_id": "mOtQ262_6Qc",
+        "video_title": "6 X 9 Wood Entry wall Design idea at just Rs 12,500",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Shows the finished wall and promises it can be done for 10,000 rupees."
+          },
+          {
+            "segment_name": "The Context",
+            "timestamp_start": "1:19",
+            "what_happens_exact": "Explains the first step of applying ply strips and where to source them cheaply."
+          },
+          {
+            "segment_name": "The Execution",
+            "timestamp_start": "2:59",
+            "what_happens_exact": "Installing WPC louvers and artificial grass in the sections."
+          },
+          {
+            "segment_name": "The 'Hero' Details",
+            "timestamp_start": "5:09",
+            "what_happens_exact": "Adding profile lights to create a focus wall concept."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "6:01",
+            "what_happens_exact": "Detailed cost breakdown (Material + Labor) proving the budget claim."
+          }
+        ]
+      },
+      {
+        "video_id": "QBQBgkCm14M",
+        "video_title": "₹90 main Aesthetic Home Decors from Meesho",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Shows a pile of parcels and hypes the low starting price of 90 rupees."
+          },
+          {
+            "segment_name": "The Context",
+            "timestamp_start": "1:37",
+            "what_happens_exact": "Starts unboxing the first item (makeup brush holder) and discusses quality."
+          },
+          {
+            "segment_name": "The Execution",
+            "timestamp_start": "2:54",
+            "what_happens_exact": "Rapid-fire unboxing of wooden blocks, artificial flowers, and wall decor."
+          },
+          {
+            "segment_name": "The 'Hero' Details",
+            "timestamp_start": "6:38",
+            "what_happens_exact": "Highlights a specific metal scooter key holder for its aesthetic vintage look."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "18:46",
+            "what_happens_exact": "Final call to action to check links in description and subscribe."
+          }
+        ]
+      },
+      {
+        "video_id": "a4LytE4v9wM",
+        "video_title": "11 No Cost Kitchen Organization Ideas",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "References previous successful videos and introduces the 'no cost' theme."
+          },
+          {
+            "segment_name": "The Context",
+            "timestamp_start": "0:38",
+            "what_happens_exact": "Shows common household waste items (rice bags) that will be upcycled."
+          },
+          {
+            "segment_name": "The Execution",
+            "timestamp_start": "0:46",
+            "what_happens_exact": "Demonstrates how to fold and cut the bags to create storage baskets."
+          },
+          {
+            "segment_name": "The 'Hero' Details",
+            "timestamp_start": "9:15",
+            "what_happens_exact": "Shows how to use vinyl sheets to make old glass jars look aesthetic with wooden-textured lids."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "11:49",
+            "what_happens_exact": "Summary of the organizers made from waste and encouragement to try them."
+          }
+        ]
+      },
+      {
+        "video_id": "RsT3SHHOP4E",
+        "video_title": "I built my DREAM BEDROOM with thrifted finds!!",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:15",
+            "what_happens_exact": "Host explains why she needs a new makeover (new apartment, changing style)."
+          },
+          {
+            "segment_name": "The Context",
+            "timestamp_start": "1:04",
+            "what_happens_exact": "Defines the 'Whimsy Goth' aesthetic and shows the current empty room state."
+          },
+          {
+            "segment_name": "The Execution",
+            "timestamp_start": "5:25",
+            "what_happens_exact": "Vlog style footage of visiting multiple thrift stores to find specific furniture pieces."
+          },
+          {
+            "segment_name": "The 'Hero' Details",
+            "timestamp_start": "30:30",
+            "what_happens_exact": "Deep dive into the bedding choice (duvet cover) and the struggle of putting it on."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "55:49",
+            "what_happens_exact": "Final cinematic reveal of the room during the day and then at night."
+          }
+        ]
+      },
+      {
+        "video_id": "zFHOj_gEJEQ",
+        "video_title": "Modular Kitchen Design with Price",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Introduces a recently completed kitchen site and promises to reveal material, colors, and budget."
+          },
+          {
+            "segment_name": "The Context",
+            "timestamp_start": "1:04",
+            "what_happens_exact": "Starts the tour with the cooking side, explaining the drawer planning."
+          },
+          {
+            "segment_name": "The Execution",
+            "timestamp_start": "1:27",
+            "what_happens_exact": "Detailed walkthrough of Inotech mechanisms, soft-close drawers, and corner solutions."
+          },
+          {
+            "segment_name": "The 'Hero' Details",
+            "timestamp_start": "7:06",
+            "what_happens_exact": "Explains the specific 'smoke detection' feature of the chimney and the rolling shutter for appliances."
+          },
+          {
+            "segment_name": "The Payoff",
+            "timestamp_start": "8:29",
+            "what_happens_exact": "Reveals the overall budget (3 Lakhs) and summarizes 5 key learning points."
+          }
+        ]
+      },
+      {
+        "video_id": "8T8BhXg0NNU",
+        "video_title": "Kedarnath Ganpati Decoration",
+        "insufficient_data": true,
+        "inferred_structure": "Likely a DIY craft tutorial showing how to build a Kedarnath temple replica for Ganpati decoration."
+      },
+      {
+        "video_id": "J_mWSCS29KI",
+        "video_title": "Ganpati Decoration ideas at Home",
+        "insufficient_data": true,
+        "inferred_structure": "Likely a DIY tutorial for making a Ganpati stand/decor."
+      }
+    ]
+  },
+  "power_phrases": [
+    {
+      "phrase": "Jugaad",
+      "context": "Used when creating DIY solutions or fixing things cheaply (e.g., 'The one which I am showing you right now is really a jugaad')."
+    },
+    {
+      "phrase": "Budget-friendly / Low budget",
+      "context": "Constantly used to reassure viewers that the ideas are affordable (e.g., 'Middle Class Indian Bedroom Makeover in low Budget')."
+    },
+    {
+      "phrase": "Rented house / Government accommodation",
+      "context": "Used to set context and limitations, making the content relatable to tenants who can't make permanent changes."
+    },
+    {
+      "phrase": "Space saving",
+      "context": "Used when introducing organizers or layout tips for small Indian homes."
+    },
+    {
+      "phrase": "Not sponsored",
+      "context": "Implied or stated to build trust when reviewing products (e.g., 'I feel the quality is not great')."
+    },
+    {
+      "phrase": "Middle Class",
+      "context": "Used as a badge of identity to connect with the target audience's lifestyle and constraints."
+    }
+  ],
+  "product_pitch_technique": "The 'Problem-Solution' Integration: Instead of a direct sales pitch, creators introduce a problem (e.g., 'this corner is very cluttered' or 'I needed a place for my keys') and then present the product as the specific solution they personally chose. They often validate the purchase by mentioning the price immediately ('Just for 199 rupees') to lower resistance."
+}

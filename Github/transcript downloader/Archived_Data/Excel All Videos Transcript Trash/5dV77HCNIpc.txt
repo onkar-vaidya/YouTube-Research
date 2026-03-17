@@ -1,0 +1,1182 @@
+0:00 Hello friends, again today you are watching this recorded video, chapter 14 of the CF Foundation,
+0:10 which is a video of the event in January 20th, 2016, which is an exam,
+0:13 it is a division class, part 2 is, before this video is made, I have made it and you have already seen it.
+0:22 We have covered the main, medium and mod, and the seventh, very simple and more interesting thing in it.
+0:31 Now let's cover the next part of this video, like we have a geometric mean,
+0:42 geometric mean is, in this video, there was also a little bit of a problem,
+0:48 if you want to take two geometric mean, then take both the multiply power 1 by 2,
+0:52 if you want to take three numbers, then take three numbers of multiply power 1 by 3.
+0:58 The number of multiply, 5 numbers, then take 5, then multiply power 1 by 5,
+1:06 and how to use this option, but you can answer this in the last video,
+1:12 let's talk about this video, the next topic is harmonic mean.
+1:16 So what is harmonic mean?
+1:18 harmonic mean is, there was also a lot of things in the epgp chapter,
+1:22 what is harmonic mean?
+1:24 that the ap is arithmetic progression, if we call all the numbers of it,
+1:30 then the series of it is called harmonic progression,
+1:33 and as arithmetic mean, if we have two numbers, then a plus b by 2,
+1:39 if we have to take harmonic mean, then we do 2 a, b upon a plus b.
+1:46 And this 2 a, b upon a plus b,
+1:48 the main question in this harmonic mean,
+1:52 is made in such a story, that the present travel from city a to b,
+1:57 is a bond, the city a to b,
+1:59 suppose it is going to be, its average speed is 20 kms,
+2:07 and that 5th, that bond, is back, and it is going to be,
+2:11 for example, its average speed is 30 kms,
+2:15 and the question will be, that the entire journey is to get,
+2:19 that bond, the average speed is going to be,
+2:21 so in this case, the formula of harmonic mean,
+2:24 the formula is harmonic mean,
+2:26 it is not said that,
+2:28 if the travel is 20 and 30, then it is 30 plus 30 by 2,
+2:32 it is not like that,
+2:34 it is not like that,
+2:37 it will take 2 times of 20 into 30,
+2:41 divided by 20 plus 30,
+2:44 it will take here, harmonic mean is equal to,
+2:47 calculation you will do,
+2:49 you will get answer,
+2:51 so in this way, you can calculate harmonic mean,
+2:55 and if we talk about one more,
+3:02 harmonic mean,
+3:05 then harmonic mean is equal to,
+3:08 harmonic mean is equal to,
+3:10 it has a 2 degree in it,
+3:14 it has a 1 degree,
+3:18 then it is,
+3:20 n1,
+3:22 number of observation,
+3:24 n2, second category,
+3:26 number of observation,
+3:28 and for example, the first category of harmonic mean,
+3:31 h1 is the second category of harmonic mean,
+3:34 h2, so it is,
+3:36 it is,
+3:38 it is, n1 plus n2,
+3:40 n1 plus n2 plus n2 plus n2 plus n2 plus n2 plus n2 plus n2,
+3:43 and in this formula,
+3:45 you can get the harmonic mean,
+3:47 so if an example,
+3:49 it is,
+3:51 2 category,
+3:53 or any other example,
+3:55 it can be made in question,
+3:57 suppose 1,
+3:59 15 member,
+4:01 and 1,
+4:03 suppose 20 member,
+4:05 suppose that group's harmonic mean,
+4:08 suppose 75,
+4:10 and suppose 20 member,
+4:12 suppose that group's harmonic mean is equal to,
+4:13 then it is the whole harmonic mean of the combined group,
+4:17 so this calculation, you can do this with value,
+4:21 okay,
+4:23 then this harmonic mean will be formed,
+4:25 basically, the geometric mean, harmonic mean,
+4:28 is a very different question,
+4:31 and
+4:34 the mean,
+4:36 you are seeing a question,
+4:38 you are seeing, it is not made,
+4:40 as soon as you have to take the question,
+4:41 you can write a question,
+4:43 it is written,
+4:45 the harmonic mean of 1,
+4:47 1 by 2,
+4:49 1 by 3,
+4:51 and you can do many numbers,
+4:54 you can do two numbers,
+4:56 A and B,
+4:58 so if both numbers are harmonic mean,
+5:00 2A and B plus n2,
+5:03 2A and B plus n2,
+5:08 2A and B plus n2,
+5:11 how to get all the numbers of harmonic mean,
+5:13 this is the most important thing,
+5:15 you can make a chart,
+5:17 you can make a chart,
+5:19 but the chart,
+5:21 you can assume that,
+5:23 n2 is equal to 2A,
+5:25 and if you take 2,
+5:27 it means, now you have to take the harmonic mean,
+5:29 only 2 numbers,
+5:31 if you take 3, then you have to take the harmonic mean,
+5:33 if you take 4, then you have to take the harmonic mean,
+5:36 n5, then 5, then 5, then 5,
+5:38 then 5 will have to take the harmonic mean,
+5:40 n10, then 10 will have to take the harmonic mean,
+5:43 but if you take n,
+5:45 then 2 will have to take the harmonic mean,
+5:47 if you take the harmonic mean,
+5:49 then you can tell the way,
+5:51 what is harmonic mean,
+5:53 2A and 2 into,
+5:55 1 into,
+5:56 1 by 2,
+5:58 2A is also,
+6:00 1 is one number,
+6:02 and 1 by 2 is the other number,
+6:04 A plus is also,
+6:06 so 1 or 1 by 2 will become,
+6:08 1 plus 1 by 2 will be,
+6:10 so 2A will become,
+6:13 so here,
+6:15 you will get harmonic mean,
+6:18 2 or 2 will be here,
+6:20 so 1 plus 1 by 2 will become,
+6:23 1 plus 2 will become,
+6:26 2 by 3 will make sure you take 2x3,
+6:29 2 by 3 will make sure you take 2x3,
+6:30 So, if you do this, then you will get 2 by 3.
+6:34 So, this is how you can get the score.
+6:37 4 options will be given.
+6:39 If we have 4 options, obviously the answer will be in their form.
+6:42 So, the first one is 1 upon n plus 1.
+6:45 The second option is 2 upon n plus 1.
+6:50 The third option is, see, see, see, see, see, see.
+6:54 How are the answer options also?
+6:56 Because when you had a break in your question,
+6:58 when you have a break in their form,
+7:02 then if you have a break in their form, then the answer will also be in their form.
+7:06 And when you have a break in their form, then it will be 2 plus 1.
+7:09 So, what will happen to 2 plus 1?
+7:11 This becomes 2 by 3.
+7:13 This becomes 2 by 3.
+7:15 Okay? So, in this way, you can make the question of harmonic mean.
+7:19 Apart from this,
+7:21 you all have to show me a fundamental,
+7:25 quartile descent percentile.
+7:26 The medium was the concept of the same.
+7:30 Take a steps.
+7:35 So, if I talk about quartile,
+7:38 quartile is 3 quartiles.
+7:42 If we have a data,
+7:44 this is the highest value of the lowest value of the data.
+7:46 If we want to remove data in equal part of the data,
+7:50 then we need a Q1, a Q2 or a Q3.
+7:54 Q1 is called first quartile,
+7:57 another name is lower quartile.
+7:59 Q3 is the third quartile or upper quartile.
+8:03 Q2 is the second quartile,
+8:05 or another name is the median because of the middle.
+8:08 This means that we have studied the median,
+8:11 means you can say that here,
+8:13 Q2 is the one to calculate.
+8:16 So, if we have a beautiful data,
+8:19 then if we divide it into 10 parts, then we will decide.
+8:23 If we divide it into 10 parts,
+8:25 then we will have to calculate the number of points.
+8:30 This is the point that we have to get.
+8:32 This is the number D1,
+8:34 that is the first design.
+8:36 Last one is the number D9, 9th design.
+8:38 You can see that,
+8:40 the fifth design is the fifth design.
+8:43 The left side is the fifth part.
+8:45 You can see that,
+8:48 you can see that,
+8:50 the right side is the fifth part.
+8:53 So, D1 is the lower design,
+8:56 and D9 is the upper design.
+8:59 Apart from this,
+9:01 if we have given the number,
+9:03 if we want to divide it into 100 parts,
+9:05 then we have to take a percentage,
+9:08 where we will have to get P10,
+9:10 where we will have to get P99,
+9:12 where we will have to get P95,
+9:14 P75,
+9:16 P25,
+9:17 you will have to get all the points,
+9:21 where you can also get P95,
+9:23 P90, P95,
+9:26 or P95,
+9:28 P95,
+9:30 P95,
+9:32 P95,
+9:35 P95,
+9:36 P95,
+9:38 P50,
+9:41 we can say that,
+9:43 that we have to get P95,
+9:44 also means D5 and P50.
+9:51 If you are talking about the median, then all these means the same.
+9:57 If we are not happy about this, then first we will have to read the formula, Q1,
+10:04 Q2 or second, Q3 or third.
+10:08 We will have to read all these formulas.
+10:11 We will have to read D9 to the formula.
+10:16 We will have to read P99 to the formula.
+10:19 We need some more formulas.
+10:21 I will tell you about this short cut.
+10:25 This is the star n plus 1 upon hash, term.
+10:30 This star n plus 1 upon hash, term.
+10:33 This is a good thing.
+10:35 It looks like a little strange.
+10:37 Short cut is the big short cut.
+10:39 You can keep all the formulas in one form.
+10:43 As I said, if you give a greater rate, then it will be n.
+10:50 Divided by, means that you are dividing that data into 4 parts or 10 parts.
+11:00 If you are talking about quartile, then you will have 4 parts of hash.
+11:06 If you are talking about details, then you will have 10 parts.
+11:10 And if you are talking about percentile, then you will have 100.
+11:14 The star is also visible from that.
+11:17 So, the part of the quartile, the part of the tar and the part of the percentile will become star.
+11:21 As you say, take the fifth part out of the design then keep 5 parts of the star.
+11:27 if you assign driving two think making schedule 2022
+11:33 we can ask for problems.
+11:37 There is a possibility of losing speed
+11:39 and when you stop Arabic
+11:43 F reproduction and which tests are the right model
+11:50 which occurs on the upper side of its buildings
+12:24 I will complete the whole syllabus before I give you a complete exam.
+12:28 So here look at the star and the hash in the summary.
+12:33 This is the whole question that is shown from the formula,
+12:37 the formula is not frequency here.
+12:45 This is not the frequency, so the small is here.
+12:48 If this is the frequency of this question,
+12:51 this formula will be converted to the frequency of this formula.
+12:57 This will be the star.
+13:03 The capital N plus 1 upon hash will be termed as the hash.
+13:08 This will be your star into capital N plus 1 upon hash.
+13:14 And then your third category is group data.
+13:25 So for group data, all these formula again is cut out,
+13:30 3 desiles, all the d1 to d9,
+13:33 percentile, all p1 to p19, all the formula I have made is L plus minus C upon F into I.
+13:42 And as I said, what will happen to this?
+13:46 So you will get the N by T in the median.
+13:50 But here we are talking about the median quartet,
+13:52 percentile, percentile, all the points are here.
+13:54 So this will be star and upon hash.
+13:58 Star and upon hash will be here.
+14:01 Okay, and how can you understand this?
+14:05 All the formula you have got is quartet and percentile.
+14:09 I will tell you one question, all the varieties.
+14:12 So first of all, I will give you a question for your individual data.
+14:18 So let us do this first quartet.
+14:21 If we talk about desiles, then let us take some d7.
+14:27 If we talk about percentile, then let us take P22.
+14:31 So you can give you any quartet as well.
+14:35 First of all, I will give you three questions here,
+14:38 from this part, that is, individual data.
+14:42 Then I will give you three questions, one quartet, one desilver,
+14:45 one percentile, and one quartet, and one quartet,
+14:49 and one quartet, one desilver, and one quartet, and one quartet,
+14:53 and this is the class interval pattern.
+14:56 So you are doing a variety of hundred percent,
+14:59 so you are doing a variety of hundred percent.
+15:02 So let us take a look at the pattern,
+15:04 or one form related to this,
+15:06 we will not be able to do a lot of questions.
+15:08 If we are talking about a variety of hundred percent,
+15:10 so let us take a random data,
+15:12 I did not keep it in front of the book,
+15:14 I do not know what the next calculation will be.
+15:16 You will have to get the calculation.
+15:18 I will give you a fundamental thing,
+15:20 I will tell you.
+15:27 I have taken a number of two, three, four, five, six.
+15:31 If you also want to do an auto,
+15:33 then you will also do an auto.
+15:35 If you want to do a number or a digit, then I have taken it.
+15:37 So here I am showing you a seven-point data.
+15:41 Seven-point data is equal to seven.
+15:44 You have to keep this in mind,
+15:46 quartet desilver, and one percentile is not available,
+15:48 because of the median,
+15:49 the part of it is the median, the variety of it.
+15:52 First of all, check whether the data has been arranged in the exam,
+15:55 or not.
+15:56 If not, then do two, three,
+15:58 five, seven.
+15:59 You have to arrange it.
+16:00 If you write seven first, then five, then five.
+16:02 You have to arrange it.
+16:03 10, 15 and 20.
+16:05 Now, when this data has been arranged,
+16:07 you can see that you are in N7.
+16:10 So, you have to write a formula,
+16:12 what formula will be the first quartet?
+16:14 So, first I will write the first quartet,
+16:16 the formula will be 1 into N plus 1.
+16:20 That is the 7 plus 1.
+16:22 Because of quartet, you have to divide it by 4.
+16:26 I will do the fourth term.
+16:28 So, if you write the first quartet, then you do this,
+16:30 you do not arrange the data.
+16:32 The second quartet, you have to write here.
+16:34 See, what will happen to the 7 plus 1?
+16:36 It will get 8.
+16:37 If the 8 by 4 quartet is 2, then this will be the second term.
+16:41 So, many times, I will do this,
+16:43 and I will do the 2th one.
+16:45 The answer will not be 2, the answer will be the second term.
+16:48 And when the second term comes,
+16:51 then the second term is your third.
+16:54 So, this will be 3 for you.
+16:56 But this will be an answer.
+17:01 Okay, once again, I will show you a decilent decilent decilator.
+17:05 So, when the 7 is talked about,
+17:08 the second part is the discussion.
+17:10 So, first of all, I should write the formula.
+17:12 But I think, now this formula is divided by the number of the numbers.
+17:16 7 into N plus 1.
+17:18 Because of decil, then divided by 10th term.
+17:24 What do you do here?
+17:26 D7 is equal to 7 into N plus 1.
+17:30 Which means, 7 plus 1 divided by 10th term.
+17:38 Okay.
+17:39 The number of the numbers will be your D7 is equal to 7 plus 1,
+17:44 8 into 7, 5.6.
+17:47 So, answer 5.6,
+17:49 don't make it 6, answer 5.6.
+17:52 And if answer 5.6,
+17:55 then how will you write it?
+17:58 Fifth term.
+18:00 See, 5.6 means, 5 is completed.
+18:03 So, 5 is more than 6.
+18:06 So, 5.6 means 0.6.
+18:09 Then 5.6 means,
+18:12 6 term minus 5.
+18:15 6 term minus 5.
+18:19 Here, I have D7 is equal to 5 term value of the case.
+18:25 The answer is 5 term value 10.
+18:27 Here, 5 term value 10.
+18:32 Here, I have 5 term value 10.
+18:36 Plus 0.6 into 6 term minus 5 term.
+18:41 So, 6 term value 15.
+18:44 So, 15 minus 10 is,
+18:46 this is the case.
+18:48 You can calculate this calculation.
+18:50 You have a calculator.
+18:52 I will see, if I get it,
+18:54 then it will be 5.
+18:57 So, this means, D7 is equal to 10 plus.
+19:01 This means, 3.0.
+19:03 That is, the final answer will be 13.
+19:05 Okay.
+19:06 You can take out the answer like this.
+19:08 And after this,
+19:11 we make a question P22.
+19:14 So, P22 means,
+19:16 we will talk about the second percentile.
+19:19 So, first, we need to write a formula of P22.
+19:23 The formula is 22 into 7 plus 1 upon 100th term.
+19:29 Upon 100th term will be gone.
+19:35 So, P22 is equal to,
+19:38 your 7 plus 1 is 8.
+19:42 And it will be,
+19:47 176 divided by 100th term.
+19:53 Okay.
+19:55 So, this is P22.
+19:57 You have to make it.
+19:59 1.716 term.
+20:02 1.716 term.
+20:04 And 1.716 term will be,
+20:06 you will see,
+20:07 that once is 2.2.
+20:10 So, you are making a first term plus,
+20:13 0.76 into,
+20:16 second term minus first term.
+20:19 You will see.
+20:25 We have first term value.
+20:29 First term value will be,
+20:31 you will see, 2.2.
+20:34 And second term value will be,
+20:36 3.3.
+20:40 So, first term value 2 is plus,
+20:44 0.76 into,
+20:47 second term minus first term,
+20:49 second term 3 is,
+20:50 first term 2.
+20:52 So, 3 minus 2 will be,
+20:57 that is, P22 value will be,
+20:59 2 plus 0.76.
+21:02 Because, 3 minus 2 is 1.
+21:04 So, you will get,
+21:06 2.716.
+21:09 2.716 will be,
+21:15 1.716 will be,
+21:22 okay.
+21:24 Okay.
+21:35 Now, let us move on to the second term.
+21:39 This is the individual data.
+21:41 That is, we have related all these formulas.
+21:45 Now, this is the frequency of the capital in this formula.
+21:51 This is related to the related question.
+21:54 So, I am giving you a question,
+21:56 you are asking for the same example and the same example.
+21:59 I will do one thing,
+22:01 to save some time,
+22:03 I will give you the same data in the increasing order.
+22:06 But, you have to remember that,
+22:09 if the data in the same table is not in the increasing order,
+22:12 then you have to arrange it first.
+22:14 Like I said in the previous video,
+22:16 in the media,
+22:17 suppose, this is 2, 3, 5,
+22:20 8, 10, 12,
+22:24 okay.
+22:25 And here, frequency is supposed,
+22:27 3, 2, 1,
+22:30 1, 2, 1,
+22:32 okay.
+22:33 You can also get some frequency.
+22:35 Now, you have to make CF table here.
+22:38 You have to make cumulative frequency table.
+22:41 Now, when you make cumulative frequency table,
+22:46 then you have to make 3,
+22:48 3, 2, 5, 5, 5, 6, 6,
+22:51 1, 7, 7, 7, 9,
+22:53 and so on,
+22:55 and here,
+22:57 and this is the capital,
+23:00 this is the capital,
+23:07 and this is the capital,
+23:09 this is the capital,
+23:12 you can see that,
+23:14 you can understand the capital,
+23:16 and here,
+23:18 what is here,
+23:20 that CF table,
+23:23 I did not know,
+23:25 you are giving a question here,
+23:28 suppose, in the quartile,
+23:30 we have to make a given,
+23:32 we have to make a given,
+23:34 we have to make a given,
+23:37 we have to make a given,
+23:39 we have to make a given,
+23:41 because you would spend thisCOfish for saves.
+23:43 there is the case of the small pieces,
+23:46 which,
+23:47 you measure,
+23:48 and if,
+23:50 we have got the capital,
+23:53 but here,
+23:54 Game is clear,
+23:56 dostry for record,
+23:58 and now,
+24:01 this is the result,
+24:05 you could,
+24:07 I am not giving
+24:11 The first part of the solution is that you have to pay CF table, the exam will be given by 2 tables, x and f table.
+24:18 Now what you will do? First I am getting Q3.
+24:21 So for Q3 you will write formula.
+24:24 So for Q3, when you write formula, it will be 3 times of capital N10 plus 1 upon 4th term.
+24:35 So you will get Q3, which term you will get?
+24:39 This Q3 will be 10 plus 1111 11 into 3, 33, 33 by 4.
+24:47 33 by 4 will be 4. So 8.25 will be 5.
+24:51 8.25 term.
+24:53 8.25 term.
+24:55 So answer is not made by 8.25.
+24:58 How do you find 8.25 term? Answer is given.
+25:02 8.25 term.
+25:05 This is given by 8.25.
+25:07 In the medium, we also work this.
+25:09 This 8.25 is given.
+25:11 This 8.25 is more than 3, this is more than 5, this is more than 6, this is more than 7, this is where 9 is given.
+25:17 9 is given by 9.
+25:19 So the value of x table is 9.
+25:22 The value of x table is 10.
+25:24 This is the value of 10.
+25:26 This is the value of 10.
+25:28 This is the value of 10.
+25:30 Okay.
+25:31 After that, we come to the next question.
+25:34 See, the next question is this.
+25:37 This is the value of Q3.
+25:41 This is the value of Q3.
+25:44 We talk about D3.
+25:47 So D3 is the third term.
+25:52 This is 3 times of n plus 1, 10 plus 1 upon 10th term.
+25:59 Because of desilously 10th, we will divide it.
+26:04 Okay.
+26:05 So this is the D3 equal to 10 plus 1, 11 into 3, 33 by 10, 3.38 term.
+26:16 So the third term is 3.3.
+26:20 So you will see the third term in the table of 3.3.
+26:25 If you will be on 5th, what is written in front of 5th?
+26:29 This is the value of x table.
+26:32 This is the answer of 3.
+26:34 So you will feel that this is more easy than the previous variety.
+26:39 After that, we come to P67.
+26:42 Now the P67 is the P67.
+26:50 We will talk about the P67.
+26:56 So P67 will be 67 into 10 plus 1 upon 100th term.
+27:07 You will see.
+27:09 So P67 is equal to you will see.
+27:14 Here is your 10 plus 1, that is 11.
+27:19 Oh my god, 67 is multiplied by this.
+27:22 So 11, 67, 67, 67, 67, 67, 67, 67, 37, 37.
+27:33 So this is your 77, 37.
+27:36 37 term is a prox.
+27:38 So P67 is a little bit more difficult.
+27:42 So this will be your 77.37 term.
+27:44 Now how will you get the 7.37 term?
+27:47 You will have 9 p.
+27:50 You will have 9 p.
+27:52 So if you have 9 p.
+27:54 Then what will be the answer?
+27:55 You will have 10.
+27:56 Okay?
+27:57 So this is your answer.
+27:59 You can get the answer.
+28:00 You have 67.
+28:01 Okay?
+28:02 The answer will be 10.
+28:04 So this is a lot.
+28:06 You have all the patterns.
+28:08 The third variety we cover is that if we have data, that group data.
+28:13 That means that we have given class interval and frequency in the same.
+28:20 Let us give a question to our class interval and frequency of course.
+28:28 Again, I will arrange the class interval and give it lower 0 to 10, 10 to 20,
+28:36 so we will increase it to 20, 30, 30, 40 and 40, 50.
+28:43 Okay?
+28:45 Let us give 50 to 60.
+28:48 The frequency is 5 to 3, 2, 2, 1, 2, 1.
+28:54 Okay?
+28:55 Let us move on to this.
+28:57 Now after this frequency,
+28:59 you have to pay attention to the exam that in the class interval,
+29:04 if you do not increase the increase in the class interval, then you will have to arrange it.
+29:10 You will have to make a safe table.
+29:12 It will always be like that.
+29:14 So you will have to make a safe table.
+29:16 How to make a mobile phone?
+29:23 3, 3 plus 2, 5, 5 plus 2, 7, 7 plus 1, 8, plus 2, 10 plus 1, 11.
+29:31 And this is the capital of our form.
+29:41 Okay?
+29:42 Now here,
+29:47 what is written in this table?
+29:50 That you have to make a question,
+29:55 what is the answer to this question?
+29:57 Why should I make a question?
+29:59 Why should I make a question?
+30:01 Why should I make a question?
+30:03 I have made a question.
+30:05 I will give you a question.
+30:07 Let us take a look at the D.
+30:10 Okay?
+30:11 Okay?
+30:12 The center is right side.
+30:14 Let us take a little left side.
+30:16 P.
+30:18 Suppose,
+30:20 20.
+30:21 Let us do P20.
+30:23 In this way,
+30:25 I will make three questions.
+30:27 You have to make a safe table.
+30:29 The first question is,
+30:31 Q3,
+30:32 Q3 is a formula,
+30:34 OL plus
+30:35 minus C upon F into I.
+30:37 The main purpose is
+30:39 your most important purpose is
+30:43 to make a formula.
+30:45 So third,
+30:46 what will you make for the quartet?
+30:48 Three times of 11,
+30:50 N divided by,
+30:52 because of quartet,
+30:53 it will come 4.
+30:54 And the value here,
+30:56 it will tell you all the questions
+30:58 about your LFCI.
+31:01 You are doing a medium-sized
+31:02 and medium-sized process.
+31:05 So,
+31:07 if you calculate it,
+31:08 then 11 into 33,
+31:09 33 by 4,
+31:10 or your 33 by 4 will come 8.25.
+31:14 98.25,
+31:16 I will get 8.25.
+31:18 Now, this is the 8.25.
+31:21 If you see in this,
+31:23 you will see 10 by 10.
+31:25 8.25 by 10.
+31:27 10 by 10 is the lower value of 40.
+31:30 And the density is 2.
+31:33 C is the upper part of the high,
+31:36 the middle frequency is 8.
+31:38 And the A is 10.
+31:41 If you calculate it,
+31:43 calculate the third quartet.
+31:45 You will see the third quartet.
+31:47 It will come in the next question.
+31:51 Here, you will see,
+31:53 you are going to see the D8.
+31:54 The D8 is the important part of our 8.
+31:57 So, what formula to make this?
+31:59 For D8,
+32:00 you should consider the formula.
+32:02 Leave the L,
+32:04 minus C upon F,
+32:06 all these LFCI,
+32:08 you will keep.
+32:09 This is the main purpose of this.
+32:11 So,
+32:12 8 into,
+32:14 you have made the capital N of your 11.
+32:16 So, 8 into 11 by 10.
+32:19 So, you are making your D8 is equal to
+32:23 what is the number?
+32:25 88.8 is the number.
+32:27 So, 8.8 is the number of points you can consider,
+32:30 8.8 is the number of points you can make.
+32:33 8.8 is the number of points you can make.
+32:35 So, LCA value 40 is the same.
+32:38 LCA value 40 is the number of points you can make.
+32:42 F value 2 minus C is the number of points you can make.
+32:47 You can make this calculation.
+32:49 Now,
+32:51 let us take the third part.
+32:53 We had to calculate P20.
+32:56 So, L minus C upon F into I,
+33:00 this is the number of points you can make.
+33:03 We calculate this number.
+33:06 And you will see from this number,
+33:08 this is the number of points.
+33:09 So, it is 20 into N.
+33:11 That is 11 divided by 100,
+33:13 thumbs,
+33:14 100 part.
+33:15 Now, what is the C I of all these points?
+33:18 Let us check it out.
+33:20 How much is this for P20?
+33:22 This is your 25 to 2.2 to 2.2.
+33:28 This is your 2.2.
+33:31 Now,
+33:33 you have to check where you are going to go to 2.2.
+33:36 You have to check where you are going to go to 2.2.
+33:39 So, if you are going to go to 2.2,
+33:41 then LCA value 0 is the number of points you can make.
+33:45 You can see the number of points you can make.
+33:49 But,
+33:51 what is the time to make this calculation?
+33:54 If you do not have some table above,
+33:56 you can make this calculation and calculate it.
+34:00 So,
+34:01 these three full patterns,
+34:03 I have made every question of quartile,
+34:05 I have made every variety of questions,
+34:07 individual,
+34:08 and discreet.
+34:09 So,
+34:10 tell us,
+34:11 in the previous video,
+34:12 if you talk about this,
+34:14 I will give you a name,
+34:15 I have mentioned it,
+34:16 I have mentioned it,
+34:17 I have mentioned it,
+34:18 I have mentioned it,
+34:19 I have mentioned it,
+34:20 I have mentioned it,
+34:21 I have mentioned it,
+34:22 I have mentioned it,
+34:23 this is the harmonic one.
+34:24 After seeing it,
+34:26 I have seen the number of central tendency,
+34:28 the thing that has been said,
+34:29 I have given it all.
+34:30 Now,
+34:31 the second part comes,
+34:32 dispersion.
+34:33 In the previous video,
+34:34 a hour and a half,
+34:35 and now,
+34:36 the number of points is about
+34:37 30 minutes,
+34:38 40 minutes.
+34:39 We have covered
+34:41 the entire center tendency
+34:43 for a minute and a half.
+34:45 Now,
+34:46 we will cover the
+34:47 dispersion in a minute and a half.
+34:49 The dispersion is about
+34:50 half an hour,
+34:51 a minute and a half.
+34:52 And,
+34:53 a minute and a half.
+34:54 So,
+34:55 in 3 hours,
+34:56 I am trying to cover all the variety of topics,
+34:58 compared to that,
+34:59 then I am sprayingjet pressure and
+35:01 I am sprayingjet pressure on the top,
+35:02 madirav dispersion when I am watching you,
+35:04 most importantly,
+35:05 I have a high range.
+35:06 And,
+35:07 I have a high range with
+35:08 a high range,
+35:09 a coffeescient of range.
+35:11 A coffeescient of range.
+35:15 So, what is that range of
+35:16 this is what is the shallow range?
+35:17 A high range is what is the coffeescient of range?
+35:18 It is very simple range.
+35:20 And,
+35:21 range with a largest revenue,
+35:23 minus smallest revenue.
+35:24 So here,
+35:25 the most кнопical of the line,
+35:26 So, here it means largest value and S means smallest value.
+35:32 So, when you have a largest value, a smallest value, a data will be given or you can find out data
+35:38 and see what is the largest value, what is the smallest value.
+35:42 So, from there it comes range.
+35:45 And then it is coefficient of range.
+35:47 So, if you do not do anything, coefficient of range is the largest,
+35:49 I mean small is divided by largest plus smallest into 100.
+35:54 This is coefficient of range.
+35:57 So, you have to find a very simple solution.
+36:03 Let us ask this question.
+36:05 You are giving data to 5, 3, 7, 2, 9, 8, 11, 4, 6, 15.
+36:16 Now you are saying that this is the limit.
+36:19 So, who is the smallest value in the list?
+36:21 So, the smallest value is 2.
+36:23 You do not need to arrange any data.
+36:25 The biggest value of the list is 15.
+36:28 So, the range will be answered,
+36:31 the largest value will be the smallest.
+36:35 So, the largest value will be the smallest value,
+36:38 you will find it in the 13th.
+36:40 The largest value will be the smallest.
+36:44 And when we will do coefficient of range,
+36:49 then coefficient of range will be our,
+36:52 15 minus 2 upon 15 plus 2 into 100.
+36:59 If we answer the concept, we will find it in the next one.
+37:03 Okay, this is the individual data.
+37:07 When we will study any topic, we will need three varieties.
+37:10 Individual, discrete or group data.
+37:12 And if we talk about discrete data,
+37:15 if I have another question,
+37:17 which is frequency.
+37:19 So, the formula you have told us is not frequency.
+37:23 Yes, yes.
+37:25 We will not need frequency.
+37:27 If you have a sorry F table,
+37:30 then you have given it in the next table.
+37:32 3, 7, 2, 5, 8, 11, 6.
+37:39 And you have given frequency, 5, 4, 3, 7, 2, 8, 9.
+37:45 So, you do not have any meaning in the frequency table.
+37:47 Actually, I have given the biggest value of X.
+37:50 So, the biggest value of X is 11.
+37:53 And the smallest value is 2.
+37:56 So, your range is here.
+37:59 Range will be 11 minus 2.
+38:02 And if we have a coefficient of range,
+38:05 then coefficient of range will be 11 minus 2 upon 11 plus 2 into 100.
+38:11 So, how can we answer this?
+38:14 Here, frequency is not the only role.
+38:16 So, the frequency is telling us,
+38:17 which data is the biggest.
+38:18 The smallest data is 2.
+38:21 It is 3 times.
+38:22 What does it mean?
+38:23 It is 3 times.
+38:24 It is the smallest least.
+38:26 And the biggest data is 11.
+38:28 So, in this way, you can understand that
+38:31 there is no need to use any extraordinary information.
+38:35 Now, we will talk about our,
+38:40 group data,
+38:44 class interval and frequency will be given.
+38:47 Here, you will see that,
+38:49 class interval is not the right means,
+38:51 frequency is not the right means.
+38:53 So, frequency is something else.
+38:55 Suppose, I have 10 to 20, 20 to 30,
+38:58 30 to 40,
+39:00 40 to 60,
+39:02 60 to 65,
+39:04 65 to 85 is written.
+39:08 Now, you have to give frequency to 3,
+39:11 7, 5, 2, 4, 1.
+39:13 What is the whole list?
+39:15 The smallest value is 10.
+39:17 The biggest value is 85.
+39:19 The continuous series is all yours.
+39:21 In the list, the group does not do the same.
+39:23 Like 60 to 65,
+39:25 16 includes, but 65 is not.
+39:28 So, by this 65 to 85,
+39:30 85 does not need to be included.
+39:32 But when we take the range,
+39:34 we include it.
+39:36 So, we can include 84.9999.
+39:39 That is equivalent to 25.
+39:41 So, you have to change the range,
+39:43 in this case, the range is 85 minus 10.
+39:47 It is a very easy answer, 75.
+39:50 Or, coefficient of range is 85 minus 10 upon 85 plus 10 into 100.
+39:58 You can calculate.
+40:00 It is very important,
+40:02 that the exam may be coming,
+40:04 that the class interval is a question.
+40:08 It is very important,
+40:10 to cover this exam,
+40:12 which is a point in which you are covering.
+40:14 That the exam was coming,
+40:17 the class interval was given.
+40:18 But, continuous did not see it,
+40:19 and it was discontinued.
+40:21 And if the discontinuous series is given,
+40:24 frequency is not that.
+40:26 So, the entire direct lowest value
+40:29 and highest value is not that.
+40:31 First, convert this continuous into continuous.
+40:34 When you convert this continuous into continuous,
+40:38 then you will understand,
+40:41 what the lowest value is and the highest value is.
+40:45 Keep in mind this.
+40:46 If you convert it, it will answer you wrongly.
+40:49 Okay?
+40:50 So, after the range,
+40:52 we have a topic.
+40:53 Quattit deviation.
+40:55 Quattit deviation is another name.
+40:58 It is semi-interquattile range.
+41:07 Same interquattile range.
+41:10 And I will say that the same interquattile range,
+41:14 this definition,
+41:16 which is shown here,
+41:18 will make you a formula.
+41:20 First of all,
+41:21 the semi-interquattile range,
+41:23 means semi-word.
+41:25 Here, the range is here.
+41:27 But, which range is this?
+41:28 Quattit range.
+41:29 Quattit range means,
+41:32 three quattit deviation is Q1, Q2 and Q3.
+41:35 So, any data range,
+41:38 means the largest value is the smallest value.
+41:40 So, the range of Quattit,
+41:42 means the largest value of Quattit,
+41:44 means the smallest value of Quattit.
+41:45 So, the largest value of Quattit,
+41:47 Q3 is in the third Quattit.
+41:49 And the smallest value of Quattit is Q1.
+41:51 The largest value is Q3.
+41:53 So, this formula is the division of the Quattit deviation.
+41:56 Sir, the meaning of inter is,
+41:58 the meaning of interword,
+41:59 is that the Quattit and Q3 data,
+42:02 the entire list of the data is the data of the internal data.
+42:05 Quattit is the outer data of the Q3,
+42:08 the first data of the Quattit and Q3 data is the outer data.
+42:11 Now, when the range is here,
+42:14 then the coefficient of range,
+42:16 the Quattit deviation will come,
+42:17 then we will read,
+42:18 coefficient of Quattit deviation.
+42:20 So, coefficient of Quattit deviation
+42:22 is nothing,
+42:23 Q3 minus Q1 by 2,
+42:25 which is written,
+42:26 we will divide the same thing.
+42:28 What to do?
+42:30 Change the sign between the Quattit and Q3 plus Q1 by 2.
+42:34 We will do this in 200.
+42:36 So, Q3 minus Q1 by 2,
+42:39 divided by Q3 plus Q1 by 2.
+42:41 So, coefficient of Quattit deviation will be,
+42:44 this will be your,
+42:46 if you have to cut the Quattit,
+42:48 then this will be the Quattit minus Q1,
+42:52 upon Q3 plus Q1 into 100.
+42:56 So, Q3 minus Q1 upon Q3 plus Q1 into 100.
+43:01 You will get the answer.
+43:04 Now, you will see,
+43:06 because you have to cut the Quattit deviation,
+43:09 because you have to cut the Quattit deviation,
+43:12 because you have to cut the coefficient of Quattit deviation.
+43:17 You have to do the overall,
+43:19 or you have to cut the Quattit deviation,
+43:22 because you have to cut the Quattit deviation,
+43:25 and now, you have understood that,
+43:27 Q3 and Quattit deviation will be,
+43:29 in the last class,
+43:31 I have cut the Quattit deviation,
+43:33 and in the last video,
+43:35 I want to see,
+43:37 Q3 and Q1.
+43:39 So, if you have to cut the Quattit deviation,
+43:41 then, your Q3 and Qd will be removed.
+43:44 As I have shown you,
+43:46 today, I will show you,
+43:48 this question,
+43:49 this question is on the screen.
+43:51 I have seen,
+43:53 this class interval and frequency of this data,
+43:55 is the Quattit deviation,
+43:57 and you have to cut the Quattit deviation.
+44:00 So, you have to cut the Quattit deviation,
+44:03 you have to cut the Quattit deviation.
+44:06 If you also cut the Quattit deviation,
+44:09 then, Q3 minus Q1 by 2 will be removed.
+44:15 If we talk about this,
+44:17 which was X or F table,
+44:20 with 3D data,
+44:21 then, you see,
+44:22 here,
+44:23 Q3 was removed,
+44:24 and it was given.
+44:25 If you can remove Q1,
+44:28 then, Q3 minus Q1 by 2 will be
+44:31 cut the Quattit deviation.
+44:33 Another question,
+44:35 this individual data,
+44:37 we have removed Q1 here,
+44:40 if we can remove Q3 by the next one,
+44:43 then again,
+44:44 Q3 minus Q1 by 2,
+44:46 then, Q3 will be cut the Quattit deviation.
+44:49 So, overall, if you have to remove Q3 and Q1,
+44:53 then, any pattern,
+44:55 then, you can remove Q3 minus Q1 by 2,
+44:58 and you can also remove Q3 minus Q1 upon Q3 plus Q1.
+45:05 If you do not know,
+45:08 then, Q3 and Q1 are very clear to you.
+45:12 Then, your topic is
+45:14 a new topic,
+45:15 main deviation.
+45:16 So, remember,
+45:18 I can also remove
+45:21 the main deviation today.
+45:23 What else to do in the next video?
+45:26 What else to do in the next video?
+45:27 The third type of the main deviation
+45:29 is calculated.
+45:31 This is the main deviation
+45:33 about mean,
+45:35 main deviation about mean,
+45:39 so, this is the main deviation.
+45:43 About mean,
+45:44 let's see.
+45:46 This is a main deviation
+45:48 about mean,
+45:51 this is a main deviation about,
+45:56 let's see,
+45:58 a main deviation about mean,
+46:00 this is the main deviation
+46:04 about mod,
+46:08 main deviation about mod,
+46:11 that is, this is the MZ.
+46:15 So, there are three things here.
+46:18 You have to make a main deviation
+46:22 about mean,
+46:23 mean,
+46:24 mean,
+46:26 mean,
+46:27 mean,
+46:28 mean,
+46:29 mean,
+46:30 mean,
+46:31 mean,
+46:32 mean,
+46:33 mean,
+46:34 mean,
+46:35 mean,
+46:36 mean,
+46:37 we can use them.
+46:38 If we can do the main deviation
+46:41 about distribution of what you calculate
+46:44 it takes responsibility here,
+46:46 we can use what mean that means
+46:49 mean and what that means is
+46:53 if we target the main deviation
+46:57 or if we target the main deviation
+47:00 about the median,
+47:03 Summation of x-star of magnitude, hold divided by n.
+47:10 Summation of x-star of magnitude, hold divided by n.
+47:14 This is the formula.
+47:16 In this small n, I mean, we will find out that this is the use of the frequency of the individual data.
+47:23 The mean of star can come, the medium can come, the mode can come, the medium can come, the mode can come.
+47:28 This is the star, the mean medium can be the mode.
+47:32 The second thing is, if we have the frequency data, then this is the mean deviation about star again.
+47:42 Summation of f into x-star of magnitude upon capital n.
+47:50 Capital n means the frequency of all the data.
+47:54 Again, the mean of star can come, the medium can come.
+47:58 Now, one thing I understand that if you come out of the mean, then this is the mean deviation mode.
+48:09 If you come out of the medium, then you can come out of the mean deviation mode.
+48:16 This is the first thing to make this topic, that you should come out of the mean median, and you should come out of the mean median.
+48:24 If you come out of the mean median, then this is the question of making this.
+48:33 This is a very important thing, see this magnitude.
+48:36 This is the meaning of this.
+48:38 If this table, if a calculation, if a calculation, your negative will come.
+48:46 So, what will magnitude be made of it?
+48:49 If positive will come, then positive will come.
+48:53 Now, the thing is that in every variety, we used to think that it will be arranged with us.
+49:02 If a quartile division comes, then there is a coefficient.
+49:05 And in the same way, if there is a coefficient here, then there will be a coefficient.
+49:09 So, the topic will be our coefficient of mean deviation.
+49:43 The coefficient of mean deviation about the star, the coefficient of mean deviation about the star.
+49:51 This is called formula, mean deviation about the star, mean deviation about the star divided by star into 100.
+50:01 If you have a percentage, then you can answer.
+50:07 Okay, this will go.
+50:15 So, mean deviation about mean about median about mod.
+50:19 Now, if you have a question, then if you ask me the most, then the mean deviation about mean is more.
+50:30 About median, it is a little less.
+50:32 About mod is very rare, it is a very rare example.
+50:35 So, if I give a question, then find the mean deviation about mean of the given data.
+50:46 Of course, for the simple individual data, then we will talk about the coefficient of mean deviation about mean.
+50:59 To coefficient, we will talk about mean deviation about mean.
+51:05 So, data I have to pass, suppose 5, 3, 2, say, data I have to pass.
+51:16 Now, data come here, condition.
+51:19 So, you make the first example.
+51:22 5, 3, 2, 4, 6.
+51:26 Now, this data is the most important thing, that you have to arrange this data.
+51:30 Look, if you arrange data, then the median is equal to 100 percent.
+51:34 It is not necessary to arrange the data here.
+51:37 Now, what will you do?
+51:39 First, first, first, if you ask me the mean deviation about mean, then first, I have to take the mean.
+51:45 If you ask me the mean deviation about median, then what will you do?
+51:49 So, for the mean deviation about mean, then first, I will take the mean.
+51:55 In this question, the mean deviation about mean can be made in this question,
+52:00 this question can be made in the question of the mean deviation about mod.
+52:03 Because, all the data are the same, then there is no possible way to make it in mod.
+52:09 This is why, the mean deviation about mod can be made in the question of the mean deviation.
+52:13 In the book, generally, there is no way to make it in the same question,
+52:16 that the mean deviation about mod can be made in every question.
+52:20 So, what do you want to do?
+52:23 First, you have to take the mean.
+52:25 You have to take the mean, you have to take the mean, you have to take the mean,
+52:27 you have to take the formula, x bar is equal to summation x upon n.
+52:30 So, this will be x bar is equal to summation x,
+52:34 5th, 8th, 12th, 20th, 8th, 8th, 5th.
+52:37 So, x bar is equal to 4th.
+52:40 Now, if x bar is 4th, then you have to make a table,
+52:46 you have to make a solution, you have to make a 1, you have to make a x minus x bar.
+52:50 And now, if you want, you can take a single question,
+52:53 you can take a 1 minus x bar of magnitude,
+52:55 you can take a 1 table, you can take a 1 minus x bar of magnitude.
+52:59 I am making a table for you to make a 1 minus x bar of magnitude,
+53:02 you can make a table for you to make a 1.
+53:05 So, here, what is the point?
+53:07 This way, it will go to 5 minus x bar is 4,
+53:13 3 minus x bar is 4, 2 minus x bar is 4,
+53:19 4 minus x bar is equal to 4, 6 minus x bar is equal to 4.
+53:25 So, you can see, this is the basis of 1,
+53:28 here, minus 1,
+53:30 here, minus 2, here, 0, here, 2.
+53:36 But, when we take the magnitude of this,
+53:38 then 1 will be the basis of 1,
+53:40 minus 1 will be the basis of 1, minus 2, 2 will be the basis of 0,
+53:42 then 0 will be the basis of 2, 2 will be the basis of 2.
+53:45 And, this way, you can understand that,
+53:48 this is the sum of, this is the sum of,
+53:51 x minus x bar of magnitude is equal to,
+53:55 this is the basis of 1 plus 1, 2 plus 2, 4 plus 2, 6 will be the basis of 1.
+54:00 Now, as you will see,
+54:02 this is the whole calculation of,
+54:04 x minus x bar is equal to 2.
+54:06 So, this is the formula,
+54:08 mean deviation,
+54:09 mean deviation about,
+54:12 mean,
+54:14 mean deviation about, mean,
+54:17 formula is the summation of,
+54:19 x minus x bar is equal to,
+54:21 2 upon n.
+54:23 So, this will be the basis of,
+54:25 this will be the basis of,
+54:28 this will be the basis of,
+54:31 n of the universe 1,
+54:34 minus 6,
+54:36 divided by n of the universe 5,
+54:38 n of the universe 5.
+54:41 So, unvaleded,
+54:44 i have realized how i work,
+54:46 over here,
+54:47 here.
+54:48 Ok, so, I can here the basis that Icus,
+54:52 is, such that,
+54:54 then for the values of this question I must say,
+54:56 coefficient of mean division about mean. So, coefficient of mean division about mean
+55:03 is this will be your mean division about mean divided by mean into 100. So, here mean
+55:14 division about mean will be your mean division about mean divided by x bar you know how
+55:21 you were coming forward into 100. So, in this way you can get the mean division
+55:30 of mean division about mean will be your mean division about mean will be your mean
+55:39 to wave effect. You should know what you think of it. Then in that way i say you
+56:02 So, if you want to cover the question, then you can cover it from here.
+56:09 Like frequency, you can consider it as a question.
+56:12 Suppose, frequency will be a question.
+56:15 So, first, I will give you a question of the meaning of the question.
+56:20 So, it is a stable, it is a F table.
+56:23 Suppose, it is in a stable, 2, 3, 5, 4, 1.
+56:27 Suppose, it is in a stable, suppose, 2, 1, 3, 2, 4.
+56:32 So, you have to take the main meaning.
+56:35 What is the formula for the main meaning?
+56:37 Summation of Fx divided by summation of F.
+56:41 Because, till now, if you don't take the main meaning, then you won't be able to make it.
+56:44 So, if you want to make an Fx table, then you can make it 4, 3, 15, 8 or 4.
+56:52 So, let's check how much is it?
+56:54 4, 3, 7, 15, 20, plus 8, 22, plus 8, 30, plus 34.
+57:00 So, this is 34 R I summation F.
+57:02 And this is 2, this is 3, this is 36, this is 12 R I summation F.
+57:07 So, here it will be 34 divided by 12.
+57:12 So, 34 by 12, see this.
+57:14 It is so R I calculation.
+57:16 Here, your log bug 2.8333 will be divided.
+57:22 Now, you have to divide by 2.833333 into R I summation F.
+57:25 So, you can make it as K well 2.8, also.
+57:29 And your answer is almost equal.
+57:32 So, you will get the calculation complicated after the decimal.
+57:38 Now, what will we do after doing x bar?
+57:40 You will make x bar equal to x minus x bar table.
+57:44 So, you will get the magnitude of the line.
+57:46 And you will get F multiplied by F into x minus x bar of magnitude.
+57:52 So, how will we do this?
+57:54 Let's understand the way.
+57:56 x bar is your 2, x is your 2.
+58:00 So, if you do 2.8 minus 2, then 0.8 will be equal.
+58:04 If you do 2.8 minus 3, then 0.2 will be equal.
+58:07 If you do 2.8 minus 5, then 2.2 will be equal.
+58:10 If you do 4.2.8 minus 4, then 1.2 will be equal.
+58:14 And if you do 1.2, then 1.8 will be equal.
+58:18 So, you have to multiply the magnitude.
+58:22 The frequency is 2.2 into 0.6 will be equal to 1.2.
+58:26 If you do 1 into 0.2, then 0.2 will be equal.
+58:30 If you do 2.2 into 3, then 6.6 will be equal.
+58:33 If you do 2 into 2, then 2.4 will be equal.
+58:36 And if you do 1.8 into 2, then 7.2 will be equal.
+58:40 When you do this, then you will get the summation.
+58:45 You will get this, you will get this, you will get this, you will get this.
+58:50 You will get this, you will get this, you will get this.
+58:53 And you see, frequency is 12 and this is 18.
+58:57 So, when you will get this, then the main deviation is about to mean.
+59:01 But if frequency is the summation of f into x minus x bar, then magnitude of f is equal to f.
+59:08 So, when you have value, then you have to get this value of 18 divided by 12.
+59:14 This is the 6th answer, this is the main deviation about mean.
+59:20 Then the frequency is the case.
+59:22 And in this way, you can also call it coefficient of mean deviation about mean.
+59:28 This is equal to, this means deviation about mean is the case, divided by mean will be equal to 200.
+59:33 That is, 1.6 which was the answer, this is the main deviation about mean.
+59:38 The mean is divided by mean, it was the case, I think 3.8 will be equal to 200.
+59:43 So, this is the answer, this is the case.
+59:46 So, as I told you, the main deviation is what is mean, then first of all, you have to remove the mean.
+59:50 And remove the mean and then make a table.
+59:53 The same question can come, the main deviation about mean.
+59:56 So, the data that is given, first of all, you have to remove the mean.
+60:00 And as I told you, x minus x bar, that means, I have made the mean.
+60:06 You will make the mean to mean it.
+60:08 If the frequency is the same, then multiply the frequency.
+60:12 That is, when you remove the mean and the median, then your as it is, the one that is being studied,
+60:18 the one that is already used, will be studied, and after leaving the mean and median,
+60:22 you will have to remove the table.
+60:25 And the mean deviation is also removed, the deviation that is given, you have to remove the mean and the median.
+60:30 So, children, we will complete the whole task here.
+60:33 We will talk about it tomorrow.
+60:35 In the next video, in the next video, in the next video, in one hour,
+60:38 this is the complete task of the entire portion of the shifter.
+60:40 I will talk to you properly and give you a good time.
+60:43 So, that is all for today.
+60:44 Thank you so much.
+60:45 Bye bye.

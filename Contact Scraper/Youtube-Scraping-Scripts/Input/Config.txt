@@ -1,0 +1,16 @@
+# CAUTION: DO NOT CHANGE THE HEADING NAMES (values inside [])
+
+[API_KEY]
+AIzaSyCCHwDWz-5TXWjzUrfLl-X1dhTmqe3P1bQ
+
+[MIN_SUBS]
+1000
+
+[MAX_SUBS]
+200000000
+
+[OUTPUT_FILENAME]
+filtered_channels.csv
+
+[FETCH_ONLY_MODE]
+True

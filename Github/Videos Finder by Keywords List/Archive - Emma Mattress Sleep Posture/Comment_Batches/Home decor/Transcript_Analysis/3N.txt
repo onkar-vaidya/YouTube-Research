@@ -1,0 +1,209 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The 'Relatable Struggle' Hook: Immediately validating the viewer's constraints (budget, space, rental rules).",
+      "The 'Emotional Stakes' Hook: Connecting the project to a personal story or urgent deadline.",
+      "The 'Mistake/Warning' Hook: Creating fear of missing out (FOMO) or fear of wasting money."
+    ],
+    "exact_hook_examples": [
+      "As I have already communicated on community that I am going to transform this bedroom... I decided that this room needs a makeover very badly.",
+      "Can you show us a small bathroom? Now it can't be like this, you can just throw away the side wall... This is impossible to do, but one thing is that I'll tell you about the simple tricks.",
+      "I know this is the most awaited video... every home has its own story. It's not about the size or the cost.",
+      "One thing, look at my design... how small design element changes the look of such a big wall.",
+      "My friends are coming from Mumbai and we need to renovate our guest room... I have to finish this project till tomorrow.",
+      "There are some things that are very trendy... But these things are made in the kitchen, then it is totally waste of money."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The 'Hero's Journey' Makeover: Context -> The Mess (Conflict) -> The DIY Grind (Action) -> The Assembly (Climax) -> The Reveal (Resolution)",
+    "video_breakdowns": [
+      {
+        "video_id": "oY0PAXa6hIU",
+        "video_title": "Middle Class Indian Bedroom Makeover in low Budget",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Acknowledges community request, explains the 'why' (sister-in-law's room needs help), sets expectation (took 4 days)."
+          },
+          {
+            "segment_name": "The 'Ugly' Truth (Before State)",
+            "timestamp_start": "0:42",
+            "what_happens_exact": "Shows the bad condition of the iron wardrobe and cluttered corners. Establishes the baseline mess."
+          },
+          {
+            "segment_name": "The 'Jugaad' Process (DIY/Fixing)",
+            "timestamp_start": "0:55",
+            "what_happens_exact": "Applying wallpaper to wardrobe, moving furniture to clear space, creating DIY mirror frames using cardboard and stickers to save money."
+          },
+          {
+            "segment_name": "Styling & Assembly",
+            "timestamp_start": "8:25",
+            "what_happens_exact": "Arranging the bed, adding cushions, placing the DIY items, organizing books into storage boxes."
+          },
+          {
+            "segment_name": "The Grand Reveal",
+            "timestamp_start": "11:02",
+            "what_happens_exact": "Cinematic shots of the transformed room. Narrator walks through specific changes (stickers, lighting, frames) comparing to the 'Before'."
+          }
+        ]
+      },
+      {
+        "video_id": "hssrQz5aVfM",
+        "video_title": "Extreme One Room House Makeover in less Budget",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Emotional intro: 'No home is too humble to shine.' Explains the challenge: One room for everything (kitchen, bedroom, living)."
+          },
+          {
+            "segment_name": "The 'Ugly' Truth (Before State)",
+            "timestamp_start": "2:18",
+            "what_happens_exact": "Shows the washman family's struggle with space, clutter, and lack of shelves."
+          },
+          {
+            "segment_name": "The 'Jugaad' Process (DIY/Fixing)",
+            "timestamp_start": "3:10",
+            "what_happens_exact": "Upcycling old buckets into stools, fixing broken mirrors, installing wooden planks for shelves, painting walls with pastel colors."
+          },
+          {
+            "segment_name": "Styling & Assembly",
+            "timestamp_start": "13:05",
+            "what_happens_exact": "Arranging kitchen items on the new countertop, hanging the upcycled mirror, organizing clothes in boxes."
+          },
+          {
+            "segment_name": "The Grand Reveal",
+            "timestamp_start": "16:39",
+            "what_happens_exact": "Reaction of the residents (in Telugu), followed by a detailed tour of how space was maximized (wall pockets, under-counter storage)."
+          }
+        ]
+      },
+      {
+        "video_id": "KS6G-9-pj7Y",
+        "video_title": "My Grandfather’s old bedroom makeover",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Nostalgia hook: 'Grandfather's room.' Promise: No online purchases, using existing items."
+          },
+          {
+            "segment_name": "The 'Ugly' Truth (Before State)",
+            "timestamp_start": "1:00",
+            "what_happens_exact": "Clearing out trash, finding old trunks and grandfather's slippers (emotional connection)."
+          },
+          {
+            "segment_name": "The 'Jugaad' Process (DIY/Fixing)",
+            "timestamp_start": "3:27",
+            "what_happens_exact": "Restoring old trunks with paint (mentioning exact price: 43 rupees), painting walls with stencils, creating a faux window."
+          },
+          {
+            "segment_name": "Styling & Assembly",
+            "timestamp_start": "11:05",
+            "what_happens_exact": "Placing the restored trunks, arranging holy books, setting up the cot with a matching bedsheet."
+          },
+          {
+            "segment_name": "The Grand Reveal",
+            "timestamp_start": "13:54",
+            "what_happens_exact": "Final look showing the vintage aesthetic. Narrator highlights specific restored items (watch, glasses) to evoke emotion."
+          }
+        ]
+      },
+      {
+        "video_id": "lHQfa-RaET4",
+        "video_title": "Small Bedroom Makeover || Rental Friendly Decor",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Urgency hook: Friends arriving tomorrow, need to renovate guest room fast."
+          },
+          {
+            "segment_name": "The 'Ugly' Truth (Before State)",
+            "timestamp_start": "0:41",
+            "what_happens_exact": "Shows old mattress, bad curtains, and the room being used as a store room."
+          },
+          {
+            "segment_name": "The 'Jugaad' Process (DIY/Fixing)",
+            "timestamp_start": "2:53",
+            "what_happens_exact": "Shopping for plants, creating DIY photo frames using tissue paper, setting up temporary lighting."
+          },
+          {
+            "segment_name": "Styling & Assembly",
+            "timestamp_start": "5:45",
+            "what_happens_exact": "Hanging the frames using command hooks (rental friendly tip), changing curtains, setting up the bed."
+          },
+          {
+            "segment_name": "The Grand Reveal",
+            "timestamp_start": "9:01",
+            "what_happens_exact": "Final cinematic shots of the 'Pinterest-friendly' room. Discusses future use as a studio."
+          }
+        ]
+      },
+      {
+        "video_id": "el6zISfuyjM",
+        "video_title": "Middle Class Indian Living room Makeover",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Shows the messed up living room. Goal: Create a proper seating area in a very low budget."
+          },
+          {
+            "segment_name": "The 'Ugly' Truth (Before State)",
+            "timestamp_start": "1:22",
+            "what_happens_exact": "Focuses on the cluttered showcase and lack of shelves. Explains why things are messy (no storage)."
+          },
+          {
+            "segment_name": "The 'Jugaad' Process (DIY/Fixing)",
+            "timestamp_start": "3:49",
+            "what_happens_exact": "Spray painting an old plastic table and baskets. Assembling a cheap chest of drawers from Meesho."
+          },
+          {
+            "segment_name": "Styling & Assembly",
+            "timestamp_start": "6:30",
+            "what_happens_exact": "Applying wall stickers (lamp design), adding LED strips behind the TV, organizing the showcase with paper liners."
+          },
+          {
+            "segment_name": "The Grand Reveal",
+            "timestamp_start": "13:34",
+            "what_happens_exact": "Before vs After comparison. Highlights the new seating corner and the 'double layered' curtain hack."
+          }
+        ]
+      }
+    ]
+  },
+  "power_phrases": [
+    {
+      "phrase": "Middle Class Indian Home",
+      "context": "Used in titles and intros to immediately establish relatability and manage expectations regarding budget."
+    },
+    {
+      "phrase": "Jugaad / Juggler",
+      "context": "Used when showing a DIY hack that saves money (e.g., making a mirror frame from cardboard instead of wood)."
+    },
+    {
+      "phrase": "Rented House / Rental Friendly",
+      "context": "Used to justify why they can't paint walls or drill holes, and to introduce adhesive hooks or temporary solutions."
+    },
+    {
+      "phrase": "Zero Budget / Low Budget",
+      "context": "Repeated constantly to reassure the viewer that the transformation is achievable without spending much."
+    },
+    {
+      "phrase": "I haven't removed anything",
+      "context": "Used to build trust that the makeover is realistic and they aren't just throwing away the family's belongings to make it look pretty."
+    },
+    {
+      "phrase": "Satisfying",
+      "context": "Used during cleaning or peeling tape segments to engage the viewer's sensory response."
+    }
+  ],
+  "product_pitch_technique": "The 'Price-Drop' Integration: They rarely do formal ad breaks. Instead, they mention the price of an item immediately while using it (e.g., 'I got this paint for just 43 rupees' or 'This sticker was 98 rupees from Amazon'). This makes the product recommendation feel like a helpful budget tip rather than a sales pitch. They often use phrases like 'I'll link it in the description' casually while showing the utility of the item."
+}

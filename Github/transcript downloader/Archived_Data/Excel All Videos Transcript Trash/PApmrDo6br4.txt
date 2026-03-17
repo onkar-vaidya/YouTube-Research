@@ -1,0 +1,1644 @@
+0:00 Dan Onkre,
+0:01 Lee Cutelu,
+0:02 prosecutor ah
+0:03 GameKid
+0:03 pretty good
+0:04 Besides all
+0:06 different
+0:07 color
+0:08 yesterday
+0:09 Free
+0:10 hello friends
+0:50 specially for you.
+0:52 I will tell you the theme of this batch.
+0:55 In the last 12 years, all the questions that have come to you in the exam are
+1:03 all the questions, in a very systematic way, I am giving you a solid answer.
+1:11 I will try to say that 50 days or 50 classes should be done in 50 classes.
+1:21 If I want to take more classes, I will take them.
+1:25 I have not exactly calculated it, but I will do 10,500 questions.
+1:35 The first class I am taking is Chapter 18, correlation and regression.
+1:46 I am doing this because I am covering all these chapters.
+1:57 After that, Chapter 1 indices will be proportioned to ratio.
+2:03 After that, quadratic equation, matrix will be determined.
+2:07 After that, APGP, arithmetic progression, geometric progression will be done.
+2:12 So the following What you are using is,
+2:22 the rest isвид pressure.
+2:30 At this stage, you need to observeました every class.
+3:08 I will share this link and I will try to make a link to it in the YouTube channel and publish it for everyone.
+3:19 So, all of you can see, as a demo, then if you think this video is a lecture, this is absolutely our work, it is very good.
+3:29 So, we will have a lot of fun.
+3:32 What happens is that, if you take a lot of relevant 12 months, then you think that you are going to become a teacher, so you don't need to join in your own special.
+3:38 But, let me tell you something.
+3:40 Last 10-12 years, if you practice your practice, then your confidence is different.
+3:46 We give a lot of confidence, so, first, we take a lot of relevant 12 months and we don't take a lot of lessons.
+3:51 That doesn't matter.
+3:54 Because every exam is a new exam, every exam is very good.
+3:58 So, we cannot compromise.
+4:00 So, this is the first lecture, so I am talking about two or four times in a row.
+4:04 And this video, which is today's lecture, I will also make a YouTube link and share it with you.
+4:15 But, the next part of this is, that is, in the end of this chapter, we will start with three classes.
+4:21 I am telling you, we will start with three classes.
+4:24 We will start with 100 questions, and we will start with 100.
+4:29 So, we will start with 100 questions, we will start with a 100-3 class.
+4:35 So, this is the first video, I will make a YouTube link and share it with you.
+4:41 But, after that, if you want the second part of this,
+4:49 that is, this chapter, which is not going to complete, then it will not be applied to three classes.
+4:55 So, I will share it with you three classes, I will share it with you in the chapter.
+4:58 Whether it is an admission, whether it is not taken or not, or it is not taken or not,
+5:02 it is excellent, non-excellent, it is excellent, I will share it with you in the book.
+5:06 But, I will make this video, I will make a YouTube link, I will share it with you in the first video.
+5:14 After that, the second video will be left, and the third video will be left.
+5:19 If you want to see it, then you have to download the app of the external institute.
+5:25 You can also see it in the mobile, you can see it in desktop or laptop.
+5:31 And, if the app is worried about downloading it, or the video,
+5:39 you can see it in the book, or any type of technical problem you face,
+5:44 then you can use the name of the external institute number, you call it on it,
+5:49 all your problems will be sorted out.
+5:52 So, let me move on to the next one, I will talk about five minutes,
+5:58 I have told you all these things, whatever information is there,
+6:05 I will tell you what to do in question, I will tell you all,
+6:09 I will provide you all questions in PDF form,
+6:12 but I will also tell you every question in English,
+6:15 and in Hindi, and every question has a solution,
+6:18 I will give you a solution in every question, I will also clear the concept,
+6:23 that is obviously, if I am solving the question, what formula will you write,
+6:27 what concept I will explain, so I will explain it.
+6:29 So, this study is very systematic, I have prepared this study for you,
+6:36 this special match match program,
+6:39 and you can sit on the computer and take all the 22,
+6:42 because whatever question you have come in front of you,
+6:45 you are giving you all the questions to make this man,
+6:48 because all these questions have come in the exam,
+6:50 and you can see in the PDF, I will share the PDF,
+6:54 that is this chapter, the PDF has shared all the things that you have not received,
+6:58 obviously, it will come,
+7:00 every question I have mentioned,
+7:02 which item has come in?
+7:04 So, this question is in November 2006,
+7:06 I am reading it quickly, and now, we study it with the whole line,
+7:09 find the coefficient of correlation,
+7:12 that is R, between x and y,
+7:14 when covariance x, y is minus 16.5,
+7:16 variance x is 2.89 and variance y is 100,
+7:19 so, it is a very simple question,
+7:21 you have to find the coefficient of correlation in the case of R,
+7:25 I am also saying in Hindi,
+7:27 you have to find the coefficient of correlation between x and y,
+7:31 covariance x, y, c, o, v, x, y,
+7:33 see, in Hindi, in English, in English,
+7:35 c, o, v, x, y, d, r, you have to find the variance x,
+7:39 x is the value of the variance, y is the value of the variance,
+7:41 it is the value of the variance,
+7:43 and it is 100,
+7:45 you know what formula is for this,
+7:47 everything is known, R is equal to,
+7:49 that is, the coefficient of correlation is equal to,
+7:51 a formula is, covariance x, y,
+7:54 divided by,
+7:56 formula is,
+7:58 sigma x into sigma y,
+8:01 you get a formula,
+8:03 you can say, R is equal to,
+8:06 that is, the coefficient of correlation is equal to,
+8:08 covariance x, y, divided by,
+8:10 root over of variance x,
+8:12 into root over variance y.
+8:14 You all know,
+8:16 that root over variance x,
+8:17 means, sigma x is,
+8:18 that is, standard division of x is,
+8:20 and root over variance y,
+8:23 that is, root over variance y,
+8:25 that is, sigma y,
+8:27 that is, standard division of y.
+8:29 So, variance and standard division,
+8:31 I am telling you all,
+8:33 obviously, the people who watch my regular class,
+8:35 they are coming to see them 100%
+8:37 but I am also showing this,
+8:39 that the people who watch my video lecture,
+8:41 sorry, they are not watching my regular class,
+8:43 they will also come to understand 100%
+8:46 and,
+8:47 they have seen all the people watching my regular class,
+8:50 almost,
+8:51 our regular class video.
+8:52 But if you are not able to see any of the current,
+8:54 then,
+8:55 or you have to note this,
+8:57 in your copy,
+8:59 you have all the questions available,
+9:00 I have told you,
+9:01 in PDF,
+9:02 I am telling you in the solution,
+9:03 note it in the direction,
+9:04 that covariance x, y,
+9:05 covariance x, y,
+9:06 that is, what we will write,
+9:07 minus 16.5,
+9:08 minus 16.5,
+9:10 we will write,
+9:11 divided by,
+9:12 divided by,
+9:13 root over variance x,
+9:14 so, variance x is,
+9:15 2.89,
+9:16 that is,
+9:17 root over,
+9:18 how much will it be?
+9:19 2.89,
+9:20 and into,
+9:21 root over variance y,
+9:22 and root over variance y,
+9:23 that means,
+9:24 root over variance y,
+9:25 100,
+9:26 root over 100.
+9:27 Now,
+9:28 if you have told me,
+9:29 I have told you,
+9:30 I have told you,
+9:31 and I have given you,
+9:33 value as well.
+9:35 Now,
+9:36 what we do,
+9:37 nothing,
+9:38 we have to calculate,
+9:39 R is equal to,
+9:40 minus 16.5,
+9:42 divided by,
+9:43 if you take root over 100,
+9:44 then how much will it be,
+9:45 it is equal to,
+9:46 it is equal to,
+9:47 and if you take root over 2.89,
+9:48 then how much will it be,
+9:49 if you take root over 2.89,
+9:50 you will take it,
+9:51 I have,
+9:52 no,
+9:53 and I will calculate,
+9:54 I will calculate,
+9:55 you have to calculate,
+9:56 R is equal to,
+9:57 if you calculate,
+9:58 then minus,
+9:59 minus,
+10:00 that means,
+10:01 in answer,
+10:02 minus 16.5,
+10:03 divided by,
+10:04 root over 2.89,
+10:05 you calculate,
+10:06 if you calculate,
+10:07 then what will be 0.9,
+10:08 7,
+10:09 minus 0.9,
+10:10 7 will be answered,
+10:11 calculate,
+10:12 you have to calculate,
+10:13 exactly,
+10:14 you have to calculate,
+10:15 I have to calculate,
+10:16 and I have to calculate,
+10:17 2.89,
+10:18 it is very simple,
+10:19 if you take root over 2.89,
+10:20 then 1.7 is coming,
+10:22 I will write,
+10:23 I will write,
+10:24 I will write,
+10:25 and this will be,
+10:26 it will be,
+10:27 it will be,
+10:28 it will be,
+10:29 it will be,
+10:30 because you will
+10:31 multiply,
+10:32 so,
+10:33 it will be answered,
+10:34 minus 0.97,
+10:37 so,
+10:38 minus 0.9 will be,
+10:39 this will be your answer,
+10:40 so,
+10:41 minus 0.9,
+10:42 this will be your answer,
+10:43 so,
+10:44 minus 0.9,
+10:45 this will be your answer,
+10:46 this will be your answer,
+10:47 this will be your answer,
+10:48 option A.
+10:49 Okay,
+10:50 first class,
+10:51 I am telling you,
+10:52 it is very simple,
+10:53 very simple,
+10:54 for you all,
+10:55 and now,
+10:56 I will ask you,
+10:57 how I am doing,
+10:58 it is from November 2006.
+10:59 The books in the market,
+11:01 the books,
+11:02 you don't need to take,
+11:04 I am full of,
+11:05 what I am doing in advanced English.
+11:06 Something,
+11:07 whatever,
+11:08 whatever,
+11:09 what we are doing,
+11:11 in accepted English,
+11:14 the next class,
+11:15 then when I talk about
+11:18 the circumference
+11:19 it rather
+11:20 we all think only that,
+11:22 it is a subtraction
+11:24 before the difference in Κ,
+11:26 it does not.
+11:27 So,
+11:28 the şu n.
+11:29 So,
+11:30 the ji-
+11:31 If you said that,
+11:32 when we talk about
+11:34 between the two variable x and y is 8.4.
+11:37 And their variances are 25 and 36 respectively.
+11:40 Calculate the carl piersons coefficient of correlation.
+11:43 So, in fact, this is also in Hindi,
+11:45 again I will say that x or y is the weight of which range is 8.4.
+11:50 And x and y is the weight of which range is 25 or 36.
+11:53 You have to remember the size of carl piersons.
+11:56 So, I will say it once in Hindi.
+11:57 I will not do it in the video, but in Hindi.
+11:59 If I have said this, that means, it is a simple thing.
+12:01 You do not have to worry about Hindi,
+12:02 in Hindi, in Hindi, in the video, I mean, you are understanding this.
+12:07 R is equal to again formula, you know this is covariance x, y divided by root over variance x into root over variance y.
+12:17 This is for you formula.
+12:19 Now, when this formula is for you,
+12:22 then what do you want to do?
+12:24 Just have to keep value and answer.
+12:26 So, R is equal to covariance x, y is the weight of which range is 8.4 divided by root over variance x and variance y.
+12:35 So, this is 25 or 36, so here,
+12:37 so root over 25 and root over 36.
+12:40 And this is very easy calculation.
+12:41 You all are seeing it.
+12:42 8.4 divided by root over 25 is 5.
+12:46 And root over 36 is 6.
+12:48 So, the calculator, we have to allow the exam.
+12:50 So, we can do the small calculation with common sense.
+12:53 It is 8.4 divided by how much is 30?
+12:56 So, 8.4 divided by 30 is 8.4 divided by 30, you do it.
+13:00 So, you will get the answer 8.4 divided by 30.
+13:03 Get the calculate quickly.
+13:06 8.4 divided by 30 is 8.4 divided by 30.
+13:09 You will get the answer 8.4 divided by 30.
+13:14 So, 8.4 divided by 30 is 8.4, you will get the answer.
+13:18 What will you get?
+13:20 I will get the answer quickly.
+13:22 All the calculations should come.
+13:24 8.4 divided by 30 is 8.4 divided by 30.
+13:29 0.28 is what I think.
+13:31 So, 0.28 is the positive answer.
+13:35 8.4 divided by 30.
+13:40 0.28 is the answer.
+13:42 Option B will come.
+13:43 Next question comes.
+13:44 So, this calculation is with you.
+13:46 Next question comes.
+13:47 I have made many systematic calculations.
+13:51 You have taken one question in one place.
+13:55 You have taken one question in one place.
+13:58 You have taken one question in one place.
+14:00 What does it mean?
+14:02 You have all the questions.
+14:05 Now, you will know which one is the answer.
+14:09 When did you get the answer?
+14:11 Which one is the answer?
+14:13 Which one is the answer?
+14:15 See, again, the question is in June 12th.
+14:18 The third time is the question of the question.
+14:20 If the covariance between variable x and y is 25,
+14:23 covariance 25 will be a while.
+14:25 Variance of x and y are 36 and 25.
+14:28 36 and 25.
+14:30 So, you will see that this is very easy.
+14:33 Again, r is equal to covariance xy divided by root over of variance x
+14:38 into root over variance y.
+14:42 So, you will get the third time.
+14:44 So, this confidence is increasing.
+14:46 This is the pattern of the pattern.
+14:48 How many times is this going to be asked?
+14:50 In the exam, covariance xy is 25 divided by root over variance x.
+14:54 How many times is this going to be 36 into root over 25?
+14:58 In the question, the person in Hindi should also understand.
+15:02 covariance means, this is the answer.
+15:04 This is 25.
+15:05 Variance x means, the answer is 36 and y is 25.
+15:08 This is the answer.
+15:09 R is equal to R.
+15:11 So, 25 divided by root 36 means, the answer is 6.
+15:14 R is equal to 25.
+15:16 So, R is equal to calculate 25 divided by 30.
+15:20 25 divided by 25 divided by 30,
+15:23 you will get the answer.
+15:25 25 is 0.833.
+15:28 So, 0.833 is the answer you got.
+15:31 You can see in 4 options.
+15:33 0.833 is the answer you get.
+15:35 So, this answer, as you get.
+15:37 3 questions.
+15:39 4 questions, do you see that?
+15:41 What is the same answer?
+15:43 The coefficient of correlation between the 2 variable x and y is 0.28.
+15:47 The coefficient of correlation between the 2 variable,
+15:50 coefficient of correlation is R divided by root over variance.
+15:53 Variance 7.6 is the variance of variance.
+15:56 If the variance of x is 9, then the standard relation of y.
+15:59 You have changed a little bit.
+16:01 Look, the coefficient has changed a little bit,
+16:03 but you are saying formula is the same.
+16:05 I mean, R is equal to formula.
+16:08 This is covariance xy divided by,
+16:11 covariance xy divided by,
+16:13 root over variance x into root over variance y.
+16:19 You can see formula 4 is the same formula.
+16:22 So, you will get this special match match.
+16:26 Every chapter is very systematic.
+16:28 I have made a very systematic one.
+16:30 I have calculated the coefficient of 1 by 1.
+16:33 And, you have added a year in PDF,
+16:36 how many times is the coefficient?
+16:38 So, first time I have written formula,
+16:40 second time is the formula,
+16:41 third time is the formula, fourth time is the formula.
+16:43 So, you will see that,
+16:45 you are getting the same formula,
+16:47 the same formula is going on.
+16:49 So, you can see that,
+16:50 you have given R to this time.
+16:52 The coefficient of correlation between 2 variable is 0.28.
+16:54 So, the amount of R is equal to 0.28.
+16:57 Here, the amount of R is equal to 0.28.
+16:59 Now, the amount of R is equal to 0.28.
+17:02 So, let us see the covariance xy.
+17:04 How much is the covariance xy?
+17:05 7.6 divided by root over variance of x is 9.
+17:09 So, this is the root over calculation 9 into,
+17:11 you see, in this question,
+17:13 the standard edition of y.
+17:15 So, if the variance y is root,
+17:17 variance y is root.
+17:19 What is the use of variance?
+17:20 We get the standard edition.
+17:21 So, we apply the standard edition to sigma.
+17:23 Sigma y is equal.
+17:24 So, this root over variance is y.
+17:26 Look, I am explaining all the concepts.
+17:28 I am explaining all the concepts.
+17:30 So, root over variance y,
+17:33 root over variance y,
+17:35 open, can be called sigma y.
+17:37 So, root over variance y means sigma y.
+17:39 Because, if we compare sigma to square,
+17:41 variance will be sigma from root to variance.
+17:43 Look, I am telling you everything.
+17:45 So, what is the use of this 0.28?
+17:47 It is equal to 7.6.
+17:49 It is divided by root 9.
+17:51 How much is 3?
+17:52 What will be 3 into sigma y?
+17:53 Now, we will do the calculation.
+17:55 Sigma y is not going to be removed.
+17:56 So, take sigma y up.
+17:58 So, 7.6 divided by 3 into 0.28.
+18:03 And, after that, the calculator is the function of the function.
+18:06 So, sigma y, calculate it.
+18:08 You should get sigma y.
+18:09 I have given you the option to get it.
+18:11 If you calculate it, you will get the answer.
+18:14 9.048.
+18:16 9.048.
+18:17 You should get the calculation.
+18:19 You should get all the kiloters.
+18:21 So, 7.6 is divided by 3.
+18:25 And, you should get 1.1.
+18:27 That is 0.28.
+18:29 So, when you get 9.0476,
+18:32 you will get 9.0476.
+18:34 That is 9.0476.
+18:37 7.8 is given in the option.
+18:39 So, 9.048 is given.
+18:41 So, you will get the answer.
+18:43 So, you have answered this.
+18:44 You have seen, we solved four questions.
+18:46 And, we have made four questions in one formula.
+18:48 So, in the fourth question,
+18:50 R was given and the second is the standard edition.
+18:53 Let us see once more.
+18:55 What is the next exam?
+18:57 August 2007, it is a very old question.
+19:00 August 2007 is a very old question.
+19:02 August 2007, it is a very old question.
+19:05 But, it is a very interesting question.
+19:09 A common sense is given here.
+19:11 See, how?
+19:13 Let me write it in the formula.
+19:15 R is equal to covariance xy divided by root over variance of x.
+19:22 So, let me write this in the formula.
+19:27 Now, let me write this that if the covariance between the two variables is 20.
+19:33 Covariance between the two variables is 20.
+19:36 Covariance 20 is given.
+19:38 So, let me write that covariance 20.
+19:40 Let me write that covariance 20.
+19:42 Let me mention that covariance 20 is given here.
+19:47 divided by I am going to be able to understand root over variance x. So, covariance and
+19:56 the sandwich run 20 is given.
+19:58 It is said that variance of one of the variable is 16, the variable is 2, which is 1 and
+20:04 is 1, why is it 2, variable is 1 and 1, why is it so, this is written variance of one
+20:09 of the variable, meaning you have left it on you, that you write 16, variance of one of
+20:15 the variable is 16, meaning you have left it on you, that you have left it on you,
+20:21 that you have to choose the variable x, variance of one of the variable y, variance of one of
+20:26 the variable y, whatever you can do, let us write the root over x, variance x, root over
+20:33 variance x, so I will choose this root over variance x, which is the same 16, so this 16
+20:38 is not called as a new, sir, I am going to be able to choose the root over variance y, so
+20:43 there is no difference, let us go into root over variance y, okay, I have written this,
+20:48 now you understand that r is equal to r given, it is not, it is a little bit more, how much
+20:53 root 16 is, it is very, it is very, it is very, it is 4 and it is 20, so 4 and 20 will
+20:57 be able to choose what will be the root over variance y, this will be able to choose, now
+21:02 you do not have to choose the root over variance y, that is variance y is not given and
+21:07 you do not have to choose r, so what is the question, let us see, let us see, what would
+21:12 be the variance of other variable, that is the second variable, how much will it be
+21:18 variance y, you have to find out, you will say sir variance y, we will find out very
+21:21 easily, if you want to give a question, so I know very well, remember, when this exam
+21:30 was done, then after the exam, when I called the student and I wanted to get some student,
+21:33 then sir, printing mistake was in question, we had no question printing mistake, r was not given
+21:39 and we were saying that find variance y, I said, no printing mistake, no, that is the question,
+21:43 look what is written, you do not have to tell a exact value of variance y, you say,
+21:47 what will be the value of variance y, will it be more than 10, will it be more than 10, or will
+21:50 it be more than 100, will it be more than 100, or will it be more than 1.25, or will it be less
+21:56 than 10, so you have to tell in common sense, what have you read, that r is the value of
+22:01 car, person, coefficient of correlation, the value of the value, it is also a big one,
+22:06 it is not a magnitude of magnitude, it is not a big one, let us do it, let us check the answer,
+22:09 let us say more than 10, more than 10, we believe that there is no answer to more than 10, for
+22:14 example, more than 10, so more than 10 means, variance y can increase by 10, so what is
+22:19 the value of 10, we can take 11, we can take 12, we can take 13, we can take 14, we can take 15,
+22:24 we can take 15, but I think it is 16, why, this is small little thing, which is common sense
+22:29 to write, which will save our exam time, why I can take 11, why I can take
+22:33 11, I can take 12, I can take 13, I can take 13, I can take 14, I can take 15, I can take
+22:47 15, I can take 15, but I will take 16, because I know what will happen to take 16, if I
+22:52 take 16, then it will be done, if I take 16, and 16, then how much does it cost, 4,
+22:56 16 means 4 means, I will take time to save without any problem, I will take time, I will
+23:01 explain it, I will explain it to you later, but I want to learn that how to do
+23:05 the exam in a certain amount of time, if you take 11, then you will have to take 12, so
+23:10 you will have to take 13, 14, 14, 14, 14, 16, 14, 14 will have to take 16, 16,
+23:14 16, 16, 16, 16, 16, 16, 16, 16, 4, 4, 5 by 4, 5 by 4, 5 by 4 means,
+23:21 you can understand without any problem, 5 by 4 means, without any problem, you can understand
+24:26 The operator is smaller, the denominator is bigger, the value of R is smaller than R, which is possible.
+24:30 So, it is a feedback.
+24:32 If we keep this route over variance 5, then we will also go.
+24:36 We will go.
+24:38 But I said, every value should be satisfied.
+24:42 Where is the value of every value satisfied?
+24:44 No, where is the value of 25?
+24:46 25 is satisfied.
+24:48 25 is satisfied.
+24:50 Before 25, if we keep the value, the variance 5 is before 25,
+24:54 the value of the first value is 24 or 23 or 22.
+24:58 25 is small value, 10 is bigger.
+25:02 But if 25 is small, then R value will be bigger.
+25:06 That means it will be wrong.
+25:08 So, I said, no answer is correct.
+25:10 So, in every case, it is correct.
+25:12 Let's keep it 100.
+25:14 Let's keep it 100.
+25:16 Let's keep it 100.
+25:18 We can keep it 100 or 101.
+25:20 We can keep it 100 and 2.
+25:22 We can keep it 100 and 3.
+25:24 We can keep it 104 and 105.
+25:26 But where is my direct?
+25:28 I am getting a lot of attention.
+25:30 Why is it so much attention?
+25:32 How much will it be worth?
+25:34 It is 11.
+25:36 So, it is 5 by 11.
+25:38 It is a small denominator, which is smaller than R value.
+25:44 If we keep it 100 and 101, it is 10.
+25:48 So, what is the difference?
+25:50 10.
+25:52 So, what is 100 and 10?
+25:54 So, 101 will be the root of root.
+25:56 Sorry, sorry, sorry, sorry.
+25:58 It is 100 and 10.
+26:00 It is 100 and 10.
+26:02 So, 101 will be the variance of the y.
+26:04 If 101 will be the variance of the y.
+26:06 Then it means 10.
+26:08 If you keep it 102 and 102.
+26:12 If you keep it 102, 102, 102, 102, it will be 10 points.
+26:16 So, it means that you have to keep it 100 and 100.
+26:20 If you keep it 100 and 100, it will be 5 upon 10 points.
+26:24 5 upon 10 points means that the numerator of the numerator is smaller than R value 1.
+26:30 So, who will be the answer?
+26:34 More than 100.
+26:36 If it is less than 10, then obviously it is wrong.
+26:38 If it is 9, then it will be root 9.
+26:40 3. 5 by 3.
+26:42 The numerator will be bigger than R value 1.
+26:44 So, check it out.
+26:46 The best value, the best answer will be 100.
+26:50 100.
+26:52 If you keep it 100, then it will be bigger than R value 1.
+26:56 So, the answer will be the answer of the right answer.
+26:58 It will be clear.
+27:00 Look, I am telling you very well that I am going to explain it for you.
+27:06 But if you think there is any doubt in any case, then you can ask the doubt.
+27:12 So, you should not come to the point of view.
+27:14 How many doubts you have cleared out?
+27:16 See you again and again.
+27:18 In any video, you will be able to see it for 24 hours.
+27:20 How many times you can see it for 24 hours?
+27:22 And you can see it.
+27:24 I will explain a lot.
+27:26 I will not come to the point of view of doubt.
+27:28 Let's move on.
+27:30 So, this is your 5 questions.
+27:32 Your 5 questions have come up.
+27:34 When did you get the answer?
+27:36 This formula is related to 5 questions.
+27:38 I have told you that the exam is in.
+27:40 Okay.
+27:41 Let's see a question.
+27:42 Let's see a question.
+27:43 Co-relation coefficient.
+27:44 Who is the correlation coefficient between x and y will be negative.
+27:48 By correlation coefficient, I mean R carl Pearson coefficient of correlation.
+27:52 I can tell you how much R value can be maximum in this.
+27:54 Plus 1.
+27:55 R value can be minimum in this.
+27:56 Minus 1.
+27:57 R value 0 is the same.
+27:59 R value 0 is bigger than zero.
+28:01 But plus 1 or less.
+28:03 R value 0 is bigger than zero.
+28:05 But plus 1 or less than zero is positive correlation.
+28:08 R value 0 is smaller than zero.
+28:10 Minus 1 or less than zero is bigger than zero.
+28:14 So, let's call it negative correlation.
+28:16 If R value 0 is exactly R value 0, then we call it no correlation.
+28:21 So, correlation is the same.
+28:23 A positive correlation, a negative correlation.
+28:26 And what do we say?
+28:27 No correlation.
+28:28 So, positive correlation, negative correlation and no correlation.
+28:31 You all know that.
+28:33 This is called x and y decreasing.
+28:36 If x is decreasing, and y too is decreasing the option.
+28:39 If x is decreasing, y too means the difference between both between y and 2.
+28:47 So, only positive correlation.
+28:48 2 are reducing.
+28:50 So, positive what is the assessment?
+28:52 Does x've the value【4%】 of y's.
+28:53 does y's increase and dx yep, and dx rose.
+28:55 Does y's increase wavelength decrease.
+28:59 So, positive about 2whoa's doing inputs?
+29:00 2 are decreasing.
+29:00 Does 2 are decreasing and dx婰's doing inputs?
+29:03 observe positive3%.
+29:35 Decreasing, negative correlation.
+29:37 If it is written, x is decreasing, y is increasing.
+29:40 So, both of them have a decreasing.
+29:41 There is an increasing in negative correlation.
+29:44 So, answer is not that much.
+29:45 Sir, the question has come in December 2009.
+29:47 Look, I have made 5 or 6 questions.
+29:50 6 questions have been made.
+29:51 I have confidence that I am passing this foundation this time.
+29:54 You can see it yourself.
+29:56 I think it is easy for me to get this chapter.
+29:59 It is not like this.
+30:00 Sir, 6 questions are still there.
+30:01 6 or 100.
+30:03 You will see that it is very easy to get this chapter.
+30:05 It is very easy.
+30:06 You all tell me, the excellent educational institute, we talk about all subjects.
+30:11 In all subjects, in regular class, in video lecture,
+30:13 you also study so much standard.
+30:15 How to make a question, why not make a exam?
+30:18 We just have to study a little.
+30:20 We will not get anything without a job.
+30:21 Let's see the same concept related to the other question.
+30:24 Look, December 2013.
+30:27 December 2013.
+30:28 It was about 13 years ago.
+30:31 Price and demand is the example for.
+30:33 Let's see.
+30:34 Price or demand.
+30:35 Which is the relation?
+30:36 Option.
+30:37 No correlation.
+30:38 No correlation.
+30:39 No correlation.
+30:40 Price or demand.
+30:41 Economics studies.
+30:42 You study a lot.
+30:43 You learn very simple things.
+30:44 You know the child.
+30:45 Let's see.
+30:46 Price will grow.
+30:47 The price will grow.
+30:48 The price will grow.
+30:49 The tomatoes.
+30:50 It was about Rs. 10.
+30:51 It was about Rs. 20.
+30:52 It was about Rs. 30.
+30:53 It was about Rs. 50.
+30:54 It was about Rs. 20.
+30:55 So the price of tomatoes increased.
+30:57 The first was about Rs. 10.
+30:58 So, it was about Rs. 2.
+30:59 So, you used to buy a plant.
+31:01 Well, it is about Rs. 10.
+31:03 It should be about Rs. 20.
+31:05 You will pay about Rs. 10.
+31:07 If it was about Rs. 10 then it would have been about Rs. 2.
+31:09 I have bought Rs. 20.
+31:11 I could buy it only for Rs. 20.
+31:13 If it was about Rs. 30, it would be Rs. 50.
+31:15 It would be about Rs. 2.
+31:17 They would give you one.
+31:19 They would give you Rs. 100.
+31:21 It is a simple example.
+31:23 No, you can do anything.
+31:25 I get Rs. 50 but I will buy it.
+31:27 Okay.
+31:28 I am saying, you have to understand a simple thing.
+31:31 If you are going to increase the price, what will it be?
+31:34 People will say, this is not the right thing.
+31:38 If you increase the price, then the demand will increase.
+31:39 If you increase the price, then the demand will increase.
+31:41 If you increase the price, then the demand will increase.
+31:42 Look, there is one more, one more.
+31:43 What is the need for a calculation?
+31:44 Negatee, calculation.
+31:45 I will take a calculation.
+31:47 Why will I do it?
+31:48 I will do it all.
+31:49 Think about it.
+31:50 Let's go.
+31:51 If this question comes again, this question comes again.
+31:53 And change one word.
+31:54 The price and demand word, what is the question?
+31:56 What is the demand and price?
+31:58 The demand and price.
+31:59 The demand and price word comes.
+32:01 Come on.
+32:02 This is not a negative calculation.
+32:03 You are only one, sir.
+32:04 The price and demand, or demand and price.
+32:07 No, it will not be a difference.
+32:08 When you see, the price and demand is the first thing I have thought about.
+32:11 Think about the price.
+32:12 The price will increase.
+32:13 So what will happen?
+32:14 The demand will be less.
+32:15 Think about the price.
+32:16 The price will be less.
+32:17 Some are getting ready.
+32:18 Some are getting ready.
+32:19 Some are getting ready.
+32:20 Some are getting ready.
+32:21 Obviously, if they are getting ready, then what is the need for a single person?
+32:24 2 people are buying.
+32:25 2 people are buying.
+32:26 5 people are getting ready.
+32:27 There are people who are buying.
+32:28 Because people are getting ready.
+32:29 They are buying this type of information.
+32:31 But, even people won't understand.
+32:32 If it's not enough of anything, then people get ready.
+32:33 Buy an answer like 2 donner.
+32:35 Right?
+32:36 If it is less than 6..
+32:37 you add meaning.
+32:38 Then let's get more.
+32:39 So, when you get a price and demand word,
+32:41 think about the price first.
+32:42 All right.
+32:43 What do you think God?
+32:44 Answer the question.
+32:45 This is an example of taking this question back.
+32:46 This is the demand and the price.
+32:47 So before you think o the given order.
+32:49 You think the demand is bigger?
+32:51 This is the demand of our market.
+32:53 If you have a demand, what will you do to sell it? What will you do to the price?
+32:57 What will you do to reduce the demand? So reduce it. No, it has increased the demand of the tire.
+33:01 It has increased the demand of the tire. The demand of the mask has increased. So what have you done to the company?
+33:06 Raise your demand. Raise your demand.
+33:08 Raise your demand. People will take the whole thing.
+33:11 They will take it. The government will say that whatever the helmet will not be applied, it will be fine.
+33:15 They have checked the district.
+33:18 So, the company has come to know about it all night.
+33:20 The government has removed the rules.
+33:22 Yesterday, they will all buy the helmet. They will put the wheel.
+33:26 So, the helmet is kept in the shop. It was worth Rs. 200-300.
+33:28 They sent it to the shop. The customer will take it.
+33:31 The demand will increase. The demand will increase.
+33:35 If the demand will increase, what will you do to the price?
+33:38 They will increase. They will think that the demand is less.
+33:40 There is a lot of demand for the thing. If the demand is very low,
+33:43 then the thing is kept here.
+33:47 They have always asked for the money.
+33:50 They have never given the order. What do they do?
+33:52 They have asked for Rs. 100. They have given the customer some money.
+33:54 They have given the customers some money. They have given the customer some money.
+33:56 They have given in the 70s. They have done the same thing.
+33:59 It has been reduced. It is not a big deal.
+34:01 This is not the demand of this thing.
+34:03 When the demand is less, what do you do to the price?
+34:05 If the demand increases, the price increases.
+34:07 Look, what is happening? If the demand increases, the price increases.
+34:10 Both are increasing.
+34:11 If you have a price and demand, then you have to get a guarantee.
+34:14 The demand is the first and the second and the second.
+34:17 So, which one of the two will be the first?
+34:19 The positive one.
+34:20 It is a small thing.
+34:22 I have explained it in two minutes.
+34:24 Let's move on.
+34:26 Let's see.
+34:27 In case of insurance companies, profit and the number of claims they have to pay there.
+34:33 Which one of the three will be the first?
+34:35 The example is in May, December 2015.
+34:38 The first question was, when was it?
+34:40 December 2013.
+34:42 Now, December 2015.
+34:44 December 2015 is coming.
+34:46 December 2015.
+34:48 In case of insurance companies, profit and the number of claims they have to pay there is which correlation positive.
+34:59 In India, there is an insurance company, LIC, Life Insurance Company.
+35:03 So, it is written that in case of insurance company, profit and the number of claims.
+35:10 What do you want to do with insurance companies?
+35:12 Tell me one thing.
+35:13 Your friend should have a good friendship.
+35:17 Your friend should have a good friendship.
+35:20 Your friend is a very good friend.
+35:22 Kazin Brother, brother, brother, relatives, your support is not a good thing.
+35:30 Your support is not as good as your support for your health.
+35:42 Why?
+35:43 What do you want to do with insurance companies?
+35:45 Don't be angry.
+35:47 If you don't want to be angry, then you should pay the company for your insurance company.
+35:52 You should pay someone's company for your insurance company.
+35:55 For your insurance companies, higher or cheaper companies will pay you験 to you.
+36:06 Then you can pay 10,000 rupees.
+36:10 So, I will give you 10,000 and you can pay 10,000 for your insurance company.
+36:23 So, he wants to kill him.
+36:27 So, he will be free on the next 12,000.
+36:30 Medical insurance company, life insurance company,
+36:33 he wants the person who has received the policy from us,
+36:36 he will never be able to kill him,
+36:37 never have his experience, never have his death,
+36:40 for the entire period he has received the insurance.
+36:43 So, he will be free on the company.
+36:45 So, what is he looking at?
+36:46 The number of claims, the number of claims,
+36:48 the number of claims, the number of claims,
+36:50 the insurance company will be free on the more.
+36:52 The number of claims, the number of claims, the number of claims,
+36:54 the number of claims, the number of claims, the number of cases,
+36:56 what will be the use for the insurance company?
+36:58 What will work?
+36:59 As soon as you made a case of a spending,
+37:00 you acquired some insurance company.
+37:01 You did not have any pool of insurance power
+37:04 at the time and then, you went into a jail
+37:07 and you will have ana갔ites.
+37:10 So, you must eventually pay five studing companies for insurance.
+37:13 So, you have severe profit in the company.
+37:15 You gain another great percentage by balls from statisticians.
+37:17 You have to pay 10 more studs for insurance company for nothing.
+37:19 And you are rewarded for your company
+37:21 If the profit of this company is more than that, when they will reduce the claim, it means that the insurance will be less.
+37:28 Okay?
+37:34 So, this is written.
+37:35 In case of the insurance company, profit and number of claim.
+37:38 Profit will be more than that, when the number of claim will be less, then profit will be more than that.
+37:42 When the number of claim will be less, then which correlation will come?
+37:46 Negative correlation.
+37:48 Next question comes.
+37:49 Remember the next question.
+37:50 See, it is very simple.
+37:53 The coefficient of correlation between the temperature of environment and power consumption,
+37:59 this can be a little disputed.
+38:00 How?
+38:01 Temperature will be more.
+38:02 What does it mean that it will be more hot?
+38:04 It means temperature will be more.
+38:05 What does it mean that it will be more hot?
+38:06 Temperature will be more.
+38:08 So, what will be more hot?
+38:11 It will be the same.
+38:12 It will be cooler.
+38:13 You know, when a good hot is being read, then it will be in 24 hours.
+38:17 It will have MU近 24 hours its 14 hour 7 or 12 hours, and that is an hour today but the temperature of temperature will be high..
+38:24 From temperature not too high all the way.
+38:30 The temperature of the environment of the heat must have much sore fat and it must be very temperature.
+38:35 Temperature will rise, the environment of your heat.
+38:37 Pot energy consumption to lower.
+38:39 Temperaturell reduce?
+38:40 Pot energy consumption to lower.
+38:42 This is logical better.
+38:43 This is logic. Now you will say, temperature will be less, it will not be cold.
+38:47 The environment will not be cold.
+38:50 If it will not be cold, temperature will be less.
+38:52 So, it is still a geyser. It is a heater. It is a room heater.
+38:55 So, this is a little disputed. It can be done in a little bit.
+38:58 But in general, these people go to the A-man.
+39:00 They do not walk in the cold day. They walk less.
+39:03 The room heater is already running.
+39:05 The geyser is running. So, it does not work that much.
+39:08 It is 24 hours.
+39:09 But, in this cooler, you walk in the A-man.
+39:10 It is a little disputed. It is also a clear answer.
+39:14 It is also a little disputed. It is also a clear answer.
+39:16 It is a little disputed. I am saying it is not very much.
+39:19 It cannot be claimed that it is not a bad thing.
+39:21 It is also possible to answer.
+39:23 Temperature of environment will increase.
+39:26 It will be more than AC cooler.
+39:29 Power consumption will be more.
+39:31 I will tell you the positive correlation of this.
+39:33 The answer is, the theory question.
+39:35 June 2017.
+39:37 Just three years ago, this is an exam.
+39:40 So, you are getting a question from this.
+39:43 Look at this. How many questions are there?
+39:45 How many questions are there?
+39:46 Look at this.
+39:46 What is the simple variety question?
+39:48 In case of an automobile and a distance required to stop the car after applying brake.
+39:54 That is, you see.
+39:55 You are walking very slowly.
+39:57 You are walking very slowly.
+39:58 You are walking too.
+39:59 You are walking no type of car.
+40:00 You are walking very slowly.
+40:03 Now, you have to stop the car.
+40:06 So, when you will apply brake,
+40:08 you will turn which way you will be ridped.
+40:10 You will turn a little forward.
+40:14 You would be taking 5 foot away the car.
+40:24 Tell me, you are washing very slowly.
+40:26 The brake head must brake less because of smoke.
+40:29 The accident will be followed.
+40:30 But if you are curing in a state of fear.
+40:32 Next, how it should look like.
+40:34 It is not very difficult to get a lot of speed.
+40:37 So tell me, is it going to be very difficult?
+40:40 If it is going to be 5 feet, then it will be a little further.
+40:43 It means that if it is going to be more speed,
+40:46 then it will have to be a little further to stop it.
+40:50 So, which relation will be in this?
+40:52 Positive correlation.
+40:54 There are very simple questions in the exam.
+40:56 Let's see one more question.
+40:58 What did I do?
+40:59 Five questions, one by one.
+41:01 Let's see one by one.
+41:03 The theoretical question is, what is the correlation?
+41:05 It is very simple.
+41:07 Now, let's see one more question.
+41:09 If R is the simple correlation coefficient.
+41:14 Simple means, it is the carlapirson.
+41:16 Carlapirson is the coefficient of correlation.
+41:18 Let's say one more thing.
+41:19 Sometimes, Rx,y is written.
+41:22 Carlapirson is the coefficient of correlation.
+41:24 Sometimes, Rho, Rho, Rh, O, E, Pranchar, Rho.
+41:29 Sometimes, Rho, as it is alpha, beta, gamma, and theta.
+41:34 So, all this is what you have heard.
+41:36 Alpha beta gamma.
+41:37 So, like alpha beta gamma, theta, and theta, and theta,
+41:39 it is a symbol of this.
+41:40 P is like this.
+41:41 That is, Rho.
+41:42 So, many times, in the exam,
+41:45 carslapirson repeat Rho.
+41:47 So, R is R or Rx,y, or Rho.
+41:49 Sometimes, Rho is written, Rho and Phir is Rx.
+41:52 I have made a little bit of a book.
+41:54 It is made in a book.
+41:55 It is made in a book.
+41:56 It is made in a book.
+41:57 Almost P is made in a book.
+41:59 So, remember.
+42:00 So, if we say,
+42:01 R is the simple correlation coefficient.
+42:04 That is, the normal carlapirson coefficient of correlation.
+42:06 Then R square, quantity R square.
+42:08 Everyone knows.
+42:09 This is theoretical note.
+42:10 If R is the correlation coefficient,
+42:13 Carlapirson coefficient of correlation.
+42:16 So, R square, coefficient of determination.
+42:19 R square, coefficient of determination.
+42:21 Everyone should remember, everyone should know.
+42:23 What is the coefficient of determination?
+42:25 R square.
+42:26 Next question.
+42:28 See, this question is coming.
+42:29 June 2010.
+42:30 Next question.
+42:31 See, next question.
+42:33 June 2016.
+42:35 I am talking about.
+42:36 If the coefficient of correlation between x and y is 0.90.
+42:40 What is the coefficient of correlation?
+42:41 What is the number of data?
+42:42 R is given.
+42:43 R is given.
+42:44 Plus 0.90.
+42:45 R is given.
+42:46 0.90.
+42:48 R is given.
+42:49 0.90.
+42:50 Then, what will be the coefficient of determination?
+42:53 Now, tell me,
+42:54 I have done one variety of questions.
+42:57 I have come back.
+42:58 Then, I have come back.
+43:00 So, I have said that when the coefficient of correlation between x and y
+43:04 means R is 0.90.
+43:06 So, what will be the coefficient of determination?
+43:08 So, tell me, what is the coefficient of determination?
+43:11 R square, coefficient of determination.
+43:13 R square means 0.90.
+43:15 What will we do?
+43:16 We will do the coefficient of determination.
+43:18 R square, 0.90.
+43:19 What is the coefficient of determination?
+43:20 Let us go to 0.90.
+43:21 0.90 is 0.81.
+43:22 So, 0.9 is 0.81.
+43:24 The coefficient of determination will be so easy.
+43:27 Let us understand,
+43:29 there is no question.
+43:30 We are making a question.
+43:32 I will explain it again.
+43:35 I will explain it again.
+43:36 I will explain it again.
+43:37 I will explain the question of 10 seconds.
+43:40 I will explain it again.
+43:41 I will put 2 minutes.
+43:43 I will put 5 minutes.
+43:44 But, I will explain it in a conjugal way.
+43:46 If you think about the question of the new state,
+43:48 then I will explain it again.
+43:51 Classical way.
+43:56 Command is guaranteeing as well.
+43:59 dog hall,
+44:16 which will save time, which will be given in 10 seconds, 5 seconds, 15 seconds,
+44:20 which will be given in that question, which will be given in more time.
+44:23 So, do not worry about time, just work hard, study, see how much you will study,
+44:29 how much number of questions you will make in the exam.
+44:32 Okay, let's come to another question.
+44:35 June 2016, this is written in the exam, if R is equal to 0.6,
+44:40 find the coefficient of determination.
+44:42 So, it is very simple, R is equal to 0.6, which is given in the last question,
+44:46 what was the value of R? 0.9, this time it is given 0.6, what is the difference?
+44:51 The coefficient of determination, what do you mean by R square?
+44:54 R square means 0.6, what will we do again?
+44:56 Square, what will we do again? And how will we do 0.6?
+44:58 What will we do again? Square, what will we do again?
+45:00 So, what will be the answer? R square coefficient of determination, 0.6,
+45:03 square, 0.36 will come, remember 0.36, very simple, very simple answer.
+45:08 So, coefficient of determination, 0.36 will be the answer, very simple,
+45:12 nothing is left, let's move on.
+45:14 Let's see one more, December 2017, this is very many times,
+45:18 look, again it is lined, I have made a group of 6 questions,
+45:22 I mean, I am also aware of this, which one is the answer, how many times,
+45:27 how many times, how many times, and you are also doing this,
+45:29 the answer is also coming in the exam, very simple,
+45:31 this is the foundation, remember this, remember this, very simple.
+45:34 So, R is equal to 0.6, find the coefficient of non-determination.
+45:38 So, coefficient of determination, R square, coefficient of determination,
+45:43 R square, coefficient of non-determination, what is the coefficient of non-determination?
+45:47 What is the coefficient of determination, R square, coefficient of non-determination,
+45:53 what will be the coefficient of non-determination, R square, that is,
+45:56 1 minus R, what will be the coefficient of 0.6, so, how many times,
+46:00 1 minus 0.36, 0.36, 1 minus 0.36, 1 minus 0.36,
+46:06 calculate, calculate, very simple, 0.36, 6, 4, answer 0.64,
+46:11 what is left, nothing, you just have to remember the line of the line,
+46:15 remember that the coefficient of correlation of the car or the person
+46:18 coefficient of correlation R, R square, coefficient of determination,
+46:21 so, 1 minus R square, coefficient of non-determination,
+46:25 that is, you have to take care of this, how many times,
+46:28 you will get the question, or a small formula, coefficient of non-determination,
+46:32 what is the new way, you see, then I will tell you,
+46:36 the next question is, May 2018, coefficient of non-determination,
+46:44 coefficient of non-determination, that is, 1 minus R square,
+46:48 one question has been asked, look, the name has changed,
+46:51 it has changed, it has understood it very well,
+46:53 a simple thing, it has a fund, that this question has been
+46:57 formed by a coefficient of determination,
+46:59 you will say, coefficient of determination,
+47:01 the formula of R square, so, look, what is written in this,
+47:04 the option is written in R square, the option is written in B,
+47:06 but, what is written in the right side, look, the new name,
+47:09 where you have come, you have to remember it,
+47:11 that here, this is what happens, R square equal to 1 minus
+47:14 unexplained variance upon total variance,
+47:16 1 minus unexplained variance is the new name,
+47:20 I have told you, in a rare case, in a 2-4% case,
+47:22 if the new name is the new name, then it is not about the transformation,
+47:25 remember it, okay, if you put it in the star,
+47:29 in your PDF, in the example, the star,
+47:31 it means, you have to go and see it,
+47:33 look, 1 minus unexplained variance,
+47:36 1 minus unexplained variance is the same,
+47:39 if you say, you have to remember, 1 minus unexplained variance,
+47:44 unexplained variance, we can say that,
+47:47 1 minus unexplained variance can be explained,
+47:50 the total variance option, maybe,
+47:52 it is also in total variance option B,
+47:54 so, if you see, option A and option B,
+47:57 it means, you are looking at the same,
+47:59 because, look, in both sides, in the left side,
+48:02 in the R square, in both sides, in the right side,
+48:04 in the denominator, total variance,
+48:06 1 minus unexplained variance,
+48:09 1 minus unexplained variance,
+48:11 1 minus unexplained variance,
+48:13 what will we say, unexplained variance,
+48:15 now, don't push it,
+48:18 all the unexplained variance,
+48:20 what is the unexplained variance,
+48:22 that is why, you don't understand it,
+48:24 remember, if you want to do it,
+48:25 then type in Google,
+48:26 what is the explain variance,
+48:28 you will put the entire cycle of variance out,
+48:30 because, see, this is our objective example,
+48:32 so, we have to,
+48:33 if there is a topic,
+48:35 then, we don't need to push it,
+48:37 you just, I have a suggestion,
+48:39 look, curiosity is,
+48:41 what is the way, how to go,
+48:43 but, I am telling you,
+48:45 remember,
+48:46 so, your time is still there,
+48:47 and if you have a question,
+48:49 then,
+48:50 what is the explain variance,
+48:52 what is the explain variance,
+48:54 then write it, not 10 pages,
+48:56 so, you will waste time in it,
+48:58 understand it in Google,
+48:59 or, ask the Sorob,
+49:00 understand it,
+49:01 then, you will study twice,
+49:02 remember,
+49:03 and, in any case, I have repeated it,
+49:05 and you have said it for 50 times,
+49:07 that you have been repeated,
+49:08 remember, explain variance,
+49:10 means, 1 minus unexplained variance,
+49:12 so, write it,
+49:14 means, 1 minus unexplained variance
+49:16 upon total variance is also correct,
+49:18 and, I have explained,
+49:19 to explain variance upon total variance is also correct,
+49:21 so, I will take an exam, answer,
+49:22 both end,
+49:23 B,
+49:24 next question,
+49:25 let's see,
+49:26 the other variety is,
+49:27 simple question,
+49:28 it is about May 2018,
+49:29 what is R square,
+49:30 what is written,
+49:31 1 minus 500 upon 300,
+49:32 is not possible,
+49:33 because,
+49:34 it is written as true,
+49:35 false,
+49:36 how it will go,
+49:37 true, false,
+49:38 it is also wrong,
+49:39 I mean,
+49:40 how to make these 4 options,
+49:42 better,
+49:43 then,
+49:44 we have to make 4 options,
+49:46 we have to make 4 options,
+49:47 we have to make 4 options,
+49:49 we have to make 4 options,
+49:50 we have to make any rule,
+49:51 we have to make the option,
+49:52 let's say,
+49:53 R square,
+49:54 once,
+49:55 1 minus,
+49:56 500 by 300,
+49:57 you can do it from the bottom,
+49:58 you can do it from the top,
+49:59 if the numerator is big,
+50:01 if the denominator is small,
+50:02 the value of 1 will be bigger,
+50:03 then, I am writing,
+50:04 it will come,
+50:05 1.6666,
+50:06 you will go,
+50:07 you tell me,
+50:08 R square will come,
+50:09 1 minus,
+50:10 1.6666,
+50:11 you will do R 1 minus,
+50:12 1.6666,
+50:13 you will do it,
+50:14 you will not get,
+50:15 you tell me,
+50:16 is it simple,
+50:17 you can say,
+50:18 is it simple,
+50:19 is it logic,
+50:20 R square will,
+50:21 R square,
+50:22 means,
+50:23 it has to be R square,
+50:24 R,
+50:25 the value of R,
+50:26 you tell me,
+50:27 if you square,
+50:28 there is no number in the world,
+50:29 if you square it,
+50:30 then, it is positive,
+50:31 because,
+50:32 yes, the positive number,
+50:33 it is positive.
+50:34 Negative number,
+50:35 square,
+50:36 give it to R,
+50:37 for example, R,
+50:38 if it is R,
+50:39 then,
+50:40 you will do it,
+50:41 you will do it,
+50:42 but,
+50:43 you see,
+50:44 there is a value of R square,
+50:45 so, in the world,
+50:46 there is no value,
+50:47 R is positive,
+50:48 R is negative,
+50:49 R is positive,
+50:50 R is negative,
+50:51 if you square it,
+50:52 it should be positive,
+50:53 but, here,
+50:54 negative means,
+50:55 it is clear,
+50:56 it is wrong,
+50:57 that is,
+50:58 what we will do,
+50:59 false,
+51:00 false,
+51:01 next question,
+51:02 next question,
+51:03 is it a big difference?
+51:04 What is this question?
+51:05 See,
+51:06 take 250 respectively,
+51:08 as the assume mean for X and Y series,
+51:10 for 11 values,
+51:11 oh,
+51:12 200 is the assume mean,
+51:14 considerable,
+51:15 X,
+51:16 150 is the assume mean,
+51:18 considerable,
+51:19 white,
+51:20 for 11 values,
+51:21 this is,
+51:22 I have to explain,
+51:23 how many of the values are 11?
+51:24 For 11,
+51:25 what is the value of 11?
+51:26 What is the value of 11?
+51:27 DX is written,
+51:28 X minus 200.
+51:29 Why,
+51:30 why do DX write,
+51:31 DX is equal to,
+51:32 how do we write,
+51:33 X minus A for assume mean,
+51:34 short cut method.
+51:35 D Y is written,
+51:36 Y minus 150 is the right one.
+51:38 Summation DX is written,
+51:40 13,
+51:41 this is summation DX is 13.
+51:43 Summation DX is square,
+51:45 this is written,
+51:46 for you,
+51:47 267,
+51:48 summation dy,
+51:49 summation dy,
+51:50 summation dy,
+51:51 you will get,
+51:52 you will get,
+51:53 you will get,
+51:55 summation dy,
+51:56 Motive 되at.
+51:57 Summation Divi,
+51:59 you will get a standard allowing Vergleich of an Extend
+52:15 of formula,
+52:18 equal to n into summation x y minus summation x into summation y divided by dou root
+52:28 banalo or yaki reki root banake us can the dou bracket
+52:31 be made as n into summation x x square minus summation x x whole square.
+52:38 Look at this difference, summation x x square and summation x whole square and n into
+52:44 summation y x square minus summation y k whole square.
+52:50 Now you understand that this formula general formula if I write d in this formula, that is
+52:57 the form of d x, that is the shortcut method, then you know this formula n into summation
+53:03 x y will be summation d x d y, that is the form of d x y y y y y y minus summation x
+53:11 y y y summation d x y y y y y divided by root over r y y y.
+53:20 So, what is the number of d x square minus summation x whole square, that is the
+53:27 summation d x whole square and that is the n into summation d y square minus summation
+53:35 d y whole square.
+53:36 So, you can see this formula.
+53:37 I have said that we have a lot of systematic, a lot of systematic, you all have to
+53:43 make a whole solution, I am not saying anything from anywhere, I am saying nothing from anywhere
+53:47 in this formula, you know that the value will be answered, the work of the formula is not
+53:50 absolutely not.
+53:51 I want to do it, I will give you the work of the work of the formula, you all have to write
+53:56 the formula, why did you write it, why did you not write it, I have told you that if
+53:59 d x d y is the value of the form, then this formula will be d x d y, then the summation
+54:04 x y will be the same formula, I will see the formula in the same way, if d x y is the
+54:09 d y d d d, then you have to do the same thing, now see how all the values are to be
+54:13 determined, I am telling you how to keep the values, I will give you the work.
+54:17 Now tell me, take 250 respectively as the assume mean for x and y, this is not a
+54:23 work of the work of the line, this is not a work of the line, sometimes, sometimes, sometimes,
+54:27 sometimes, sometimes, there is a certain kind of a problem, they give you more life, sometimes
+54:31 there is some kind of a problem, a problem of the life that is given, when you think
+54:35 you are giving the question, then it should be given, it should be given, it should be given,
+54:37 it should be given, no, it is not his work, you see, write it, d x equal to x minus 200, there
+54:42 d x is equal to y minus 150, this is not a complete work, you have to keep the d x value
+54:49 13, d x square value is all you have to keep, I will give you value n, what will be
+54:53 said, 11, n, what will be 11, summation d x d y, summation d x d y is given, summation
+54:58 d x is given, 3 9 4 3, 3 9 4 3 is given, so what will be the n 2, 3 9 4 3, or 3 9 4 3,
+55:07 minus, now summation d x, see how much summation d x is given, 13, 13, this summation d x 13,
+55:14 this summation d x 13 has come, summation d y, see how much d y is given, 42, summation d y
+55:20 40, so in a value I will write you formula and I am giving value to the value, I will not
+55:24 calculate, I will calculate you and this is what you do, divided by, let us divide by
+55:30 n into, first in the bracket, n into summation d x square, summation d x square means
+55:35 2, double 6, 7, this value is 2, double 6, 7, so this is 2, double 6, 7, minus, summation
+55:42 d x is the whole square, so how much summation d x is given, summation d x, summation d x,
+55:46 13, 13 square will be, this is 13, 13 square, see in the second bracket, I have to keep
+55:54 11, I have to keep telling, I have to keep 11, let us keep 11, this is 11, this is
+56:00 11, summation d y square, summation d y square, I will show you, 6 9, what will
+56:05 be, 9, 6 4, 6 9, 6 4, minus, summation d y, the whole square, summation d y, the whole
+56:11 square, summation d y is, how much 42, so 42 is the whole square, so see I have written
+56:16 formula, I have given you the whole formula, now you calculate very well, you have
+56:22 given the calculator, you have given the exam, you calculate it from the calculator, remember
+56:25 R value plus 1 should not be more than R value minus 1, R value plus 1 should not be more
+56:31 than R value minus 1 should not be less than R value, remember you calculate very well,
+56:35 you will have a answer in 4 options, I will answer in this answer, 0.92, positive answer
+56:42 should be 0.92, so 0.92 answer is, so this is 0.92 answer, so this answer you
+56:49 calculate, obviously I have done the whole thing, you have to calculate, once again
+56:53 the number has come in 2007, you will tell the same question, same that is the concept,
+56:58 same, the same value change here, how is it?
+57:01 Assume 69.112 as the mean value of x and y, koi kankan, I am following, therefore,
+57:08 about d x d i, 47, d x square d i, 1475, d y d i, 108, d y square d i, 346, d x d y d i,
+57:17 up, n equal to 8 d i, up, look here, 7, what is n equal to 8, let us see small n,
+57:21 write a capital in kankah, then we have d x is equal to x minus 69 koi kankan, you cut
+57:26 it, d y is equal to y minus 1, 1 to koi kankan, you find the value of r, you see,
+57:31 the last question and this question, value has changed, some data, it has also been
+57:38 expressed, the last question has also been expressed in some data, which I have cut,
+57:41 it has not been expressed, the last question, the formula is written, same, remove it,
+57:48 this formula, you will also write here, in the second one, and value d x d y k value, summation
+57:55 d x d y k value, summation d x k value, summation d y k value, value, value, which is,
+58:00 in the formula, proper, you will be able to do this question, and calculate, so, exactly
+58:06 a similar question, formula is also the same, calculation, you have to do it like,
+58:11 I have done one question, you will be able to calculate the value, 0.951, so this is for
+58:17 you, you call it homer, you call it, you call it, you have to make one, you have
+58:22 to make, so, you will make it, and it is not a question, you do not make it, so do not
+58:28 doubt me, why do I tell you, I have a doubt, I have told you the formula, I have
+58:31 asked you, I have to ask you this question, how do I value the formula, I have to calculate,
+58:35 I have to calculate, I have to change the value, this is the summation d x, it has been given
+58:40 by the quality, and the last question, how much d x was given, the last question
+58:43 has been given, so, this is the value of 13, it will be 40, this is the last question,
+58:47 I have solved it, it has the summation d x is square 2 double 6, and it has the summation
+58:52 d x square, it is your 1475, so, the value has changed, formula is the same, so, please
+58:58 I will make it so much that you will make it, now I will not tell you that I have
+59:01 done something, if I do not do something, I will not tell you to do something, okay, this
+59:07 number is 10, if the sum of the product of deviation of x and y series from there means
+59:13 is 0 then the coefficient of correlation, this sentence, I will explain it in Hindi,
+59:16 I will tell you, sum of the product of deviation of x and y series from there means x or
+59:22 y, Sreeni, whose number is the number of the sum of the product of the product, see,
+59:33 this product is into, what is the bracket value, what is the bracket value, what is the sum,
+59:38 I mean, I have applied sigma, so sum of the sum, what is the sum, that is, sigma,
+59:43 sum of the product of the product I will be into area, deviation will have a difference
+59:46 of x and y series from there means, x minus, x bar and y minus, y bar, here it will界
+59:50 y minus, y bar, so, these are some of the product of the deviation of x and y Syri, some
+59:56 of the product of the deviation of x and y series, so, the sum of the product of the
+60:00 deviation of x and y series is your sentence here, to hilacence sum of that sentence
+60:05 you have know about is what is the mean one of the sentences that minus manga can,
+60:38 the difference of x and y, from their mean, means, what is the difference?
+60:53 From their mean, what is the difference? Means, x difference, x means y difference, y
+61:29 So, what is the difference?
+61:30 You can make a question, or a question is not made, or a question is not made, or a simple question is made.
+61:36 A question has come, June 2019, just now, about the last year, 2019, 2019,
+61:41 What is the difference?
+61:42 You know, the person has to take the collision of the person, what is the unstable?
+61:45 You can make a very simple and stable, more stable.
+61:48 You remember, when we were writing about vertical, so, minus 3, then minus 3 by 2, then 0,
+61:55 then 3 by 2, then 3. And what is in y? 9, 9 by 4, 0, 9 by 4 and 9.
+62:06 You know, the person has to take the collision of the person, I know, in one table,
+62:10 there is a minus 3, there is a plus 3, there is a minus 3 by 2, there is a plus 3 by 2, there is 0.
+62:15 You know, you can see, I can tell you, that, without solving the answer, what will be 0?
+62:18 How will it come? How will it come? You can calculate it and tell me,
+62:51 0 is the positive, minus 3 plus 3, minus 3 by 2 plus 3 by 2, there is 0.
+62:57 So, this is the probability that, what will be the probability?
+63:00 You know, I will tell you, the probability is 1, see minus 3 plus 3, 0, minus 3 by 2 plus 3 by 2,
+63:04 then, what will be the probability? 0, now, you will say, what will be 0?
+63:08 What happens, 0 is 0, what? What happens, 0 is 0, no, 0 is 0, but,
+63:12 let us multiply it by 0, see, minus 27, minus 27 by 8, 0, or 27 by 8, or,
+63:21 27, so, you see, summation x by 0 table, this is also, what is the summation x by table,
+63:28 this is also, 0 is also, very simple calculation, minus 27 plus 27,
+63:32 minus 27 by 8 plus 27 by 8, and 0 is 0, so, you see, summation x 0 is here,
+63:39 I will tell you, I have to calculate the summation y, now, to calculate the quantity of the
+63:43 summation x square, I can do it, but, I will tell you, I am writing the formula,
+63:48 r formula, now, I have given 1 into, say, summation x y minus summation x into
+63:54 summation y divided by root over, the root over, you know, I have written the formula,
+63:59 I am not doing this, I am saving, I have also written the formula, now,
+64:03 this is, let it be, root over, something, something, something, something,
+64:07 something, something, something, whatever, let us see the numerator, n, n,
+64:10 do you know, I do not know, I do not know, I do not know, what is n, n,
+64:13 how much, 1, 2, 3, 4, 5, 5, 5 pairs of observation, n, 5,
+64:18 will go, now, what is the summation x by, 0, minus summation, what is n,
+64:22 0, into summation y, I have not calculated, you see, the denominator,
+64:26 I do not know, root over, something, root over, something,
+64:29 denominator, numerator, you see, 5 into 0, 0, 0 into summation y, 0,
+64:33 so, numerator, what is n, 0, numerator, 0,
+64:36 numerator, 0, so, r is not going to be the denominator, r value, what is n, 0,
+64:39 numerator, 0, so, denominator, 0, so, the denominator,
+64:42 the denominator is not the denominator, so, you remember,
+64:44 for example, what is the trick, you understand, the trick,
+64:47 means, if you see a pattern, if x or y table, uniform,
+64:50 pattern, that is, 1 minus 3, 1 plus 3, 1 minus 3, 2, plus 3, 2,
+64:54 and 0 is, you see, the uniform, up or down,
+64:58 9 by, 4, 9 by, 4, 1, if you can find a pattern,
+65:02 you can go, you understand, it is saved in the exam,
+65:04 and I will give you all, if you have any question,
+65:07 then, x and y, first, make x into y table,
+65:12 first, if, from this, summation x, summation y,
+65:15 someone got 0, summation x and summation y,
+65:18 someone got 0, and summation x y, 0, so, you have to make a square table,
+65:22 not a square table, summation y, square,
+65:24 not a square, you will get 0, you understand,
+65:28 all of you, let me come to question number 21,
+65:31 I will give you question number 21,
+65:34 it is very simple, you have to give you some data,
+65:37 you have given you a lot of data,
+65:40 you will have to give the pattern,
+65:42 number of pair of observation, in one series,
+65:44 15 observation, y is also 15,
+65:45 it is equal to 15, if you see, number of pair of observation,
+65:48 that is, it is equal to 15, 15 data, 15 observation,
+65:51 arithmetic mean, x can be written in the 25,
+65:54 arithmetic mean means, what is the meaning of the word,
+65:56 x table can be written in the 25, what is the 25,
+65:58 x bar, x bar is equal to 25, or 18 is written in the y series,
+66:03 then, y bar, y bar is equal to, how much is it,
+66:05 18, so, x bar is equal to 25, or y bar, how much is it,
+66:09 18, standard division, so, sigma x,
+66:12 standard division x series, 3.01,
+66:14 so, sigma x, you have given you, you have 3.01,
+66:17 is agree to give,
+66:20 you have three.03, where?
+66:23 first one, power is?
+66:24 the square of the division from mean.
+67:00 left 40 and the left wh.
+67:26 last line, see sum of the product of the, see again sum of the, what is the value of sigma,
+67:32 product of the, that is two bracket, see you are so systematic, I am telling you,
+67:36 the word, I am explaining a word, and this sum of the, or sigma, product of the, that
+67:41 is two bracket, deviation of x and y series, deviation of x and y series, what is the
+67:45 sum, x minus, x bar and y minus, y bar, x of its mean deviation, y of its mean deviation,
+67:52 the product sum is equal to how much, 122, so much data is given, you know, once
+67:58 you tell, when summation x minus x bar of square 136, when summation y minus y bar of square 138,
+68:05 then summation x minus x bar and y minus y bar equal to 122, then again I am saying
+68:09 summation x minus x bar of square dx, summation y minus y bar can be written as d by, so
+68:14 I can write summation, d x d by, that is not, 122 is here, so you know, this,
+68:20 now a little earlier, the question was made, that is, all this information is given,
+68:24 the form of r, what is the sum, x minus x bar into y minus y bar upon, you know, I
+68:33 wrote the formula, so I am writing the formula from its point of view, the root over,
+68:39 summation d x square into, summation d y square, see all the parts of the sum of the
+68:45 formula, a little bit, what is the root, a little bit, a little bit, a little bit of form
+68:49 changed, you know, this summation x minus x bar into y minus y bar, you know, it is
+68:52 written as, what is the number of the sum, 122, that is, summation d x d by, you know,
+68:56 it is divided by root over, you know, summation d x square is how much, 136 or 138, so
+69:02 136 into 138, r a, see in this, what is given in the question, x bar 25, no work
+69:09 is done, y bar 18, no work is done, sigma x 3.01, no work is done, sigma y 3.03, no
+69:16 work is done, you know, I can make another formula in this question, it will be done
+69:20 but, what I want to teach you, again and again, the formula is changing, this formula
+69:25 I have told you, there is a little modified form, there is a little modified form, this is not
+69:29 a question, you have applied the formula in this question, this is applied, the data is given,
+69:33 it will be the formula, then after applying this formula, you know, how easy it is,
+69:37 you multiply 136 or 138, so, 136, 136 or 138, when you multiply, so, 187, 68, 187,
+69:49 68, so, 122 divided by root over, 187, 68, you divide it, you will get the root
+69:58 and this will be 122 upon 137, you can get the approximate, so, you will get the answer,
+70:05 you will get the calculation, you will get the answer, I will calculate this, I will calculate
+70:09 it for you, I will get it, 0.89, yes 0.89, I will get the answer, 0.89, so, this
+70:19 answer, 0.89, I got the calculation, okay, next question comes, 22 number question,
+70:25 see, today I have talked a little bit about it, you all will know, because it is the first
+70:29 class, so, I wanted to give some information, and one thing, I will keep you
+71:02 on that time, I said, if you have to take a class, you will have to take quality
+71:07 and quantity, we will never compromise, you just have to take a step and
+71:12 go to study, leave the tension, do not worry, you do not have work, you have three days,
+71:15 five days, how much the course is, how will it be, I will do it now, you have to study
+71:20 only, so, I have never done this type of thing, I have said 15, 12, 20, 25,
+71:25 25, I have to study a class, I will take it, but, I will study very well,
+71:30 the question is, what is the coefficient of correlation, I have seen the
+71:35 video of the lecture, you all have seen, the excel constraint, I wrote the note,
+71:40 correlation is significant, remember, when R value 6 times of PE, that is,
+71:46 probable error, it is impossible, it is a problem, if it is a problem,
+71:51 then when R value 6 times of PE is a problem, when R value 6 times of PE is
+71:58 a problem, if it is a problem, then correlation is significant, if R value
+72:03 6 times of PE is small, then it is non-significant, so, this is a direct
+72:08 direct answer, remember, next question comes, you cannot give much time,
+72:12 for every question, you cannot give 15 minutes, you can give it a question,
+72:15 you will give 15 minutes, if you give more time, then you will give it
+72:18 a lot of time, then you will not have to do the postpartum, whatever is
+72:20 not, see what is written, oh, probable error, I had taken the name here,
+72:24 probable error, so, what will be probable error, then this is probable error,
+72:29 the question exam has come in 2019, probable error, I fixed the question exam itself,
+72:34 so, if I talked about probable error, then the question written, R is equal to 2 by
+72:36 root 10, R means K-R Pearson, coefficient of correlation, K-R Pearson,
+72:41 coefficient of correlation, 2 by root 10, K-R Pearson, coefficient of correlation,
+72:46 D-R Wd bring, so, K-R Pearson, coefficient of correlation, 2 by root 10,
+72:51 So what do we do?
+72:52 Carlipersen coefficient of correlation R equal to 2 by root 10 is N36, so I will tell you
+72:58 that probable error is PE.
+73:00 Probable error PE is the formula of Vbhram.
+73:03 Approx 2 by 3 times of SE means standard error.
+73:06 Approx 2 by 3 times of SE means standard error.
+73:09 Approx 2 by 3 times of SE means standard error.
+73:12 So probable error you would have to find PE.
+73:14 You will say this 2 by 3 is probable error is equal to 2 by 3 times of standard error.
+73:18 So what is the formula of standard error?
+73:20 1 minus R square upon root over N, this formula is the formula of standard error.
+73:25 1 minus R square is the formula of standard error.
+73:27 You know 1 minus R square is the coefficient of non-determination.
+73:31 So PE is equal to, you know that it is possible to find PE.
+73:33 Because 2 by 3 times of coefficient of non-determination upon root N.
+73:38 So we will find it all.
+73:39 So let us do this.
+73:40 Let us keep 2 by 3.
+73:41 Let us keep 1 minus R.
+73:42 Let us tell R.
+73:43 Let us tell R.
+73:44 Let us keep 2 by root N.
+73:45 So we will have to wait for 2 by root N.
+73:47 So let us keep 2 by root N.
+73:49 Let us keep 2 by root N.
+73:50 1 minus 2 by root N by root N.
+73:52 What is root N?
+73:53 2 by root N.
+73:54 What is root N?
+73:55 2 by root N.
+73:56 How much?
+73:57 36.
+73:58 So how much root N is 36?
+73:59 I think 36 is the maximum number of root N.
+74:01 6.
+74:02 PE is equal to, this is 2 by 3.
+74:05 How much root N is 36?
+74:07 6.
+74:08 1 minus 2 by root N by root N by root N.
+74:11 4 by 10.
+74:12 4 by 10.
+74:13 Let us keep 4 by 10.
+74:14 So PE is equal to, this is 2 by 3.
+74:18 6.
+74:19 6.
+74:20 6.
+74:21 6.
+74:22 18.
+74:23 Let us do this.
+74:24 Let us do this.
+74:25 And here 1 minus 4 by 10.
+74:27 Keep 4 by 10.
+74:28 4 by 10.
+74:29 10 minus 4.
+74:30 6 by 10.
+74:31 10 minus 4.
+74:33 Keep 10.
+74:34 10 minus 4.
+74:35 Keep 10.
+74:36 We will see.
+74:37 Let us do this.
+74:38 Keep 2 by root N.
+74:39 6.
+74:40 3 times 2.
+74:41 5 times 2.
+74:42 1 by 15.
+74:43 1 by 15.
+74:44 1 by 15.
+74:45 1 by 15.
+74:46 1 by 15.
+74:47 1 by 15.
+74:48 1 by 15.
+74:49 Will you 0.06 something?
+74:51 Answer is written in this.
+74:52 0.067 is written.
+74:53 It is absolutely PE.
+74:54 Probably error.
+74:55 0.06666.
+74:56 It is coming.
+74:57 So probably error.
+74:58 What will you get?
+74:59 PE is equal to.
+75:00 0.067.
+75:01 So 0.067.
+75:02 So 0.067.
+75:03 You have the answer.
+75:05 0.067.
+75:06 Yes 0.067.
+75:07 Answer is also here.
+75:08 It comes with you.
+75:09 You have made 33 questions.
+75:11 23 questions.
+75:12 Time is exactly 1 hour 15.
+75:15 It is done.
+75:17 I have seen it from time.
+75:18 I had made 8.15.
+75:19 It is done.
+75:20 It is done.
+75:21 Let us do this.
+75:22 Let us do this.
+75:23 Yesterday I told you.
+75:24 Today was the first day.
+75:26 1.5 is the last.
+75:27 It is very late.
+75:28 It is 5.5.
+75:29 And at least 10 minutes I explained.
+75:32 What is it?
+75:34 How to read?
+75:36 That is the problem.
+75:37 I am talking about this video.
+75:39 I am talking about this video.
+75:41 I will share it publicly.
+75:43 The joint that I have not joined.
+75:45 The joint that I have not joined.
+75:47 I will share it with all of you.
+75:51 But it is part of the second part.
+75:53 I will share it with all of you.
+75:56 All of you who have been registered.
+75:59 I have not registered for them.
+76:02 I will give you a whole chapter.
+76:05 But today's video is made by YouTube.
+76:09 I will put it in YouTube.
+76:11 If you want to watch the second video of this chapter.
+76:15 You can watch the app of our exel.
+76:21 You can also watch it in mobile android.
+76:24 You can also watch it in desktop.
+76:26 You will have to download the app.
+76:28 You will get the next video in my app.
+76:30 The second part and third part of this chapter.
+76:33 I am trying to do it in the next two classes.
+76:36 I will complete it.
+76:38 Take care.
+76:39 If you are worried about any of the issues in installing the app.
+76:43 Then you can call our exel.
+76:47 You can call the exel.
+76:50 And this is not the joint that I have already done.
+76:54 Do it because you have agreed that you have been doing this for many years.
+76:59 I am giving you a whole chapter of the question.
+77:02 The people who join the PDF.
+77:05 I will put this chapter in the telegram channel.
+77:09 I will give you a whole chapter of the PDF.
+77:12 They are not doing it.
+77:14 But the videos that come to the future.
+77:19 And the PDF will obviously be available.
+77:22 They will get the information that they will join.
+77:25 So, don't worry about it.
+77:28 I have planned this for you.
+77:31 I will read it very well.
+77:33 Daily, minimum 30 questions.
+77:35 Every 30 questions will be targeted.
+77:37 Every 30 questions will be given to you.
+77:39 Every 30 questions will be given to you.
+77:42 50 questions will be given to you.
+77:45 If you have a hard time reading the book, I will have to read it.
+77:48 I will not do anything.
+77:50 I will not know all of you.
+77:51 Okay, okay.
+77:52 Take care. Good night.

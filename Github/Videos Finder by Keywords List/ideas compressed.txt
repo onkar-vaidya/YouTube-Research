@@ -1,0 +1,152 @@
+[
+  {
+    "Idea": "CA Inter GST Mastery: Returns, ITC & E-Way Bills",
+    "Title": "CA Inter GST Complete Strategy: Returns, ITC & E-Way Bills Explained",
+    "Keywords": "ca inter gst returns in english, ca inter gst return jan 26, input tax credit in gst ca inter in english, ca inter gst itc one shot, ca inter gst e way bill revision, ca inter gst e way bill questions, e way bill gst ca inter jan 26"
+  },
+  {
+    "Idea": "CA Foundation Maths Prep: Finance & Annuity Hacks",
+    "Title": "CA Foundation Maths Guide: Mastering Finance & Annuity",
+    "Keywords": "ca foundation maths chapter 4 mathematics of finance annuity, mathematics of finance ca foundation, ca foundation maths time value of money, ca foundation mathematics of finance important questions"
+  },
+  {
+    "Idea": "CA Inter Financial Management: Dividend Decisions & Key Concepts",
+    "Title": "CA Inter FM Strategy: Dividend Decisions & Important Questions",
+    "Keywords": "ca inter fm dividend decision, ca inter fm dividend decision illustration 1, ca inter fm dividend decision revision, ca inter fm dividend decision malayalam"
+  },
+  {
+    "Idea": "ICAI Exam Grading Reality: Grace Marks & Passing Strategies",
+    "Title": "The Truth About ICAI Exams: Grace Marks & Passing Reality",
+    "Keywords": "expected grace marks ca inter jan 26, ca inter jan 26 grace marks, icai grace marks jan 26 ca final, ca inter jan 26 afm grace marks, ca inter september 25 grace marks"
+  },
+  {
+    "Idea": "CA Inter Corporate Law: Essential Revisions & Strategies",
+    "Title": "CA Inter Law Masterclass: Incorporation & Interpretation of Statutes",
+    "Keywords": "ca inter law incorporation of company, ca inter law revision, ca inter law interpretation of statute, ca inter law jan 26 grace marks"
+  },
+  {
+    "Idea": "CA Final IDT Strategy: Marathons, Exemptions & Best Faculties",
+    "Title": "CA Final IDT Prep Guide: Marathons, Exemptions & Faculty Reviews",
+    "Keywords": "ca final idt marathon jan 26, ca final idt marathon english, ca final idt exemption chapter, ca final idt exemption under gst, ca final idt vishal bhattad, ca final idt akshansh garg review, ca final idt book review"
+  },
+  {
+    "Idea": "CA Final Audit Prep: SA Series & Marathon Comparisons",
+    "Title": "CA Final Audit Strategy: SA 700 Series & Best Marathons",
+    "Keywords": "ca final audit revision sa 700 series, ca final audit professional ethics notes, ca final audit marathon ankit oberoi, ca final audit marathon kapil goyal, ca final audit marathon ram harsha"
+  },
+  {
+    "Idea": "CA Final AFM Revision: Mergers, Forex & Top Strategies",
+    "Title": "CA Final AFM Masterclass: Mergers, Acquisitions & Forex",
+    "Keywords": "ca final sfm merger and acquisition questions, mergers and acquisitions ca final afm revision, ca final sfm forex revision pratik jagati, ca final forex question, ca final afm afm revision ajay agarwal, ca final afm revision praveen khatod"
+  },
+  {
+    "Idea": "Navigating ICAI Open Book Exams: Rules & Strategies",
+    "Title": "CA Final Open Book Exams: Rules, Strategies & Paper 6 Guide",
+    "Keywords": "ca final paper 6 open book exam, ca final open book exam rules"
+  },
+  {
+    "Idea": "CA Articleship Guide: Registration, Stipends & Global Opportunities",
+    "Title": "CA Articleship Complete Guide: Registration, Big 4 vs Dubai Stipends",
+    "Keywords": "ca final registration process new course, ca articleship registration process new course, ca articleship salary in dubai, chartered accountant jobs in dubai, ca articleship salary in big 4, ca articleship salary per month"
+  },
+  {
+    "Idea": "CFA Level 1 Subject Mastery: Quants, Economics, Ethics & More",
+    "Title": "CFA Level 1 Complete Prep: Quants, Economics & Ethics Strategy",
+    "Keywords": "cfa level 1 quantitative methods hypothesis testing, cfa level 1 economics full lecture, cfa level 1 fixed income bond valuation, cfa level 1 full course playlist fsa, cfa level 1 derivatives crash course, ethics and professional standards cfa level 1"
+  },
+  {
+    "Idea": "CFA Level 2 & 3: Exam Logistics, Patterns & Career Outlook",
+    "Title": "CFA Level 2 & 3 Guide: Exam Patterns, Logistics & Career Outlook",
+    "Keywords": "cfa level 2 exam date, cfa level 2 exam day tips, cfa level 3 exam pattern 2026, cfa level 3 fixed income, cfa level 2 exam pattern, jobs after cfa level 2, salary after cfa level 3"
+  },
+  {
+    "Idea": "CFA Exam Essentials: Scholarships, Center Selection & Logistics",
+    "Title": "CFA Exam Day Guide: Scholarships, Centers & Last Minute Tips",
+    "Keywords": "cfa access scholarship essay sample, cfa level 1 access scholarship process, how to select cfa exam centre, cfa exam day checklist"
+  },
+  {
+    "Idea": "Global ACCA Career Scope: Jobs & Salaries Across the World",
+    "Title": "ACCA Global Career Guide: Scope, Jobs & Salaries Worldwide",
+    "Keywords": "acca jobs in singapore, acca salary in singapore, acca affiliate salary in india, acca affiliate jobs in dubai, acca jobs in ireland, acca scope in ireland, acca jobs in switzerland, acca scope in europe, acca jobs in uk"
+  },
+  {
+    "Idea": "ACCA Paper Strategies: Mastering SBR, FM, FR & Foundation Papers",
+    "Title": "ACCA Exam Strategy: How to Clear SBR, FM, FR & Foundation Papers",
+    "Keywords": "acca fm cost of capital revision, acca sbr consolidation revision, acca sbr group accounts, acca fr study hub, acca fr study plan, acca foundation in accountancy, acca fia registration"
+  },
+  {
+    "Idea": "Mastering ACCA Exams: CBE Platform & Professional Skills",
+    "Title": "ACCA CBE Platform Guide: Exam Techniques & Professional Marks",
+    "Keywords": "how to use acca exam practice platform, acca sbr cbe practice platform, acca sbr professional marks, acca sbr exam technique, acca sbr exam walkthrough"
+  },
+  {
+    "Idea": "Global Accounting Showdown: ACCA vs CPA vs CMA vs ACA",
+    "Title": "Which Global Accounting Course is Best? ACCA vs CPA vs CMA vs ACA",
+    "Keywords": "acca vs aca, difference between acca and cfa, acca cpa cma, acca vs cpa vs us cma, cima vs cma us, acca vs us cma, acca vs cpa australia"
+  },
+  {
+    "Idea": "CMA India Complete Guide: Foundation, Inter, Final & CAT Exams",
+    "Title": "CMA India Career Guide: Exams, Syllabus & Practical Training",
+    "Keywords": "cma foundation classes maths, cma foundation exam form 2025 last date, cma inter exam pattern, cma final exam strategy, cma cat exam pattern, cma cat syllabus, cma practical training full details"
+  },
+  {
+    "Idea": "US CMA Career Guide: Exam Logistics, Salaries & Middle East Scope",
+    "Title": "US CMA Complete Guide: Exam Windows, Salaries & Global Scope",
+    "Keywords": "us cma exam window, us cma exam dates, us cma salary in uae, cma usa job opportunities in uae malayalam"
+  },
+  {
+    "Idea": "FRM Certification Guide: Prep, Exam Logistics & Global Risk Careers",
+    "Title": "FRM Career & Prep Guide: Syllabus, Logistics & Risk Management Jobs",
+    "Keywords": "frm level 1 books unboxing, frm quantitative analysis chapter 1, frm exam experience, frm jobs in uk, frm exam centres in india, frm 2026 syllabus, frm course 2025 details fees, frm salary in india"
+  },
+  {
+    "Idea": "BCom Semester 5 Academic Guide: Costing, Tax, GST & Core Subjects",
+    "Title": "BCom 5th Semester Survival Guide: Costing, Tax, GST & Law",
+    "Keywords": "bcom 5th sem cost accounting cost sheet problems 10 marks, bcom 5th sem financial management chapter 2 time value of money, bcom 5th sem business research methods chapter 1, bcom 5th sem income tax chapter capital gain problems, bcom 5th sem gst time of supply"
+  },
+  {
+    "Idea": "Life After BCom: Top Career Paths, Govt Jobs & Higher Education",
+    "Title": "What to do After BCom? Top Careers, Govt Jobs & Higher Education",
+    "Keywords": "b.com corporate secretaryship jobs in tamil, b.com professional accounting jobs in tamil, bcom ke baad llb kaise kare, government jobs for 12 pass commerce students, b.com it jobs in tamil, bcom travel and tourism job opportunities malayalam, kya b.com ke baad b.ed kar sakte hain"
+  },
+  {
+    "Idea": "MBA Career & ROI Guide: Specializations, Interviews & Salary Projections",
+    "Title": "MBA Career Masterclass: ROI, Specializations & Interview Prep",
+    "Keywords": "bcom+mba salary in india, mba cmat 2026, mba finance mock interview, mba summer internship project report, mba in banking and finance jobs, mba salary in europe, mba in hr jobs salary in india, salary after mba in pharmacy, salary after 10 years of mba from iim"
+  },
+  {
+    "Idea": "Enrolled Agent (EA) Masterclass: Exam Prep, Costs & Remote Careers",
+    "Title": "Enrolled Agent (EA) Complete Guide: Prep, Fees & Remote Jobs",
+    "Keywords": "enrolled agent part 1 syllabus, enrolled agent exam slot booking, enrolled agent course duration, ea part 3 exam, enrolled agent salary in usa, enrolled agent remote jobs, enrolled agent interview questions"
+  },
+  {
+    "Idea": "Global CPA Career Guide: Salaries & Scope in US, Canada, UAE & Australia",
+    "Title": "CPA Global Career Guide: Salaries & Scope in US, Canada & Beyond",
+    "Keywords": "cpa salary in us, cpa salary in canada, cpa exam syllabus, cpa salary in australia, cpa jobs in uae, cpa canada vs cpa usa, cpa australia for indian ca"
+  },
+  {
+    "Idea": "Finance Courses in Regional Languages: CA, CMA, ACCA & CFA Guides",
+    "Title": "Top Finance Courses Explained in Regional Languages (Tamil, Malayalam, Telugu & More)",
+    "Keywords": "cpa course details in malayalam, acca afm classes malayalam, cma course details 2025 in kannada, bcom tharuvatha jobs telugu, ca course details in marathi, ca course full details 2025 in bengali, cfa full details in tamil, cma course details in tamil 2025"
+  },
+  {
+    "Idea": "Finance Career Crossroads: Comparing Top Professional Courses & Govt Exams",
+    "Title": "Finance Career Showdown: CA vs MBA vs CFA vs Govt Exams",
+    "Keywords": "cma vs upsc, cma vs sbi po, ca vs mba from iim, cma vs mba finance, cs vs cfa, cfa vs mba after ca, ca vs bank po"
+  },
+  {
+    "Idea": "Early Career Planning: Best Finance & Commerce Paths After 10th/12th",
+    "Title": "Commerce Career Planning: Best Paths After 10th & 12th",
+    "Keywords": "courses for commerce students without maths, career options after 10th commerce with maths, can i do cfa without graduation, best course for commerce students after 12th in cuet, 12th science ke baad bcom kar sakte hain kya"
+  },
+  {
+    "Idea": "Tech & IT Upskilling for Commerce Graduates",
+    "Title": "Tech Skills for Commerce Students: Best IT Courses & Jobs",
+    "Keywords": "best computer courses after 12th commerce, 12th commerce ke baad konsa computer course kare, bcom computers jobs telugu, bcom computer application jobs salary in india"
+  },
+  {
+    "Idea": "CFA Exam Hacks: Calculator Tricks & Exam Deferral Guide",
+    "Title": "CFA Exam Hacks: Calculator Mastery & Exam Deferral Process",
+    "Keywords": "cfa calculator unboxing, cfa calculator tips, cfa exam deferral process, how to defer cfa level 1 exam feb 2026"
+  }
+]

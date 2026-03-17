@@ -1,0 +1,80 @@
+2026-02-03 00:16:26,937 - INFO - No saved session found. Logging in as goose.8936643...
+2026-02-03 00:16:32,511 - ERROR - Failed to login: Login error: "fail" status, message "".
+2026-02-03 00:17:38,777 - INFO - No saved session found. Logging in as goose.8936643...
+2026-02-03 00:17:46,494 - INFO - Session saved for future use
+2026-02-03 00:17:46,495 - INFO - Found 43 profiles to process
+2026-02-03 00:17:46,495 - INFO - 
+
+############################################################
+2026-02-03 00:17:46,495 - INFO - Profile 1/43
+2026-02-03 00:17:46,495 - INFO - ############################################################
+2026-02-03 00:17:46,495 - INFO - 
+============================================================
+2026-02-03 00:17:46,495 - INFO - Processing profile: houseofinteriors.co
+2026-02-03 00:17:46,495 - INFO - ============================================================
+2026-02-03 00:17:46,495 - INFO - Fetching posts from houseofinteriors.co...
+2026-02-03 00:18:07,731 - ERROR - Error fetching posts from houseofinteriors.co: JSON Query to graphql/query: 401 Unauthorized - "fail" status, message "Please wait a few minutes before you try again." when accessing https://www.instagram.com/graphql/query?variables=%7B%22data%22%3A%7B%22count%22%3A12%2C%22include_relationship_info%22%3Atrue%2C%22latest_besties_reel_media%22%3Atrue%2C%22latest_reel_media%22%3Atrue%7D%2C%22username%22%3A%22houseofinteriors.co%22%2C%22__relay_internal__pv__PolarisFeedShareMenurelayprovider%22%3Afalse%7D&doc_id=7898261790222653&server_timestamps=true
+2026-02-03 00:18:07,734 - WARNING - No video posts found for houseofinteriors.co
+2026-02-03 00:18:12,737 - INFO - 
+
+############################################################
+2026-02-03 00:18:12,738 - INFO - Profile 2/43
+2026-02-03 00:18:12,738 - INFO - ############################################################
+2026-02-03 00:18:12,738 - INFO - 
+============================================================
+2026-02-03 00:18:12,738 - INFO - Processing profile: rk_farnichar_latur_
+2026-02-03 00:18:12,738 - INFO - ============================================================
+2026-02-03 00:18:12,738 - INFO - Fetching posts from rk_farnichar_latur_...
+2026-02-03 00:18:29,764 - ERROR - Error fetching posts from rk_farnichar_latur_: JSON Query to graphql/query: 401 Unauthorized - "fail" status, message "Please wait a few minutes before you try again." when accessing https://www.instagram.com/graphql/query?variables=%7B%22data%22%3A%7B%22count%22%3A12%2C%22include_relationship_info%22%3Atrue%2C%22latest_besties_reel_media%22%3Atrue%2C%22latest_reel_media%22%3Atrue%7D%2C%22username%22%3A%22rk_farnichar_latur_%22%2C%22__relay_internal__pv__PolarisFeedShareMenurelayprovider%22%3Afalse%7D&doc_id=7898261790222653&server_timestamps=true
+2026-02-03 00:18:29,766 - WARNING - No video posts found for rk_farnichar_latur_
+2026-02-03 00:18:34,771 - INFO - 
+
+############################################################
+2026-02-03 00:18:34,771 - INFO - Profile 3/43
+2026-02-03 00:18:34,772 - INFO - ############################################################
+2026-02-03 00:18:34,772 - INFO - 
+============================================================
+2026-02-03 00:18:34,772 - INFO - Processing profile: _anshika.creations
+2026-02-03 00:18:34,772 - INFO - ============================================================
+2026-02-03 00:18:34,772 - INFO - Fetching posts from _anshika.creations...
+2026-02-03 00:18:47,258 - ERROR - Error fetching posts from _anshika.creations: JSON Query to graphql/query: 401 Unauthorized - "fail" status, message "Please wait a few minutes before you try again." when accessing https://www.instagram.com/graphql/query?variables=%7B%22data%22%3A%7B%22count%22%3A12%2C%22include_relationship_info%22%3Atrue%2C%22latest_besties_reel_media%22%3Atrue%2C%22latest_reel_media%22%3Atrue%7D%2C%22username%22%3A%22_anshika.creations%22%2C%22__relay_internal__pv__PolarisFeedShareMenurelayprovider%22%3Afalse%7D&doc_id=7898261790222653&server_timestamps=true
+2026-02-03 00:18:47,260 - WARNING - No video posts found for _anshika.creations
+2026-02-03 00:18:52,264 - INFO - 
+
+############################################################
+2026-02-03 00:18:52,265 - INFO - Profile 4/43
+2026-02-03 00:18:52,265 - INFO - ############################################################
+2026-02-03 00:18:52,265 - INFO - 
+============================================================
+2026-02-03 00:18:52,265 - INFO - Processing profile: crafty_flower__
+2026-02-03 00:18:52,265 - INFO - ============================================================
+2026-02-03 00:18:52,265 - INFO - Fetching posts from crafty_flower__...
+2026-02-03 00:18:59,341 - ERROR - Error fetching posts from crafty_flower__: JSON Query to graphql/query: 401 Unauthorized - "fail" status, message "Please wait a few minutes before you try again." when accessing https://www.instagram.com/graphql/query?variables=%7B%22data%22%3A%7B%22count%22%3A12%2C%22include_relationship_info%22%3Atrue%2C%22latest_besties_reel_media%22%3Atrue%2C%22latest_reel_media%22%3Atrue%7D%2C%22username%22%3A%22crafty_flower__%22%2C%22__relay_internal__pv__PolarisFeedShareMenurelayprovider%22%3Afalse%7D&doc_id=7898261790222653&server_timestamps=true
+2026-02-03 00:18:59,344 - WARNING - No video posts found for crafty_flower__
+2026-02-03 00:19:04,349 - INFO - 
+
+############################################################
+2026-02-03 00:19:04,350 - INFO - Profile 5/43
+2026-02-03 00:19:04,350 - INFO - ############################################################
+2026-02-03 00:19:04,350 - INFO - 
+============================================================
+2026-02-03 00:19:04,350 - INFO - Processing profile: gujjuartandcraft
+2026-02-03 00:19:04,350 - INFO - ============================================================
+2026-02-03 00:19:04,350 - INFO - Fetching posts from gujjuartandcraft...
+2026-02-03 00:19:08,658 - ERROR - Error fetching posts from gujjuartandcraft: JSON Query to graphql/query: 401 Unauthorized - "fail" status, message "Please wait a few minutes before you try again." when accessing https://www.instagram.com/graphql/query?variables=%7B%22data%22%3A%7B%22count%22%3A12%2C%22include_relationship_info%22%3Atrue%2C%22latest_besties_reel_media%22%3Atrue%2C%22latest_reel_media%22%3Atrue%7D%2C%22username%22%3A%22gujjuartandcraft%22%2C%22__relay_internal__pv__PolarisFeedShareMenurelayprovider%22%3Afalse%7D&doc_id=7898261790222653&server_timestamps=true
+2026-02-03 00:19:08,659 - WARNING - No video posts found for gujjuartandcraft
+2026-02-03 00:19:13,662 - INFO - 
+
+############################################################
+2026-02-03 00:19:13,662 - INFO - Profile 6/43
+2026-02-03 00:19:13,662 - INFO - ############################################################
+2026-02-03 00:19:13,662 - INFO - 
+============================================================
+2026-02-03 00:19:13,663 - INFO - Processing profile: softblush_noor
+2026-02-03 00:19:13,663 - INFO - ============================================================
+2026-02-03 00:19:13,663 - INFO - Fetching posts from softblush_noor...
+2026-02-03 00:19:22,046 - ERROR - Error fetching posts from softblush_noor: JSON Query to graphql/query: 401 Unauthorized - "fail" status, message "Please wait a few minutes before you try again." when accessing https://www.instagram.com/graphql/query?variables=%7B%22data%22%3A%7B%22count%22%3A12%2C%22include_relationship_info%22%3Atrue%2C%22latest_besties_reel_media%22%3Atrue%2C%22latest_reel_media%22%3Atrue%7D%2C%22username%22%3A%22softblush_noor%22%2C%22__relay_internal__pv__PolarisFeedShareMenurelayprovider%22%3Afalse%7D&doc_id=7898261790222653&server_timestamps=true
+2026-02-03 00:19:22,048 - WARNING - No video posts found for softblush_noor
+2026-02-03 00:19:22,527 - INFO - 
+
+Process interrupted by user

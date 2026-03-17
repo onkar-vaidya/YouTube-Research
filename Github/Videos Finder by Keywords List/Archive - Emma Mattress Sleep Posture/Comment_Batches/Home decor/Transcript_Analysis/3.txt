@@ -1,0 +1,147 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The 'Relatable Struggle' Hook",
+      "The 'Impossible Challenge' Hook",
+      "The 'Budget Flex' Hook"
+    ],
+    "exact_hook_examples": [
+      "Actually I randomly visited my sister in law's house and as soon as I saw this bedroom I decided that this room needs a makeover very badly.",
+      "Can you show us a small bathroom? Now it can't be like this, you can just throw away the side wall... This is impossible to do, but one thing is that I'll tell you about the simple tricks.",
+      "This is a government accommodation... Let's see how I set this house and I will show you in the end before and after.",
+      "I know you all are eagerly waiting for this one... this was my grandfather's room... no online purchases, no expensive decor items, I have used everything existing."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The 'Desi Makeover' Arc: Context (The Mess) -> The 'Jugaad' (Budget Fix) -> The Reveal (Emotional Payoff)",
+    "video_breakdowns": [
+      {
+        "video_id": "oY0PAXa6hIU",
+        "video_title": "Middle Class Indian Bedroom Makeover in low Budget|Extreme Bedroom Makeover",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Context (The Mess/Problem)",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Creator explains visiting a relative's house, seeing a messy room, and deciding to fix it. Shows the 'bad condition' iron wardrobe and cluttered corners."
+          },
+          {
+            "segment_name": "The 'Jugaad' (Process & DIY)",
+            "timestamp_start": "0:42",
+            "what_happens_exact": "Begins applying wallpaper to the wardrobe. Explains reorganization logic ('when we wisely reorganize'). Shows DIYs like making a mirror frame from cardboard to save money (vs buying for 3000 rupees)."
+          },
+          {
+            "segment_name": "The Reveal (Result & Emotion)",
+            "timestamp_start": "11:02",
+            "what_happens_exact": "Final walkthrough showing the transformed room. Highlights specific changes (stickers, reorganized shelves) and asks for audience validation ('Isn't it completely transformed?')."
+          }
+        ]
+      },
+      {
+        "video_id": "hssrQz5aVfM",
+        "video_title": "Extreme One Room House Makeover in less Budget| Indian Single Room House Makeover",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Context (The Mess/Problem)",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Sets the emotional stage: 'No home is too humble to shine.' Shows a small one-room house used by a washerman family, cluttered with no storage."
+          },
+          {
+            "segment_name": "The 'Jugaad' (Process & DIY)",
+            "timestamp_start": "3:10",
+            "what_happens_exact": "Upcycling old buckets into stools using wallpaper. Creating shelves from wooden planks. Using 'chalk paint' on old tins to make cutlery holders. Heavy emphasis on reusing existing trash."
+          },
+          {
+            "segment_name": "The Reveal (Result & Emotion)",
+            "timestamp_start": "16:39",
+            "what_happens_exact": "Reaction of the residents ('Nachinna?' - Do you like it?). Night look reveal with fairy lights to create a 'vintage vibe'. Comparison of before vs after."
+          }
+        ]
+      },
+      {
+        "video_id": "el6zISfuyjM",
+        "video_title": "Middle Class Indian Living room Makeover |living room Makeover in low budget",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Context (The Mess/Problem)",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Shows a messy living room with no proper seating. Explicitly mentions 'Middle Class' and 'Low Budget' (or zero budget) to hook the target demographic."
+          },
+          {
+            "segment_name": "The 'Jugaad' (Process & DIY)",
+            "timestamp_start": "1:20",
+            "what_happens_exact": "Decluttering a showcase filled with random items. Assembling a cheap plastic chest of drawers from Meesho (Rs 700). Spray painting an old plastic table to give it a new look."
+          },
+          {
+            "segment_name": "The Reveal (Result & Emotion)",
+            "timestamp_start": "13:31",
+            "what_happens_exact": "Final tour showing the 'double layered curtain' hack (using a saree). Shows the 'night look' with lighting. Asks viewers to comment on their favorite part."
+          }
+        ]
+      },
+      {
+        "video_id": "uJ7vT6jQY84",
+        "video_title": "Make you SMALL BATHROOM look bigger with just 12 simple steps.",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Context (The Mess/Problem)",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Addresses the common problem: You can't physically expand a small bathroom wall. Promises 'simple tricks' to create a visual illusion of space."
+          },
+          {
+            "segment_name": "The 'Jugaad' (Process & DIY)",
+            "timestamp_start": "1:13",
+            "what_happens_exact": "Educational 'Process': Lists 12 specific technical tips (Tile color, tile size, grout lines, lighting). Uses psychological terms like 'Irradiation illusion' to sound authoritative."
+          },
+          {
+            "segment_name": "The Reveal (Result & Emotion)",
+            "timestamp_start": "14:55",
+            "what_happens_exact": "Summarizes how these tips make the space look bigger. CTA to join their team for interior design services."
+          }
+        ]
+      },
+      {
+        "video_id": "BN2a_WltOdE",
+        "video_title": "Ganpati decoration idea for home|traditional backdrop decoration idea for upcoming festival #ganpati",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title, likely a time-lapse DIY decoration tutorial set to music."
+      },
+      {
+        "video_id": "HWQFc_1Ja2c",
+        "video_title": "Ganpati decoration ideas/ simple & easy festival mandap decoration ideas for home",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title, likely a visual montage of decoration ideas."
+      }
+    ]
+  },
+  "power_phrases": [
+    {
+      "phrase": "Jugaad / Jugadu",
+      "context": "Used when creating something expensive-looking out of trash or cheap materials (e.g., cardboard mirror frame)."
+    },
+    {
+      "phrase": "Middle Class",
+      "context": "Used in the hook to establish immediate relatability and manage expectations regarding budget."
+    },
+    {
+      "phrase": "Rented House / Kiraye ka ghar",
+      "context": "Used to explain why they are using stickers or temporary fixes instead of permanent renovations."
+    },
+    {
+      "phrase": "Zero Budget / Low Budget",
+      "context": "Repeated constantly to reassure the viewer that the ideas are actionable and affordable."
+    },
+    {
+      "phrase": "Declutter / Sorting out",
+      "context": "Used during the 'Process' phase to emphasize that organization is free."
+    },
+    {
+      "phrase": "Vintage / Aesthetic",
+      "context": "Used to describe the final look, elevating 'old stuff' to 'trendy decor'."
+    }
+  ],
+  "product_pitch_technique": "The 'Price-Drop' Integration: They introduce products (like a chest of drawers or wallpaper) by immediately stating the low price (e.g., 'Just 199 rupees from Flipkart/Meesho') to prove it fits the 'budget' narrative, rather than focusing on brand prestige. They often frame purchases as necessary solutions to specific problems (e.g., 'To hide this ugly wall, I bought this sticker')."
+}

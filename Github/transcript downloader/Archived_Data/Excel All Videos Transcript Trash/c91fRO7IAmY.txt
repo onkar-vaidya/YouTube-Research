@@ -1,0 +1,1586 @@
+0:00 make differentiation
+0:02 and
+0:04 integration means just
+0:06 uLTA
+0:07 many small quantity
+0:09 we will get them and
+0:10 increase them
+0:11 see in the world
+0:13 the amount of mass is made
+0:14 only two things
+0:15 plus and minus
+0:17 multiplication is not something
+0:19 it is a little bit
+0:20 plus is a little advanced
+0:22 think
+0:23 we have to add 2 to 5 times
+0:25 2 plus 2 plus 2 plus 2
+0:27 so what is the short form
+0:29 2 into 5
+0:31 multiplication is basically
+0:33 the addition of the
+0:35 advance form
+0:37 the division is the
+0:39 subtraction of the advance form
+0:41 the things you read
+0:43 in mathematics
+0:44 are connected to a
+0:46 plus and minus
+0:47 many do not know
+0:49 whether mathematics is
+0:50 or where
+0:51 interesting is
+0:52 for us
+0:53 differentiation is
+0:55 part of the
+0:56 big quantity
+0:58 is to break
+1:00 small parts
+1:02 small parts
+1:04 make a big
+1:06 integration
+1:07 because we
+1:08 do not know
+1:09 what we need to do
+1:11 we need to
+1:13 differentiate
+1:14 integration
+1:15 which is the first
+1:18 mass
+1:19 we know
+1:21 what is the formula
+1:23 I will write the formula
+1:25 and we can
+1:27 do all the
+1:28 different
+1:29 integration of the
+1:31 real life
+1:32 I will not
+1:34 do this
+1:35 I know that
+1:36 different integration
+1:37 is a software
+1:39 to launch a rocket
+1:40 we have
+1:41 now we have
+1:42 our people
+1:43 scientists
+1:44 have made a software
+1:46 to launch a rocket
+1:48 and take a satellite
+1:50 and launch a rocket
+1:52 and go to the
+1:54 satellite
+1:56 you are
+1:57 doing a satellite
+1:58 and launch a rocket
+1:59 and go to the moon
+2:01 ok
+2:02 ok
+2:04 ok
+2:05 ok
+2:06 we have to launch a rocket
+2:08 and go to the moon
+2:09 and
+2:10 we will
+2:12 come
+2:13 to a small thing
+2:15 so
+2:16 we will see
+2:17 in the
+2:18 cricket
+2:19 and we have
+2:22 a
+2:24 batsman
+2:26 now
+2:28 batsman
+2:30 now
+2:32 batsman
+2:34 now
+2:36 do you understand
+2:38 now
+2:40 do you understand
+2:42 now
+2:44 batsman
+2:46 now
+2:48 now
+2:50 do you understand
+2:52 now
+2:53 if any ball is
+2:54 ball
+2:55 will come from here
+2:57 and
+2:58 if the ball is
+2:59 in the
+3:00 ball
+3:01 but
+3:02 now
+3:03 the
+3:04 air will be
+3:05 and
+3:06 then
+3:07 the replay
+3:08 what do you see
+3:09 in the
+3:10 batsman
+3:11 if
+3:12 the
+3:13 ball is
+3:14 from the
+3:15 high
+3:16 then
+3:17 the
+3:18 ball will not
+3:20 collect
+3:22 ball in the
+3:25 cloud
+3:26 then
+3:28 it gl p
+3:29 and
+3:30 then
+3:32 ball
+3:33 and
+3:35 ball
+3:36 and
+3:37 ball
+3:40 and
+3:40 ball
+3:41 and
+3:42 ball
+3:45 is
+3:46 forward
+3:47 If the ball is the same ratio, the speed is so high that it is more diverse from the angle.
+3:51 So where do I stack it?
+3:53 This is the software, right?
+3:54 This is software, right?
+3:55 This is the software of integration.
+3:56 This is the differentiation of integration.
+3:58 When the rocket launch is done, then the rocket launch is done, then it is not done.
+4:04 The rocket type of the de poly is placed on the other side.
+4:08 Let's go up there.
+4:10 Right?
+4:11 So, it is a sign system.
+4:13 You have to go to the other side.
+4:15 So, it is placed on the other side.
+4:17 It is not like that.
+4:19 You know that the rocket launch will be launched in this way.
+4:24 This will be launched and will be on the rocket.
+4:27 This will be on the other side.
+4:29 This will be on the other side.
+4:31 And then it will be on the other side.
+4:33 That rocket launch is not done.
+4:35 Before that rocket,
+4:37 where you have to launch your own.
+4:39 Where you have to send it.
+4:40 Where you have to set it.
+4:42 There is a complete path.
+4:44 The computerized trace will be there.
+4:46 This will be the same path.
+4:47 If it is a little bit diverted,
+4:49 then you will understand that there is a problem.
+4:52 Now, it is controllable.
+4:55 Or it is out of control.
+4:57 Then it is un-successful.
+4:58 Launching.
+4:59 So, the rocket launch that is done in this way,
+5:02 the entire path is already traced.
+5:06 That is the software of integration.
+5:09 Many places are software of integration and integration.
+5:13 Where are the comments?
+5:15 Somewhere.
+5:17 Yes.
+5:17 In the comments, you can see a trend line series.
+5:20 So, today, we have new technology.
+5:22 We have new method.
+5:23 We have to draw some basic trend line.
+5:25 We have to draw basic method.
+5:27 We have to run a movie.
+5:29 We have to run a movie.
+5:31 I have to tell you one method.
+5:34 Least is there.
+5:35 The next step is to become the software of the Differential Integration.
+5:41 So, then, it is the same.
+5:44 The same thing is happening.
+5:45 Why are we studying this software?
+5:46 So, the engineer will be able to make this software.
+5:49 So, you have to tell us about this.
+5:53 That, it can happen.
+5:55 Tomorrow, the engineer will be able to make your team.
+5:59 So, you should communicate.
+6:03 So, you should be able to study the math.
+6:05 When you are not able to get 30, then you should be able to make a few mistakes.
+6:09 Right?
+6:10 If you make a mistake, then you should be able to make a mistake.
+6:13 Then you should be able to make a mistake.
+6:15 So, you should be able to make a mistake.
+6:21 The question is, what is the Dx of Extually Power 5?
+6:26 So, the first thing is that you should be able to compare it with original forms.
+6:31 Here, D, D, Dx, Extually Power 5 means Extually Power N.
+6:35 Compare it to N, then, where is the number of N?
+6:37 5.
+6:38 So, this will be the formula.
+6:40 N means, who is 5?
+6:42 Into Extually Power 5-1.
+6:44 That is, finally, it will be 5 into Extually Power 4.
+6:47 Now, it is the exam.
+6:49 This is not going to happen.
+6:50 It is not going to be so bad.
+6:51 We have to start with something.
+6:53 Remember, the basic concept of the math will be the same.
+6:57 Remember, how many different words can be formed with the letters of the word?
+7:00 The pen, the one in the pen, which came in the right hand, then, the next one is the next one.
+7:06 Now, the one who did not understand the small question, the pen did not understand the word, then, the next one is the failure.
+7:16 The question is always more important than the small question.
+7:18 This is a very basic concept of ours.
+7:21 Don't take it lightly.
+7:23 Dx of Extually Power 5-7.
+7:27 So, in both the two, the answer is, what I have done is, what I have done is,
+7:31 N positive, N negative.
+7:33 So, whether it is N positive or N negative, this formula is the one to be formed.
+7:38 N is the number of points, minus 7.
+7:40 This means, minus 7 into Extually Power minus 7 minus 1.
+7:44 Minus 8, minus 6, not to say.
+7:46 People can say that in every category.
+7:48 So, minus 7 into Extually Power minus 8.
+7:50 Remember, the answer will end here.
+7:52 And the answer will be written like this.
+7:54 Minus 7 into Extually Power minus 8.
+7:57 This is the answer in the fourth option.
+7:59 So, you saw two questions.
+8:01 One was positive and one was negative.
+8:03 So, N positive can also be N negative.
+8:06 And we write it in the next one.
+8:08 Dx of Extually Power 3x2.
+8:18 This is the fraction.
+8:20 Now, the value of the fraction is, N is not increasing.
+8:31 Compare it and answer it.
+8:33 What will happen?
+8:35 3 by 2 into Extually Power 3 by 2 minus 1.
+8:40 Or, then, you have to write it in the next one.
+8:43 3 by 2 into Extually Power 1 by 2.
+8:47 But, answer is, you can write it like this.
+8:49 3 by 2 root x.
+8:51 3 by 2 root x.
+8:53 3 by 2 root x.
+9:05 Dx, please do not write it.
+9:12 Extually Power minus 3 by 7.
+9:17 So, a positive fraction or a negative fraction.
+9:21 You know, there is a positive, a negative, a negative, a integer, a fraction, a few things.
+9:27 N, compare it.
+9:31 1 minus 3 by 7 into Extually Power minus 3 by 7 minus 1.
+9:37 So, 1 minus 3 by 7 into Extually Power minus 10 by 7.
+9:44 You can also power 10 by 7 by 10 by 6.
+9:48 In the next one.
+9:58 You have seen 4 questions.
+10:01 1 positive, integer, a negative, or a negative.
+10:05 So, how can you apply this formula here?
+10:09 Write a new question, d by d x of root x.
+10:15 Now, how much power of root x is of 1 by 2?
+10:19 Let us take a look at it.
+10:21 This is the d by d x.
+10:23 1 by 2 root x is of 1 by 2 root.
+10:27 Now, compare it to our formula.
+10:30 Because if it is one formula, then obviously, it is the same.
+10:33 N, you can say 1 by 2.
+10:36 So, we will write this.
+10:38 1 by 2 into Extually Power minus 1 by 2.
+10:42 This is the 1 by 2 into Extually Power minus 1 by 2.
+10:46 Otherwise, this is common sense.
+10:48 1 by 2 means 1 by 2.
+10:51 So, it is common sense.
+10:53 Now, you will write this as this or 1 by 2.
+10:56 And if you do 1 by x power 1 by 2, then 2 by 2 root x.
+11:01 Now, understand.
+11:02 The answer is here.
+11:04 But I suggest you a suggestion.
+11:06 I believe that the difference between root x is of 1 by 2 root x.
+11:11 This is not a formula.
+11:13 This is not a formula.
+11:15 But, in the list of formula,
+11:17 write this.
+11:19 Because, you will get a lot of work.
+11:21 In fact, it is done.
+11:23 This is a very difficult task.
+11:25 It will help you solve a lot of questions.
+11:27 So, the difference between root x and 1 by 2 root x is of 1 by 2 root x.
+11:30 Put it on the list of formula.
+11:32 And don't do the formula number 2.
+11:34 If you do it, it is fine.
+11:36 Just do it like this.
+11:38 And the difference between root x and 1 by 2 root x.
+11:40 What is the answer?
+11:42 Which one?
+11:44 This one is 1 by 2.
+11:46 This one is the same.
+11:48 And this one is the power of 1 by 2.
+11:50 This one is the power of 1 by 2.
+11:52 What will we write about this?
+11:54 root x.
+11:57 Under it,
+11:58 this was a question.
+12:00 This was a D by D.
+12:01 The answer of this D by D.
+12:02 The answer of this D by D.
+12:04 This is the formula number 1.
+12:06 I have told you.
+12:07 In this, you are writing it.
+12:09 Write it.
+12:10 Very simple.
+12:11 D by D x of x.
+12:13 1.
+12:15 Now listen.
+12:16 Look at the big people.
+12:18 Let's do this.
+12:20 How to write D by D.
+12:21 Write D.
+12:22 This is not like this.
+12:24 D.
+12:25 Write D.
+12:26 Write D.
+12:27 This is the right answer.
+12:29 I have thought about the other subject.
+12:32 And how good is it?
+12:33 I have been making many times.
+12:35 I have been making many times.
+12:36 If we make a mistake, then the answer is correct.
+12:38 Now, tell us the other subject.
+12:39 It will be wrong to make a mistake.
+12:41 No, it comes.
+12:42 It comes in this.
+12:43 And what are the facilities?
+12:45 I would have given you a more facility.
+12:47 I would have given you a more facility.
+12:49 Listen.
+12:50 This is not the only D by D.
+12:52 Write D by D.
+12:53 Write the solution of actual D.
+12:55 D by D.
+12:56 This is the formula number 1.
+12:58 Now, you will write the formula number 1.
+13:00 So, I will write 1 into x to the power 1 minus 1.
+13:04 This is the formula number 1 into x to the power 0.
+13:06 Don't you have any power 0?
+13:08 So, 1 into 1.
+13:09 1.
+13:10 The formula comes like this in one word.
+13:13 Listen.
+13:14 Let us give you an objective.
+13:15 There is no one to see.
+13:16 Let us just do the cut.
+13:20 No one to see.
+13:21 Okay?
+13:23 How to do this thing?
+13:24 This is the work.
+13:25 But honestly,
+13:26 I should have known it is the truth.
+13:29 Okay?
+13:32 So, immediately do this.
+13:33 So, what is the difference between a D Y D X of X equal to 1?
+13:36 How do I know that? But I do not want to do it.
+13:39 1 is the difference.
+13:42 Add it in the formula list.
+13:44 D Y D X of X equal to 1.
+13:50 D Y D X of X equal to 1.
+13:54 Add it in the formula list.
+13:56 Add it in the formula list.
+14:01 Next, let me show you the next concept.
+14:08 A very simple, next concept of understanding is very important.
+14:12 People write it down.
+14:14 I will tell you the concept.
+14:16 But, finally, you have to remember that it is like this.
+14:19 Because, it is not a proof.
+14:21 Sometimes, you get a D Y D X of X equal to 1.
+14:24 So, what is the number?
+14:29 The number is constant.
+14:31 So, the difference between a constant is 0.
+14:34 5 is 7, negative number, positive number, any number.
+14:38 What is the difference between a D Y D X of X and a D Y D X of X?
+14:41 So, the difference between a D Y D X of X and a D Y D X of X is 0.
+14:50 So, any constant difference is 0.
+14:53 How do we understand that?
+14:56 If I explain to you how it is, it is a retly or something.
+14:59 And, it is not a retry.
+15:01 If you come here, it is not directly written.
+15:03 It is a constant difference.
+15:05 But, basically, let me tell you one thing.
+15:08 See, this is 5.
+15:10 I will tell you the simple thing.
+15:12 When you see it in a moment, it is not a difference between a constant.
+15:16 It is not a difference between a constant and a different one.
+15:18 We say that it is a very wrong word.
+15:20 We say that, a D Y D X of constant is 0.
+15:23 The difference between a constant is 0.
+15:25 Actually, what is the difference between a constant and a different one is 0.
+15:28 See, here.
+15:30 Actually, this is the case.
+15:31 A D Y D X is 5 into 1.
+15:33 Can you write it?
+15:35 So, a D Y D X is 5 into X power 0.
+15:39 Why?
+15:40 Why can you write this 5 into 1?
+15:42 A D X of 0.
+15:43 You know, these are the sentences we call the sentence.
+15:45 I am saying this once and again.
+15:46 We call the sentence we have read before.
+15:49 I am talking to them.
+15:50 People who are reading it, the first time is different.
+15:52 People who are watching it for the first time.
+15:54 They are finished.
+15:55 The constant difference is 0.
+16:00 If we do not have a higher body, what should we do?
+16:04 If we have a higher body, it is the first study.
+16:06 We have to have a higher body.
+16:08 So, 5.
+16:13 The constant can actually write 5 into 1 and 1 into 1 into 1 into 1 into X power 0.
+16:18 We always call it the sentence that the difference of a constant is 0.
+16:22 Actually, it is a sentence.
+16:24 The difference of a constant is not that.
+16:26 What do we do with a constant?
+16:27 Get out.
+16:28 We will do 5.
+16:29 We will do 5.
+16:30 Then write a D Y D X.
+16:31 We will write X to the power 0.
+16:33 And then we apply the fund to the first formula.
+16:35 X to the power 0 means X to the power n.
+16:37 Tell you, 0 into X to the power 0 minus 1.
+16:41 Now, who is in the middle of the left?
+16:43 0.
+16:44 Do you have any other thing to multiply?
+16:46 0.
+16:47 This is the whole story that we do not have to mention.
+16:49 What do we have to say?
+16:50 The constant difference is 0.
+16:52 The negative constant is 0.
+16:54 The positive integer is 0.
+16:56 We have to keep this much attention.
+17:05 Okay.
+17:06 Now, we have come to the list of our formula.
+17:08 I will write some formula on the direct.
+17:10 And write the formula on the direct.
+17:12 But write the formula on the direct.
+17:14 It is a different situation.
+17:16 Okay.
+17:17 Form number 2.
+17:22 Listen.
+17:23 Be careful.
+17:24 I will give you a list of our formula.
+17:27 First, we write D Y D X of X to the power n.
+17:31 We write n into X to the power n minus 1.
+17:34 We wrote that this formula was not written.
+17:36 We write D Y D X of root X.
+17:38 So much 1 by 2 root X.
+17:42 Okay.
+17:43 Then, we have to say that D Y D X of single X.
+17:45 Tell me.
+17:46 1.
+17:47 This was not a new formula.
+17:49 D Y D X of constant.
+17:51 0.
+17:52 So, listen.
+17:53 What is the formula?
+17:54 1.
+17:55 This is not the three formula.
+17:57 This is the first formula.
+17:58 It is a standard result.
+17:59 The formula is not something.
+18:01 The first formula is all made.
+18:03 If we talk about the formula,
+18:05 we write D Y D X.
+18:07 This is the best formula.
+18:08 E to the power X.
+18:10 Before we look at this,
+18:12 we look twice.
+18:13 In a logarithm,
+18:15 and in Poisson,
+18:16 this is the same formula.
+18:18 No, no.
+18:19 E is the value 2.7.
+18:21 E to the power of this equation,
+18:23 E to the power X.
+18:24 Now, how do I give you proof?
+18:26 After this proof,
+18:27 I have to give it to the other person.
+18:28 I have come to the exam of this proof.
+18:31 I have not come to proof.
+18:32 I will tell you.
+18:33 I will not give you proof.
+18:35 I will take care of it.
+18:38 Next, we will look at this.
+18:40 Number 3.
+18:44 D Y D X of A to the power X.
+18:48 This is A to the power X into log A.
+18:52 Base E.
+18:54 Listen.
+18:55 This is a special thing.
+18:56 When we were studying logarithm,
+18:58 we would listen to it.
+19:00 When we were studying logarithm,
+19:02 we would listen to it.
+19:04 We would have to study it a lot.
+19:06 In our solution.
+19:07 When we were studying logarithm,
+19:09 we always say that
+19:11 if we don't study logarithm in the base of log,
+19:13 we have to believe that 10.
+19:14 When we will study the differentiation integration,
+19:17 when we don't study logarithm in the base of log,
+19:20 we believe that E is the value of the base.
+19:22 All these are the values of E.
+19:26 If I write E,
+19:28 then E is not the value of E.
+19:31 It is not the value of E.
+19:33 If we were studying it,
+19:35 when we don't study the base,
+19:37 we believe that 10.
+19:38 For this chapter,
+19:41 please take a look at the base of log,
+19:43 and if we don't study the base,
+19:45 we will consider E.
+19:47 Next, number D Y D X
+19:49 log X
+19:51 1 by F.
+19:53 Who doesn't mean E in the base of log?
+19:55 If we don't study the base,
+19:57 then B.
+19:58 If we write this,
+20:00 D Y D X of log X,
+20:02 if we write E in the base,
+20:04 then B1 by F.
+20:05 It is the same as both of them.
+20:06 Write it down.
+20:09 Next formula,
+20:10 Next formula,
+20:11 write it down.
+20:13 Next formula,
+20:15 I have written a class formula.
+20:17 I have written 5 formula.
+20:18 5 formula is going to be 5.
+20:25 Look.
+20:26 Number 5,
+20:28 D Y D X of log X,
+20:31 base A,
+20:34 A for any constant.
+20:36 E is E,
+20:38 but A means,
+20:40 in base of log X,
+20:42 B1 by F,
+20:43 B1 by F.
+20:45 The main formula is,
+20:48 B1 by F is,
+20:51 B1 by F,
+20:53 But this means that you will not get any problem in the base like 3,4.
+20:57 This is the answer, 1 by x.
+21:00 Listen.
+21:02 What was the difference in the log x? 1 by x.
+21:05 So here also the difference of log x is 1 by x.
+21:08 7 by x, into log a,
+21:13 base e is going to be more.
+21:15 I understand.
+21:17 So look at both the formula and the difference.
+21:19 What is the difference in both the formula?
+21:21 If the log x is different from 1 by x, then when the base e is.
+21:25 And if the base e is going to be a,
+21:28 then see here the 1 by x is going to be more and more.
+21:31 What will be the log a?
+21:33 Sometimes to confuse you.
+21:35 Sometimes to make you feel like this,
+21:39 or like this,
+21:41 take care of it.
+21:43 This is x.
+21:45 This is also the first one.
+21:47 What can we write about the log a?
+21:49 This is the first one.
+21:51 This is log property.
+21:53 If you do the squelter,
+21:55 then the base will be the value base.
+22:03 T by d x,
+22:09 x.
+22:19 x square plus 3.
+22:21 Now listen.
+22:23 x square plus 3 is,
+22:25 if the base e is coming in the beat,
+22:27 then the new one will come.
+22:29 So you have a facility in the differentiation,
+22:32 because if the base e is in the beat,
+22:34 then you can differentiate between the two.
+22:37 So you can write this question in two parts,
+22:40 d x, x square, and d x,
+22:42 and d x,
+22:44 and d x,
+22:46 if you write this, then the minus is,
+22:48 minus.
+22:50 So the first one is,
+22:52 please don't show it out.
+22:54 What is the difference between the two?
+22:56 I have to tell you the first time,
+22:58 and the first time,
+23:00 you have a whole differentiation.
+23:02 If you read this,
+23:04 then you will get a 10 number in the first tier.
+23:08 Now what is the problem?
+23:12 I don't know.
+23:14 I had heard it for many years.
+23:16 Let's go.
+23:18 Please take care.
+23:20 In the life of a common-saleed swan,
+23:22 the swan is very clear in life.
+23:24 The swan who doesn't like it,
+23:26 then he will be punished by the swan.
+23:28 Why will we read it?
+23:30 So you are fine.
+23:36 You will be punished.
+23:38 You are fine.
+23:40 You can do it.
+23:42 x square.
+23:44 x square is the first time in the world.
+23:48 So you have to write it.
+23:50 I should write it a little bit.
+23:52 This is one of the two.
+23:54 What is the difference between the three?
+23:56 0.
+23:58 So this is the actual number of two.
+24:00 x to the power one.
+24:02 So you have to write it directly.
+24:04 x square is the difference between the two.
+24:06 You shouldn't write it out.
+24:08 I should write it a little bit.
+24:10 You should have to write it a little bit.
+24:12 x square is the difference between the two.
+24:14 And the power of x will be less.
+24:16 So the power of x will be less,
+24:18 you will get 211.
+24:20 x square is the difference between two.
+24:22 So the first time in the world
+24:24 we are reading the first time in the world.
+24:26 x cube is the difference between three.
+24:28 x square.
+24:30 This is something that we should be in the middle of the world.
+24:32 We should always write lots of love.
+24:36 Next question.
+24:38 d by d x e to the power x plus root x minus log x.
+24:45 These are three steps. See, it is equal to b plus or minus.
+24:50 So, you can do this, b plus or minus.
+24:54 So, if it is plus or minus, then you have to give the difference and make three questions.
+25:00 So, this will be d by d x e to the power x plus d by d x of root x minus d by d x of log x.
+25:10 You have to give it three questions.
+25:12 Now, you have become three questions.
+25:14 So, it is equal to the difference of the power x.
+25:18 It is equal to the difference of the power x.
+25:21 It is equal to the difference of the root x.
+25:24 If we get the difference of the root x, then we will get the difference of the power x.
+25:31 So, 1 by 2 root x minus log x, 1 by x.
+25:36 You have answered this question.
+25:39 These are the small questions.
+25:42 It is not as much as the example.
+25:44 But, this is equal to the one in the expert.
+25:47 So, d by d x, x minus 1 by whole square.
+25:59 What should we do?
+26:02 We should apply formula.
+26:05 A minus b whole square.
+26:07 So, you should apply formula first.
+26:09 When you apply formula, then you will apply it in three parts.
+26:14 Let us take a look at the point.
+26:16 This is d by d x.
+26:19 So, A minus b whole square is formula.
+26:21 A square plus b square minus 2 A b.
+26:28 So, you should apply this formula.
+26:30 Now, after applying this formula,
+26:32 this question will be in three parts.
+26:35 This is the d by d x.
+26:45 What is the difference of the square plus 1?
+26:48 1 minus 2 into x into 1.
+26:50 How many times?
+26:53 Okay.
+26:56 The difference is in three parts.
+26:59 Look, d by d x is x equal to plus 1 by whole square.
+27:06 d by d x is 2 x.
+27:08 You will get to learn something.
+27:11 So, the difference of x is equal to 2 x plus 0 minus.
+27:16 Now, listen to what is here.
+27:18 There are two and there are x in the same.
+27:21 Listen carefully.
+27:22 There are two x in the same.
+27:24 But, this is the difference of the constant.
+27:26 You have read it.
+27:28 The difference of x is 0 when you play a constant.
+27:31 Like here, 1 is not even x.
+27:33 If there is another value in the constant,
+27:35 then obviously, you will play a constant.
+27:37 What will be d by d x?
+27:39 x and the difference of x is 1.
+27:41 So, 2 into 1, that is 2.
+27:43 2 x is the difference of x.
+27:45 2.
+27:46 5 is the difference of x.
+27:48 5.
+27:49 7 x is the difference of x.
+27:51 4 x is the difference of x.
+27:53 4.
+27:54 I understand.
+27:55 Answer, 2 x minus 2 into 1, that is 2 x minus 2.
+28:01 Answer, 2 commonly can be written.
+28:04 Next question.
+28:10 d by d x.
+28:12 x into x minus 1 into x minus 2.
+28:21 What should we do?
+28:22 First, multiply the three brackets and open the three brackets.
+28:26 When the three brackets are open,
+28:29 then you separate separate,
+28:30 then you are making the same question.
+28:39 Let us open the brackets.
+28:41 Let us leave x out.
+28:42 Let us first give this to x into x.
+28:44 x square minus 2 x and minus x minus 3 x plus 2.
+28:50 And then again and again, we have to open the brackets and open the brackets.
+28:54 Tell us, x to the power 3 minus 3 x square plus 2 x.
+28:59 Now, how many questions will we make?
+29:01 Three.
+29:02 Three questions will be made.
+29:05 d by d x of x cube minus.
+29:09 d by d x of 3 x square plus.
+29:13 d by d x of 2 x.
+29:16 How will it be?
+29:35 Let us see.
+29:36 When we have to differentiate x cube,
+29:38 then formula number 1,
+29:40 3 x square is the correct way to write.
+29:43 If we have to differentiate x cube,
+29:45 then the power 3 will be in front of us.
+29:47 3 x square minus.
+29:48 Now, let us see,
+29:49 let me show you this in the correct way.
+29:52 This is 3.
+29:53 Constantly.
+29:54 Let us write it directly.
+29:56 Then we will first remove the three brackets.
+29:59 In this way,
+30:00 look, without writing,
+30:01 there is something small to learn.
+30:05 We have removed three.
+30:07 Tell us whose difference is this?
+30:08 x square.
+30:09 How many are x square?
+30:10 2 x.
+30:11 And 3 is already out.
+30:13 How many?
+30:14 Minus 6x.
+30:15 This is a small thing.
+30:16 Now, let us just improve.
+30:18 How to differentiate x?
+30:20 Direct.
+30:21 We should understand that we will remove three.
+30:23 Three will be out.
+30:24 And then the difference of the child will be the same.
+30:26 Whose child will be the same?
+30:27 x square.
+30:28 And we will do the same.
+30:29 But 2 x.
+30:30 Plus, who will be the same?
+30:31 2.
+30:32 The child will be the same.
+30:33 So, the child will be the same.
+30:34 So, the child will be the same.
+30:35 So, the child will be the same.
+30:36 This answer is your answer.
+30:38 Next question.
+30:41 Let us go and divide the x off.
+31:06 1 upon.
+31:14 Q root of x square.
+31:15 This can be solved.
+31:16 Yes.
+31:17 Absolutely.
+31:18 Do it.
+31:19 Everyone will do it.
+31:20 Tell us.
+31:21 Hurry up.
+31:36 Okay.
+31:37 Let us make it.
+31:38 Let us solve it.
+31:39 Tell us.
+31:40 Okay.
+31:41 Let us solve it.
+31:42 Tell us.
+31:43 Okay.
+31:44 Let us solve it.
+31:45 Let us solve it.
+31:46 Let us solve it.
+31:47 Let us solve it.
+31:48 Let us solve it.
+31:56 First, you should simplify this.
+31:59 Divide this.
+32:00 Look at me.
+32:01 1 upon.
+32:02 First, I should understand that x is square.
+32:04 This is square.
+32:05 Here, I am writing this.
+32:06 How much power is there?
+32:07 1 by 3.
+32:08 So, this is the total.
+32:11 This is made in such a situation.
+32:13 1 upon.
+32:14 x to the power of 2 by 3.
+32:18 It is not important to write this.
+32:21 But, you should do it again.
+32:23 So, your question is finally,
+32:29 1 by 3 is written here.
+32:30 Divide x to the power of 2 by 3.
+32:33 Now, what is the condition of the formula?
+32:35 First formula.
+32:36 How much?
+32:38 How much?
+32:39 How much?
+32:40 Minus 2 by 3.
+32:41 So, minus 2 by 3.
+32:43 Into x to the power of 3 minus 1.
+32:50 So, simplify this.
+32:52 How much is the power of 3 minus 5 by 3?
+32:56 Now, answer is like this.
+32:58 Or, turn it over.
+32:59 Negative positive.
+33:00 Now, write the question in a way.
+33:04 Now, let us get some new things.
+33:06 Look, the question is written like this.
+33:14 Okay, write it.
+33:18 Write the question.
+33:22 If fx is equal to,
+33:26 as an arm,
+33:29 write the question fx.
+33:31 Function just happened.
+33:32 fx equal to,
+33:35 let us write a small question.
+33:37 x cube minus 5x.
+33:43 fx equal to x cube minus 5x.
+33:47 Okay?
+33:48 Now, you will not say,
+33:51 find d by dx.
+33:52 Now, you will find,
+33:54 f dash x.
+33:56 So, when all of this will happen,
+33:58 f dash x,
+33:59 do you understand?
+34:00 Differentiation.
+34:01 Listen to what I said.
+34:03 Then, you will never see it.
+34:05 It will happen.
+34:06 It will not happen today.
+34:07 It will happen today.
+34:08 f double dash x.
+34:10 Now, you will never see double dash.
+34:11 So, you have to differentiate once.
+34:13 The answer will come to its,
+34:14 then you will differentiate.
+34:15 So, write f dash.
+34:17 Once you differentiate.
+34:19 If you have double dash,
+34:20 then you will have two differentions.
+34:21 And listen to what I said.
+34:22 Now, you will not do double difference.
+34:25 Let us do one thing.
+34:26 Let us do one thing.
+34:27 Let us do one thing.
+34:28 And also, find f dash 2.
+34:32 That will happen.
+34:33 Tell me what is the meaning of this.
+34:34 First, if we take f dash x,
+34:36 then we will differentiate.
+34:38 So, the answer is f dash x.
+34:40 f dash x means we have to differentiate.
+34:42 And after taking f dash 2,
+34:44 then,
+34:45 where x is here,
+34:48 where 2,
+34:49 which used to function.
+34:51 Do it.
+34:52 Do it.
+34:53 Do it.
+34:54 See, today, the first class of differentiation,
+34:58 I have studied a lot of basic A, B, C, D.
+35:00 I am not giving you the answer.
+35:02 The first I study,
+35:03 and especially the first time I study differentiation,
+35:06 you will be able to do it.
+35:07 But, don't do it.
+35:09 It will happen.
+35:10 Then, it will happen.
+35:11 It will not happen.
+35:14 You will be able to study it.
+35:16 You will be able to do it.
+35:18 I am telling you,
+35:20 you will be able to do it.
+35:22 You will be able to do it.
+35:24 Yes, this is a question.
+35:26 You will be able to do it.
+35:28 It will be easy.
+35:30 This is not a question.
+35:33 This is a very good question.
+35:36 It is a very good question.
+35:38 But,
+35:39 it is trigonometry.
+35:41 Then, it certainly tells you,
+35:43 It is not so,
+35:44 if only people are taking science of this expertise,
+35:46 but I keep it in the FlA of from the case of composition.
+35:49 It is your exam.
+35:50 You will need to know the faktiskt,
+35:53 notice,
+35:55 f x is equal to that.
+35:57 f x is equal to that.
+35:58 x cubed minus 5x.
+36:02 So weiter x,
+36:03 f x.
+36:05 is equal to here, do you have d by d?
+36:07 Excuse me, minus 5x.
+36:10 Listen, what will happen?
+36:12 Fx differentiation,
+36:15 tell me, f dash x.
+36:17 Fx differentiation, f dash x.
+36:20 Fx differentiation, he says f dash x.
+36:23 Fx differentiation,
+36:25 write f dash x to him.
+36:27 Fx differentiation,
+36:29 write f dash x.
+36:33 Fx differentiation,
+36:35 listen, there are two parts here.
+36:37 d by d x,
+36:39 x cube,
+36:42 minus d by d x,
+36:44 5x.
+36:46 This is the f dash x,
+36:49 x cube,
+36:51 3x, minus 5x,
+36:52 5x,
+36:53 1 answer is here,
+36:55 if f dash x is asked,
+36:57 then this answer is here.
+36:59 If f dash x is asked,
+37:01 then this answer will be f dash 2.
+37:04 f dash 2.
+37:06 This answer is 3 into 2x square minus 5.
+37:10 2x square 4 into 12 minus 5,
+37:13 7.
+37:17 I understand,
+37:19 so, this is how the way it is written,
+37:22 f dash x is not to be removed.
+37:24 f dash x means,
+37:26 the function of fx is to differentiate,
+37:28 f dash 2 is asked,
+37:29 then, to differentiate,
+37:30 then, to be removed,
+37:31 f dash x is to be removed.
+37:44 I have read all the answers today,
+37:48 you can revise them,
+37:50 the first time I read them,
+37:52 I am telling them.
+37:55 I have read them.
+37:57 f x equal to,
+37:59 root x plus,
+38:01 1 by root x,
+38:05 root x plus 1 by root x,
+38:08 a whole square,
+38:10 f x is given,
+38:12 find f dash x and f dash 2,
+38:16 f dash x and f dash 2,
+38:21 f dash 2,
+38:23 then, to find f dash 2,
+38:25 then, to get f dash x,
+38:27 then, to get f dash x,
+38:28 then,
+38:41 1, whose answer is 1?
+38:43 It is wrong.
+38:45 f dash 2,
+38:48 f dash 2,
+38:51 3 by 4,
+38:54 f dash 4,
+39:01 don't differentiate directly,
+39:03 first, apply formula,
+39:04 a plus b whole square,
+39:05 first, apply formula,
+39:06 first, apply formula,
+39:07 you can differentiate directly,
+39:10 first, apply formula,
+39:12 a plus b whole square,
+39:13 what is formula?
+39:14 a square plus b square,
+39:16 that is, 1 by root x square,
+39:18 plus 2 a,
+39:19 that is, 2 into,
+39:20 root x into 1 by root x,
+39:22 that is,
+39:23 you have cut the root x root x,
+39:24 first, apply the question,
+39:26 first, edit it,
+39:28 root x square,
+39:29 x,
+39:30 1 by root x square,
+39:31 1 by x plus 2,
+39:34 you have to differentiate it.
+39:36 Let me write it once,
+39:38 look here,
+39:39 x plus,
+39:40 below,
+39:41 1 by x,
+39:43 that is,
+39:44 x power minus 1,
+39:46 then plus 2,
+39:47 you have to differentiate it.
+39:51 Now,
+39:53 d by d x,
+39:56 f x,
+39:58 here I have to divide x,
+40:00 x plus,
+40:02 d by d x,
+40:03 x to the power minus 1,
+40:05 plus,
+40:06 d by d x,
+40:07 2,
+40:11 t Swiss,
+40:12 thM difference between 3 parts,
+40:14 now,
+40:15 lets have a look of the 3 parts,
+40:17 did you see,
+40:19 if you have understood the purchase and
+40:21 understanding,
+40:23 now by toutes three lines,
+40:25 a discussion,
+40:27 no discussion,
+40:29 can see less and less.
+40:31 This discussion is not separated,
+40:32 that is,
+40:33 the question is to what,
+40:34 it is to keep adjusted.
+40:35 and even if we do not have
+40:35 differences,
+40:37 let me ask this,
+40:38 that,
+40:39 this discussion is not differences,
+40:40 We will do this, we will do this, we will do this.
+40:42 Do the difference.
+40:44 What is the name of the d by d x fx?
+40:46 Fd6.
+40:55 This is Fd6.
+40:58 Let's say x-cut difference.
+41:00 1.
+41:01 It is a difference of x-cut.
+41:03 Let's see here please once more.
+41:05 First, see 2 cut difference.
+41:07 0.
+41:08 This is the difference between the two.
+41:10 x to the power minus 1, formula number 1.
+41:13 How much is the income?
+41:15 So, let's say minus 1 into x to the power minus 1 minus 1.
+41:19 That is, fd6 is equal to 1 minus x to the power minus 2.
+41:27 This is minus 1, do you understand?
+41:30 This is minus 1, what is the plus?
+41:32 Minus, so your fd6 has answered.
+41:37 Fd6 has 1 minus 1 by x square.
+41:41 This is fd6.
+41:43 If you want fd6, answer here.
+41:46 And if you want fd6, then keep it in this place.
+41:56 If you keep it in this place, this is fd6.
+41:59 This is 1 minus 1 by 2 square.
+42:04 This is fd6, so this is equal to 1 minus 1 by 4.
+42:09 Answer, 3 by 4.
+42:12 The first difference is, I will say this again.
+42:16 As I said, the first one is called permutation combination.
+42:18 Don't make any new question.
+42:20 Don't make any new question from any book.
+42:22 As much as I have read it, it is good to read.
+42:26 See, the last class I had raised, I will raise it.
+42:37 I will say, this is the difference between x plus 2 and the whole cube.
+42:40 We will do the first thing, A plus B whole cube is called permutation.
+42:45 A plus B whole cube is called permutation.
+42:50 A plus B whole cube is called permutation.
+42:52 We have a cube plus B cube plus 3, A square B plus 3A B square.
+43:05 So, we will apply this formula first.
+43:08 And after applying this formula, you will have a question.
+43:12 Divide the X of.
+43:16 What I will show you now?
+43:18 A cube is called X cube plus B cube is called 2 cube plus 3A square is called X square into 2 plus 3 into X into 2 square.
+43:33 So, this is actually the divide of X.
+43:39 Let's make this X cube plus 8 plus 3 into 2, 6X square plus 2X square 4 into 3, 12X.
+43:50 So, first you are not getting the differentiation now.
+43:54 Now you have changed the form of your question.
+43:58 Now, apply the different differentiation.
+44:08 Let's see.
+44:39 See, the differentiation is not forgotten.
+44:44 So, first you have to take the D by DX, which is X cube plus D by DX 8 plus D by DX 6X square plus D by DX 12X.
+44:59 So, the difference of X cube is first formula, 3X square, 8th difference.
+45:09 So, the differentiation of 6X square should be the same.
+45:13 First, 6 will be out.
+45:15 And then, 12 will be out of DX 12X.
+45:22 So, this is the 3X square plus zero.
+45:28 So, this is the difference of X cube plus 12 into 2X.
+45:38 Now, you should direct this.
+45:41 So, 3X square plus 12X plus 12X.
+45:48 This answer.
+45:53 Now, the answer is,
+46:07 Well, I gave a new name to this question.
+46:11 FX was given, and you didn't get the D by DX.
+46:15 You got F dash X.
+46:17 F dash X means, you have to differentiate it once.
+46:21 So, this question is given, and you can see it.
+46:25 You can write a question, it will be easy, but you have to get the D by DX.
+46:29 Because, you have to ask the question, it is a little different.
+46:33 Write a question.
+46:37 Find the gradient of the curve.
+46:40 You will get the new name, you will get some people who don't know it.
+46:44 Find the gradient of the curve.
+46:48 Find the gradient of the curve.
+46:54 See you are VE.
+46:59 Find the gradient of the curve.
+47:02 Y is equal to 2X cube minus 3X square minus 12X plus 8.
+47:13 Find the gradient of the curve.
+47:17 This is a core sentence.
+47:19 Find the gradient of the curve.
+47:22 At the point X equal to 0.
+47:29 At the point X equal to 0.
+47:31 So, you know, in an exam,
+47:34 you will get the K-valiabola.
+47:36 Find the gradient of the curve.
+47:39 This is the point X equal to 0.
+47:48 Write in Hindi.
+47:50 Now,
+47:53 5 is equal to 2X cube minus 3X square minus 12X plus 8.
+48:06 Find the gradient of the curve.
+48:16 Find the gradient of the curve.
+48:23 Find the gradient of the curve.
+48:31 Now, this is the new name.
+48:34 But I will tell you,
+48:36 the gradient is called DY by DX.
+48:41 And what is the difference between the DY by DX?
+48:46 So, if you have given the DY is equal to 2X cube minus 3X square minus 12X plus 8.
+48:58 Now, when you have given the DY by DX,
+49:05 you have to make a difference between the DY by DX and the DY by DX.
+49:10 That is to X cube minus 3X square minus 12X plus 8.
+49:18 You have to make a difference between the DY by DX and the DY by DX.
+49:20 Find the gradient of the curve.
+49:22 Find the gradient of the curve.
+49:25 If you write X equal to 0, then you will have to make a difference between the DY by DX and the DY by DX.
+49:47 Find the gradient of the curve.
+49:57 Find the gradient of the curve.
+50:05 Find the gradient of the curve.
+50:13 Find the gradient of the curve.
+50:23 Find the gradient of the curve.
+50:31 Find the gradient of the curve.
+50:39 Find the gradient of the curve.
+50:49 Find the gradient of the curve.
+50:57 Find the gradient of the curve.
+51:07 Find the gradient of the curve.
+51:17 Find the gradient of the curve.
+51:25 Find the gradient of the curve.
+51:33 Find the gradient of the curve.
+51:43 Find the gradient of the curve.
+51:53 Find the gradient of the curve.
+52:03 Find the gradient of the curve.
+52:13 Find the gradient of the curve.
+52:23 Find the gradient of the curve.
+52:33 Find the gradient of the curve.
+52:37 Find the gradient of the curve.
+52:47 Find the gradient of the curve.
+53:07 Find the gradient of the curve.
+53:17 Find the gradient of the curve.
+53:25 Find the gradient of the curve.
+53:35 Find the gradient of the curve.
+53:45 Find the gradient of the curve.
+53:55 Find the gradient of the curve.
+54:05 Find the gradient of the curve.
+54:13 Find the gradient of the curve.
+54:23 Find the gradient of the curve.
+54:33 Find the gradient of the curve.
+54:43 Find the gradient of the curve.
+54:53 Find the gradient of the curve.
+55:03 Find the gradient of the curve.
+55:13 Find the gradient of the curve.
+55:23 Find the gradient of the curve.
+55:33 Find the gradient of the curve.
+55:53 Find the gradient of the curve.
+56:03 Find the gradient of the curve.
+56:13 Find the gradient of the curve.
+56:23 Find the gradient of the curve.
+56:33 Find the gradient of the curve.
+56:43 Find the gradient of the curve.
+56:53 Find the gradient of the curve.
+57:03 Find the gradient of the curve.
+57:13 Find the gradient of the curve.
+57:23 Find the gradient of the curve.
+57:33 Find the gradient of the curve.
+57:43 Find the gradient of the curve.
+57:53 Find the gradient of the curve.
+58:03 Find the gradient of the curve.
+58:13 Find the gradient of the curve.
+58:23 Find the gradient of the curve.
+58:33 Find the gradient of the curve.
+58:43 Find the gradient of the curve.
+58:53 Find the gradient of the curve.
+59:03 Find the gradient of the curve.
+59:13 Find the gradient of the curve.
+59:23 Find the gradient of the curve.
+59:33 Find the gradient of the curve.
+59:43 Find the gradient of the curve.
+59:53 Find the gradient of the curve.
+60:03 Find the gradient of the curve.
+60:13 Find the gradient of the curve.
+60:17 Find the gradient of the curve.
+60:27 Find the gradient of the curve.
+60:37 Find the gradient of the curve.
+60:47 Find the gradient of the curve.
+60:57 Find the gradient of the curve.
+61:27 Find the gradient of the curve.
+61:37 Find the gradient of the curve.
+61:47 Find the gradient of the curve.
+61:57 Find the gradient of the curve.
+62:07 Find the gradient of the curve.
+62:17 Find the gradient of the curve.
+62:27 Find the gradient of the curve.
+62:37 Find the gradient of the curve.
+62:47 Find the gradient of the curve.
+62:55 Find the gradient of the curve.
+63:05 Find the gradient of the curve.
+63:15 Find the gradient of the curve.
+63:23 Find the gradient of the curve.
+63:33 Find the gradient of the curve.
+63:43 Find the gradient of the curve.
+63:53 Find the gradient of the curve.
+64:03 Find the gradient of the curve.
+64:13 Find the gradient of the curve.
+64:23 Find the gradient of the curve.
+64:33 Find the gradient of the curve.
+64:43 Find the gradient of the curve.
+64:47 Find the gradient of the curve.
+64:57 Find the gradient of the curve.
+65:07 Find the gradient of the curve.
+65:17 Find the gradient of the curve.
+65:27 Find the gradient of the curve.
+65:37 Find the gradient of the curve.
+65:47 Find the gradient of the curve.
+65:57 Find the gradient of the curve.
+66:07 Find the gradient of the curve.
+66:17 Find the gradient of the curve.
+66:27 Find the gradient of the curve.
+66:37 Find the gradient of the curve.
+66:47 Find the gradient of the curve.
+66:57 Find the gradient of the curve.
+67:07 Find the gradient of the curve.
+67:17 Find the gradient of the curve.
+67:25 Find the gradient of the curve.
+67:35 Find the gradient of the curve.
+67:45 Find the gradient of the curve.
+67:55 Find the gradient of the curve.
+68:05 Find the gradient of the curve.
+68:15 Find the gradient of the curve.
+68:25 Find the gradient of the curve.
+68:35 Find the gradient of the curve.
+68:45 Find the gradient of the curve.
+68:55 Find the gradient of the curve.
+69:05 Find the gradient of the curve.
+69:15 Find the gradient of the curve.
+69:25 Find the gradient of the curve.
+69:35 Find the gradient of the curve.
+69:43 Find the gradient of the curve.
+69:53 Find the gradient of the curve.
+70:03 Find the gradient of the curve.
+70:13 Find the gradient of the curve.
+70:23 Find the gradient of the curve.
+70:29 Find the gradient of the curve.
+70:39 Find the gradient of the curve.
+70:49 Find the gradient of the curve.
+70:59 Find the gradient of the curve.
+71:09 Find the gradient of the curve.
+71:19 Find the gradient of the curve.
+71:29 Find the gradient of the curve.
+71:39 Find the gradient of the curve.
+71:49 Find the gradient of the curve.
+71:59 Find the gradient of the curve.
+72:09 Find the gradient of the curve.
+72:19 Find the gradient of the curve.
+72:29 Find the gradient of the curve.
+72:39 Find the gradient of the curve.
+72:49 Find the gradient of the curve.
+72:59 Find the gradient of the curve.
+73:09 Find the gradient of the curve.
+73:19 Find the gradient of the curve.
+73:29 Find the gradient of the curve.
+73:39 Find the gradient of the curve.
+73:49 Find the gradient of the curve.
+73:59 Find the gradient of the curve.
+74:09 Find the gradient of the curve.
+74:19 Find the gradient of the curve.
+74:29 Find the gradient of the curve.
+74:39 Find the gradient of the curve.
+74:49 Find the gradient of the curve.
+74:59 Find the gradient of the curve.
+75:09 Find the gradient of the curve.
+75:19 Find the gradient of the curve.
+75:29 Find the gradient of the curve.
+75:39 Find the gradient of the curve.
+75:49 Find the gradient of the curve.
+75:59 Find the gradient of the curve.
+76:09 Find the gradient of the curve.
+76:19 Find the gradient of the curve.
+76:29 Find the gradient of the curve.
+76:39 Find the gradient of the curve.
+76:49 Find the gradient of the curve.
+76:59 Find the gradient of the curve.
+77:09 Find the gradient of the curve.
+77:19 Find the gradient of the curve.
+77:29 Find the gradient of the curve.
+77:39 Find the gradient of the curve.
+77:49 Find the gradient of the curve.
+77:59 Find the gradient of the curve.
+78:09 Find the gradient of the curve.
+78:19 Find the gradient of the curve.
+78:29 Find the gradient of the curve.
+78:39 Find the gradient of the curve.
+78:49 Find the gradient of the curve.
+78:59 Find the gradient of the curve.
+79:09 Find the gradient of the curve.
+79:19 Find the gradient of the curve.
+79:29 Find the gradient of the curve.
+79:39 Find the gradient of the curve.
+79:49 Find the gradient of the curve.
+79:59 Find the gradient of the curve.
+80:09 Find the gradient of the curve.
+80:19 Find the gradient of the curve.
+80:29 Find the gradient of the curve.
+80:39 Find the gradient of the curve.
+80:49 Find the gradient of the curve.
+80:59 Find the gradient of the curve.
+81:09 Find the gradient of the curve.
+81:17 Find the gradient of the curve.
+81:27 Find the gradient of the curve.
+81:37 Find the gradient of the curve.
+81:47 Find the gradient of the curve.
+81:57 Find the gradient of the curve.
+82:07 Find the gradient of the curve.
+82:17 Find the gradient of the curve.
+82:27 Find the gradient of the curve.
+82:37 Find the gradient of the curve.
+82:47 Find the gradient of the curve.
+82:57 Find the gradient of the curve.
+83:07 Find the gradient of the curve.
+83:17 Find the gradient of the curve.
+83:27 Find the gradient of the curve.
+83:37 Find the gradient of the curve.
+83:47 Find the gradient of the curve.
+83:57 Find the gradient of the curve.
+84:07 Find the gradient of the curve.
+84:17 Find the gradient of the curve.
+84:27 Find the gradient of the curve.
+84:37 Find the gradient of the curve.
+84:47 Find the gradient of the curve.
+84:57 Find the gradient of the curve.
+85:07 Find the gradient of the curve.
+85:17 Find the gradient of the curve.
+85:27 Find the gradient of the curve.
+85:37 Find the gradient of the curve.
+85:41 Find the gradient of the curve.
+85:51 Find the gradient of the curve.
+86:01 Find the gradient of the curve.
+86:11 Find the gradient of the curve.
+86:21 Find the gradient of the curve.
+86:25 Find the gradient of the curve.
+86:35 Find the gradient of the curve.
+86:45 Find the gradient of the curve.
+86:55 Find the gradient of the curve.
+87:05 Find the gradient of the curve.
+87:15 Find the gradient of the curve.
+87:25 Find the gradient of the curve.
+87:35 Find the gradient of the curve.
+87:45 Find the gradient of the curve.
+87:55 Find the gradient of the curve.
+88:03 Find the gradient of the curve.
+88:13 Find the gradient of the curve.
+88:23 Find the gradient of the curve.
+88:33 Find the gradient of the curve.
+88:43 Find the gradient of the curve.
+88:47 Find the gradient of the curve.
+88:57 Find the gradient of the curve.
+89:07 Find the gradient of the curve.
+89:17 Find the gradient of the curve.
+89:27 Find the gradient of the curve.
+89:37 Find the gradient of the curve.
+89:47 Find the gradient of the curve.
+89:55 Find the gradient of the curve.
+90:05 Find the gradient of the curve.
+90:13 Find the gradient of the curve.
+90:23 Find the gradient of the curve.
+90:33 Find the gradient of the curve.
+90:43 Find the gradient of the curve.
+90:53 Find the gradient of the curve.
+91:03 Find the gradient of the curve.
+91:13 Find the gradient of the curve.
+91:23 Find the gradient of the curve.
+91:33 Find the gradient of the curve.
+91:43 Find the gradient of the curve.
+91:53 Find the gradient of the curve.
+92:03 Find the gradient of the curve.
+92:13 Find the gradient of the curve.
+92:23 Find the gradient of the curve.
+92:33 Find the gradient of the curve.
+92:43 Find the gradient of the curve.
+92:53 Find the gradient of the curve.
+93:03 Find the gradient of the curve.
+93:13 Find the gradient of the curve.
+93:23 Find the gradient of the curve.
+93:33 Find the gradient of the curve.
+93:43 Find the gradient of the curve.
+93:53 Find the gradient of the curve.
+94:03 Find the gradient of the curve.
+94:13 Find the gradient of the curve.
+94:23 Find the gradient of the curve.
+94:33 Find the gradient of the curve.
+94:43 Find the gradient of the curve.
+94:53 Find the gradient of the curve.
+95:03 Find the gradient of the curve.
+95:13 Find the gradient of the curve.
+95:23 Find the gradient of the curve.
+95:33 Find the gradient of the curve.
+95:43 Find the gradient of the curve.
+95:53 Find the gradient of the curve.
+96:03 Find the gradient of the curve.
+96:13 Find the gradient of the curve.
+96:23 Find the gradient of the curve.
+96:33 Find the gradient of the curve.
+96:43 Find the gradient of the curve.
+96:53 Find the gradient of the curve.
+97:03 Find the gradient of the curve.
+97:13 Find the gradient of the curve.
+97:23 Find the gradient of the curve.
+97:33 Find the gradient of the curve.
+97:41 Find the gradient of the curve.
+97:51 Find the gradient of the curve.
+98:01 Find the gradient of the curve.
+98:11 Find the gradient of the curve.
+98:21 Find the gradient of the curve.
+98:31 Find the gradient of the curve.
+98:41 Find the gradient of the curve.
+98:51 Find the gradient of the curve.
+99:01 Find the gradient of the curve.
+99:11 Find the gradient of the curve.
+99:21 Find the gradient of the curve.
+99:31 Find the gradient of the curve.
+99:41 Find the gradient of the curve.
+99:51 Find the gradient of the curve.
+100:01 Find the gradient of the curve.
+100:11 Find the gradient of the curve.
+100:21 Find the gradient of the curve.
+100:31 Find the gradient of the curve.
+100:41 Find the gradient of the curve.
+100:51 Find the gradient of the curve.
+101:01 Find the gradient of the curve.
+101:11 Find the gradient of the curve.
+101:21 Find the gradient of the curve.
+101:31 Find the gradient of the curve.
+101:41 Find the gradient of the curve.
+101:51 Find the gradient of the curve.
+102:01 Find the gradient of the curve.
+102:11 Find the gradient of the curve.
+102:19 Find the gradient of the curve.
+102:29 Find the gradient of the curve.
+102:39 Find the gradient of the curve.
+102:49 Find the gradient of the curve.
+102:59 Find the gradient of the curve.
+103:09 Find the gradient of the curve.
+103:19 Find the gradient of the curve.
+103:29 Find the gradient of the curve.
+103:39 Find the gradient of the curve.
+103:47 Find the gradient of the curve.
+103:57 Find the gradient of the curve.
+104:07 Find the gradient of the curve.
+104:17 Find the gradient of the curve.
+104:27 Find the gradient of the curve.
+104:37 Find the gradient of the curve.
+104:47 Find the gradient of the curve.
+104:57 Find the gradient of the curve.
+105:07 Find the gradient of the curve.
+105:17 Find the gradient of the curve.
+105:27 Find the gradient of the curve.
+105:37 Find the gradient of the curve.
+105:47 Find the gradient of the curve.
+105:57 Find the gradient of the curve.
+106:17 Find the gradient of the curve.
+106:27 Find the gradient of the curve.
+106:37 Find the gradient of the curve.
+106:47 Find the gradient of the curve.
+106:57 Find the gradient of the curve.
+107:07 Find the gradient of the curve.
+107:17 Find the gradient of the curve.
+107:27 Find the gradient of the curve.
+107:37 Find the gradient of the curve.
+107:45 Find the gradient of the curve.
+107:55 Find the gradient of the curve.
+108:05 Find the gradient of the curve.
+108:09 Find the gradient of the curve.
+108:19 Find the gradient of the curve.
+108:29 Find the gradient of the curve.
+108:39 Find the gradient of the curve.
+108:49 Find the gradient of the curve.
+108:59 Find the gradient of the curve.
+109:09 Find the gradient of the curve.
+109:13 Find the gradient of the curve.
+109:23 Find the gradient of the curve.
+109:33 Find the gradient of the curve.
+109:43 Find the gradient of the curve.
+109:53 Find the gradient of the curve.
+110:03 Find the gradient of the curve.
+110:13 Find the gradient of the curve.
+110:23 Find the gradient of the curve.
+110:33 Find the gradient of the curve.
+110:43 Find the gradient of the curve.
+110:53 Find the gradient of the curve.
+111:03 Find the gradient of the curve.
+111:13 Find the gradient of the curve.
+111:23 Find the gradient of the curve.
+111:33 Find the gradient of the curve.
+111:43 Find the gradient of the curve.
+111:53 Find the gradient of the curve.
+112:03 Find the gradient of the curve.
+112:13 Find the gradient of the curve.
+112:23 Find the gradient of the curve.
+112:33 Find the gradient of the curve.
+112:43 Find the gradient of the curve.
+112:53 Find the gradient of the curve.
+113:03 Find the gradient of the curve.
+113:23 Find the gradient of the curve.
+113:33 Find the gradient of the curve.
+113:43 Find the gradient of the curve.
+113:53 Find the gradient of the curve.
+114:03 Find the gradient of the curve.
+114:11 Find the gradient of the curve.
+114:21 Find the gradient of the curve.
+114:41 Find the gradient of the curve.
+114:51 Find the gradient of the curve.
+115:01 Find the gradient of the curve.
+115:09 Find the gradient of the curve.
+115:19 Find the gradient of the curve.
+115:29 Find the gradient of the curve.
+115:39 Find the gradient of the curve.
+115:49 Find the gradient of the curve.
+115:59 Find the gradient of the curve.
+116:09 Find the gradient of the curve.
+116:19 Find the gradient of the curve.
+116:29 Find the gradient of the curve.
+116:39 Find the gradient of the curve.
+116:49 Find the gradient of the curve.
+116:59 Find the gradient of the curve.
+117:09 Find the gradient of the curve.
+117:19 Find the gradient of the curve.
+117:29 Find the gradient of the curve.
+117:39 Find the gradient of the curve.
+117:49 Find the gradient of the curve.
+117:59 Find the gradient of the curve.
+118:09 Find the gradient of the curve.
+118:17 Find the gradient of the curve.
+118:27 Find the gradient of the curve.
+118:37 Find the gradient of the curve.
+118:47 Find the gradient of the curve.
+118:57 Find the gradient of the curve.
+119:07 Find the gradient of the curve.
+119:17 Find the gradient of the curve.
+119:27 Find the gradient of the curve.
+119:37 Find the gradient of the curve.
+119:47 Find the gradient of the curve.
+119:57 Find the gradient of the curve.
+120:05 Find the gradient of the curve.
+120:15 Find the gradient of the curve.

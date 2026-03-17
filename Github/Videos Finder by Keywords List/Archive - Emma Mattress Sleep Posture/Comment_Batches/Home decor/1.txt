@@ -1,0 +1,520 @@
+{
+  "video_analyses": [
+    {
+      "video_id": "8PKOscFnr58",
+      "comments_count": 108,
+      "one_phrase_review": "Viewers loved the aesthetic of the jute craft but struggled significantly with the execution, specifically the balloon collapsing technique.",
+      "repetitive_questions": [
+        "What type of thread/rope did you use?",
+        "What glue did you apply?",
+        "Where did you buy the artificial leaves?",
+        "How to remove the glue residue?",
+        "What is the zinc rod used for?"
+      ],
+      "pain_points": [
+        "The balloon collapses/shrinks before the glue dries.",
+        "The thread sticks to the balloon and ruins the shape.",
+        "Video quality is blurry.",
+        "Glue residue left on the final product."
+      ],
+      "exact_quote_examples": [
+        "I tried your idea but when it dried it had collapsed...",
+        "Mera to baloon ki phat gya",
+        "what u had appaly on rope with balloon to make it hard",
+        "Ossm but please improve your video quality"
+      ],
+      "other_insights": "Users are requesting online classes and alternative glue options (super glue vs fevicol)."
+    },
+    {
+      "video_id": "a4LytE4v9wM",
+      "comments_count": 168,
+      "one_phrase_review": "Audience appreciates the zero-cost organization hacks but is highly concerned about cardboard attracting pests like cockroaches.",
+      "repetitive_questions": [
+        "How to wash/clean the vinyl-wrapped items?",
+        "How to clean oil stains on wooden stands?",
+        "How to keep white countertops clean?",
+        "Where did you get the egg holder?"
+      ],
+      "pain_points": [
+        "Cardboard boxes attract cockroaches and silverfish.",
+        "Tin cans rust over time.",
+        "Difficulty cleaning DIY organizers wrapped in paper/vinyl.",
+        "Durability of paper bags for storage."
+      ],
+      "exact_quote_examples": [
+        "Your ideas are very good. But cardboard boxes increase cockroaches a lot.",
+        "How to wash vinyl sheet lids i love that idea but a doubt",
+        "Tin cans, when used to store daily kitchen utensils like knives and belan are sure to rust",
+        "pls make more videos on the big paper bags"
+      ],
+      "other_insights": "Strong demand for 'daily routine' videos and solutions for small/rental kitchens."
+    },
+    {
+      "video_id": "5UrsGVt1e-U",
+      "comments_count": 226,
+      "one_phrase_review": "A polarizing tour where viewers are mesmerized by the architecture but deeply critical of the wealth disparity and historical context.",
+      "repetitive_questions": [
+        "Can people book the residence for weddings?",
+        "How many staff/cleaners are required to maintain this?",
+        "Why does she wear a mangalsutra?",
+        "Is this open to the public?"
+      ],
+      "pain_points": [
+        "Wealth inequality (poverty vs. palace).",
+        "Maintenance issues (exterior needs power washing).",
+        "The house feels lonely/empty.",
+        "Use of the term 'Mythology' for Hindu history."
+      ],
+      "exact_quote_examples": [
+        "Inequality in its finest when a poverty in India in its highest",
+        "Exterior woooww no words interior i din feel much",
+        "It’s almost too magnificent to even comprehend.",
+        "why u said indian methology like western people"
+      ],
+      "other_insights": "High engagement on the host's elegance and voice. Many comparisons to actress Vidya Balan."
+    },
+    {
+      "video_id": "wmt_fkPp9As",
+      "comments_count": 146,
+      "one_phrase_review": "Viewers admire the neat, non-modular organization but are desperate for product links and have safety concerns about appliance placement.",
+      "repetitive_questions": [
+        "Where did you buy the 3-tier steel rack?",
+        "Please share the link for the colorful drawers.",
+        "What is the kitchen size?",
+        "Where did you get the spice jars?"
+      ],
+      "pain_points": [
+        "Language barrier (requests for Hindi/English subtitles).",
+        "Safety hazard of placing gas stove near inverter/microwave.",
+        "Lack of product links in description.",
+        "Difficulty maintaining white countertops."
+      ],
+      "exact_quote_examples": [
+        "Madam inverter and gas oka place lo undakudadhu",
+        "Pls share link for the spice rack and spice bottle link",
+        "Please include subtitles in English also",
+        "Avoid keeping anything so closer to refrigerator.."
+      ],
+      "other_insights": "High demand for 'Fridge Organization' and 'Home Tour' videos."
+    },
+    {
+      "video_id": "KS6G-9-pj7Y",
+      "comments_count": 158,
+      "one_phrase_review": "Heartwarming makeover that viewers loved for its emotional value, though some questioned the practicality of the furniture layout.",
+      "repetitive_questions": [
+        "Where did you get the floor mat/wallpaper?",
+        "How will you open the wardrobe (blocked by bed)?",
+        "What paint did you use?",
+        "Total cost of the makeover?"
+      ],
+      "pain_points": [
+        "Wardrobe door is blocked by the charpai/bed.",
+        "Ceiling was left untreated/ugly.",
+        "Too many artificial plants.",
+        "Dust accumulation on open storage."
+      ],
+      "exact_quote_examples": [
+        "Very beautiful...but how they'll open the beuro?",
+        "You just destroyed the vintage look of the trunks.",
+        "Most favourite video of the channel....connects me to the value of preserving things",
+        "what about roof makeover?"
+      ],
+      "other_insights": "Strong emotional connection due to the 'Grandfather's room' theme. Viewers loved the restoration of old items."
+    },
+    {
+      "video_id": "GyqDCwbYvvk",
+      "comments_count": 128,
+      "one_phrase_review": "Viewers are impressed by the 3D painting skill but frustrated by the lack of tutorials on color mixing and measurements.",
+      "repetitive_questions": [
+        "What are the color names/codes?",
+        "Which paint company/brand?",
+        "What is the price per square foot?",
+        "What is your contact number?"
+      ],
+      "pain_points": [
+        "Lack of explanation on measurements.",
+        "Video editing (showing digital design vs real execution).",
+        "No contact details provided for hiring.",
+        "Unclear instructions on color mixing."
+      ],
+      "exact_quote_examples": [
+        "Kindly mention paint name by name",
+        "I tried but the size is not like the box",
+        "Please show the real wall at the end, not the design on desktop",
+        "Bhai colour ka number bota do"
+      ],
+      "other_insights": "High demand for hiring the creator for personal projects."
+    },
+    {
+      "video_id": "LDQ8hu6g_y4",
+      "comments_count": 164,
+      "one_phrase_review": "Audience adores the traditional courtyard design but worries about practical issues like rain, security, and dust.",
+      "repetitive_questions": [
+        "What is the total construction cost?",
+        "What is the plot size?",
+        "How is the courtyard protected from rain?",
+        "Can I get the floor plan/blueprint?"
+      ],
+      "pain_points": [
+        "Rain water entering the open courtyard.",
+        "Security concerns (thieves entering through open roof).",
+        "Dust and maintenance.",
+        "Safety of the swing near the courtyard drop."
+      ],
+      "exact_quote_examples": [
+        "Courtyard how u protected from rain",
+        "Thieves can anytime break that skylight glass",
+        "What was the cost of the civil work, including the woodwork?",
+        "Finally, a house that looks like a house, not a hotel or a resort."
+      ],
+      "other_insights": "Strong nostalgia for 'village style' homes. Viewers appreciate the 'Indian' aesthetic over western styles."
+    },
+    {
+      "video_id": "EF6c4--aCLA",
+      "comments_count": 182,
+      "one_phrase_review": "A highly praised architectural masterpiece, though some viewers felt the 'Dravidian' label was inaccurate or divisive.",
+      "repetitive_questions": [
+        "What is the total cost/budget?",
+        "Where is the kitchen?",
+        "Contact details for the glass artist (S. Appiavoo)?",
+        "What is the plot size?"
+      ],
+      "pain_points": [
+        "Lack of safety grills on windows.",
+        "Maintenance of large glass windows and wood.",
+        "Use of the term 'Dravidian' architecture (debate on terminology).",
+        "No ACs visible (concern about heat)."
+      ],
+      "exact_quote_examples": [
+        "Are we safe without iron grills in our homes now ?",
+        "There is no Dravidian in Tamil land.please mention it as Tamil architecture.",
+        "did u all notice there are no A.C 's in this lovely home",
+        "Pls pls share contact details of the great artist S.Appiavoo"
+      ],
+      "other_insights": "The 'peeping window' from the office and the glass paintings were specific high-engagement features."
+    },
+    {
+      "video_id": "6oUH81EIGtc",
+      "comments_count": 66,
+      "one_phrase_review": "Viewers found the Ganpati decorations beautiful and easy but requested specific details on materials used.",
+      "repetitive_questions": [
+        "What type of paper did you use?",
+        "What are the measurements for the circle?",
+        "Where to buy the materials?",
+        "What is the name of the lace used?"
+      ],
+      "pain_points": [
+        "Lack of measurements in the video.",
+        "Unclear material names (e.g., specific paper type).",
+        "Difficulty in replicating the craft without guidance."
+      ],
+      "exact_quote_examples": [
+        "1st one flower card k size bata do yrr",
+        "Mam Which type of paper did you use",
+        "Quantity ke sath our kya kya chaahiy baatai",
+        "Very easy decoration second is the best"
+      ],
+      "other_insights": "Requests for other festival decorations like Janmashtami and Dandiya."
+    },
+    {
+      "video_id": "_uxFkuhpBME",
+      "comments_count": 169,
+      "one_phrase_review": "Viewers were impressed by the unique steel structure and use of light, but mocked the architect calling a 6-story building a 'small little house'.",
+      "repetitive_questions": [
+        "What is the total cost?",
+        "What is the plot size?",
+        "Is there an elevator?",
+        "How to handle heat with a steel structure?"
+      ],
+      "pain_points": [
+        "Calling a massive luxury home 'small'.",
+        "Annoying background music.",
+        "Heat insulation concerns with steel/glass in Mumbai.",
+        "Security concerns due to glass walls."
+      ],
+      "exact_quote_examples": [
+        "Are u serious sir u r saying *THIS SMALL LITTLE HOUSE*",
+        "In mumbai steel deck slab be reason for alot of heat intake",
+        "Background music irritated",
+        "He build this luxurious house because he can not afford apartment."
+      ],
+      "other_insights": "The architect's humility was interpreted by some as out of touch with reality."
+    },
+    {
+      "video_id": "lHQfa-RaET4",
+      "comments_count": 196,
+      "one_phrase_review": "A popular budget makeover, though viewers criticized the use of artificial plants and the ethics of keeping a fish in a small bowl.",
+      "repetitive_questions": [
+        "Where did you get the full-length mirror?",
+        "Which tape did you use for the wall?",
+        "Room size?",
+        "Where is the wardrobe/storage?"
+      ],
+      "pain_points": [
+        "Animal cruelty concerns (Betta fish in small bowl).",
+        "Excessive use of artificial plants (dust collectors).",
+        "Tape damaging wall paint.",
+        "Lack of practical storage for guests."
+      ],
+      "exact_quote_examples": [
+        "I think the poor fish is a living being... deserves a better living than a tiny bowl",
+        "too many plastic plants just makes the whole room looking cheap!",
+        "Doesnt the two way tape damage the wall paint??",
+        "Where did u buy that standing mirror"
+      ],
+      "other_insights": "High interest in the DIY mirror and the specific double-sided tape used."
+    },
+    {
+      "video_id": "q9TsQ8U7T8E",
+      "comments_count": 188,
+      "one_phrase_review": "Viewers loved the relatable, budget-friendly kitchen organization but requested Hindi audio and had safety concerns about the gas stove placement.",
+      "repetitive_questions": [
+        "Link for the white storage drawers?",
+        "Where did you buy the stickers?",
+        "Is the vinyl sheet heat/water resistant?",
+        "What is the kitchen size?"
+      ],
+      "pain_points": [
+        "Language barrier (Requests for Hindi).",
+        "Safety hazard (Gas stove near electric board/plastic).",
+        "Hygiene concerns (Cardboard attracting roaches).",
+        "Loud background music."
+      ],
+      "exact_quote_examples": [
+        "Please include subtitles in English also",
+        "Gas stove k aaspas ye sab nahi rakh sKte",
+        "Music is very irritating aap kya bol rahe ho samjh nhi aa raha",
+        "Can u share the link from where u purchase kitchen cabinet"
+      ],
+      "other_insights": "The 'spatula holder' DIY was a specific favorite among viewers."
+    },
+    {
+      "video_id": "PZ1C5Sgdp2o",
+      "comments_count": 68,
+      "one_phrase_review": "Users found the designs interesting but were extremely annoyed by the robotic AI voiceover and loud music.",
+      "repetitive_questions": [
+        "Where is the refrigerator in these designs?",
+        "Where is the toaster/kettle?",
+        "Can you share the house plan?"
+      ],
+      "pain_points": [
+        "Robotic/AI voiceover is annoying.",
+        "Background music is too loud/scary.",
+        "Designs are unrealistic (missing appliances).",
+        "Blurry pictures."
+      ],
+      "exact_quote_examples": [
+        "why do we need an awful robotic voice telling us the numbers?",
+        "Half are missing a refrigerator.",
+        "That voice made me not watch.",
+        "All the pictures are out of focus"
+      ],
+      "other_insights": "Viewers felt the title 'Small Kitchens' was misleading as some designs were quite large."
+    },
+    {
+      "video_id": "MyuycslnzEc",
+      "comments_count": 52,
+      "one_phrase_review": "A highly appreciated, simple Ganpati decoration video where users mostly expressed gratitude and asked for measurements.",
+      "repetitive_questions": [
+        "Can you give me the measurements?",
+        "Can we use a plank instead of a box?"
+      ],
+      "pain_points": [],
+      "exact_quote_examples": [
+        "Tai box chya jagewar pat thevla tr",
+        "plz can you give me measurements",
+        "Thank you I love it plz pin milel ka"
+      ],
+      "other_insights": "Audience is asking for pinned comments with details."
+    },
+    {
+      "video_id": "FNsCWDip8lg",
+      "comments_count": 218,
+      "one_phrase_review": "Viewers are captivated by the luxury and nature-integration but are skeptical about the practicality and cost for the average Indian.",
+      "repetitive_questions": [
+        "What is the total cost/price?",
+        "What is the plot size?",
+        "Where is this located in Ahmedabad?",
+        "Can I get the floor plan?"
+      ],
+      "pain_points": [
+        "Maintenance of glass and open spaces (dust/heat).",
+        "Security concerns (open architecture).",
+        "Unattainable cost for most people.",
+        "Lack of parking space."
+      ],
+      "exact_quote_examples": [
+        "Glass is not for Indian climate",
+        "Whenever i see such grand houses, I always wonder what the owner does for living",
+        "How to clean glass walls on daily basis?",
+        "What is the estimated price for this house?"
+      ],
+      "other_insights": "Many comments comparing the house to the movie 'Parasite' or 'Twilight' houses."
+    },
+    {
+      "video_id": "_L6jEtMK8No",
+      "comments_count": 139,
+      "one_phrase_review": "A dream 'tiny home' for many, though practical viewers noted the lack of essential utility spaces like laundry and a second bedroom.",
+      "repetitive_questions": [
+        "How much does it cost?",
+        "Can I get the floor plan/blueprint?",
+        "What is the total square footage?"
+      ],
+      "pain_points": [
+        "Only one bedroom (need 2-3).",
+        "No laundry/washer-dryer area.",
+        "No mechanical room (furnace/water heater).",
+        "Small front door."
+      ],
+      "exact_quote_examples": [
+        "No area for washer and dryer, thumps down",
+        "I love the house but I would need 2 bedrooms",
+        "Where is the furnace, water heater, etc.???",
+        "Pls God , give me this house , the way as it is."
+      ],
+      "other_insights": "A large number of comments are prayers/manifestations to own a house like this."
+    },
+    {
+      "video_id": "CcU4at7PuEI",
+      "comments_count": 68,
+      "one_phrase_review": "Viewers treat this as an educational consultation, asking specific technical questions about their own renovation projects.",
+      "repetitive_questions": [
+        "What is the cost per sq ft?",
+        "How to contact you/your team?",
+        "What color combination for wardrobe?",
+        "False ceiling vs. open wiring?"
+      ],
+      "pain_points": [
+        "Sharp corners on furniture (safety).",
+        "Small room sizes (10x10).",
+        "Budget constraints.",
+        "Camera work (not showing full room perspective)."
+      ],
+      "exact_quote_examples": [
+        "ye jo mica ke corner dikh rahe bed mai mai ye humesa dikhte h ya iska koi solution h",
+        "10 feet x 10 feet is very small size for any room.",
+        "Pls use wide angle cameras to show the entire perspective",
+        "window ka grill inside ya outside kaha rakhe"
+      ],
+      "other_insights": "High interest in specific material advice (PVC vs Plywood, Glossy vs Matte)."
+    },
+    {
+      "video_id": "h_oa7s2oXh8",
+      "comments_count": 178,
+      "one_phrase_review": "A budget-friendly makeover that received praise for creativity but criticism for blocking the wardrobe and using too many stickers.",
+      "repetitive_questions": [
+        "How will you open the wardrobe/almirah?",
+        "Where did you get the mirror sticker?",
+        "Does the tape damage the wall paint?",
+        "Room size?"
+      ],
+      "pain_points": [
+        "Wardrobe door blocked by furniture.",
+        "Tape damaging walls upon removal.",
+        "Color combinations (curtains not matching).",
+        "Language (requests for Hindi)."
+      ],
+      "exact_quote_examples": [
+        "It's nice.. But how one can open the iron cupboard? Cot is kept front of that",
+        "Doesnt the two way tape damage the wall paint??",
+        "Didi aap India mein rahte ho English jhadane ki jarurat nahin",
+        "Curtains is not matching"
+      ],
+      "other_insights": "Viewers are very observant of practical flaws like the blocked cupboard."
+    },
+    {
+      "video_id": "xCeFtZUIIxE",
+      "comments_count": 146,
+      "one_phrase_review": "Younger audience enjoying the crafts but annoyed by the excessive sponsored content (Tide).",
+      "repetitive_questions": [
+        "Where is Bharti?",
+        "Can you make a gift box DIY?",
+        "How to make rangoli hacks?"
+      ],
+      "pain_points": [
+        "Too many ads/sponsorships.",
+        "Missing cast members (Bharti).",
+        "Some hacks seen as 'useless' or 'over budget'."
+      ],
+      "exact_quote_examples": [
+        "phale toh anaysa wale sirf beauty products ka add dete the ab tide ka bhi",
+        "Mami ( मामी ) or mummy ? Pin comment mein kya likhe ho ?",
+        "Over budget",
+        "Please make a video on diy gift box"
+      ],
+      "other_insights": "Strong fan base for specific cast members (Jeetu, Bharti)."
+    },
+    {
+      "video_id": "s4OQP_iXOrw",
+      "comments_count": 105,
+      "one_phrase_review": "Highly informative video on trends, though some viewers argue that trends change too fast to keep up with.",
+      "repetitive_questions": [
+        "What is the best ceiling height?",
+        "Which tiles for kitchen counter?",
+        "How to contact for services?",
+        "Glossy vs Matte finish?"
+      ],
+      "pain_points": [
+        "Trends becoming outdated quickly (waste of money).",
+        "Maintenance of matte finishes.",
+        "Budget constraints for frequent renovations.",
+        "Speaker talking too fast."
+      ],
+      "exact_quote_examples": [
+        "Bhai trend to har saal naya aata rehta hai , aise mein kya har saal badlawana theek rahega ?",
+        "Matt tiles bathroom me use krne pr jaldi rough ho jate hain",
+        "False ceiling kab karana hai??",
+        "U talk very fast ! Sometimes it can become too overwhelming!"
+      ],
+      "other_insights": "Viewers appreciate the 'Old is Gold' sentiment regarding simple, durable designs."
+    },
+    {
+      "video_id": "RsT3SHHOP4E",
+      "comments_count": 118,
+      "one_phrase_review": "A trendy 'Boho' makeover that viewers loved aesthetically but criticized for lack of functionality and pet safety.",
+      "repetitive_questions": [
+        "Where did you get the pallet bed?",
+        "Where is the closet/wardrobe?",
+        "Where did you get the tapestry?",
+        "Are the plants real?"
+      ],
+      "pain_points": [
+        "Pallet beds causing back pain/uncomfortable.",
+        "Pretty Litter being harmful to cats.",
+        "Lack of storage/closet space.",
+        "Dust from artificial plants."
+      ],
+      "exact_quote_examples": [
+        "please do NOT use pretty litter. it is harmful to your cat",
+        "Gap between 2 pallet boards ????? not a good idea . It's going to be too uncomfortable",
+        "No closet which is disappointing!",
+        "all fake plants does't make it boho at all."
+      ],
+      "other_insights": "Strong community warnings about the cat litter brand used."
+    },
+    {
+      "video_id": "xi2gIbIxsu8",
+      "comments_count": 114,
+      "one_phrase_review": "Extremely positive reception for renter-friendly hacks, with specific praise for the battery-bulb trick, though some safety concerns were raised.",
+      "repetitive_questions": [
+        "Where to get the battery light bulb?",
+        "How to remove candle wax from cloth?",
+        "Where to buy the window decals?",
+        "Can you use higher wattage bulbs?"
+      ],
+      "pain_points": [
+        "Painting electrical outlets (fire hazard).",
+        "Removing peel-and-stick residue.",
+        "Overloading light sockets.",
+        "Landlord permission issues."
+      ],
+      "exact_quote_examples": [
+        "Do not paint the actual outlet itself... otherwise it can be a fire hazard.",
+        "Omg, thank you. I had no idea battery-powered light bulbs were a thing.",
+        "Peel n stick wallpaper buckles and wrinkles over time",
+        "Trying to put higher wattage in your outdoor light fixtures advise is incorrect."
+      ],
+      "other_insights": "The 'battery powered light bulb' hack was the standout takeaway for most viewers."
+    }
+  ]
+}

@@ -1,0 +1,1351 @@
+0:00 If you have a month, then you will compute total tax in the next month.
+0:03 I will join you here for a little space.
+0:05 If no, if no, then next month you will have a day luck.
+0:09 Each income is less than 1,150,000.
+0:13 Does it cost 1,50,000?
+0:16 It is less than 1,50,000.
+0:19 If yes, if yes, then 10% of the amount is above 1.
+0:24 I will do it here.
+0:25 Taxi is equal to income i minus 1.1 into 0.1.
+0:38 The amount above 1.1 is above 10% of the amount.
+0:44 If no, no means that the day luck is less than 1.
+0:48 If we have another day luck, then each income is less than 1.
+1:00 I will adjust here.
+1:02 The total income is less than 1,250,000.
+1:06 The amount above 20% is above 1.
+1:11 I minus 1.1 minus 1.1 into 0.2.
+1:21 The value of the tax is calculated here.
+1:26 The value of the tax is calculated here.
+1:29 The value of the tax is above 20% is above 20% of the amount.
+1:32 I calculate the value of the tax.
+1:35 I will go to the market and go to the market.
+1:38 The tax will be above 25,000.
+1:48 The amount above 25,000 is above 20% of the amount.
+1:50 The income minus 2.50 is above 20% of the amount.
+2:00 The total tax is calculated here.
+2:04 I have completed the tax calculation.
+2:06 I will calculate the income by any route.
+2:12 I am not making the search.
+2:14 I have completed the search by any route.
+2:16 You take the first step.
+2:18 Take the steps here and make it.
+2:22 Take the whole piece of the piece here.
+2:26 Take the figure here and calculate the tax.
+2:30 I will calculate the tax.
+2:32 I will calculate the tax.
+2:34 I will calculate the income by any route.
+2:38 I will go ahead.
+2:40 I will go ahead.
+2:42 I am giving an indicator.
+2:46 I am adding a connector here.
+2:48 I am adding a connector here.
+2:52 I will add a connector here.
+2:56 I will add all the connectors.
+3:06 I will add a connector here.
+3:14 So, we have to calculate the condition of the charge.
+3:21 So, the condition of the charge is above 10 lakhs.
+3:26 So, I will ask you again, what is the income?
+3:30 Here, the exceeding rate is more than 10 lakhs.
+3:36 Then I will ask you again, what is the income is more than 10 lakhs?
+3:39 If it is the charge, then I will take the charge in S.
+3:44 It is not available before S.
+3:46 So, I will write here, I will take the charge in S.
+3:49 So, what will be the charge, the tax can be divided by T into point 1.
+3:56 This is the amount of charge, if it is not there, then it is 0.
+4:02 Then, then it is 0.
+4:04 Then, there is the charge, it is 0.
+4:06 If the charge is above 10 lakhs, then it is 0.
+4:11 So, what is the charge, if the charge is above 10 lakhs, then it is 0.
+4:18 So, it is not available now, now I am taking the charge in S.
+4:24 So, what I have to do here, I have to calculate the education system.
+4:29 So, I will put the common step in the education system.
+4:33 The education system is equal to 2% of total tax.
+4:37 So, the tax is equal to 2% of charge.
+4:42 It is 0.02.
+4:45 It is 0.02.
+4:47 The education system is equal to 2% of total tax.
+4:50 So, the total tax is equal to 2% of charge.
+4:53 The education system is calculated here.
+4:55 Now, what is the income tax?
+4:57 Now, I will take the income tax.
+4:59 I will take the income tax.
+5:02 The income tax will be here.
+5:04 The income tax is equal to tax plus charge plus education system.
+5:09 Education system is calculated here.
+5:12 So, in the other step, I will calculate the income here.
+5:15 First, I calculated the income, then I will calculate the income of the income.
+5:21 Now, the computer has calculated the income.
+5:24 Now, I will take the print.
+5:28 The print is in income tax, charge, and education.
+5:34 These are the three prints.
+5:36 I will put the last card.
+5:38 I will not calculate the income.
+5:40 I will stop here.
+5:42 I will also calculate.
+5:44 You see.
+5:48 Now, I will calculate the income.
+5:51 Now, I will calculate the income.
+5:53 Now, I will calculate the income.
+5:55 I will calculate the right tax, but now, I will calculate the income.
+6:02 Now, I will calculate the income.
+6:05 I have modeling data.
+6:08 I will calculate the income.
+6:10 1979.
+6:12 We will calculate the income.
+6:13 I'll say 8 as grieving property.
+6:18 I feel that we need this.
+6:20 Now, I will calculate.
+7:52 But the people who made it like this, they were not confident about it.
+7:58 So, the people who made it correctly, very good.
+8:00 So, the one who has seen it, and who has seen it, where will you see it?
+8:04 If you have any problem with the specific, then let us talk about the class.
+8:07 Okay, you will get the next class.
+8:09 Let us go to the next question.
+8:22 Okay.
+8:32 Okay.
+8:40 Okay.
+8:50 Okay.
+8:58 Okay.
+9:08 Okay.
+9:16 Okay.
+9:26 Okay.
+9:36 Okay.
+9:46 Okay.
+9:56 Okay.
+10:18 Okay.
+10:28 Okay.
+10:36 Okay.
+10:46 Okay.
+10:54 Okay.
+11:04 Okay.
+11:12 Okay.
+11:22 Okay.
+11:32 Okay.
+11:42 Okay.
+11:52 Okay.
+12:02 Okay.
+12:10 Okay.
+12:20 Okay.
+12:30 Okay.
+12:40 Okay.
+12:50 Okay.
+13:00 Okay.
+13:08 Okay.
+13:18 Okay.
+13:28 Okay.
+13:38 Okay.
+13:48 Okay.
+13:58 Okay.
+14:08 Okay.
+14:18 Okay.
+14:26 Okay.
+14:32 Okay.
+14:42 Okay.
+14:52 Okay.
+15:02 Okay.
+15:12 Okay.
+15:32 Okay.
+15:42 Okay.
+15:52 Okay.
+16:02 Okay.
+16:12 Okay.
+16:22 Okay.
+16:32 Okay.
+16:42 Okay.
+16:50 Okay.
+17:00 Okay.
+17:10 Okay.
+17:20 Okay.
+17:24 Okay.
+17:28 Okay.
+17:38 Okay.
+17:48 Okay.
+17:52 Okay.
+17:56 Okay.
+18:06 Okay.
+18:16 Okay.
+18:26 Okay.
+18:36 Okay.
+18:46 Okay.
+18:56 Okay.
+19:16 Okay.
+19:26 Okay.
+19:36 Okay.
+19:40 Okay.
+19:44 Okay.
+19:54 Okay.
+20:04 Okay.
+20:08 Okay.
+20:18 Okay.
+20:28 Okay.
+20:38 Okay.
+20:48 Okay.
+20:52 Okay.
+21:02 Okay.
+21:12 Okay.
+21:16 Okay.
+21:20 Okay.
+21:30 Okay.
+21:40 Okay.
+21:44 Okay.
+21:48 Okay.
+22:10 Okay.
+22:14 Okay.
+22:24 Okay.
+22:34 Okay.
+22:38 Okay.
+22:42 Okay.
+22:52 Okay.
+23:02 Okay.
+23:22 Okay.
+23:32 Okay.
+23:42 Okay.
+23:46 Okay.
+23:50 Okay.
+24:00 Okay.
+24:06 Okay.
+24:16 Okay.
+24:26 Okay.
+24:30 Okay.
+24:34 Okay.
+24:44 Okay.
+24:54 Okay.
+24:58 Okay.
+25:02 Okay.
+25:12 Okay.
+25:22 Okay.
+25:26 Okay.
+25:30 Okay.
+25:40 Okay.
+25:44 Okay.
+25:48 Okay.
+25:52 Okay.
+25:54 Okay.
+25:58 Okay.
+26:08 Okay.
+26:12 Okay.
+26:16 Okay.
+26:20 Okay.
+26:22 Okay.
+26:26 Okay.
+26:36 Okay.
+26:46 Okay.
+26:50 Okay.
+26:54 Okay.
+27:04 Okay.
+27:08 Okay.
+27:12 Okay.
+27:16 Okay.
+27:18 Okay.
+27:22 Okay.
+27:32 Okay.
+27:36 Okay.
+27:40 Okay.
+27:44 Okay.
+27:46 Okay.
+27:50 Okay.
+28:00 Okay.
+28:10 Okay.
+28:14 Okay.
+28:18 Okay.
+28:28 Okay.
+28:32 Okay.
+28:36 Okay.
+28:40 Okay.
+28:42 Okay.
+28:46 Okay.
+28:56 Okay.
+29:00 Okay.
+29:04 Okay.
+29:08 Okay.
+29:10 Okay.
+29:14 Okay.
+29:24 Okay.
+29:28 Okay.
+29:32 Okay.
+29:36 Okay.
+29:40 Okay.
+31:12 Now, if you put it in the middle, then put it in the constable.
+31:14 Put it in the constable.
+31:16 Put it in the constable, 950 constable.
+31:18 If it is in income tax, then if it is more than 5 lakhs, then you will get more than 12,500.
+31:23 So, you put it in the constable.
+31:25 So, you just leave it here.
+31:27 Now, there is nothing else.
+31:28 I have to see whether it is going to be lost in your mind.
+31:31 Now, if you add it here, then you just leave it here.
+31:35 Now, you just leave it here.
+31:39 And after adding it, then what will be the circuit?
+31:44 Sir charge.
+31:45 Sir charge is equal to 4jS here, 0.2.
+31:48 Sir charge is equal to 4jS.
+31:50 Now, what will be the circuit?
+31:52 Total amount.
+31:53 Total charges.
+31:54 Total charges are being done by the third.
+31:56 Total charges is equal to 4jS plus Sir charge.
+32:01 Now, just leave it here.
+32:03 Let's finish it.
+32:08 Okay, guys, we have made it.
+32:11 The other one is not being made.
+32:13 It is not working.
+32:14 It is not working.
+32:15 You have to think logically.
+32:16 You have to think logically.
+32:18 What will happen?
+32:19 And the other one is to keep it in the formatting.
+32:21 To write out, to write out, to write input properly, to add connection properly.
+32:25 You have to understand all these things.
+32:27 Don't do this.
+32:29 Don't do this.
+32:30 If you do this in connection, don't do it in connection.
+32:32 If you do this in connection, don't do it in connection.
+32:36 And in a team, the matter of practice.
+32:38 If you do a number of questions, you will have to set your hand here.
+32:41 You have to connect it here.
+32:42 You will have to connect it here.
+32:44 It will be set.
+32:46 It is done.
+32:47 Do one question, try.
+32:48 Make everyone else.
+32:49 After one question, try.
+32:50 I am giving you one more question.
+32:52 It is an income tax.
+32:53 But there are two or three extra questions.
+32:54 Question number 13, page number 15.
+32:57 Question number 13, page number 15.
+33:05 I am reading the question.
+33:08 I am giving you the briefing of the question.
+33:10 Make everyone else.
+33:12 The income tax for the employee of an organization is calculated on the basis of gross income and the investments made by them.
+33:19 So, every employee's income tax will be calculated.
+33:22 They will calculate the investment in the middle of their gross income.
+33:26 The investment made by them under section 80.
+33:29 That total income is calculated according to the following rule.
+33:32 Total income is calculated according to the following rule.
+33:37 The taxable income is calculated according to the following rule.
+33:40 Taxable income is equal to gross income minus investment provided.
+33:44 Investments provided investment are less than one leg.
+33:48 Otherwise, taxable income is equal to gross income minus one leg.
+33:51 So, investment is allowed only for one leg.
+33:54 Investments are only for one leg.
+33:56 So, if one leg is less, then the investment will be cut off from the entire gross income.
+34:01 If the investment is more than one leg, then how much will it be less?
+34:05 It will be only one leg.
+34:07 The following rules are applied to calculate income tax on the taxable income.
+34:11 We have given the income tax available.
+34:13 It will be cut off by 10% to 10% to the same extent.
+34:17 And as you guys know, it says that the income tax is leveled on all employees in respect of the income.
+34:23 And in the same way, the income tax will be cut off in the same way.
+34:27 So, employee number, name, gross income and investment are given as input.
+34:32 You don't have to apply any further.
+34:34 You have given all the information.
+34:36 Employee number, employee's name, gross income, investment is given as input.
+34:40 Drive searcher to calculate income tax payable.
+34:42 You have to calculate the same figure.
+34:44 Income tax payable by each employee.
+34:46 If you pay how much income tax pay, then you have to pay the start of the investment part.
+34:50 You have to disperse it.
+34:52 Then, the rest is not left.
+34:55 But, it is made of that.
+34:58 So, you are doing this fundamentally.
+35:01 What is the value of the income tax?
+35:04 Check it again.
+35:05 What is the value of the income tax in the read?
+35:09 You have given the employee number.
+35:12 You have given the name, employee's name.
+35:15 You have given the gross income.
+35:18 Be careful. What is the value of the income tax?
+35:20 I will do the investment amount in INV.
+35:24 There are 4 things in the input.
+35:27 There are 4 things in the input.
+35:29 You have to put the input in the computer.
+35:32 There is a number of employee's name.
+35:34 You have to put the gross income in the investment.
+35:36 But, the slave is not on the basis of gross income.
+35:41 It is on the basis of taxable income.
+35:43 We have to calculate taxable income.
+35:45 And, the way to calculate taxable income.
+35:48 The value of taxable income.
+35:50 The value of taxable income is equal to gross income minus investment.
+35:54 We are equal to gross income minus investment.
+35:59 But, it will not be the case.
+36:02 It is not the case.
+36:03 Because, the investment is not the case.
+36:06 Investments are not the case.
+36:08 Investments are not the case.
+36:10 Investments are less than one lakhs.
+36:13 So, the entire amount of production will be reduced.
+36:15 If someone's investment is more than one lakhs, then the production will be reduced.
+36:20 The reduction will be reduced.
+36:22 First of all, what is the question given is only gross income.
+36:25 But, the entire computation will be solved on the basis of taxable income.
+36:30 And, how to compute taxable income from the gross income?
+36:33 Taxable income is equal to gross income minus investment.
+36:36 And, what is the scenario of the investment?
+36:38 The investment is not the same for all.
+36:40 Investment is allowed.
+36:42 The reduction is not the same for all.
+36:45 There is a condition.
+36:47 And, what is the condition?
+36:48 If the investment is less than equal to, sorry, less than one lakhs.
+36:52 Less than one lakhs, then the entire investment amount will be reduced.
+36:57 But, if the investment amount is more than one lakhs, then how much will you get?
+37:05 Just one lakh.
+37:06 Now, listen.
+37:07 First of all, I have to ask this thing.
+37:09 Because, I have to calculate taxable income.
+37:11 First of all, I have to calculate taxable income.
+37:14 And, to calculate taxable income, I have to calculate gross income minus investment.
+37:18 And, the amount of investment is not the same for all.
+37:23 So, I will calculate here.
+37:25 Each investment is less than one lakh.
+37:28 What is the investment?
+37:29 What is the number of lakhs?
+37:30 Because, the investment is already given here.
+37:32 The investment is given here.
+37:34 So, I will calculate here.
+37:36 What is the number of lakhs?
+37:38 If the number of lakhs is less, then the taxable income is equal to,
+37:44 is equal to gross income minus investment.
+37:48 So, the entire investment will be minus.
+37:51 The taxable income is equal to gross income minus investment.
+37:56 The amount of gross income is already given here.
+37:59 These two will get the taxable income in the minus.
+38:02 But, if not, if not, then, remember.
+38:05 If there is no.
+38:06 What is the number of lakhs?
+38:07 The investment is equal to one lakh.
+38:10 The investment is equal to one lakh.
+38:12 So, the total income will be calculated here.
+38:15 Total income is equal to gross income minus one lakh.
+38:18 If the amount of gross income is equal to one lakh, then, how much will the amount be calculated?
+38:21 The amount of gross income is only one lakh.
+38:22 Now, this is my taxable income.
+38:25 Now, this taxable income is not done.
+38:30 This taxable income is not done here.
+38:32 I have to calculate this step.
+38:33 This is the most important step.
+38:35 This is the most relevant step.
+38:36 The rest of the income tax you have already done.
+38:39 And, there is no more.
+38:41 The extra transaction that I have added here,
+38:45 I have added that you are not given the direct taxable income.
+38:50 And, we used to make the taxable income by making it a straight path.
+38:53 But, here, you have to calculate the taxable income.
+38:56 You have given the gross income.
+38:58 And, how will the taxable income be calculated?
+39:00 The amount of investment will be deducted.
+39:02 Because, no one is allowed to get the equal income.
+39:05 The amount of investment is not deducted.
+39:08 The amount of investment is deducted from one lakh.
+39:11 The amount of investment is deducted from one lakh.
+39:14 And, what is the need to make a more money?
+39:16 I will explain it later.
+39:18 We will do this later.
+39:19 If the taxable income is calculated, then, the taxable income is computed.
+39:22 Then, the taxable income can be added.
+39:24 But, when you are doing a fundamental mistake,
+39:26 you do not have any input.
+39:28 You are adding the amount of the income.
+39:30 Where do you get the computer?
+39:32 I will tell you.
+39:33 If you are asking the computer,
+39:35 then, you should be in the input.
+39:37 Or, you should calculate the amount of the income.
+39:40 And, we always use the symbol here.
+39:43 And, what you are using here, what you should be using here,
+39:45 is the same.
+39:46 So, we always have the same.
+39:48 If you are writing here, then,
+39:50 I will write the whole name here.
+39:51 If I am going to buy the income, then, I will not understand.
+39:53 I will tell you the income.
+39:54 I don't know what the income means.
+39:56 I will not judge the income.
+39:58 You have to clear the income.
+40:01 You have to clear the income.
+40:02 You see, there is no fundamental mistake.
+40:04 You have to understand the logic.
+40:05 But, the terminology here is not going to be able to be understood.
+40:07 You have to focus on that too.
+40:09 Because, I am not doing any mistake in this.
+40:11 Okay?
+40:12 I understand what the mistake is.
+40:13 If I am moving in this, then, I will tell you.
+40:15 Then, you should correct it on your level.
+40:17 So, we will make a complete mistake here.
+40:19 Here, the taxable income is,
+40:21 now, we will start the dislaven.
+40:23 The taxable income is equal to 1,6000.
+40:26 So, the taxable income is,
+40:29 is it equal to 1,7000?
+40:31 If yes, then, we will do income tax here.
+40:34 We will do income tax here.
+40:35 I will do it.
+40:36 I will do it.
+40:37 If no, if no, then,
+40:40 1,7000 is equal to 1,6000.
+40:41 Because, 1,7000 is equal to 1,6000.
+40:43 I have not done any mistake here.
+40:45 So, I am making a taxable income here.
+40:49 The taxable income is equal to 3,6000.
+40:52 The taxable income is equal to 3,6000.
+40:55 If yes, then, 10% on the excess of 1,7000.
+41:01 So, income tax is equal to taxable income minus 1,7000.
+41:06 The total will be written.
+41:07 How much is here?
+41:09 0.1.
+41:10 Here, the point is 0.1.
+41:12 Okay, I will show you the box.
+41:15 Okay, son, if no, if no,
+41:20 then, here, 3,6000 is equal to 1,6000.
+41:22 And, what is the extra?
+41:23 It is the extra of 5 lakhs.
+41:24 So, here, taxable income.
+41:25 Taxable income is less than equal to 5 lakhs.
+41:28 Here, it will be 5 lakhs.
+41:29 And, if 5 lakhs is less than 5 lakhs.
+41:32 If yes, then, it equal to it equal to 14,000.
+41:37 14,000 plus total income.
+41:40 Sorry, taxable income, taxable income minus 3 lakhs.
+41:45 Minus 3 lakhs.
+41:46 How much percent is here?
+41:48 0.2.
+41:49 0.2.
+41:50 Make it like this.
+41:51 Then, if it is more than here, then, it will be here.
+41:54 Income tax is equal to 54,000 plus total income minus 5 lakhs.
+42:00 Minus 5 lakhs.
+42:01 How much will be here?
+42:02 0.3.
+42:03 This total will be made.
+42:04 Now, make a circle.
+42:05 Make a circle here.
+42:06 Make a circle here.
+42:07 Make a circle here.
+42:08 Make a circle here.
+42:10 After making a circle here.
+42:12 And, what else to calculate?
+42:16 What else to calculate?
+42:17 Education says that, it is done to calculate.
+42:19 So, education says, calculate.
+42:21 Education says, what else to calculate?
+42:23 I mean, here, sorry, what else to calculate?
+42:26 1 second.
+42:28 Just a minute.
+42:29 As you can see, it is 3 percent income tax.
+42:31 So, education says, it equal to it equal to it equal to 0.03.
+42:37 Now, we have said income tax payable.
+42:41 So, I will do it.
+42:42 It equal to income tax payable.
+42:44 It equal to income tax plus education says.
+42:48 And, nothing else.
+42:50 Now, when you take the print, look.
+42:53 Remember, in print, look.
+42:55 Employee number, employee name.
+42:58 But, if you don't give the ID, it will come.
+43:00 Keep it in mind.
+43:01 Employee number, employee's name and income tax payable.
+43:05 Your print will come here.
+43:07 It will come here.
+43:09 Now, see, what is the last employee?
+43:12 So, clear it.
+43:14 Stop it.
+43:15 It will come back.
+43:16 It will come back.
+43:17 Then, next employee, then, next employee.
+43:19 Then, you will get a looping.
+43:21 It is done.
+43:22 In the very first song, the investment of investment was there.
+43:25 It was the investment of investment.
+43:27 Thank you.
+43:28 Now, you have to make it here.
+43:29 So, there is a simple thought.
+43:31 Question number 14.
+43:32 You will become 14.
+43:35 What is the problem with this?
+43:39 I am telling you.
+43:40 Because, it has been delayed for half an hour.
+43:42 It was about to start.
+43:43 It has started.
+43:45 I will not be able to forget it.
+43:46 I will give you 2 times the amount of money you have.
+43:47 I will give you 4 times the amount of money.
+43:48 I will give you 4 times the amount of money.
+43:49 Yes.
+43:50 I will give you 4 times the amount of money.
+43:51 Question number 15 is made.
+43:53 It is made.
+43:54 Question number 15, page number 17.
+44:02 Try it.
+44:03 Silence.
+44:04 We have made the question like this.
+44:14 Question number 1.
+44:15 You can see it here.
+44:16 But, it is not a question.
+44:17 There is a new adjustment here.
+44:20 There is a new thing.
+44:21 I am explaining you in a new concept.
+44:24 What happens in this?
+44:25 As we put in the last record.
+44:28 The last record is not.
+44:29 Then, we will put it back.
+44:31 Then, we will process it.
+44:32 Till the end of the whole process.
+44:35 If the last record is finished.
+44:37 Then, it will stop.
+44:38 Now, you will say that you will get the last record.
+44:40 You will say that you will compute for 50 customers.
+44:44 Or, you will compute for 100 employees.
+44:47 Or, you will compute for 400 members.
+44:50 Or, you will compute for 500 people.
+44:52 Then, what extra adjustments will come in this.
+44:55 You will hear about it.
+44:56 What extra adjustments will come in this.
+44:59 And, where changes will come.
+45:00 We will have to incorporate them.
+45:02 Let us talk about the changes.
+45:04 If you are saying that we have to calculate for you.
+45:08 You will know the new concepts.
+45:10 Here, if you say that you have 50 customers.
+45:14 Or, we say that we have 100 customers.
+45:16 Or, we say that we have 400 customers.
+45:18 Then, what extra adjustments will come in this.
+45:21 If we say something like this.
+45:23 Then, when we start normally.
+45:26 Then, we will start here.
+45:28 Then, we will see that clear all work location.
+45:32 Now, if we want to compute 50 customers.
+45:36 Then, we will have to read the first variable.
+45:39 Then, we will read the first variable.
+45:42 Let us take n is equal to 1.
+45:44 Means, your first data will be input.
+45:47 This is the programming system.
+45:49 n is equal to 1.
+45:51 You take n, i, p, p, p, p.
+45:53 No, we will not be able to write it.
+45:55 Or, we will use this.
+45:57 We will use this.
+45:58 Now, this is the first record.
+46:01 This is the first record.
+46:03 Then, after taking the first record.
+46:06 You have read the input.
+46:09 Then, as we know.
+46:11 Maloread income.
+46:13 Now, it will come here.
+46:15 Then, we will compute all the components.
+46:18 We have done all the components.
+46:21 After doing all the components.
+46:23 Then, what picture will be made in the end.
+46:25 Then, we will ask.
+46:27 Each n is equal to 50.
+46:29 Is it that n is 50?
+46:31 If n is 50, then you will stop it.
+46:35 Then, you will stop it.
+46:37 If n is not 50, then you will take n's next value.
+46:41 n's is equal to n plus 1.
+46:45 We will take the next record.
+46:47 And, we will put the next record in the form of read.
+46:52 What is the adjustment here?
+46:55 You can write it.
+46:57 As you have asked some questions.
+46:59 You have to read 50 consumers.
+47:03 You have to record 50 consumers.
+47:05 50 customers have already told you.
+47:07 This program has to run 50 times.
+47:10 50 customers will type it.
+47:12 Or, 100 employees will type it.
+47:14 First, you will have to write n is equal to 1.
+47:16 First customer.
+47:18 First customer will read the data.
+47:20 The person who is doing it will have to do it.
+47:22 The process has been done.
+47:24 Then, you will stop it.
+47:27 Then, you will ask.
+47:28 What is the adjustment?
+47:30 It is not done.
+47:31 Now, the first record is done.
+47:33 Then, you will do the second value.
+47:35 Then, you will complete the new value.
+47:37 n is equal to n plus 1.
+47:39 Now, you will have to do it in the form of read.
+47:42 Then, you will have to read the second record.
+47:44 You will have to process it.
+47:46 You will have to do 50.
+47:48 Then, you will have to do the next one.
+47:50 Now, you will have to do the second value.
+48:22 And, you will have to process 50 records.
+48:24 You will have to stop it.
+48:25 Because, this program has been done to calculate 50 employees.
+48:28 This is the extra specification that needs to come to it.
+48:31 Now, see, where and where and what changes?
+48:33 First, you will have to do n is equal to 1.
+48:35 First record.
+48:36 n is equal to 1.
+48:38 Then, you will have to do the first record.
+48:40 Then, you will have to read the data that you are doing.
+48:43 After reading, you will have to process the entire process.
+48:46 Then, you will have to do the next step.
+48:48 What is the adjustment?
+48:49 It is not done.
+48:50 Do the next record again.
+48:52 Then, you will have to process it again.
+48:54 You will have to do 50.
+48:56 You will have to do 50.
+48:58 You will have to stop the program.
+49:00 Because, we have to do 50 records.
+49:02 This is the way.
+49:04 There is a second way.
+49:06 The result of the two is the same.
+49:08 What is the second way?
+49:10 I mean, how did you write it here?
+49:14 Then, I will tell you.
+49:16 See, this is WL.
+49:18 n is equal to 0.
+49:20 Then, you start with 0 records.
+49:22 First, you start with 0 records.
+49:24 Then, you will have to do n is equal to n plus 1.
+49:27 n is equal to n plus 1.
+49:28 Look, ultimately, these two are non-existent.
+49:31 n is equal to 1.
+49:32 We should take the first value and the second value and n is equal to 1.
+49:37 We should take the first value and n is equal to 1.
+49:40 So, we have to market it.
+49:41 n is equal to 0.
+49:42 n is equal to n plus 1.
+49:44 So, now, if we take n's value of the first,
+49:47 So 0 plus 1 is equal to 1, but it is not equal to 1, it is equal to 1.
+49:51 We have done this. Now we will repeat what we will do.
+49:55 So we have started, CAW is equal to 0.
+49:59 So N equal to 0 is not equal to 0, because it is the ultimate.
+50:03 It is the ultimate.
+50:05 So 0 is equal to 0, so 0 is equal to 0.
+50:09 So we will repeat this again.
+50:11 Now we will repeat the same thing.
+50:15 We will repeat the same thing, and then we will question,
+50:18 what is N50, then we will stop here.
+50:26 So if we do not stop here, if no, if no,
+50:30 then it will directly get connected here.
+51:05 1 means 0 plus 1 means first record.
+51:07 First record is read.
+51:09 50 was not done.
+51:11 Up will go up.
+51:13 Then the new value will calculate.
+51:15 1 plus 1 is equal to 2.
+51:17 Second will read.
+51:19 50 was not done.
+51:21 Up will go up.
+51:23 Next will be the next one.
+51:25 2 plus 1 means 3.
+51:27 Then the third record will go up.
+51:29 Then the n plus 1 was written here.
+51:31 And in the next read we put it up.
+51:33 Same as that.
+51:35 You can present it in two ways.
+51:37 Think of 1 and use n plus 1 in the same way.
+51:39 And calculate the n plus 1 in the other side.
+51:41 Then take the next record.
+51:43 Or add n plus 1 to the n plus 1 to the n plus 1.
+51:45 And then add n plus 1 to the n plus 1.
+51:47 Then we put it in the next record.
+51:49 Then 2, 3, 5, 4, etc.
+51:51 And in this way, we will do it here and will do the study.
+51:53 We will do it all over again and again.
+51:55 We will do it all over again.
+51:57 That was good.
+51:59 So, here n plus 1 is written here.
+52:01 I will solve one question.
+52:03 You will understand.
+52:05 Let us take this question.
+52:07 I have come to the recent exam.
+52:09 If you don't have a question number 10,
+52:11 then you can see page number 12.
+52:13 You solve this question.
+52:15 Page number 12,
+52:17 page number 12,
+52:19 page number 10.
+52:21 You have to learn this concept.
+52:23 Page number 12,
+52:25 page number 12,
+52:27 page number 10.
+52:29 You can see a question number 10.
+52:31 A book publisher offers discounts to customers on the basis of customer type.
+52:35 And number of copy, order, edge, shown below.
+52:39 A book publisher offers the customer discount on the number of copy, order and order.
+52:47 So, customer type is a book seller.
+52:49 And if he buys more than 10, then he buys 25% discount.
+52:53 And if he buys less than 10 or 10, then he buys 15% discount.
+52:57 If he buys more than 5%, then he buys 20% discount.
+53:01 If he buys 5%, then he buys 10% discount.
+53:03 Customer name, customer number, customer name, customer type, book number, number of copy, order and unit price are given as input.
+53:13 All these things are given to him.
+53:15 Customer's name, customer's number, customer's type, book's name, book's number, number of copy, order and unit price is given.
+53:23 Draw a flow chart to calculate the net amount of the bill.
+53:27 Net amount of the bill.
+53:29 Calculate net amount of the bill for each customer and print it.
+53:33 The above each carried out for 50 customers, the last one is written in line.
+53:37 The above each carried out to be for 50 customers.
+53:40 These are for 50 customers.
+53:42 These are for 50 customers.
+53:44 So, the additional number you will tell you, is that it will be 2 different numbers.
+53:48 It will be 2 different numbers.
+53:50 So, the additional number you will tell you, is that it will be 8 different numbers.
+53:52 Okay, let's start.
+53:53 See, here, we solve the whole question.
+53:56 There are two more questions.
+53:58 We will make another one.
+53:59 First, start.
+54:03 Clear all working location.
+54:06 So, since I have taken the CAA, I will start the NGQ1.
+54:10 I will take the NGQ1.
+54:12 I will take the NGQ1.
+54:14 I have taken the NGQ1 with my own approach.
+54:16 Now, I have taken the NGQ1.
+54:18 And, what will happen here?
+54:20 What is the reason for the read?
+54:22 The customer has told me the name.
+54:24 Please sit down.
+54:26 Please sit down.
+54:27 Here, take this water.
+54:28 The question is the same.
+54:29 It is not a question.
+54:30 I will take 2 different numbers to pass the time.
+54:32 Then, type.
+54:34 Then, book number.
+54:36 Then, number of copies, order and a unit price.
+54:40 And a unit price.
+54:47 One of your customers is the name.
+54:50 The name of the customer will be the type.
+54:54 The book number will be the type of the customer.
+54:58 The book number.
+55:00 The number of copies, order and a unit price.
+55:04 All these are given in the order input.
+55:07 All these are given in the order input.
+55:09 Okay?
+55:10 Now, you have to ask the person.
+55:12 You have to ask the person.
+55:15 What you have to ask is the customer type.
+55:17 Yes.
+55:18 I have typed the customer type here.
+55:20 Then, I have to write the same.
+55:22 Here, the number of copies should not be the same.
+55:24 Each type is equal to the book seller.
+55:27 I am sending the same number here.
+55:29 I am sending the same number here.
+55:31 When the type is equal to the book seller.
+55:33 So, what is the book seller?
+55:35 If the book seller is the one who will ask me again.
+55:37 Because, number of copies is also the number of copies.
+55:39 And the number of copies is the number of copies.
+55:42 The number of copies and the number of copies is number of copies,
+55:48 the number is number of copies or more than 10.
+55:52 Three times, the number of hoard office gets done.
+55:55 We need not get any of the copies that come out.
+55:57 Not without a call of accident or accident can come out.
+56:00 I do not require any disturbance but we do.
+56:03 We do not like any one customer.
+57:38 If no, what will I tell you?
+57:41 Number of copies, how much will I discount?
+57:43 0.15, 0.15, 0.15, 0.15.
+57:49 What is this?
+57:50 After that, no.
+57:52 If it is not a book, it is not a book, it is a library.
+57:56 Then it will be by default.
+57:58 I have to put more books here.
+58:01 What will I have to put?
+58:03 Each number of copies is more than 5.
+58:06 What number of copies is more than 5?
+58:09 What number of copies is more than 5?
+58:11 What number of copies is more than 5?
+58:13 So how much discount is this?
+58:15 0.2, 2, 2, 2.
+58:17 What is here?
+58:18 If it is not, if it is not.
+58:20 So here, the list is not equal to 5.
+58:22 So what will be your discount is equal to 0.1?
+58:25 Then I have cleared all the percentage.
+58:28 I have cleared all the percentage.
+58:31 See, in the 3dc unboxing, we have understood the whole condition.
+58:36 Please notice this.
+58:38 So we asked first thing and here is not a cbd class.
+58:42 That is why cbd is not here.
+58:44 Because the name of cbd is not what.
+58:46 What title would be bd class ID.
+58:50 How will bd class be the student number of copies?
+58:53 If said that a GP is 10 copies, then bd changes to 90ogs.
+58:59 So bil !
+59:03 So, what will the computer do?
+59:05 They will calculate the bill amount and calculate the bill amount.
+59:11 And then you will multiply the percentage of bill amount and it will be discounted.
+59:15 You can do this because we have not done that yet.
+59:18 So, I have already calculated the percentage of the bill.
+59:21 You can multiply the percentage of the bill and I am doing what I am doing here.
+59:33 If you are taking the connection, you should be able to calculate the bill amount.
+59:37 The bill amount is equal to the number of copies into the unit price.
+59:51 What will be the amount of the bill amount?
+59:55 Discount.
+59:58 I will calculate the amount of the bill amount.
+60:04 We calculate the bill amount and then we calculate the amount of the bill amount into D.
+60:16 And then you have calculated the bill amount.
+60:20 So, I am doing the net amount and then I am doing the net amount equal to the bill amount minus the discount amount.
+60:28 So, what will be the bill amount?
+60:40 How will it be?
+60:41 The bill amount is the gross bill amount.
+60:43 So, the total number of copies is the gross bill amount.
+60:46 But, after that, the total number of copies is the total number of copies.
+60:49 So, we calculated the bill amount and then you want it to be calculated.
+61:25 Let us take the number of copies.
+61:27 Let us take the print.
+61:29 What is the print?
+61:31 If we don't give the print, then we have to take the number of copies.
+61:34 Then there is the name and the type of the book number.
+61:40 And then we calculate the number of copies.
+61:43 So, the number of copies is the number of copies.
+61:48 If we don't give the bill, the number of copies will be the number of copies.
+61:53 And the book number will be the number of copies.
+61:56 And then you will calculate the number of copies.
+62:00 Now, let us see the number of copies.
+62:02 I am adding a connector.
+62:05 And then I am adding the same connector.
+62:07 Then I am adding the same connector.
+62:12 Let us take it.
+62:13 Let us see what is written here.
+62:20 Now, I want to ask you, what is the N-EG-QL-2-VP-T?
+62:23 What is the N-G-QL-2-VP-T?
+62:25 If the N-G-QL-2-VP-T is the N-G-QL-2-VP-T, then the N-G-QL-2-VP-T is the N-G-QL-2-VP-T.
+62:35 And if the N-G-QL-2-VP-T is the N-G-QL-2-VP-T, then we will add the N-G-QL-2-VP-T.
+62:41 And I will add the N-G-QL-2-VP-T in this B-Connector.
+62:43 This will be the area where the readable is in front of you.
+62:46 Or I will talk about it.
+62:49 I am trying to get a full speed.
+62:56 I have understood where the connector is.
+63:00 You see.
+63:04 So, here we have connected.
+63:08 We have not connected.
+63:13 And if we connected to the N-G-QL-2-VP-T, then we have connected the N-G-QL-2-VP-T in the B-Connector.
+63:22 Then we will connect to the N-G-QL-2-VP-T in the B-Connector.
+63:25 And we will connect to the N-G-QL-2-VP-T in the B-Connector.
+63:30 If the program is completed after 50 minutes, then what will be the program will be?
+63:34 Then the program will be completed.
+63:42 Who?
+63:43 We will give the readable.
+63:45 We will give the readable.
+63:47 Next value will be the readable.
+63:49 Then we will give the readable.
+63:51 Then why did we give the N-G-QL-2-VP-T in the B-Connector?
+63:54 Then we will use the first step in the B-Connector.
+63:58 Next, the readable is the same as the N-G-QL-2-VP-T in the B-Connector.
+64:00 If you are taking N-G-QL-2-VP-T to 0 and N-G-QL-2-VP-T, then you will go to N-G-QL-2-VP-T in N-G-QL-2-VP-T.
+64:06 We have to satisfy the N-G-QL-2-VP-T in the B-Connector.
+64:13 One new concept is given.
+64:15 This is the question of the number.
+64:16 There is a step by step and the step by step.
+64:19 I am not writing all the details but I am writing all the details.
+64:22 I am writing all the details but I am writing all the details but I am writing all the details.
+64:25 We have to write all the details.
+64:28 Please give me the correct question.
+64:31 Now, we will solve the question in this way.
+64:33 There must be 50 questions here.
+64:35 There was a question in the page number 15.
+64:38 Yes, the question is 15.
+64:40 The question is 15.
+64:42 Housing Society has 400 members.
+64:44 Pay electricity bill at the following rate.
+64:46 Sir, 5% of the bill is to be added to the charges.
+64:49 Draw a flow chart that will read the house number.
+64:52 This number of unit consumed, print the total charges with house number and unit consumed.
+64:58 This is the question of the 8th number.
+65:00 There is a question in the number 11.
+65:22 I will solve the question.
+65:32 If the question is made, then the time problem is solved.
+65:34 Then I will not be able to solve the question.
+65:38 If you have to study the question before you study the question, then you can study it.
+65:45 The last question I had asked you.
+65:56 You have made this one.
+65:58 Is it wrong?
+66:06 It is less than equal to 400.
+66:15 Yes, it is 1.
+66:17 It is less than equal to 400.
+66:19 It will not come.
+66:21 It will come to the grid.
+66:23 It will come to the grid.
+66:25 It will come to the grid.
+66:27 If it is equal to 400, then it will stop.
+66:30 It is understood.
+66:32 If you study the charge, then you will get equal to the grid.
+66:37 I have taken equal to the grid.
+66:39 If you do less than equal, then the grid will come.
+66:42 If you take 3, then it will stop.
+66:49 It is done.
+66:54 Keep it.
+67:00 Do it.
+67:03 Do it.
+67:07 Do it.
+67:11 If you do it, then it will come to the grid.
+67:17 Where will you get the grid?
+67:20 Where will you get the grid?
+67:23 Connection 2.
+67:26 Do it properly.
+67:29 Do not keep the gap.
+67:32 No.
+67:37 It will come to the grid.
+67:42 Then it will come to the grid.
+67:45 If you ask the lastical, then it will not come to the grid.
+67:48 It will not come to the grid.
+67:51 Do it properly.
+67:56 It is done.
+67:59 I have to give a lot of groups.
+68:13 I have to give only group 2.
+68:17 I have to give only group 2.
+68:22 I have to give only group 2.
+68:28 You have to give only group 2.
+68:31 If you want to do more planning, then it is fine.
+68:34 I will give only group 2.
+68:37 I will give only group 2.
+68:47 I will give only group 2.
+68:55 First, we will add something.
+68:58 First, we will not add anything.
+69:00 This is not a normal value.
+69:07 In electricity supply company, charge the falling rate from its consumer.
+69:11 First, we will have the high-repeat, and then we will have the high-repeat, and then we will have the high-repeat.
+69:18 The computer database of the company has the falling information.
+69:21 The consumer name, address, unit, build it, and paste it.
+69:26 If the consumer pays his bill within 15 days from the bill date, 10% discount is given.
+69:33 If he makes the payment after 15 days of the bill date, 5% surcharge is levied,
+69:38 draw a thought to calculate the net amount of the bill for each consumer and print it.
+69:46 If the consumer pays his bill within 15 days, 10% discount is given.
+69:55 If he makes the payment after 15 days of the bill date, 5% surcharge is levied,
+70:00 then calculate the net amount of the consumer.
+70:09 How will the bottom be placed?
+70:13 If you calculate the first value, payment date, payment date is equal to bill date minus data.
+70:24 If the date is 10, then it is not.
+70:29 If the date is 15 days, then it is not.
+70:31 I will give you a hint.
+70:33 If you calculate the value by calculating the payment date, then pay the bill date.
+70:39 That is equal to bill date minus data payment.
+70:43 If the date is 13, then it is not.
+70:48 If the date is 18%, then it is kept in the case of the date.
+70:51 What is the number of days?
+70:54 What is the number of times?
+70:57 You calculate the value of the total net amount of the bill.
+71:03 If you calculate the value of the total net amount of the bill, then it is not.
+71:07 So, here we have the start.
+71:17 See, we have to get the answer.
+71:21 And the same thing is to collect all the answers.
+71:24 What will happen there?
+71:26 We have to check.
+71:27 Then, we can do the clear and working location.
+71:30 Because there is no issue here.
+71:33 Then, we have to get the next one input.
+71:35 See, there are many people doing wrong.
+71:37 They are not getting clear from the input.
+71:40 Clear the input.
+71:41 See, here we have all the answers.
+71:43 Computer database of the company is the following information.
+71:46 What is the name of the consumer?
+71:48 You get a bill.
+71:51 So, all the details are there.
+71:54 So, all the details are there.
+71:56 So, the consumer name is addressed.
+71:58 You need is consumed.
+72:00 Bill date is payment date.
+72:03 Okay?
+72:04 Now, all the details are in the input database.
+72:09 Now, we are saying that we are consuming unit.
+72:12 So, we are taking the unit.
+72:14 So, we are taking the formula.
+72:15 The unit consumed for the first 200.
+72:18 So, here we have less than equal to 200.
+72:20 Is it less than 200 or 200?
+72:23 Is it less than 200 or 200?
+72:25 If it is, then we will have 4 choices.
+72:28 The charges, the bill amount, bill amount, and the bill amount.
+72:32 We can calculate the bill amount.
+72:35 No, because the discount is also there.
+72:38 So, yes, we can't do that.
+72:41 Then, we will calculate it.
+72:43 So, the unit consumed for 200.
+72:46 So, the charges, I am taking CH.
+72:48 The charges will be there.
+72:50 How much will it be?
+72:51 The charges will be there.
+72:53 200, that means, here is equal to 200.
+72:59 Yes, it is consumed for 200.
+73:01 Yes, it is consumed for 200.
+73:03 Yes, it is consumed for 200.
+73:05 Yes, it is consumed for 200.
+73:07 If not, then we will have to say, if the unit consumed is less than equal to 500.
+73:13 It is less than equal to 500.
+73:15 If it is less than 500, then the charges are equal to 400.
+73:20 See, here, the double-dial is equal to 200.
+73:24 So, the cost of 500 will be here.
+73:26 500 will be constant.
+73:28 Plus, the unit consumed minus 300.
+73:31 The above 300 is 200.
+73:35 The above 200 is so much that it is equal to 350.
+73:40 This is the charges here.
+73:43 If the charges are less than 500, then the charges will be here.
+73:48 So, how much will it be total?
+73:51 How much is the total?
+73:57 Is it 1,2,5?
+74:02 1,2,5,0?
+74:04 1,2,5,0.
+74:06 1,2,5,0.
+74:08 Plus, the unit consumed minus 500.
+74:11 Minus 500.
+74:13 How much will it be here?
+74:15 5.
+74:16 5.
+74:17 This is the charges here.
+74:20 I will take it from the connector.
+74:27 So, the current is here.
+74:29 Now, I have to calculate the discount.
+74:32 Or, I have to calculate the charge.
+74:34 For that, I have given the condition that if the consumer is given the bill within 15 days,
+74:39 then the discount of 10% and if the person is given the bill within 15 days, then the 5% is the charge.
+74:45 I will do number of days.
+74:50 So, number of days is equal to the bill date minus the payment date.
+74:57 I will calculate the value of the bill.
+75:01 How much is the number of days?
+75:04 10,7,8,10,15,20.
+75:07 So, the bill date minus the payment date.
+75:10 Now, the value is already in the input.
+75:12 The payment date is already in the input.
+75:14 So, the bill date will be minus the payment date.
+75:17 If the date is minus, then there is no point.
+75:19 I will fix it.
+75:21 If there are two January, and the person is here, then he will calculate it.
+75:25 Or, if the person is here, then he will calculate it.
+75:28 And, if the person is here, then he will calculate it.
+75:31 He will not calculate it.
+75:33 But, the day will be the most calculated.
+75:35 So, number of days is now, I will ask you.
+75:37 This number of days is number of days.
+75:39 But, the day will be the only day of the day.
+75:41 So, within 15 days is the number of days.
+75:43 I will ask you, less than equal to 15.
+75:46 After 15 days, it will be less than equal to the day.
+75:48 Less than equal to 15.
+75:49 So, number of days is equal to 15.
+75:50 What is the number of days?
+75:51 If the number of days is now, then it will be more than the day.
+75:53 If yes, if yes, then it will be here.
+75:56 Discount is equal to,
+75:58 Discount is equal to, here it will be 10.
+76:00 I am going to multiply the number of days.
+76:03 I will multiply it by the charges.
+76:05 How much is the number of charges?
+76:07 1.
+76:08 The number of charges is 0.1.
+76:09 It is 10 percent.
+76:10 And, if no, then what is the number of days?
+76:13 The number of days is 0.
+76:14 So, if you multiply both days, then you have to multiply the number of days.
+76:17 Here, the number of days is equal to 0.
+76:19 I will multiply it by the discount.
+76:21 The number of days is 0.
+76:22 Here, the number of days is 0.
+76:24 And, the number of days is 0.
+76:26 5 percent.
+76:27 So, the number of days is 0.05.
+76:30 Then, because, then, the error will be shown there.
+76:33 Then, it will be like this.
+76:34 Then, it will be 7.
+76:36 Then, it will be 7.
+76:38 And, we have to continue this.
+76:42 Like this.
+76:43 Because, if you buy it, you will buy it.
+76:46 If you buy it, you will buy it.
+76:47 You will buy it.
+76:48 You will buy it.
+76:49 Then, you will buy it.
+76:50 You will buy it.
+76:51 So, you have to buy both.
+76:53 Now, what we will do here?
+76:54 The net amount.
+76:55 Now, net amount is equal to,
+76:57 charges minus this count plus the charge.
+77:00 It is done.
+77:03 Now, it is done.
+77:05 Then, it is the cost of the last record.
+77:07 Now, you close it.
+77:09 Yes, it will happen.
+77:12 It will happen.
+77:14 Because, you have a net amount of the value of the charge.
+77:18 You are asking,
+77:20 you have to print the value of the charge.
+77:22 You can calculate the net amount also.
+77:24 No problem.
+77:25 And, you will buy it.
+77:27 You can calculate the net amount also.
+77:29 No problem.
+77:30 I will go.
+77:31 I am not saying anything.
+77:32 You have to calculate the net amount of the charge.
+77:34 The net amount of the charge is equal to,
+77:35 charges into this minus this,
+77:36 or plus this.
+77:37 It will be fine.
+77:43 You will also go.
+77:44 I think, what is the cost of the charge?
+77:46 You have to go.
+77:47 No problem.
+77:48 Now, you can calculate the net amount here.
+77:49 You can calculate the net amount here.
+77:50 The net amount is equal to,
+77:51 charges,
+77:52 just into 15 percent.
+77:55 Here, the net amount is equal to,
+77:56 charges minus, charges into 10 percent.
+78:00 You will also go.
+78:02 You have to calculate the amount of the charge,
+78:04 and the net amount is calculated.
+78:06 If you press the charge,
+78:08 it will also go.
+78:09 Or, you will go to the next,
+78:10 and then, you will go to the next,
+78:11 and then, this is the most important thing.
+78:13 When you ask for the output,
+78:15 you will ask for the output from the third figure.
+78:17 It is very important.
+78:18 If you ask for this,
+78:19 if you ask for the print out, the charges,
+78:20 the charge, the net amount,
+78:22 then, if you calculate the net amount,
+78:23 you will go in this question.
+78:25 Your question will be the same,
+78:26 because, you asked the net amount here.
+78:28 Now, you are also able to find the number.
+78:29 Now, if you ask for the number,
+78:30 then, you will try 9 for the number.
+78:32 Try 9 for the number.
+78:36 A bicycle is called,
+78:37 Sop in a city.
+78:38 In a city,
+78:39 a bicycle is called,
+78:40 A bicycle is called,
+78:41 a different rate for a different model.
+78:43 A bicycle is called,
+78:45 a different rate for a different model.
+78:46 Model number 1 is called,
+78:48 the number 2 is 12.
+78:50 The number 3 is called,
+78:52 In a trek, in order to a trek customer, the shopkeeper gives discount on the number of
+78:57 days a bicycle is hired for.
+78:59 So, for how long does a bicycle hire take?
+79:02 For that, the shopkeeper gives discount. The policy of discount is given below.
+79:06 If the bicycle has hired for 5 days, then the discount will not be given.
+79:11 If the discount is given for 6 days, then the discount will be given 8 percent.
+79:14 And if the price is given to the guy, then the price will be 15 percent.
+79:18 For every bicycle hired a deposit of 30 rupees must be paid.
+79:22 This is said to be the third deposit. So, the third deposit will be paid in the input.
+79:25 Is it not paid in the input? Because it is a constant.
+79:29 This constant is the same as the variable. This is a constant.
+79:33 What do you do in the last assembly? You calculate the bill amount and then you will pay the price.
+79:36 You calculate the total bill amount and then you will pay the price.
+79:39 Because the constant is paid for 1 day and then you will pay the price for 10 days and then you will pay the price for 30 days.
+79:45 Draw a flow chart to print out the details for each customer.
+79:49 Such as the name of customer, bicycle model number, number of days, bicycle is hired for hire charges, discount and total charges are included.
+79:57 If you have to calculate everything, then you have to calculate everything.
+80:01 Print out the details of the customer, bicycle model number, number of days, bicycle is hired for hire charges, discount and total charges including deposits.
+80:11 This is not a problem.
+80:15 This is said to be the third deposit.
+80:19 You have to calculate the total bill amount.
+80:23 This is the answer.
+80:27 You have to calculate the total bill amount to charge the total bill in many different ways and in each".
+81:05 If I am adding some space, I can adjust it.
+81:09 Now, this is the BMMMN of the cycle model number.
+81:14 If it is 1, then it is higher rate per day.
+81:20 Let me do it in HR.
+81:22 Higher rate is equal to 14.
+81:25 I am adding higher rate.
+81:27 If no, is the cycle model number equal to 2.
+81:32 If it is 2, then I am adding higher rate.
+81:36 12.
+81:38 Yes, it will be 3.
+81:41 So, I am adding higher rate.
+81:44 So, I have added 3.
+81:47 I am adding 3.
+81:53 The higher rate per day will be added.
+81:57 Now, I am adding higher rate per day.
+82:01 The number of days is higher for the policy discount.
+82:05 So, I am adding this number of days.
+82:09 It is less than equal to 5.
+82:13 I am adding this number of days.
+82:17 I am adding 0.
+82:19 If no, is the number of days is higher for less than equal to 10.
+82:25 If you add 0.0808 or 0.088.
+82:33 If no, is the number of days is equal to 0.15.
+82:37 I am adding this number of days.
+82:40 The number of days is higher for the policy discount.
+82:46 I am adding this number of days.
+82:49 I am adding this number of days.
+82:52 I am adding higher charges.
+82:56 So, higher charges is equal to higher rate per day.
+83:00 Higher rate per day into number of days is higher for the policy.
+83:08 And here, I am adding this number of days.
+83:12 I am adding this number of days.
+83:16 I am adding this number of days.
+83:20 Higher rate per day into number of days is higher for the policy discount.
+83:32 I am adding this number of days.
+83:35 I am adding this number of days.
+83:39 I have added this number of days.
+83:43 So, it is 10-20% discounted.
+83:45 So, I am adding this number of days.
+83:47 I will calculate this here.
+83:49 Highr charges.
+83:51 So, higher charges will be equal to
+83:54 Here, we have to calculate the number of days by cycle
+83:59 Highr for into higher rate.
+84:02 We have to calculate the amount of the amount.
+84:06 Then we have to calculate the amount of discount.
+84:08 Now, we have to calculate this.
+84:10 We have to calculate the amount of higher charges.
+84:13 We have to calculate the total of high charges.
+84:19 We have to calculate the amount of high charges.
+84:22 Highr charges are equal to number of days into higher rate per day.
+84:28 So, we have to calculate the amount of high charges.
+84:34 How much is the total of high charges?
+84:37 Then, we have to calculate the amount of discount.
+84:40 Then, multiply the amount of high charges.
+84:42 Here, multiply the amount of discount with the high charge.
+84:48 Then, we have to calculate the total of high charges.
+84:51 This is equal to the total of high charges minus the discount amount.
+84:56 Plus 30.
+84:59 You do this.
+85:01 You are confirming that you are calculating the amount of high charges.
+85:05 You calculate the amount of high charges.
+85:07 Then, calculate the amount of high charges.
+85:10 Higher charges is equal to number of days by cycle.
+85:13 Higher for into higher rate per day.
+85:16 After that, discount amount is equal to higher charges into discount percentage.
+85:21 Then, total of high charges is equal to higher charges minus discount amount plus 30 rupees.
+85:30 Yes.
+85:33 ru
+85:33 Furthermore, the amount of high charges is equal by decreasing discount and higher charges are equal.
+85:41 And already the discount will be charted.
+85:44 69.
+85:47 You have made the exact amount.
+85:51 You have studied your faculty and they have reached a capita.
+85:56 Now you should look at the result of the function and see.
+85:58 Similarly, there go out and you get this signature value.
+86:01 higher charges is equal to number of days, higher rate per day.
+86:08 How much time did you take for your account? How much time did you take for your account?
+86:11 Discount amount. Because we have calculated here.
+86:14 You can do this too. You can calculate higher charges.
+86:20 You can calculate here too. Because you have given the value to both of you.
+86:24 You have to calculate higher rate. You can calculate here.
+86:30 You can calculate here. Because you have to calculate higher rate.
+86:35 You have to calculate higher rate.
+86:39 You have to calculate higher rate.
+86:42 You can calculate higher charges.
+86:46 Higher rate is equal to higher rate into number of days.
+86:50 Discount is for this block.
+86:54 And this block is for higher rate.
+86:57 After the final rate, we can calculate higher charges here also.
+87:00 But no problem. You can do this.
+87:02 And if you are considering the number of days, you will go.
+87:05 Clear.
+87:07 I will give you two or three questions.
+87:09 We will try to get it from home.

@@ -1,0 +1,460 @@
+{
+  "video_analyses": [
+    {
+      "video_id": "LDQ8hu6g_y4",
+      "comments_count": 68,
+      "one_phrase_review": "Viewers are emotionally connected to the traditional 'Thotti Mane' (courtyard) concept but are concerned about construction costs and practical maintenance like rain and elderly accessibility.",
+      "repetitive_questions": [
+        "What is the total cost of construction?",
+        "What is the flooring material?",
+        "Can this be built on a 30x60 plot?",
+        "What happens to the courtyard when it rains?"
+      ],
+      "pain_points": [
+        "Lack of a lift for elderly people",
+        "Maintenance of wood in humid areas",
+        "Cost is too high for middle class",
+        "Family room on the first floor is inconvenient"
+      ],
+      "exact_quote_examples": [
+        "I am saving this video so that if in future I became fortunate enough so I can show this to the arcitects.",
+        "The corrupt politicians and judges with BBMP and BDA have forced FAR... So 60x40 and Thotti Mane is distant dream",
+        "I keep repeating this on many videos. Pls install a lift. In the old age it'll get impossible to go to the upper floors."
+      ],
+      "other_insights": "Strong emotional connection to 'Kannada Brahmin vibe' and 'Mysore culture'. High demand for floor plans for smaller plot sizes."
+    },
+    {
+      "video_id": "CcU4at7PuEI",
+      "comments_count": 128,
+      "one_phrase_review": "Audience loved the space-saving 'turn table' and extendable bed concepts for small rooms but heavily criticized the camerawork and the bed blocking the wardrobe.",
+      "repetitive_questions": [
+        "What is the total cost/budget?",
+        "What is the size of the bed?",
+        "How will the wardrobe open if the bed is in front?",
+        "Do you provide services in [City Name]?"
+      ],
+      "pain_points": [
+        "Cameraman focusing on the person rather than the furniture",
+        "Bed blocking the cupboard/almirah",
+        "Video is too fast/editing issues",
+        "Language barrier (Request for Hindi)"
+      ],
+      "exact_quote_examples": [
+        "Good design, but very bad video editing. entire time you are coming in front of camera and view of the room is completely blocked.",
+        "How can I contact you for interior of my room",
+        "Can the bedside table be opened if the lower bed is pulled out?"
+      ],
+      "other_insights": "High demand for 'Smart Furniture' mechanisms like the pivot table."
+    },
+    {
+      "video_id": "EF6c4--aCLA",
+      "comments_count": 89,
+      "one_phrase_review": "Viewers are mesmerized by the 'Temple-like' aesthetic and fusion of art with architecture, though some debate the terminology 'Dravidian' vs 'Tamil'.",
+      "repetitive_questions": [
+        "What is the budget/cost?",
+        "Where is this located in Coimbatore?",
+        "Where is the kitchen?",
+        "Is South East entrance good as per Vastu?"
+      ],
+      "pain_points": [
+        "Maintenance of dust and heat with open spaces",
+        "Safety concerns regarding glass windows",
+        "Too much woodwork making it look busy",
+        "Use of the word 'Happening' by the host"
+      ],
+      "exact_quote_examples": [
+        "Its not a House , Its a TEMPLE!! Unbelievable Great thinking and Great work",
+        "there's no Dravidian exists! only Tamil. Dravidian is a fake terminology",
+        "I Like how the main room is spacious... But all those goes away when it comes to top floors... stair case and glass windows ; those are a huge disaster for kids"
+      ],
+      "other_insights": "The audience appreciates when the architect credits the artisans/craftspeople."
+    },
+    {
+      "video_id": "xCeFtZUIIxE",
+      "comments_count": 135,
+      "one_phrase_review": "A mixed bag of loyal fans loving the DIYs and critics annoyed by excessive brand promotion (Tide) and missing cast members.",
+      "repetitive_questions": [
+        "Where is Bharti?",
+        "Can you make Rangoli hacks?",
+        "Can you make Diwali card/gift ideas?",
+        "Can you make winter hacks?"
+      ],
+      "pain_points": [
+        "Too much product promotion (Tide ad)",
+        "Items used are not 'waste' (e.g., new hula hoop)",
+        "Overbudget DIYs",
+        "Missing previous team members (Bharti/Anaysa)"
+      ],
+      "exact_quote_examples": [
+        "Waahh!! Ye wahi channel hai jo mehange mehange wow ke products bechta hai or aaj tide bech raha hai",
+        "Ye budget friendly hain kya cage , flowers tum laake doge pagalon",
+        "Who else noticed in the video that this video was shooted around 5.30 pm"
+      ],
+      "other_insights": "Strong demand for 'Rangoli' and 'Diwali Gift' specific content."
+    },
+    {
+      "video_id": "oY0PAXa6hIU",
+      "comments_count": 188,
+      "one_phrase_review": "Viewers adore the budget-friendly rental makeover but are fixated on the functional flaw of the charpai (bed) blocking the almirah (wardrobe).",
+      "repetitive_questions": [
+        "How will you open the almirah/wardrobe?",
+        "Where did you get the wallpaper/stickers?",
+        "What is the cost of the makeover?",
+        "Can you speak in Hindi?"
+      ],
+      "pain_points": [
+        "Furniture blocking storage access (Charpai vs Almirah)",
+        "Language barrier (English vs Hindi)",
+        "Damage to walls upon removing wallpaper",
+        "Too many artificial plants"
+      ],
+      "exact_quote_examples": [
+        "Everything is amazing but the charpai place is uncomfortable, kz each time u open the Almira u need to remove charpai.",
+        "Apko hindi nahi ati hai ya hindi bat karne mein sharam ati hai ?",
+        "Finally found a budget friendly makeover. Thank you."
+      ],
+      "other_insights": "The audience is very price-sensitive and looks for 'Rental Friendly' solutions specifically."
+    },
+    {
+      "video_id": "hssrQz5aVfM",
+      "comments_count": 126,
+      "one_phrase_review": "Heartwarming response to helping a needy family, though many worry about the practicality and safety (fire hazard) of the decor.",
+      "repetitive_questions": [
+        "Where do they sleep?",
+        "How much did it cost?",
+        "Will they be able to maintain it?",
+        "Where is the bathroom/water source?"
+      ],
+      "pain_points": [
+        "Fire hazard (cloth/foam near gas stove)",
+        "Maintenance/Cleaning of decorative items",
+        "Lack of sleeping space",
+        "Durability of cardboard/paper DIYs"
+      ],
+      "exact_quote_examples": [
+        "Please take care of fire hazard... Remove things on top of stove like hankerchief.. dont use anything that is not fire resistant behind and below gas stove.",
+        "Go there now after 2 months and show us the condition of room. I can bet its gonna be same like before",
+        "You are a boon for such people. But take care of safety too my dear"
+      ],
+      "other_insights": "High emotional engagement due to the charitable nature of the makeover."
+    },
+    {
+      "video_id": "KS6G-9-pj7Y",
+      "comments_count": 142,
+      "one_phrase_review": "Highly emotional and positive response to preserving grandfather's memories, with minor concerns about dust and health safety during cleaning.",
+      "repetitive_questions": [
+        "Where did you get the wallpaper?",
+        "What paint did you use?",
+        "How long did it take?",
+        "Can you do my room?"
+      ],
+      "pain_points": [
+        "Not wearing a mask while cleaning dust",
+        "Language barrier (Request for Hindi)",
+        "Durability of paper DIYs"
+      ],
+      "exact_quote_examples": [
+        "The fact that you didn’t throw away any of his memories even though it was all completely ruined and rusted... Hats off",
+        "You are doing well but mask is very necessary during this type of works",
+        "Apki video bht achi pr ap hindi me bole to jyda log dekhege"
+      ],
+      "other_insights": "Restoration of vintage items (trunk, chair) resonated deeply with the audience."
+    },
+    {
+      "video_id": "MA1NHXhi4yQ",
+      "comments_count": 124,
+      "one_phrase_review": "Aesthetic appreciation for the Boho look is high, but the pallet bed's comfort (gaps) and cleaning of artificial plants are major concerns.",
+      "repetitive_questions": [
+        "Where did you get the pallets?",
+        "Where is the dreamcatcher from?",
+        "Are the plants real or artificial?",
+        "How do you clean the artificial plants?"
+      ],
+      "pain_points": [
+        "Gaps in pallet bed causing back pain/mattress damage",
+        "Dust accumulation on artificial plants",
+        "Fire hazard (candle over bed)",
+        "Lack of functional storage/workspace"
+      ],
+      "exact_quote_examples": [
+        "The pallet bed with the space in between near headboard and in between two is certainly going to cost you your back.",
+        "It's beautiful. But cleaning and dusting is a nightmare. Only good for insta.",
+        "Do not put Buddha statue on the bed. It deserves a better place."
+      ],
+      "other_insights": "Strong interest in 'Boho' and 'Minimalist' styles."
+    },
+    {
+      "video_id": "-0XNJGDZwmU",
+      "comments_count": 66,
+      "one_phrase_review": "Positive reception for zero-cost/waste-material crafts, with requests for specific festival-related items.",
+      "repetitive_questions": [
+        "Where did you get the beads/pearls?",
+        "What glue did you use?",
+        "Can you make Diwali cards/lanterns?"
+      ],
+      "pain_points": [
+        "Durability after washing",
+        "Availability of specific materials (glue gun)"
+      ],
+      "exact_quote_examples": [
+        "Agar gluegun nhi h to fir kya use kre",
+        "Wash karne par sab chut jayega madam",
+        "Converting the old jar lids into as good as wooden look lids sure going to do for my kitchen"
+      ],
+      "other_insights": "Audience loves 'Best out of waste' concepts."
+    },
+    {
+      "video_id": "_L6jEtMK8No",
+      "comments_count": 105,
+      "one_phrase_review": "Viewers love the compact, cozy design but are desperate for floor plans, costs, and contact details to build it themselves.",
+      "repetitive_questions": [
+        "What is the total cost?",
+        "Where can I get the floor plan?",
+        "Contact number of builder/architect?",
+        "What are the dimensions?"
+      ],
+      "pain_points": [
+        "Need for a second bedroom",
+        "Lack of dishwasher/laundry space",
+        "Toilet door visibility from living room",
+        "Measurements in meters instead of feet"
+      ],
+      "exact_quote_examples": [
+        "This house would be perfect if it had a second bedroom.",
+        "Everything is great, only the toilet door should be obscured from the living room.",
+        "I love all the designs. Only I wish the measurements were in feet and not meters."
+      ],
+      "other_insights": "High demand for small, retirement-style, or single-person homes."
+    },
+    {
+      "video_id": "UHGbaNCqz64",
+      "comments_count": 154,
+      "one_phrase_review": "Overwhelming admiration for the traditional Chettinad/South Indian style in Gujarat, with specific concerns about the Pooja room location.",
+      "repetitive_questions": [
+        "What is the cost per sq ft?",
+        "What is the total budget?",
+        "Contact details of architect?",
+        "What flooring material is used?"
+      ],
+      "pain_points": [
+        "Pooja room placed near stairs/under terrace (footfall above deity)",
+        "Maintenance of open courtyard (rain/dust)",
+        "Cost is too high for average person",
+        "Cracks visible in wood/door"
+      ],
+      "exact_quote_examples": [
+        "The only backdrop is that , there is terrace above the mandir . That means one will roam above the mandir .",
+        "Pls don't cover the muttam with plastic sheets. Because airflow stops inside the house.",
+        "It's an adulterated version of the Chettinaad banglow... to say it is a Chettinaad house is incorrect."
+      ],
+      "other_insights": "Audience is very sensitive to Vastu and religious placements (Mandir location)."
+    },
+    {
+      "video_id": "a4LytE4v9wM",
+      "comments_count": 118,
+      "one_phrase_review": "Huge appreciation for eco-friendly, zero-cost organization hacks, though some worry about cardboard attracting pests.",
+      "repetitive_questions": [
+        "Where to buy the vinyl sheet?",
+        "Where to buy the wooden rack?",
+        "How to clean the vinyl?",
+        "Can you do a wardrobe organization video?"
+      ],
+      "pain_points": [
+        "Cardboard boxes attracting cockroaches/termites",
+        "Durability of cardboard in kitchen",
+        "Language (Request for Hindi)"
+      ],
+      "exact_quote_examples": [
+        "Although carten boxes smells bad in a longer period of time and if it is inside a cupboard...good food for cockroaches",
+        "I never thot of flipping the boxes inside out to use the plain sides outside",
+        "Cardboard boxes are attracting termites coz they have cellulose"
+      ],
+      "other_insights": "The 'inside-out box' hack and 'vinyl on lids' hack were the most praised."
+    },
+    {
+      "video_id": "xi2gIbIxsu8",
+      "like_count": 0,
+      "comments_count": 128,
+      "one_phrase_review": "Renter-friendly hacks are highly praised, especially lighting and window privacy, though some find the host's speaking style distracting.",
+      "repetitive_questions": [
+        "Link to the window film?",
+        "Link to the battery bulbs?",
+        "How to remove wax from tablecloth?",
+        "Where to get the socket splitter?"
+      ],
+      "pain_points": [
+        "Removing peel-and-stick residue",
+        "Safety of painting electrical plates",
+        "Too many ads",
+        "Host moving/swaying too much"
+      ],
+      "exact_quote_examples": [
+        "Peel and stick is NOT intended to be temporary or removable. It's about easy installation.",
+        "I’ve never heard of battery powered bulbs. Total game changer.",
+        "Try using a hot iron and paper towel to get the wax out of your table cloth."
+      ],
+      "other_insights": "Strong comparison of the host to Drew Barrymore."
+    },
+    {
+      "video_id": "vO8YZ8A_mQE",
+      "comments_count": 139,
+      "one_phrase_review": "Viewers value the technical, no-nonsense advice but are frustrated by the lack of direct brand recommendations and paid consultation model.",
+      "repetitive_questions": [
+        "Which brand for gas stove/hob?",
+        "What is the ideal counter height?",
+        "Cost of interior design?",
+        "Contact number?"
+      ],
+      "pain_points": [
+        "Consultation is not free",
+        "Video speed is too fast",
+        "Lack of specific brand names in video",
+        "Language (Request for English subtitles/audio)"
+      ],
+      "exact_quote_examples": [
+        "Apki team free mi toh help karegi nahi",
+        "You didn’t recommend the gas stove brands.. kindly mention here",
+        "One suggestion bro..plz while talking take a pause than talk..u sound u r running"
+      ],
+      "other_insights": "High demand for specific technical specs (dimensions, brands, material types)."
+    },
+    {
+      "video_id": "lHQfa-RaET4",
+      "comments_count": 115,
+      "one_phrase_review": "Aesthetic makeover is praised, but the treatment of the fish (bowl vs tank) and plants (CO2 myth) triggered a wave of criticism.",
+      "repetitive_questions": [
+        "Where is the closet/storage?",
+        "Where did you get the mirror?",
+        "Where did you get the frames?",
+        "Room size?"
+      ],
+      "pain_points": [
+        "Animal cruelty (Fish in a small bowl)",
+        "Lack of practical storage for guests",
+        "Myth about plants releasing CO2 at night",
+        "Items falling off (tape durability)"
+      ],
+      "exact_quote_examples": [
+        "Using a fish as a home decor this needs to change. :) they deserve to live the way they're supposed to.",
+        "I think it's more important to provide basic facilities to guests like fan... and pillows... than decorating the room.",
+        "If their store room is this clean , I am wondering what their bedroom looks like!"
+      ],
+      "other_insights": "Comparison of the creator to actress Nivetha Thomas."
+    },
+    {
+      "video_id": "l148NWOkXkw",
+      "comments_count": 89,
+      "one_phrase_review": "The 'Introvert House' concept is admired for its unique light and ventilation, but criticized for lack of safety (glass/edges) and practicality for elders.",
+      "repetitive_questions": [
+        "What is the total cost?",
+        "How to contact the architect?",
+        "What are the setback rules?",
+        "Is there a lift?"
+      ],
+      "pain_points": [
+        "Safety hazards (sharp concrete edges, glass railings)",
+        "Not elderly friendly (stairs, low beds)",
+        "Violation of setback/building bylaws",
+        "Maintenance (cleaning glass/open areas)"
+      ],
+      "exact_quote_examples": [
+        "I would bang my shins and toes on all those concrete protrusions all the time",
+        "If i were the owner of the neighbouring plot, id file a case against these people. They have not left any space.",
+        "This home feels more like an office space & less like a home."
+      ],
+      "other_insights": "Strong polarization: some see it as a masterpiece, others as unlivable/illegal."
+    },
+    {
+      "video_id": "_uxFkuhpBME",
+      "comments_count": 96,
+      "one_phrase_review": "Viewers are split between awe at the steel structure/nature integration and anger at the 'small house' comment given its luxury.",
+      "repetitive_questions": [
+        "What is the cost?",
+        "Plot size?",
+        "Does steel heat up the house?",
+        "Is it earthquake proof?"
+      ],
+      "pain_points": [
+        "Relatability ('Small little house' comment for a mansion)",
+        "Cost/Affordability",
+        "Heat/Insulation concerns with steel",
+        "Background music is distracting"
+      ],
+      "exact_quote_examples": [
+        "2:30 Small Little House???? then I'm living in a hut.",
+        "How rich are you dude to make a house like that in Mumbai..",
+        "Suoerb good work sir but remove background music its very very irtating"
+      ],
+      "other_insights": "The architect's humility vs. the opulence of the house created a disconnect for many viewers."
+    },
+    {
+      "video_id": "5UrsGVt1e-U",
+      "comments_count": 138,
+      "one_phrase_review": "A polarizing tour of Laxmi Vilas Palace; viewers admire the architecture and the Queen's eloquence but are deeply divided by the display of wealth amidst poverty.",
+      "repetitive_questions": [
+        "Who is this lady?",
+        "Is it open to the public?",
+        "How do they maintain/clean it?",
+        "Cost of the palace?"
+      ],
+      "pain_points": [
+        "Wealth inequality/Poverty in India",
+        "Colonial history/British association",
+        "Maintenance issues (dirty exterior walls)",
+        "Reference to mythology vs history"
+      ],
+      "exact_quote_examples": [
+        "Whenever I see something like this I'm stunned by the beauty but then immediately enraged when there are millions of people suffering due to being poor",
+        "I took me 7 min to realise that she is not vidya balan the actress",
+        "Can we not power wash it because it's sandstone? That seems like a pretty big architectural oversight"
+      ],
+      "other_insights": "Strong political/social commentary regarding royalty and wealth distribution."
+    },
+    {
+      "video_id": "RsT3SHHOP4E",
+      "comments_count": 128,
+      "one_phrase_review": "Gen Z audience loves the 'vibe', thrifting, and relationship with mom, but raised serious concerns about 'Pretty Litter' safety and bed-making skills.",
+      "repetitive_questions": [
+        "Where did you get the posters?",
+        "Where is the necklace from?",
+        "What aesthetic is this?",
+        "Where are the curtains from?"
+      ],
+      "pain_points": [
+        "Health risks of 'Pretty Litter' for cats",
+        "Inefficient way of putting on a duvet cover",
+        "Fake laughing/Moaning sounds",
+        "Misidentifying items (Oil lamp)"
+      ],
+      "exact_quote_examples": [
+        "I know this video is a few months old... but pretty litter is HORRIBLE for cats, it causes breathing and respiratory issues.",
+        "Her not knowing that that was an oil lamp is the opitome of aesthetics vs a lifestyle",
+        "Why is no one talking about like the easiest way to put a quilt cover on?!?"
+      ],
+      "other_insights": "High engagement on the 'Duvet Cover' struggle, with many offering the 'inside-out' hack."
+    },
+    {
+      "video_id": "S-tgS-El2Lk",
+      "comments_count": 68,
+      "one_phrase_review": "Viewers appreciate the honest technical advice on hobs vs stoves but demand specific brand recommendations.",
+      "repetitive_questions": [
+        "Which brand is best?",
+        "Can we use exhaust fan instead of chimney?",
+        "What is the price?",
+        "Glass vs Steel hob?"
+      ],
+      "pain_points": [
+        "Glass hobs breaking",
+        "Low flame on hobs (roti problem)",
+        "Repair/Replacement issues with built-in hobs",
+        "Lack of brand names in the video"
+      ],
+      "exact_quote_examples": [
+        "bluten hob ke bare mein sahi batya h mene bhi liya tha... 6 mahine bhi nahi chala bohot lo flem thi roti hi nahi sikti thi",
+        "Glass hob tu break hojaty hen garam hony pr zayda hamry 2tot giy",
+        "Sir apne gas ke brand likhe nahi"
+      ],
+      "other_insights": "Practical cooking issues (making rotis) are a major deciding factor for Indian audiences when choosing stoves."
+    }
+  ]
+}

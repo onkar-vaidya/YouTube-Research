@@ -1,0 +1,322 @@
+{
+  "video_analyses": [
+    {
+      "video_id": "GxshNY1Ixac",
+      "comments_count": 1056,
+      "one_phrase_review": "Viewers are overwhelmingly grateful for the 'what NOT to do' advice regarding neck stretches, finding relief in the chin tucks and isometric exercises after years of worsening their condition with traditional stretching.",
+      "repetitive_questions": [
+        "Can I do these exercises if I have a straight neck/military neck?",
+        "Is it okay to use a cervical traction device or posture pump?",
+        "What is the name of the supplement (Serrapeptase/Boswellia) mentioned?",
+        "How many times a day should I do the chin tucks?",
+        "What is the best sleeping position and pillow for this condition?",
+        "Can this condition (Cervical Spondylosis) be fully cured or reversed?",
+        "Is it safe to go to a chiropractor for adjustments with this condition?"
+      ],
+      "pain_points": [
+        "Dizziness and vertigo associated with neck movement",
+        "Numbness and tingling in arms, hands, and fingers",
+        "Pain radiating to the shoulder blades and upper back",
+        "Headaches and migraines caused by neck tension",
+        "Worsening pain after doing traditional 'look up' or 'side-to-side' stretches",
+        "Tinnitus (ringing in ears) linked to neck issues",
+        "Fear of surgery or paralysis"
+      ],
+      "exact_quote_examples": [
+        "I wish I had found this 7 years ago. 10 years of doctors telling me exactly what he says not to do.",
+        "I have been doing chin tucks for 3 monthly x3 times daily at 10 reps.",
+        "My physical therapist had me putting my head back! Wow, I will definitely not be doing that exercise anymore.",
+        "I kept getting dizzy, then having stroke symptoms, then it started feeling like a heart attack.",
+        "Technology is making us sicker."
+      ],
+      "other_insights": "There is a strong sentiment of distrust towards previous medical or PT advice (specifically regarding looking up/backwards). The audience resonates deeply with the 'text neck' and technology-induced pain narrative. Many are looking for non-surgical, natural remedies (supplements) alongside the exercises."
+    },
+    {
+      "video_id": "phuS5VLQy8c",
+      "comments_count": 598,
+      "one_phrase_review": "A beloved, gentle yoga routine that viewers return to repeatedly for acute lower back pain relief, praising Adriene's humor and soothing demeanor despite some complaints about 'too much talking'.",
+      "repetitive_questions": [
+        "Is this safe for a herniated disc/slipped disc?",
+        "Can I do this while pregnant?",
+        "How many times a week should I do this routine?",
+        "Is there a video specifically for sciatica?",
+        "What can I do if I can't sit with my legs straight out?",
+        "Where is Benji (the dog)?",
+      "pain_points": [
+        "Acute lower back pain from lifting heavy objects or sleeping wrong",
+        "Sciatica pain radiating down the leg",
+        "Stiffness from sitting at a desk/computer all day",
+        "Pain from scoliosis",
+        "Emotional stress manifesting as physical back pain"
+      ],
+      "exact_quote_examples": [
+        "I hurt my back yesterday and I’ve been in pain since... The pain is almost all gone now.",
+        "I come back to this video every Sunday on my 'recovery day' and every week I feel amazing.",
+        "She talks way too much. Doesn’t let us feel like yoga.",
+        "I’m 21 and really horribly pulled my back over a year ago now... this exercise is restorative!!",
+        "I love how perfectly imperfect you are! You’re so human and relatable!"
+      ],
+      "other_insights": "This video serves as 'emergency medicine' for many; people search for it specifically when they have injured their backs. There is a divide between users who love her personality/chatter and those in acute pain who just want the instructions immediately."
+    },
+    {
+      "video_id": "JUP_YdYyfQw",
+      
+        "comments_count": 605,
+        "one_phrase_review": "A highly effective routine for 'text neck' and computer strain that provides immediate relief, though a significant minority finds the intro and chatter too long when they are in pain.",
+        "repetitive_questions": [
+          "When does the actual yoga start? (Timestamp requests)",
+          "Can you do a video for TMJ/jaw pain?",
+          "Is this safe if I have a pinched nerve?",
+          "How often should I do this practice?",
+          "Can you make a video for rounded shoulders/dowager's hump?",
+          "Where did you get those leggings?",
+        "pain_points": [
+          "Stiff neck and shoulders from working at a computer/desk job",
+          "Headaches and migraines from neck tension",
+          "Pain from looking down at phones (Text Neck)",
+          "Upper back tightness",
+          "Numbness in arms/fingers associated with neck posture"
+        ],
+        "exact_quote_examples": [
+          "I work in an office... this felt so good to stretch the neck and the shoulders.",
+          "My neck has been so tight lately. When I started the neck circles I felt like a rice Krispy treat with how much everything was popping!",
+          "Can you please not talk so much? Just start from 4 minutes in...",
+          "I didn't realize how much sitting at a desk working in front of a computer can create the poor posture and tension.",
+          "The fish pose was the ultimate pose of letting it all go....loved it!"
+        ],
+        "other_insights": "There is a high demand for 'desk worker' specific relief (wrists, shoulders, jaw). The 'Fish Pose' is frequently mentioned as a highlight/favorite move. Viewers appreciate the 'energetic' aspect of the spine she mentions."
+    },
+    {
+        "video_id": "HA-1wHqcFBc",
+        
+            "comments_count": 558,
+            "one_phrase_review": "A highly appreciated Hindi-language guide on sleeping positions for back pain, though viewers are desperate for direct contact/consultation and specific advice for L4-L5/L5-S1 disc issues.",
+            "repetitive_questions": [
+                "Can I get your contact number/WhatsApp number?",
+                "Where is your clinic located?",
+                "What is the best mattress (hard vs soft) for back pain?",
+                "How to cure L4-L5 / L5-S1 disc bulge/gap?",
+                "Is there a permanent cure for slip disc without surgery?",
+                "What exercises should I do for sciatica/leg pain?",
+                "Can you make a video on cervical pain/neck pain?"
+            ],
+            "pain_points": [
+                "L4-L5 / L5-S1 disc bulge and slip disc",
+                "Sciatica pain radiating to legs",
+                "Inability to sleep due to pain",
+                "Pain while sitting or standing for long periods",
+                "Numbness in legs and feet",
+                "Tailbone (coccyx) pain"
+            ],
+            "exact_quote_examples": [
+                "Sir I have L4L5 disc bulge. Kitna time bethna chahye because pain boht hota bethnay se",
+                "Sir please tell me which mattress is best for lower back pain latex or memory foam",
+                "Sir mere back me bahot jyada pain hota h jab mai seedha soti hu to uske baad karwat nhi li jati",
+                "English wud be better to know !!??",
+                "Sir L4 L5 S1 ka problem"
+            ],
+            "other_insights": "There is a massive demand for direct consultation (phone/WhatsApp). The audience is very specific about their medical diagnosis (L4-L5, S1) and wants targeted advice for those specific vertebrae. There is a language barrier for non-Hindi speakers requesting English subtitles."
+    },
+    {
+        "video_id": "qIsnadUGthg",
+        
+            "comments_count": 535,
+            "one_phrase_review": "A viral 'quick fix' video for stiff necks that viewers turn to in desperation (often at 3 AM), with results ranging from 'miracle cure' to 'made it worse'.",
+            "repetitive_questions": [
+                "Does this actually work?",
+                "What if I can't move my neck at all to do the exercise?",
+                "Is it supposed to hurt while doing it?",
+                "Can I use a shirt/blanket instead of a towel?",
+                "How many times/how long should I do this?",
+                "What if the pain is on the back of the neck, not the side?"
+            ],
+            "pain_points": [
+                "Waking up with a stiff neck/crick in the neck",
+                "Inability to turn head left or right",
+                "Excruciating pain (rated 9/10 or 10/10)",
+                "Pain radiating down to the shoulder blade",
+                "Fear that the neck is broken or permanently damaged"
+            ],
+            "exact_quote_examples": [
+                "I woke up at 5am because of neck pain. It was so bad that I couldnt even move my neck this helped alot!",
+                "Bro I can’t rotate my neck 😭",
+                "I literally started crying immediately after the first stretch. I was in so much pain and now I feel much more relief!",
+                "Instructions unclear.. accidentally hanged myself",
+                "It didn’t work for me and it still hurts"
+            ],
+            "other_insights": "The comment section is filled with humor/memes ('Instructions unclear') as a coping mechanism for pain. The video is a 'last resort' for many before seeing a doctor. Immediate relief is the primary metric of success here."
+    },
+    {
+        "video_id": "BESYz4kAOSg",
+        
+            "comments_count": 526,
+            "one_phrase_review": "A Hindi fitness tutorial focused on Anterior Pelvic Tilt (APT) that resonates with young men concerned about posture, height, and aesthetics.",
+            "repetitive_questions": [
+                "How long (how many days/months) will it take to fix this?",
+                "Will fixing APT increase my height?",
+                "How many sets/reps and for how many seconds should I do these exercises?",
+                "Can I continue gym/running while doing these exercises?",
+                "Is this suitable for women/kids?",
+                "Can you make a video on Knock Knees/Bow Legs?"
+            ],
+            "pain_points": [
+                "Stomach sticking out despite being skinny (skinny fat look)",
+                "Deep curve/gap in the lower back",
+                "Lower back pain while standing or walking",
+                "Body shape looking 'feminine' or awkward (butt sticking out)",
+                "Height growth being stunted by posture"
+            ],
+            "exact_quote_examples": [
+                "Sir kitne din me thik ho jayaga",
+                "Sir hight badhane wala exercises bataeye please Because bahut sare log चिढ़ाते हैं",
+                "Sir mere be lower back bahaut ander ho gya hai or uske wajah se pet nikla huva lgta hai",
+                "Sir knock knee ke liye kuchh exercise batae jisse jaldi thik ker sake",
+                "Sir kya exercise puri follow karne se APT natural form me wapas aa sakta hai"
+            ],
+            "other_insights": "There is a significant connection made by the audience between APT and height increase. The audience is largely young males (14-25) concerned with body image ('looking like a girl', 'butt sticking out'). They want a specific timeline for results."
+    },
+    {
+        "video_id": "cYrbTiF5PyY",
+        
+            "comments_count": 510,
+            "one_phrase_review": "A Hindi remedy video for neck stiffness/wry neck that viewers flock to immediately upon waking up in pain, reporting high success rates and immediate relief.",
+            "repetitive_questions": [
+                "How many times a day should I do this?",
+                "What if I can't move my neck at all to start the exercise?",
+                "Can I do this if I have cervical spondylitis/vertigo?",
+                "Where is your clinic/What is your number?",
+                "Does this work for pain on the back of the neck vs the side?",
+                "How many days until it is fully cured?"
+            ],
+            "pain_points": [
+                "Sudden neck stiffness upon waking up",
+                "Inability to rotate head left or right",
+                "Pain radiating from neck to head (headache) or shoulder",
+                "Fear of permanent damage ('nas chadh gayi')",
+                "Pain while studying/looking down"
+            ],
+            "exact_quote_examples": [
+                "Subah 6 baje kon kon dekh rha hai",
+                "Sir sachme kam kar gaya mera dard jhat se gayab ho Gaya",
+                "Gardan bilkul bhi nahi movement kar rahi to exercise kese kare",
+                "Kon kon Pushparaj ban gya h??😅😂",
+                "Sir meri gardan m 2.5 years se dard hai, please suggest me"
+            ],
+            "other_insights": "The 'Pushpa' movie reference (tilted neck character) is a common meme in the comments. Viewers often watch this in real-time distress (early morning). There is high trust in the 'Dr. Soni' persona."
+    },
+    {
+        "video_id": "YqeBw3MfPdg",
+        
+            "comments_count": 508,
+            "one_phrase_review": "A bodybuilding-focused recovery video where gym-goers seek validation to continue lifting despite lower back injuries.",
+            "repetitive_questions": [
+                "Can I continue going to the gym/lifting weights while doing these exercises?",
+                "Should I do these before or after my workout?",
+                "Is this safe for Slip Disc (L4-L5/S1)?",
+                "How many sets and reps for each exercise?",
+                "Can you make a video on shoulder injury/pain?",
+                "Can I do deadlifts/squats after this?"
+            ],
+            "pain_points": [
+                "Lower back pain triggered by deadlifts or squats",
+                "Pain radiating to legs (Sciatica) from gym injuries",
+                "Stiffness preventing workout performance",
+                "Fear of losing muscle gains due to injury rest",
+                "Anterior Pelvic Tilt affecting aesthetics"
+            ],
+            "exact_quote_examples": [
+                "Gym mai jab weight utata hn to bahut tez kamar dard hota h bhai",
+                "Sir lower back pain hai mera kiya mein running kr sakta hu",
+                "Please make a video on which gym exercises should avoid in back pain or slipdisc",
+                "Sir kya back pain me gym join karna chahiye ya nahi",
+                "Bhai....slip disc pe vid banaiye pls...kyuki aap ke sarey exercise slip disc ke liye designed nai hai"
+            ],
+            "other_insights": "The audience respects Yatinder Singh as a 'Guru' and bodybuilder. They are less interested in 'quitting' the gym to heal and more interested in 'fixing' the pain so they can return to lifting heavy. There is a specific demand for advice on supplements and steroids alongside injury recovery."
+    },
+    {
+        "video_id": "jx_TqXp1jMc",
+        
+            "comments_count": 105,
+            "one_phrase_review": "A polarizing video featuring Baba Ramdev where viewers are split between seeking genuine Ayurvedic remedies for insomnia and criticizing the promotion of Patanjali products.",
+            "repetitive_questions": [
+                "When should I take Medha Vati (morning or night)?",
+                "How long does it take to see results?",
+                "What is the remedy for excessive sleep (hypersomnia)?",
+                "Can I take Ashwagandha for sleep?",
+                "Is there a home remedy without medicines?",
+                "How to stop nightmares?"
+            ],
+            "pain_points": [
+                "Chronic insomnia (unable to sleep for days/years)",
+                "Waking up in the middle of the night (12:30 AM - 3 AM)",
+                "Stress and overthinking preventing sleep",
+                "Side effects of allopathic sleeping pills",
+                "Heaviness in the head due to lack of sleep"
+            ],
+            "exact_quote_examples": [
+                "Babaji mujhe nind nhi aarhi 3 din se 12:30 me khul jati Kyu aisa",
+                "You are teaching yoga or marketing your products?",
+                "Nind ke liye rat ko ashvagandha 1 chamach dhud ke sat le",
+                "Ramdev ka anulom vilom aur kapalvati karke 4 mahine ka insomnia thik kiya hai",
+                "baba jyada neend ati hai to kya kre"
+            ],
+            "other_insights": "There is significant skepticism regarding the commercial aspect (Patanjali products) vs. pure Yoga teaching. A subset of users is asking for the opposite problem: how to cure *excessive* sleep. Many users are looking for alternatives to 'Medha Vati' claiming it didn't work."
+    },
+    {
+        "video_id": "vdoK-EudiRs",
+        
+            "comments_count": 200,
+            "one_phrase_review": "A highly praised, quick-fix routine for morning lower back stiffness that viewers find effective, though some with specific conditions (herniated discs) express caution.",
+            "repetitive_questions": [
+                "Is this safe for lumbar disc herniation/bulging discs?",
+                "What is the best sleeping position to avoid this pain?",
+                "Can I do this on a soft mattress or do I need the floor?",
+                "What if the pain is on one side only?",
+                "How many reps should I do?"
+            ],
+            "pain_points": [
+                "Waking up with severe lower back stiffness/pain",
+                "Pain from sleeping on the stomach",
+                "Sharp pain when taking deep breaths",
+                "Pain radiating to hips and glutes",
+                "Difficulty getting out of bed in the morning"
+            ],
+            "exact_quote_examples": [
+                "I woke up with severe, severe back pain and googled what to do... and this is working!",
+                "Can you tell me if it is wrong to sleep straight on your back because it really aches while doing that",
+                "Last one is the best for me personally felt the most relief",
+                "I fear i might've done more damage than i thought... I laid down to do these and now I'm in so much pain",
+                "Incredible what stretching can do lol. Pain went from severe to very dull/tolerable"
+            ],
+            "other_insights": "The 'Cobra' and 'Bridge' moves are frequently cited as the most effective. Viewers appreciate that these can be done *in bed* or immediately upon waking. There is a recurring theme of pain being caused by 'sleeping wrong' or bad mattresses."
+    },
+    {
+        "video_id": "QIYU4o9R5-Q",
+        
+            "comments_count": 140,
+            "one_phrase_review": "Viewers are skeptical and frustrated, noting that the exercises shown are impossible for someone with an actual 'frozen shoulder' to perform due to pain and immobility.",
+            "repetitive_questions": [
+                "How can I do this if I can't even lift my hand?",
+                "Is there a cure for shoulder dislocation/bankart lesion?",
+                "What is the remedy for elbow pain?",
+                "Can this cure a 10-year-old injury?",
+                "Is there a medicine for frozen shoulder?"
+            ],
+            "pain_points": [
+                "Inability to lift arm or move shoulder (Frozen Shoulder)",
+                "Extreme pain when trying to perform the suggested yoga poses",
+                "Shoulder dislocation (recurring)",
+                "Pain radiating to the chest or neck",
+                "Cracking sounds in the shoulder"
+            ],
+            "exact_quote_examples": [
+                "The person who already has frozen shoulder cant do this.",
+                "Agar ye asan kar paate toh usko frozen shoulder bolte hi nhi",
+                "Baba ji mera shoulder dislocate hua h or doctor ne muje surgery karne k liye bola h",
+                "It is very painful 😢😢😢. I have a frozen shoulder and cervical disc bulging.",
+                "Aisa hota hi to nahin hai .dard hota hai."
+            ],
+            "other_insights": "There is a major disconnect between the video content (demonstrating full range of motion) and the audience's reality (frozen shoulder/immobility). Users are asking for 'remedial' or 'starting' exercises for those with zero mobility. Shoulder dislocation is a frequent secondary topic."
+    }
+  ]
+}

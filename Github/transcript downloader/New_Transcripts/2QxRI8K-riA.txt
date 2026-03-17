@@ -1,0 +1,75 @@
+0:00 I think architecture for me personally is all about creating spaces that goes about addressing
+0:09 the user's basic needs and requirements.
+0:12 The users when they're using the spaces should look at spaces differently and not have preconceived
+0:18 notions about how a space should regularly function.
+0:30 Hi, my name is Rishabh.
+0:34 I'm the principal architect of Barewall Studio and today I'll be taking you through one of
+0:38 our projects, House of Barewalls.
+0:41 For detailed chapters and PDF eBooks, please visit buildofy.com.
+0:46 So this is my personal family home and the brief of the project was to design a four bedroom
+0:52 house.
+0:55 It is located in West Bangalore.
+0:57 It is sitting on a plot measuring 6040, that is 2,400 square feet and the built up area
+1:03 of this project comes up to about 4,200 square feet.
+1:08 We wanted to experiment and explore different different materials, different construction
+1:13 techniques and you will see that used in multiple ways all across the house.
+1:18 So this is our site and this is a typical 6040 site and it is a west facing site.
+1:23 We have a north to south road and on the western edge we have two sunpigatries and you
+1:28 have a car park and a pedestrian entrance and on the southwest corner you also have a
+1:33 small garden space.
+1:36 So as you enter and come into this space you have an earth facing door which leads you
+1:40 into the fire space.
+1:43 The first thing that you see as soon as you open the door is a vintage swing.
+1:50 So you have a narrow passage that leads you deeper into the house.
+1:53 We are at the corridor which connects the fire and the rest of the spaces at the ground
+1:59 floor level and these are old check-in-out columns which have been restored.
+2:05 The house takes inspiration from local houses and residences called Toti Manay where you
+2:11 have a central sunken courtyard.
+2:14 So what we did here was we put the living room in a small sunken area with a double height
+2:18 ceiling and we programmatically put all the private spaces that is your bedrooms in
+2:24 the first floor overlooking into the living space.
+2:31 You have the kitchen and utility space on the southeast corner as per wastham.
+2:38 On the northeast corner we have the dining and the poja.
+2:44 We also have a guest bedroom.
+2:47 So there is dense development on all three sides of the site.
+2:50 So the necessity for light and ventilation was achieved by having large openings on
+2:56 the northern side and on the western side.
+2:59 So we have two large skylights one above the living room in the northern side and one
+3:05 in the center of the staircase.
+3:09 A U-shaped staircase with a small plumeriatry in the center takes you up into the first floor
+3:15 where you come into the library.
+3:17 From the library you have an expansive view of the living, dining and the poja.
+3:23 Three rooms on the first floor are designed based on vastoprincipals.
+3:27 You have the master bedroom in the southwest with the balcony overlooking the garden space
+3:32 below.
+3:33 So we are currently in the master bedroom balcony which is overlooking the garden space
+3:38 and keeping in true to our concept of house of bear walls.
+3:41 Here we wanted to create something functional and aesthetic.
+3:45 So this is why we have designed a floating brick facade using MS and wire cut bricks.
+3:52 An interesting element in the washrooms in the sun's bedroom and the master bedroom is
+3:57 that we have created a skylight in the shower area which helps to flood bring in natural
+4:03 light.
+4:04 You have the daughter's bedroom in northwest with a corner window to bring in ample amount
+4:10 of light and ventilation.
+4:17 Sun's bedroom is over the kitchen in the southeast corner with a bare window overlooking
+4:21 into the double height space.
+4:26 We've color coded each room based on the user's color preference.
+4:30 So firstly as soon as you enter you will see a large strip of red pattern tiles which are
+4:35 custom made and custom printed as per the requirement.
+4:39 Each of the rooms have highlighter tiles as soon as you open the door which welcomes
+4:44 you into the room.
+4:53 So as you come up this staircase to the final terrace we have created a small raised level
+4:59 to entertain guests.
+5:03 We designed a flat slab system where the beam and the slab thickness were matched to give
+5:09 it a very seamless finish.
+5:11 We also left the ceiling in its raw state and we have not used fall ceiling in any of
+5:16 the spaces and this adds to the whole character of the entire house.
+5:25 Staircase is surrounded by a shear wall and we had this large volume of wall which is
+5:31 very plain and boring and we wanted to do something interesting with it.
+5:35 We decided to take up my mother's old sari's and frame them to create a nice and interesting
+5:41 design on the wall.
+5:42 The whole construction process takes a lot of time and can be very frustrating.
+5:46 I clearly remember the day when these columns were installed.
+5:50 Even though the house is not fully done and complete it felt like a major milestone
+5:54 and it started to feel like a home and like I said earlier it was I think these columns
+6:00 are the heart and soul of the whole house.

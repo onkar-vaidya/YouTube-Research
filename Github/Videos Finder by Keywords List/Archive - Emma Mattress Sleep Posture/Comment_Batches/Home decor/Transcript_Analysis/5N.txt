@@ -1,0 +1,188 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The 'Relatable Problem' Opener",
+      "The 'Aspirational Transformation' Tease",
+      "The 'Direct Value/Listicle' Promise"
+    ],
+    "exact_hook_examples": [
+      "If you are making wardrobe, you will have to have a lot of questions... I will tell you all the questions and prizes.",
+      "You know how people often ask how does your home looks so put together? Well today I am finally sharing some of my home decor secrets...",
+      "I lived for seven years in a poorly designed garage and now this. And the best part, I transformed these spaces on a budget.",
+      "Do you think of a small room or living room? What do I do in this interior? If you have a small room, don't worry...",
+      "Namashkar Welcome to Simplify Your Space. Diwali decorations are essential to making your home feel complete..."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The 'Logic-Led Walkthrough' (Hook -> Context/Constraint -> Zone-by-Zone Solution with Rationale -> The 'Pro Detail' -> Summary)",
+    "video_breakdowns": [
+      {
+        "video_id": "t8GLgWL6Cp0",
+        "video_title": "Beautiful & Budget-Friendly Diwali Decoration Ideas",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Welcomes viewers, states the occasion (Diwali), and mentions the constraint/enabler (Amazon Sale/Budget)."
+          },
+          {
+            "segment_name": "Zone 1 Execution",
+            "timestamp_start": "0:44",
+            "what_happens_exact": "Decorating the Home Temple. Explains cleaning first, then specific items (Torans, Asans) and their placement."
+          },
+          {
+            "segment_name": "Zone 2 Execution",
+            "timestamp_start": "6:07",
+            "what_happens_exact": "Decorating the Home Entrance. Uses specific items (Marigold flowers, Urli set) and explains the arrangement logic."
+          },
+          {
+            "segment_name": "Zone 3 Execution",
+            "timestamp_start": "10:40",
+            "what_happens_exact": "Decorating the Balcony. Focuses on lighting (String lights) and overcoming wind issues with LED candles."
+          },
+          {
+            "segment_name": "Conclusion & CTA",
+            "timestamp_start": "11:47",
+            "what_happens_exact": "Summarizes the look, mentions the sale again (Sales Integration), and asks for engagement."
+          }
+        ]
+      },
+      {
+        "video_id": "4oxulHQpUAI",
+        "video_title": "Wardrobe Design for Bedroom - Sliding vs Openable",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Lists common confusion points (Sliding vs Openable, Materials) to hook the viewer with relatability."
+          },
+          {
+            "segment_name": "The Logic/Constraint Analysis",
+            "timestamp_start": "0:30",
+            "what_happens_exact": "Compares options based on 'Look' vs 'Maintenance' and Space constraints (Small room vs Big room)."
+          },
+          {
+            "segment_name": "Zone 1 Execution",
+            "timestamp_start": "3:09",
+            "what_happens_exact": "Internal Planning details. Breaks down 'Male' vs 'Female' sections inside the wardrobe."
+          },
+          {
+            "segment_name": "The 'Pro Detail'",
+            "timestamp_start": "9:03",
+            "what_happens_exact": "Deep dive into Materials (Plywood vs MDF vs Particle Board) and Finishes (Laminate, Acrylic)."
+          },
+          {
+            "segment_name": "Conclusion & CTA",
+            "timestamp_start": "13:45",
+            "what_happens_exact": "Lists hardware brands and asks for likes/subscription."
+          }
+        ]
+      },
+      {
+        "video_id": "AETUlH9Bx-0",
+        "video_title": "Indian Asthetic Room Tour \u2661\u2728pinterest inspired",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": " mentions high demand ('500 comments') and gives a quick visual preview of the room."
+          },
+          {
+            "segment_name": "Zone 1 Execution",
+            "timestamp_start": "0:35",
+            "what_happens_exact": "Vanity/Entry area tour. Shows specific storage solutions (white stand, blue crate) and DIY touches."
+          },
+          {
+            "segment_name": "Zone 2 Execution",
+            "timestamp_start": "2:49",
+            "what_happens_exact": "Desk Area tour. Detailed look at organization (drawers, stationery) and decor (posters, lamp)."
+          },
+          {
+            "segment_name": "Zone 3 Execution",
+            "timestamp_start": "6:49",
+            "what_happens_exact": "Bed Area tour. Shows soft toys, bedding, and window view."
+          },
+          {
+            "segment_name": "Conclusion & CTA",
+            "timestamp_start": "7:36",
+            "what_happens_exact": "Final sweep of the room and sign off."
+          }
+        ]
+      },
+      {
+        "video_id": "yLpNZEwMlWs",
+        "video_title": "Kitchen Design: Layout, Materials & Dimensions",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Context",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Challenges the 'Pinterest vs Reality' expectation regarding cleaning in Indian conditions."
+          },
+          {
+            "segment_name": "The Logic/Constraint Analysis",
+            "timestamp_start": "1:13",
+            "what_happens_exact": "Discusses 'Needs vs Wants', family size, and maintenance commitment before designing."
+          },
+          {
+            "segment_name": "Zone 1 Execution",
+            "timestamp_start": "2:26",
+            "what_happens_exact": "Explains 5 types of Layouts (L-shape, Parallel, U-shape, Island) based on space."
+          },
+          {
+            "segment_name": "The 'Pro Detail'",
+            "timestamp_start": "5:56",
+            "what_happens_exact": "Material selection for countertops (Granite vs Quartz vs Tile) and color psychology (Black vs White)."
+          },
+          {
+            "segment_name": "Conclusion & CTA",
+            "timestamp_start": "17:46",
+            "what_happens_exact": "Recap and call to subscribe."
+          }
+        ]
+      },
+      {
+        "video_id": "QTfNoFVtYzY",
+        "video_title": "cardboard Temple making",
+        "insufficient_data": true,
+        "inferred_structure": "DIY/Craft Tutorial (Process -> Final Result)"
+      },
+      {
+        "video_id": "WFZPoa_Pg0w",
+        "video_title": "80 Small Living Room Design Ideas",
+        "insufficient_data": true,
+        "inferred_structure": "Slideshow with Music (Visual Inspiration)"
+      }
+    ]
+  },
+  "power_phrases": [
+    {
+      "phrase": "Maintenance free / Low maintenance",
+      "context": "Used when choosing materials (like tiles or wardrobe finishes) to appeal to the practical Indian mindset regarding dust and cleaning."
+    },
+    {
+      "phrase": "Budget friendly / Cost effective",
+      "context": "Used constantly to justify design choices or product recommendations, making luxury accessible."
+    },
+    {
+      "phrase": "Space saving / Compact",
+      "context": "Crucial for urban Indian apartments; used when discussing sliding doors, sofa-cum-beds, or vertical storage."
+    },
+    {
+      "phrase": "Indian cooking style",
+      "context": "Used to dismiss Western trends (like open shelves or certain hobs) that don't work with heavy oil/spice usage."
+    },
+    {
+      "phrase": "Rental friendly",
+      "context": "Used for non-permanent decor hacks (adhesive hooks, peel-and-stick wallpaper) to appeal to tenants."
+    },
+    {
+      "phrase": "Vastu compliant",
+      "context": "Used to validate layout decisions (bed direction, entrance placement) to align with cultural beliefs."
+    }
+  ],
+  "product_pitch_technique": "The 'Problem-Solver' Integration: They rarely just say 'buy this'. Instead, they introduce a specific problem (e.g., 'My rugs kept slipping' or 'I needed festive decor but on a budget'), then present the product as the specific solution to that problem, often mentioning they 'personally use it' or bought it during a 'sale' to validate the purchase decision."
+}

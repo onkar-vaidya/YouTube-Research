@@ -1,0 +1,217 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The Philosophical Frame (High-End Tours): Starts with a broad, emotional statement about life, nature, or tradition to set a 'vibe' before showing the house.",
+      "The Value/Problem Promise (Budget/Tips): Immediately states the low price point (e.g., 'Under ₹400') or the specific pain point (e.g., 'Small Kitchen problems') to hook practical viewers."
+    ],
+    "exact_hook_examples": [
+      "Sokoon is all about peace, calmness, tranquility. And in life we mostly we are in search of calmness and peace.",
+      "In India, well, if you look at our past, sustainability was literally ingrained in everything we did.",
+      "So many home decor starting price only and only 90 rupees.",
+      "Do you want to show your family to rich people? So for that you have to keep in mind rich people... How do rich people design their own house?",
+      "Our kitchen is very important... All these things are very difficult to take in the past. When your kitchen is small."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The Contextual Walkthrough: Hook (Emotion/Value) -> Context (Specs/Budget/Location) -> The Spatial Journey (Room-by-Room or Item-by-Item) -> Technical Deep Dive (Materials/Vastu/Price) -> Outro",
+    "video_breakdowns": [
+      {
+        "video_id": "mD9Uu3RJOks",
+        "video_title": "This Home in Bhopal Pays Homage to Indian Art and Craftsmanship",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Premise",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Opens with a philosophical definition of 'Sokoon' (Peace) and the client's desire for tranquility."
+          },
+          {
+            "segment_name": "The Context/Specs",
+            "timestamp_start": "1:12",
+            "what_happens_exact": "Details plot size (6000 sq ft), facing (West), and climate considerations (Hot Bhopal weather)."
+          },
+          {
+            "segment_name": "The Core Walkthrough/Listicle",
+            "timestamp_start": "2:20",
+            "what_happens_exact": "Sequential tour: Entrance foyer -> Double height space -> Formal drawing room -> Kitchen -> Bedrooms."
+          },
+          {
+            "segment_name": "The Technical/Value Deep Dive",
+            "timestamp_start": "6:41",
+            "what_happens_exact": "Explains specific craftsmanship: using abandoned concrete molds for panels and local artisans for carving."
+          },
+          {
+            "segment_name": "The Outro & CTA",
+            "timestamp_start": "9:54",
+            "what_happens_exact": "Summarizes the home as a canvas for memories and the designer's journey."
+          }
+        ]
+      },
+      {
+        "video_id": "QBQBgkCm14M",
+        "video_title": "₹90 main Aesthetic Home Decors from Meesho",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Premise",
+            "timestamp_start": "0:42",
+            "what_happens_exact": "Shows pile of parcels and immediately mentions the starting price of 90 rupees."
+          },
+          {
+            "segment_name": "The Context/Specs",
+            "timestamp_start": "1:13",
+            "what_happens_exact": "Disclaimer: 'Not sponsored by Meesho' to build trust before starting."
+          },
+          {
+            "segment_name": "The Core Walkthrough/Listicle",
+            "timestamp_start": "1:25",
+            "what_happens_exact": "Rapid-fire unboxing: Makeup holder -> Wooden blocks -> Artificial flowers -> Wall stickers."
+          },
+          {
+            "segment_name": "The Technical/Value Deep Dive",
+            "timestamp_start": "2:42",
+            "what_happens_exact": "For each item, she states the exact price (e.g., '110 rupees') and demonstrates utility (sticking it on the wall)."
+          },
+          {
+            "segment_name": "The Outro & CTA",
+            "timestamp_start": "18:48",
+            "what_happens_exact": "Asks for likes/subs and directs viewers to the description box for product links."
+          }
+        ]
+      },
+      {
+        "video_id": "tqLVR4lzuig",
+        "video_title": "Modular Kitchen Tour Indian",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Premise",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Introduction to a dedicated kitchen video, setting the stage for a detailed breakdown."
+          },
+          {
+            "segment_name": "The Context/Specs",
+            "timestamp_start": "1:33",
+            "what_happens_exact": "Shows the 'Before' planning state (servant room demolition) to establish the transformation context."
+          },
+          {
+            "segment_name": "The Core Walkthrough/Listicle",
+            "timestamp_start": "2:51",
+            "what_happens_exact": "Explains the 'Working Triangle' (Hob, Sink, Fridge) and the breakfast counter layout."
+          },
+          {
+            "segment_name": "The Technical/Value Deep Dive",
+            "timestamp_start": "4:25",
+            "what_happens_exact": "Deep dive into materials: Quartz for counters, acrylic for cabinets, and Hafele fittings."
+          },
+          {
+            "segment_name": "The Outro & CTA",
+            "timestamp_start": "21:42",
+            "what_happens_exact": "Asks viewers to comment on what they learned and subscribe for more."
+          }
+        ]
+      },
+      {
+        "video_id": "yxcZemJ4CTk",
+        "video_title": "This Lucknow Home is inspired by Valmiki’s Ramayana",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Premise",
+            "timestamp_start": "0:30",
+            "what_happens_exact": "Starts with a Sanskrit chant and the concept that 'Every art form has storytelling embedded in it.'"
+          },
+          {
+            "segment_name": "The Context/Specs",
+            "timestamp_start": "1:40",
+            "what_happens_exact": "Location (Lucknow), Plot Area (7500 sq ft), and the theme (Valmiki's Ramayana)."
+          },
+          {
+            "segment_name": "The Core Walkthrough/Listicle",
+            "timestamp_start": "2:22",
+            "what_happens_exact": "Spatial storytelling: Foyer = Bal Kand, Passage = Ayodhya Kand, Living Room = Aranya Kand."
+          },
+          {
+            "segment_name": "The Technical/Value Deep Dive",
+            "timestamp_start": "7:02",
+            "what_happens_exact": "Explains the botanical prints in the mother's room, linking specific trees (Ingudi, Banana) to Ramayana verses."
+          },
+          {
+            "segment_name": "The Outro & CTA",
+            "timestamp_start": "9:17",
+            "what_happens_exact": "Reflects on architecture as the 'Mother of all Arts' and the partnership with the client."
+          }
+        ]
+      },
+      {
+        "video_id": "l8Z77oWKGVc",
+        "video_title": "How to design SMALL KITCHEN",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Premise",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Lists the pain points of a small kitchen: comfort, storage, lighting, and color."
+          },
+          {
+            "segment_name": "The Context/Specs",
+            "timestamp_start": "0:34",
+            "what_happens_exact": "Outlines the 8 topics to be covered (Color, Size, Cabinets, Filters, etc.)."
+          },
+          {
+            "segment_name": "The Core Walkthrough/Listicle",
+            "timestamp_start": "1:51",
+            "what_happens_exact": "Goes through rules: Monochromatic colors, High gloss laminates, Ceiling-height cabinets."
+          },
+          {
+            "segment_name": "The Technical/Value Deep Dive",
+            "timestamp_start": "10:06",
+            "what_happens_exact": "Technical comparison of Duct vs Ductless chimneys and Carbon filters."
+          },
+          {
+            "segment_name": "The Outro & CTA",
+            "timestamp_start": "17:06",
+            "what_happens_exact": "Encourages questions in the comments to solve specific doubts."
+          }
+        ]
+      },
+      {
+        "video_id": "QTfNoFVtYzY",
+        "video_title": "cardboard Temple making",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and empty transcript, this is a DIY/Craft tutorial, likely visual-heavy with music."
+      }
+    ]
+  },
+  "power_phrases": [
+    {
+      "phrase": "Sokoon (Peace/Calmness)",
+      "context": "Used to describe the emotional goal of a home design, appealing to viewers seeking sanctuary."
+    },
+    {
+      "phrase": "Vastu / Vastu-compliant",
+      "context": "Frequently mentioned (e.g., 'North East corner', 'Daksina Murthy') to validate the layout for Indian cultural standards."
+    },
+    {
+      "phrase": "Jugaad / Budget-friendly",
+      "context": "Implied in haul videos ('Only 90 rupees') to appeal to the value-conscious Indian middle class."
+    },
+    {
+      "phrase": "Netra-sukh (Visual treat)",
+      "context": "Implied in phrases like 'Aesthetic', 'Premium look', used to justify decor purchases."
+    },
+    {
+      "phrase": "Sustainability / Eco-friendly",
+      "context": "Used in high-end tours to justify material choices like terracotta, oxide flooring, or reused wood."
+    },
+    {
+      "phrase": "Not Sponsored",
+      "context": "Used early in review/haul videos to establish immediate trust and impartiality."
+    },
+    {
+      "phrase": "Working Triangle",
+      "context": "Technical term used in kitchen videos to sound authoritative about layout efficiency."
+    }
+  ],
+  "product_pitch_technique": "The 'Education-First' Approach: In high-end tours, products (like 'Hafele fittings' or 'Bosch fridge') are mentioned only as solutions to specific design problems (e.g., 'we needed a fridge that opens flush'). In budget videos, the pitch is 'Price-Shock'—showing the item immediately followed by a surprisingly low price to trigger an impulse desire, often framed as a 'discovery' or 'hidden gem' rather than a sale."
+}

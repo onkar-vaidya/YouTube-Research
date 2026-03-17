@@ -1,0 +1,1478 @@
+0:00 I have covered the package of networks related concepts.
+0:06 Packet, repeater, hub, breach, make address, switch, router, network topology and transmission mode.
+0:14 We have covered this whole process.
+0:16 Along with this, we have read that today's network is needed to address four issues.
+0:22 We have read it, we can read the connection related to network.
+0:26 We have read the benefits, we have read the benefits, we have read the benefits of network.
+0:32 We have read the benefits of network.
+0:35 What are the benefits of the application?
+0:38 We will get answers if we ask.
+0:41 Next, we have read the network concept, packet, repeater and the other points.
+0:47 We have read the communication control.
+0:53 We have read the communication control.
+0:56 We have read the communication control.
+0:59 When you understand this concept, let us start with.
+1:03 Now, I will give you a briefing.
+1:05 We read the concepts in the networks.
+1:08 You can start with this.
+1:11 Page number 19 was given the most definition of network.
+1:14 The meaning of the network is,
+1:16 the collection of computer, collection of computer and other hardware.
+1:21 Interconnected by a communication channel.
+1:24 That communication channel, either via wire, cable, fiber optics.
+1:29 All these are available here.
+1:31 Allow sharing of resources and information.
+1:33 I said that resources, resources, hardware resources and software resources and information.
+1:38 This is a common printer.
+1:40 It is connected to the server.
+1:43 Or a common server.
+1:46 Or a common information.
+1:49 It is connected to the center database.
+1:52 It is connected to the computer network.
+1:55 It is connected to the connection of computer and hardware.
+1:59 That allows sharing of resources and information.
+2:02 In the network, it is connected to the group of devices.
+2:07 It is connected to each other.
+2:10 What is the purpose of connection?
+2:13 What is the purpose of connection?
+2:14 Sharing of resources.
+2:16 Sharing of resources.
+2:17 So that other resources can share in the community.
+2:19 Share the resources of one of the other.
+2:21 Next, we will talk about the other two things.
+2:24 We can analyze the network in two ways.
+2:29 One is connection-oriented network and the other is connectionless network.
+2:34 What is connectionless network?
+2:37 Connectionless network.
+2:39 What was he saying in the community?
+2:41 First, the center and receiver connect.
+2:44 Connectionless network.
+2:46 Then, the communication will be there.
+2:48 This example was given by mobile network.
+2:50 This is telephone network.
+2:52 Connectionless network.
+2:54 It will not connect to each other.
+2:56 Next, we will talk about our route.
+2:58 Then, we will talk about the next route.
+3:00 This way, the rest will be connected.
+3:02 First, there is no prior connection.
+3:04 There is no established connection.
+3:05 There is no established connection.
+3:08 There is no established connection.
+3:10 Then, the data exchange will be connected.
+3:12 Like it happens in the case of telephone network.
+3:15 Connectionless network has been added.
+3:17 No prior connection is made before the data exchange.
+3:20 Before the data exchange, there is no established connection.
+3:22 Data exchange is also an exchange.
+3:24 It is a complete contact information recipe.
+3:26 The data is found in the community.
+3:28 The whole thing is known to be reached.
+3:31 The whole thing is known to be reached.
+3:33 What will he do?
+3:34 He will stay in the intermediate switch.
+3:36 And it will be reached from the person.
+3:38 There is a postal network.
+3:39 The postal network is here.
+3:41 At each intermediate destination.
+3:43 In every intermediate destination, he knows that we have to go ahead.
+3:46 He decided how to proceed further.
+3:48 In every intermediate switch, he will do this.
+3:50 He will do this further.
+3:51 How to proceed further?
+3:52 Like it happens in the case of postal network.
+3:54 In the case of postal network, he said that
+3:57 The separate code of this code was ticked.
+4:00 Sorry.
+4:01 Real world network.
+4:03 Real world network is here.
+4:05 Address the basic issue.
+4:07 These four methods are called real world networks.
+4:09 I mean, RBC.
+4:11 I didn't remember that.
+4:12 R I have two points.
+4:13 Routing and a resilience.
+4:14 B I was a bandwidth. C I was a contention.
+4:17 I mean, all these are created in the form of a four.
+4:19 All these networks are connected to each other.
+4:21 All these networks are connected to each other.
+4:23 But I think that the contents were not there.
+4:25 Because we had cleared the evening.
+4:27 The bandwidth is first known to us.
+4:29 We know about the routing.
+4:31 So, which was here.
+4:33 And which was the resilience.
+4:35 We know about that.
+4:37 So, I had told you that this is the process of deciding how to communicate data from the source to destination.
+4:45 So, from any source to any destination, how the data will be routed.
+4:49 This is the routing.
+4:51 This is the routing.
+4:52 So, from source to destination, how the data will be routed.
+4:56 This is the routing.
+5:28 There is a disruption.
+5:30 If there is a disruption, there is a disturbance.
+5:32 To recover.
+5:33 To recover.
+5:34 The reason is called the resilient.
+5:35 How resilient your network is.
+5:37 How resilient your network is.
+5:39 It refers to the ability of the network.
+5:41 You recover from any kind of error.
+5:43 Like connection failure.
+5:44 All those of data.
+5:45 So, in some way, you recover from errors.
+5:47 And then you recover from the resiliency.
+5:49 And I think that was a contention.
+5:50 I think that was the contents.
+5:51 I understood that.
+5:52 The contents were in good sense.
+5:53 The people who were present today.
+5:54 They were cleared.
+5:55 So, what was the meaning of the contents?
+5:57 The contents were used for a particular resource.
+6:00 You can see the content in this case.
+6:03 Then, you can see the contents.
+6:04 So, you can see the contents.
+6:05 To control the contents.
+6:07 The communication channel used for this.
+6:09 In this case, there were two types of contents.
+6:11 And none of these contents were made by Polymethers.
+6:14 The ones that were made by Polymethers.
+6:15 So, the contents were used for this.
+6:17 The contents were used for this.
+6:18 They will give a free hand.
+6:19 They will give an immediate right to access communication channel.
+6:22 If you have many different types of nodes.
+6:24 a common communication channel is used.
+6:27 A common communication channel is used.
+6:29 So, it can be used in the contents.
+6:31 It can be accessed by them.
+6:33 So, in the contents method, it will be given to the immediate tried.
+6:36 Now, one node is used.
+6:39 It will depend on the activity of another node.
+6:41 One node is used.
+6:43 It depends on the activity of another node.
+6:45 It is known as non-content method.
+6:47 We call it polling method.
+6:48 What is there?
+6:49 It will be ordered.
+6:51 Each node is given an order in which they have to be accessed to the communication channel.
+6:57 We can say, a channel, etc.
+6:59 How to do this?
+7:00 They will make a crumb order.
+7:02 They will make that order.
+7:03 I have explained to the children that they will be able to do this.
+7:06 They will be able to do this.
+7:09 Now, here is the condition.
+7:11 Let's read.
+7:12 It refers to the situation that arise when there is a conflict for some common resources.
+7:17 When there is a conflict for some common resources.
+7:20 When there is a conflict for some common resources.
+7:22 When you use a common resource and understand a common thing with Kasnu.
+7:26 For example, network contents arise.
+7:29 When the network contents arise.
+7:30 When 2 or more computer systems join their drinks.
+7:34 When 2 or 3 become computers and 1 are together.
+7:37 We should not Evetar on this as war bullets enter the network.
+7:41 Here there could be whenever there is a unconscious contact in the IT priorities.
+7:44 Or just under RBC as they� will be gathered to make trips with them.
+7:46 There is a routing and a resilience point in BC, a bandwidth and a content.
+7:52 It is comfortable.
+7:53 I think it is very time to understand everything.
+7:55 But I think we are comfortable now because already we are proceed further.
+7:59 We have been able to do a lot of things.
+8:03 Let's talk about the benefits.
+8:06 Distributed nature of information.
+8:09 One resource sharing is common point.
+8:12 One is the resource sharing.
+8:15 The first phase of network is the benefit of the first phase.
+8:19 What is resource sharing?
+8:22 I am not sure.
+8:25 It is a computational power.
+8:27 What was written in a computational power?
+8:30 What was written in a computational capability?
+8:33 If we don't remember the computer that we read in the grid,
+8:36 then what was written in the grid?
+8:39 We had a lot of devices connected to the computer.
+8:42 The computer will share the resources of one company.
+8:45 The computer will share the capacity of the other company.
+8:48 So, what will be the company's power?
+8:51 One is the reliability.
+8:53 If you can rely on a network, then you can do a job.
+8:57 If you have a standard system, then you can do a job.
+9:01 If you have a standard system, then you can do a job.
+9:05 So, you can do a job.
+9:08 And if you have a user communication, then you can do a job.
+9:11 You can do a job.
+9:14 Distributed nature of information.
+9:17 There would be many situations where information must be distributed geographically.
+9:21 For example, in case of banking company,
+9:23 Accounting information of various customers could be distributed across various brands.
+9:28 But to make concentrated balance sheet,
+9:30 it would need networking to access all information from all its branches.
+9:37 Yes or no?
+9:38 Now, what is the point?
+9:39 Bank is maintaining its information in the bank.
+9:42 It is maintaining its information in the bank.
+9:44 But it is the end of the year.
+9:46 So, all this is a priority.
+9:48 So, when we want to concentrate all the information,
+9:51 what we need is network.
+9:53 So, all the networks will be distributed.
+9:55 Now, we want to concentrate all the information and access a concentrated balance sheet.
+9:58 take.
+10:08 That was the problem of video.
+10:11 When you context the cell phone pipeline
+10:17 where these dates can be NIH- signing,
+10:20 Right?
+10:21 Challenge it is the goal for all sectors to network the issue and create a comm weer.
+10:27 data is considered, you need a network. So that all the data can be bring together and
+10:33 that can be considered in the form of a well insider profit loss. Second, we have
+10:37 a resource sharing. We know that data could be stored at central location and that can be shared
+10:43 across the different system. So, the benefit of the network is that the entire organization
+10:47 data will be stored in one place and multiple systems can be accessed and multiple
+10:53 systems can be shared in the system. Even resource sharing could be in terms of sharing of
+10:59 peripheral or sharing hardware like printer. We have already been told about this.
+11:03 Which are normally shared by many systems. In case of CBS core banking system, bank data is stored in the
+11:09 central data center and could be accessed by all branch, adlh, ATM, adlh, internet banking, adlh mobile banking.
+11:15 Are you getting my point? So, this is what is happening here. The data is one place.
+11:19 So, you are seeing through the ATM, you are seeing through the branch, you are seeing through the internet banking, you are seeing through the
+11:23 internet banking. This is happening here. This is happening here because there is a network.
+11:27 So, tell me, what is the point? What is the point? Distributant nature of information and
+11:31 resource sharing. I had told you that I would be able to get a
+11:35 ready and get to the summit. So, the computational power will increase.
+11:39 The computational power will increase. For example, you think of greed.
+11:43 For example, you think of cloud. The computational power of most of the
+11:47 cloud would increase drastically. If the processing distributed among the
+11:53 computer system, for example, processing in an ATM machine in a bank,
+11:57 distributed between ATM machine and the central computer system in the bank,
+12:01 that is reducing the load on both. So, it is simple. If a computer is connected with a
+12:05 computer, then if we give it a process of data, then the entire
+12:09 property is not done. The third person is also done by the other person, which is less than the load.
+12:13 ATM is also processing. The central computer is also processing.
+12:17 What is the load that is being shared? We can also say that the computational power is
+12:21 increasing. The computational power is increasing.
+12:25 And you are able to do better work because you are helping the computer
+12:27 to get the help of the computer. You are connected with them.
+12:31 Okay? We can write. We have no problem. Next is the
+12:33 reliability. Many critical applications should be available
+12:37 24 into 7. If such applications are run across the
+12:39 different system, which are distributed across the network, then the
+12:43 reliability of application would be high. We are seeing today, this is
+12:45 making system. 24 into 7. There is a
+12:48 railway division system. 24 into 7. You are seeing
+12:51 how it is going? If you go through the network, if you
+12:53 go through the network, if you go through the network, if you go through the
+12:55 system, then the reliability will increase. If there is a
+12:57 no failure, then what will be done? The second person will continue to
+13:01 continue to work. But in a city, there could be multiple ATM
+13:05 machines. So that if one ATM phase, one could withdraw the money from
+13:09 another ATM. If you go through one ATM, then it will be
+13:11 distributed. If you go through multiple ATM, then the network
+13:13 is network. That is the reason. Yes or no? So your
+13:17 reliability and a user communication network, we are
+13:19 communicating with the network. The network allows the user to
+13:21 communicate using e-mail, news group, video conferencing etc.
+13:25 So the network is network. You can communicate with
+13:27 any other company. It allows you to communicate with
+13:29 the network. Thank you very much. Benefits of the network is
+13:31 not a good question. It is five points. What is
+13:33 the distribution of information, resource sharing,
+13:37 computational power, reliability and a user communication.
+13:41 If you do not have any problem, then you can
+13:43 explain to any four points. You can explain in your language.
+13:47 All the examples are added. All the points are
+13:49 examples. You can cover it with the example.
+13:53 You can cover it with the example. Let's go ahead.
+13:55 That's it. We came to the network-related concept.
+13:59 I will explain it in a bit. The packet is
+14:01 in the form of a form. What was the data packet? I
+14:03 said it is a small-ish unit. We know
+14:05 that whenever the data is transmitted in the internet,
+14:07 the entire message or the entire data is
+14:09 not transmitted. But the data is
+14:13 divided in the packet. The data packets are
+14:15 divided. So the fundamental unit of the data
+14:19 transmitted over the internet, when the device
+14:21 intends to send a message to another device, it
+14:25 breaks the message into small pieces. It is
+14:27 divided into small pieces. We will divide the
+14:31 entire message into small pieces. What we will do is
+14:33 packet. Every packet has a center address,
+14:35 a destination address, a sequence number,
+14:39 and a whole message has a little
+14:41 bit of a circle. A whole message has a
+14:43 little piece. Let's go ahead and
+14:45 tell you the data packets. I told you
+14:47 the packet switching. I told you
+14:49 the data is transmitted in the internet. The
+14:51 packet is transmitted through the
+14:53 internet network. The packet has a
+14:57 Mark-Mobile network. There is a
+14:59 K Estoy Cosmic network linked to the
+15:00 Siser. It is connected to the
+15:01 rings. It is connected to the rings.
+15:02 The english. Telekom volumes can be
+15:04 ao shortcomings. The
+15:05 information number is now
+15:06 made from the
+15:08 information number of the
+15:09 coast, one is being called
+15:11 Pockets. Here, and the
+15:13 channel. How to do it?
+15:16 You know, this is
+15:17 all the interface. You will only reach
+15:18 the depth. element
+15:52 It does not follow straight path to the destination.
+15:56 This is the destination, so that it does not follow straight path.
+15:59 Instead, it is passed from one router to another across the internet until it reach its destination.
+16:06 So, one router is the other router, the other is the other router.
+16:09 If it passes, in fact, sometimes two packets from the same message will take different route.
+16:15 One message that is divided into two kilometers, so both will follow the same route.
+16:19 These are not the same route, they can follow the same route.
+16:22 Sometimes, the packet will arrive at the destination out of order.
+16:26 The second part of the message will reach the first part.
+16:28 The first part will reach the second part, so that it reaches the second part.
+16:30 Then, what happens there? It will get arranged.
+16:32 When the events, the receiving device restore them to their proper order.
+16:37 Then, what will they do? They will restore the proper order and send the message to the person.
+16:41 They will respect it.
+16:42 Are you getting my point?
+16:43 The packet is divided into the packet.
+16:46 The packet will reach the second part of the message.
+16:48 It is not necessary to reach the second part.
+16:50 It can reach the second part.
+16:52 But, if it passes, it will get arranged.
+16:54 And, the entire message will get arranged.
+16:56 Listen to me.
+16:57 And, the picture is getting clearer.
+16:59 What is happening?
+17:00 It is simple and simple.
+17:01 It is not possible to write it in an issue.
+17:03 The packet is searching.
+17:04 Let us return.
+17:05 Next to you, a repeater, yes, a second.
+17:07 What was there in the repeater yesterday?
+17:10 The signal is generated.
+17:13 The long distance transfer is called signal, it is called as a short zone.
+17:16 It doesn't amplify.
+17:17 It doesn't amplify the signal.
+17:18 But, the short zone is generated.
+17:21 Very good. Very good.
+17:22 A repeater generates the signal over the same network.
+17:25 Before the signal becomes 2 weeks or corrupted.
+17:27 They do not amplify the signal.
+17:29 However, when signal becomes weak, they copy the signal bit by bit.
+17:32 And, regenerate to its original strength.
+17:35 And, it comes to regenerate to its original strength.
+17:38 So, what happens to regenerate it in its original strength?
+17:41 It is done by regenerating.
+17:42 Thank you, dear.
+17:43 Yes, tell me about the love.
+17:45 What was the love that you had?
+17:47 Many devices are connected.
+17:50 And, freely flows.
+17:51 This is how it is.
+17:52 It is not filtered.
+17:54 It is not filtered.
+17:55 It is not filtered.
+17:56 It is not filtered.
+17:57 But, the connection that is in it is used in it.
+17:59 It is allowed to develop freely.
+18:01 So, a network is connected.
+18:03 It is connected.
+18:04 It is connected.
+18:05 Not across network.
+18:06 But, among networks.
+18:07 In between network.
+18:08 One network is connected to devices.
+18:10 The next is switch.
+18:12 This is connected to devices.
+18:14 One network is connected to devices.
+18:16 When two networks are connected.
+18:18 Which is connected?
+18:19 Router and breach.
+18:21 Thank you, dear.
+18:22 Breach and router are connected to the network.
+18:25 But, the switch and the hub are connected to different devices.
+18:29 The network is connected.
+18:31 But, what happens to the hub?
+18:33 The hub is not filtered.
+18:36 But, what happens to the switch and the hub is filtered.
+18:39 What happens to the router?
+18:42 Breach is connected to local network.
+18:45 Which is connected to the same protocol.
+18:47 Router is connected to many networks.
+18:49 Which is connected to other protocols.
+18:51 This is the difference.
+18:52 Let me see.
+18:53 Now, see.
+18:54 This simple network device.
+18:56 That connect other devices to the network.
+18:59 That connect other devices to the network.
+19:02 That device to the network.
+19:03 That network to the network.
+19:04 That network to the network.
+19:07 That network to the network.
+19:09 And send packet to all the devices.
+19:11 Send packet to all the devices connected to it.
+19:14 And, the devices connected to it.
+19:16 All the packets are connected to it.
+19:18 The hub is basically a multipot repeater.
+19:20 That connect multiple wires coming from the different branch.
+19:22 If the wires are connected to the branch,
+19:25 the whole network is connected to each other.
+19:27 The hub is a redundant filter data.
+19:29 The only send data packet to all connected devices.
+19:33 It does not filter data.
+19:35 I repeat, it does not filter data.
+19:37 It simply sends the packet to all connected devices.
+19:42 It does not have intelligent to find out the best path.
+19:45 It leads to inefficiency and the best function is there.
+19:48 It leads to the best.
+19:49 That all of them will be the best route identifier.
+19:52 It will not be able to identify the best route.
+19:54 Next bridge.
+19:55 What I did in the bridge.
+19:56 What I said in the bridge.
+19:57 I said in the bridge.
+19:58 Local area network.
+19:59 Which is the same protocol.
+20:01 What I did in the bridge.
+20:03 The communication device connected to it.
+20:05 That connect to it.
+20:07 There is a little bit of network here.
+20:09 It did not multiply.
+20:11 It did not multiply.
+20:13 It did not multiply.
+20:15 What is the other important thing.
+20:17 The working and the same protocol.
+20:19 The same protocol.
+20:21 I have put some data in the diagram.
+20:24 This is the visualized thing.
+20:26 I have given some data in the diagram.
+20:29 It referees the user.
+20:31 This meeting is a script for himself.
+20:33 I have added many scripts in the�.
+20:35 I have explained the plans of repeating the script.
+20:38 I can detect it or if I repeat it once.
+20:42 Can you have a connection?
+20:43 It's working.
+20:44 It has added errors all the time.
+20:46 Can you have this.
+20:47 If I look at the procedure.
+20:49 People often send the script word alone to my name and that sentence.
+20:52 Mundial comes down on the screen.
+20:54 impose strict answers.
+20:55 If I add thereading to the script,
+20:57 and the main features of the registered identification number are encoded.
+21:02 In the switch, it is a network device connected to multiple devices.
+21:09 What is the network connected to multiple devices?
+21:16 What is the additional thing?
+21:18 Filter the data.
+21:20 It is the data packet based on the destination with the connected device.
+21:24 In the switch, it is not the filter.
+21:29 The router device that receives and innerizes the packet,
+21:34 then routes them towards their destination.
+21:38 So, the router is connected to multiple devices.
+21:42 There are many different devices.
+21:44 Which device will be connected to the data?
+21:47 Where do we have to send it?
+21:51 How to send it?
+22:19 or if you send the devices directly connected to the device.
+22:23 So, the device is the 3C, in some case, router will send it to another router.
+22:28 In other case, it will send it directly to the destination.
+22:32 So, in the next step, I had told you about the topology.
+22:36 The logical arrangement of the link in a network.
+22:39 A network has a link of the device.
+22:42 It is showing geometrically, the shape of the device is being made.
+22:47 It is a geometric representation of the relationship of all linking devices.
+22:54 And what do we call the linking devices here? Note.
+22:56 What do we call them? Note.
+22:58 So, if it is a note, then it is the same.
+23:00 The geometric representation is being made from this way.
+23:04 The geometric representation is being made from this way.
+23:07 What is the topology of 4 types?
+23:11 Start topology, bus topology, ring topology, master topology.
+23:15 Once again, it is a star, bus, ring and a master.
+23:19 What was in the start topology?
+23:21 All the links are connected to the central device.
+23:24 In the form of a star, the star is connected to the star.
+23:27 What is in the bus? It is a continuous running cable.
+23:29 And all the links are connected to the device.
+23:31 Just like the form of a bus.
+23:32 If you leave the bus, if you leave the bus, if you leave the bus,
+23:37 and give a loop structure, then what will be the ring topology?
+23:40 And the multiple devices are connected to each device.
+23:43 So, what is the master topology?
+23:46 So, what is the master topology?
+23:48 So, when the star is in the middle unit,
+23:50 the bus is in the middle unit, the single link of cable is connected to the several computers.
+23:56 The ring is in the middle unit, the bus is in the middle unit, the same thing is being done.
+24:01 And the mess is in the middle unit, in which each node is connected by a dedicated point to point link by a funeral.
+24:06 So, the point link of the LED will be added.
+24:09 Now, let me explain.
+24:11 Transmission mode, this is also a party.
+24:13 Transmission mode, remember what was it?
+24:14 Simplex, half duplex, full duplex.
+24:17 You have to make a face. Simplex, half duplex, full duplex.
+24:20 What happens in Simplex? What happens in Simplex?
+24:23 Simplex will be a single direction meter.
+24:25 The center will be received.
+24:26 Is there something to send from receiver?
+24:28 No. Only in one direction.
+24:30 Only in one direction.
+24:31 There is no acknowledgement from the receiver to center.
+24:34 There is no acknowledgement from receiver.
+24:36 Let me tell you an example. TV, radio, which direction is it?
+24:39 Actually, the mode means that the direction of signal is in the head.
+24:42 What is the head?
+24:43 It is used to define the direction of signal flow.
+24:45 What is the head?
+24:47 Remember, it refers to the direction of signal flow.
+24:50 The direction of signal flow is the direction of signal flow.
+24:53 So, if there is a single direction signal flow, then which is the direction of signal?
+24:56 Simplex. Simplex.
+24:57 Whereas, there is a direction of both of them.
+25:00 But, once at a time, they are in the head.
+25:03 And, both are in the head. And, simultaneously, they are in the head.
+25:06 There is 40 flex.
+25:07 Is there any?
+25:08 Now, let me give you an example.
+25:09 Simplex will be in your TV radio.
+25:12 You see, it is given to the receiver.
+25:14 And, here is also in one direction.
+25:16 But, what happens here?
+25:18 Both are simultaneously in the head.
+25:19 Alright?
+25:20 So, it is in the head.
+25:21 Where, data flow in only one direction, where data flow in one direction or other.
+25:26 But, not both at the same time.
+25:28 And, it is in the head.
+25:29 Data flow in both directions simultaneously.
+25:32 Next, I will talk about the protocol.
+25:34 You asked about the protocol, what I said about the protocol, set up rules.
+25:37 But, in computer networking, protocol is a set up rules.
+25:41 That allow two devices to exchange information back and forth across the network.
+25:46 So, the rules, the whole network of the network,
+25:49 how the data transfer will be, how the data transfer will be,
+25:52 So, the set up rules are created.
+25:54 It is an HTTP, hypertext transfer protocol.
+25:57 So, the first thing about that protocol is the internet.
+25:59 So, the rules are set up rules.
+26:01 I am talking to you.
+26:02 So, I am using the language.
+26:04 There is something in it.
+26:05 I am speaking in English or Hindi.
+26:07 There is a set up rules.
+26:08 You can use it in the communication between the two.
+26:11 You can use it in the communication between the two.
+26:12 So, there is a set up rule between computer devices.
+26:15 What will they do with the protocol?
+26:17 So, set up rules that allow two or more devices to exchange information back and forth across the network.
+26:24 So, the entire network of IP addresses is used in the network.
+26:29 All the items are cleared here.
+26:31 All the terminology are cleared here.
+26:33 Many times, we use IP addresses.
+26:35 Remember, what is the full form of IP?
+26:37 Internet protocol address.
+26:38 IP address is the internet protocol address.
+26:41 But, you must have seen, I have also done this in the class.
+26:43 Some of the similar people type a website.
+26:46 You can see that the connection is connected to 101.22.36.9.
+26:51 You can see that the IP address is connected to 101.22.36.9.
+26:52 You can see that the IP address is connected to 101.22.36.9.
+26:53 You can see that the IP address is connected to 101.22.
+26:57 Just online, even in computer, once connected to the Internet, it will assign specific address that is called his IP address.
+27:08 That is called IP address.
+27:09 This is supposed to be be 32 beats.
+27:12 But, this is supposed to be the same.
+27:15 But, it is supposed to be 4 slots of 5 8 8.
+27:27 8 into 4, 8 out of 8 is 400 and 30 is address of address.
+27:34 Which is known that the computer is a computer, but it is a computer.
+27:38 Every device that communicate on the internet, what is there on the internet?
+27:44 When the IP is developed, the internet will be developed.
+27:47 Whether it will be a PC, or tablet, or smartphone, or anything else,
+27:52 or any device that is connected to the internet,
+27:56 it will be assigned a unique identification number.
+28:00 It will repeat the assigned unique identification number, which is called as IP address.
+28:06 It is written there, but it is written there.
+28:09 It is written there, that is the meaning of IP address.
+28:11 It is also a device connected to the internet.
+28:14 It is a smartphone, it is a laptop, it is a tablet PC,
+28:18 or any desktop computer, it will be assigned a unique identification number.
+28:22 What will it be called? IP address.
+28:24 Okay, historically, the IP address standard used has been IP version 4.
+28:30 We used the IP version 4, which is the format of 4 number between 0 to 255.
+28:38 It is totaled to 26.
+28:39 The 0 is also written as 0 to 256.
+28:45 Separated by a period, for example, let us say, the domain wikipedia.org,
+28:50 wikipedia.org, again IP address of 107.23.196.166.
+28:59 Now wikipedia.org, for example, the IP version 4 standard has a limit of,
+29:05 it has a possible address, however IP version 6 standard,
+29:10 which is concurrently being phased in as formatted 8 group of 4 hexadecima digit.
+29:16 This is the new version.
+29:19 So, version 6 has a standard limit, it is the limit of this.
+29:21 But, it will be possible on this day.
+29:23 It will be possible on this day.
+29:24 Now, the number is going up, the number is going up, the number is going up.
+29:27 So, the first thing that we have assigned, now what will be done?
+29:29 What will be done?
+29:30 If we have to make 10 digits, then the permission combination will be there.
+29:33 It will not be done there.
+29:34 But, if it is another number, then what will we have to do?
+29:36 We will have to extend it.
+29:37 So, we are using version 4, the next version is the 6th one, which has the number of possibilities,
+29:41 it will be more.
+29:42 The permission combination will be there, and it will be more.
+29:45 It is not done.
+29:46 So, we have got the meaning.
+29:47 And typically, we are using the IP version 4, which is the number of 3-speed.
+29:51 Now, the next one is domain name, but what is domain name?
+29:55 It will be a good idea.
+29:58 So, we have got the name domain name.
+29:59 Every website is in the end, you can see that .org.com.in.co.in
+30:05 or you can call it .edu.
+30:07 So, the next one is domain name.
+30:09 What is the domain name?
+30:10 So, the name is ICAI.org.
+30:13 So, ICAI is the domain name, and we can call it domain length.
+30:18 Let us see how we can replace it.
+30:20 This domain name is a human friendly name for a device on the internet.
+30:25 Human friendly name on the device on the internet.
+30:29 Human friendly name on the device internet.
+30:31 This name generally consists of a description, text followed by a top level domain.
+30:36 So, look at the top level domain.
+30:37 You .com.org.
+30:38 There is called it TLD top level domain.
+30:42 For example, Wikipedia's domain name is Wikipedia.org.
+30:47 Now, Wikipedia describe the organization, and .org is the top level domain.
+30:52 So, Wikipedia, just an ICAI.
+30:54 So, ICAI is the organization.org is the top level domain.
+30:58 In this case, the org.org.tld means the top level domain is designed for non-profit organization.
+31:04 Other well-known.tldr.com.net.gov.
+31:08 Now, you can see the site of the word .gov.
+31:10 And incomplexindia.gov.
+31:12 GST.gov.in.
+31:13 And incomplexindia.gov.
+31:15 And incomplexindia.gov.in.co.
+31:18 Incomplexindia.gov.in.
+31:22 So, all these are the sites.
+31:24 MCA.gov.in.
+31:26 So, all these are your requirements sites.
+31:28 And in commercial site.com.
+31:30 Organicization.org.
+31:31 Educational site is ICSI's site.
+31:33 It is a company secretary.
+31:34 It is called ICA.SI.edu.
+31:37 So, it is called it the top level domain.
+31:41 So, you can see the domain name.
+31:43 I will show you the example.
+31:44 Sorry, advertisement.
+31:45 You will see it in your team.
+31:46 Go Daddy.
+31:47 Go Daddy.com.
+31:48 So, you tell me, you are the domain name.
+31:50 Here, secure.
+31:51 99 rupees.
+31:52 I am here.
+31:53 So, you should make your website.
+31:54 We will place it in our server.
+31:56 And then, we will place it in our server.
+31:57 You can place it in your server.
+31:59 The domain name you will get in your server.
+32:01 You can say, it is your own.
+32:03 And I would have said it.
+32:04 Go Daddy is your company.
+32:05 Your company.
+32:07 You provide websites.
+32:10 Make websites.
+32:11 You host.
+32:12 And then, you can download it in your space.
+32:15 I am a shop.
+32:18 I want to make my website.
+32:20 I will place it in my place.
+32:21 You can do all the information.
+32:22 I will share it with you.
+32:23 So, I can go to go Daddy.com.
+32:26 And then, I will come here.
+32:27 I can take my web services.
+32:28 And then, I will also charge it.
+32:30 I guess.
+32:31 So, this is your domain name.
+32:32 My domain name is on.
+32:33 So, what is the domain name?
+32:35 A human friendly name.
+32:36 They will say,
+32:37 Human friendly name of a device on the internet.
+32:40 The internet is the human friendly name.
+32:42 You can easily understand it.
+32:45 So, let's move our domain name to here.
+32:47 In this instance, we can see that we can also name it
+32:51 in our domain name.
+32:53 So, we can use the study Set.
+32:54 The resume, computer data in our group will be in stronger places.
+32:59 Ask for logic.
+33:00 So, for this, we can come to you.
+33:02 So, with how we know that there are trade cups and
+33:05 that minimum salaries,
+33:06 But what Am I going to do now,
+33:09 then, a date will come,
+33:10 Who might want to start,
+33:11 Hey, what is this,
+33:12 The department was in BSN, but they were not in the diet.
+33:15 All the people had their names and numbers.
+33:18 If we had any number, we had doctors, C.A.R.S, Wakir, Dupingal, etc.
+33:25 And Gauvinis were in the diet.
+33:27 So, the people who knew us, what is the situation?
+33:30 When you request a site, listen to me.
+33:32 When you request a site, for example, Malo, I have access to the dot ICI.org.
+33:39 So, where will it go? Before it goes to the domain name server.
+33:42 The domain name system.
+33:43 Before it goes to the domain name system.
+33:45 Then the domain name system.
+33:47 Because, the computer thinks IP address.
+33:50 It will be IP address.
+33:52 But, the user's friend doesn't know.
+33:54 I will not type 1.23.56.
+33:58 I will type the ICI.
+34:00 Because I have to do the ICI.
+34:01 I have access to the dot ICI.
+34:03 I can't remember all the numbers.
+34:05 Now, I will explain.
+34:07 ICI.org means 101.36.94.1.
+34:12 So, the link is done.
+34:14 We will put our name on it.
+34:17 But, the computer doesn't understand it.
+34:19 The one who will access it.
+34:20 It won't be able to access the ICI.
+34:22 It will be able to access the domain name.
+34:23 So, the ICI means this domain name.
+34:25 Who does this work?
+34:27 The domain name system.
+34:29 Are you getting?
+34:30 The domain name.
+34:31 So, when you do the ICI.org,
+34:33 you will see connecting 101.36.95.23.
+34:37 So, the one who did it.
+34:39 Who would have told it?
+34:40 The domain name system.
+34:41 So, the first domain name system will go to the system.
+34:43 Then, it will be able to route.
+34:44 You can do the work that you want.
+34:46 The user board is here.
+34:48 This is the time.
+34:49 You can access it from there.
+34:50 So, this is the domain name system.
+34:52 This is the directory on the internet.
+34:55 I have told you.
+34:56 What is the directory on the directory?
+34:58 This is the directory.
+34:59 When it requires to access a device with the domain name given.
+35:02 When you have to access a device with the domain name,
+35:06 you will say,
+35:07 a DNS server-rich querit,
+35:09 the first question is,
+35:10 who will ask?
+35:11 The DNS name.
+35:12 Now, what is the ICI.org?
+35:13 The ICI.org is the ICI.org.
+35:14 So, what is the answer?
+35:15 Then, what is the ICI.org?
+35:16 Now, this is your 101.36.95.98.
+35:20 So, you can see from there.
+35:22 So, it returns the IP address of the device requested.
+35:25 And having proper routing.
+35:27 So, that is the proper place.
+35:28 You can see the information from there.
+35:29 I have not seen the diagram.
+35:31 You can see from there.
+35:32 All the information will be there.
+35:33 You can see the DNS lookup and intent.
+35:35 This is the user.
+35:37 The user has asked.
+35:39 Here, who is the UBNT.com?
+35:42 Then, he will reply.
+35:44 UBNT.com is 52.40.57.158.
+35:49 Then, what will he do?
+35:50 He will send the web server.
+35:51 52.40.57.158.
+35:54 He wants me.
+35:55 Then, he will come to the server side.
+35:57 He will come.
+35:58 Are you getting?
+35:59 Let me tell you.
+36:00 So, whenever you access this site,
+36:02 then, who goes first?
+36:04 Domain Name System.
+36:05 So, he has typed here.
+36:06 UBNT.com is called ICI.org.
+36:09 I will type the ICI.org.
+36:11 Then, DNS query will be in the DNS server.
+36:13 DNS server asks.
+36:14 What is the meaning of ICI.org?
+36:17 What is the website?
+36:18 Then, he will tell you.
+36:19 ICI.org means,
+36:20 this is your 52.40.57.6.98.
+36:23 Then, he will tell you.
+36:24 Then, he will access this site.
+36:25 Then, connect to this site.
+36:26 Then, he will press the information.
+36:27 Now, he will press.
+36:28 Now, he will press.
+36:29 So, I have come.
+36:30 I have come.
+36:31 I have come.
+36:32 Next packet switching.
+36:33 I have already told you.
+36:34 I have come.
+36:35 I have come.
+36:36 Next Wi-Fi.
+36:37 Now, Wi-Fi is turned on.
+36:39 You will see.
+36:40 What is that?
+36:41 802.1.
+36:42 802.1.
+36:44 This is your IP.
+36:46 That is his.
+36:47 But, what is the name of Wi-Fi?
+36:50 Wireless Affiliate.
+36:52 Wireless Affiliate.
+36:53 So, this technology has taken Internet signal and convert into radio waves.
+36:59 This technology is converted into a radio wave.
+37:04 What is happening?
+37:05 What is the Internet signal convert into radio waves?
+37:07 And, the other devices are connected with it.
+37:09 They are transmitted through radio waves.
+37:11 These radio waves can be picked up within a radio sub approximately 65 feet by device within a wireless adapter.
+37:19 This device can be picked up within a wireless adapter with a wireless adapter with a tablet-feet distance.
+37:24 Several Wi-Fi specifications have been developed over the years.
+37:27 Starting with 802.1.
+37:29 This was also made in the same way.
+37:31 Followed by 802.1G in 2013 and 802.1N in 2019.
+37:38 No.
+37:39 Each new specification improves the speed and range of Wi-Fi.
+37:42 Eriving for more users.
+37:45 The whole company is currently using Wi-Fi.
+37:48 The company is currently using the same force, and the company is using the same force.
+37:51 This is the new improvement standard.
+37:54 The new improvement is also being made in the same way.
+37:57 The new improvement is also being made in the same way.
+37:59 One of the primary places where Wi-Fi is used in the home.
+38:03 However, with increased smartphone sales, Wi-Fi hotspot services are being provided
+38:08 with various public places, so it is used better.
+38:11 With theizen to run the Wi-Fi get the best games
+38:13 and provide that perfect information.
+38:15 That is why
+39:08 What is the first thing that we call it?
+39:11 What is the Airtel or the idea?
+39:13 The telecom interlock is used.
+39:15 Now, what is the calling on the internet?
+39:17 What is the voice over IP?
+39:19 The growing class of data is being transferred over the internet is voice data.
+39:23 But today, we will see the most important data.
+39:25 The data is transmitted over the internet.
+39:27 What is the data?
+39:28 Voice data.
+39:29 A protocol called VOIP.
+39:31 That is voice over internet protocol.
+39:33 Anubhul sound to be converted into digital format.
+39:36 So, we are converting the sound to be converted into digital format.
+39:39 So, we are converting the sound to be converted into digital format.
+39:42 For transmission over the internet.
+39:44 And then recreated at the other end.
+39:46 So, I have some board here.
+39:48 Sound user is using it.
+39:49 The signal is converted.
+39:51 Then, it is coming back to the device.
+39:53 It is coming through the digital signal.
+39:55 And what is going back from there?
+39:57 It is converted into voice.
+39:58 You are talking about something.
+40:00 There is been converted into digital form.
+40:02 And again, digital form is converted.
+40:04 And again, digital form is converted into sound form.
+40:06 So, this is voice over IP.
+40:08 By using many existing technology and software.
+40:10 Voice communication over the internet is now available to everyone with a browser.
+40:15 Like, we are seeing skype, Google hangout, what's up calls.
+40:18 These are all its examples.
+40:20 What's up?
+40:21 Voice over IP.
+40:22 I have come here to understand.
+40:24 All the things are comparable.
+40:25 So, for two minutes, the point you are going to get a little bit more difficult.
+40:28 Go through your level.
+40:29 Then we will go ahead.
+40:31 That is modem.
+40:33 It is a device called modem.
+40:36 It is called modem.
+40:37 Okay?
+40:38 What is modem?
+40:39 Anyone has an idea?
+40:40 What does modem do?
+40:42 Digital is in analog.
+40:46 In analog, it is in analog.
+40:47 So, modem is the first two modulation and demodulation.
+40:51 Modulation is demodulation.
+40:54 Demodulation.
+40:56 Demodulation.
+40:57 Okay?
+40:58 Modem.
+40:59 So, modulation and demodulation.
+41:01 What does this mean?
+41:02 We know that there is a system.
+41:04 We always work in digital signal.
+41:07 This is the representation of the digital signal.
+41:09 We work in digital signal.
+41:11 We say that we are digital device.
+41:13 But, the telecommunication line.
+41:16 It cannot carry digital signal.
+41:18 It cannot carry that digital signal.
+41:20 It does not carry that.
+41:21 It does not carry that analog signal.
+41:22 It carries analog signal.
+41:24 It does not carry that analog signal.
+41:26 It does not carry that analog signal.
+41:27 So, we must put modem here.
+41:29 We must put modem here.
+41:31 What will we do?
+41:32 We must convert digital to analog.
+41:34 Now, we'll go to analog.
+41:36 Then we'll just do this same device.
+41:38 and we'll just do this same device.
+41:40 This is how the digital is converted from analog.
+41:45 Then we'll convert this same analog into digital.
+41:49 This will convert this into digital.
+41:51 Okay?
+41:52 Modulate and demodulation.
+41:56 It modulate and demodulate.
+41:58 That is called as modem.
+42:00 You can see it in the bottom.
+42:02 But you can understand it.
+42:04 Now this communication control will come.
+42:06 So I will explain it.
+42:08 Modulate and demodulate.
+42:10 It modulate and demodulate.
+42:12 Modulation means that digital signal is converted into the analog signal.
+42:18 And again this analog signal is converted into the digital signal.
+42:21 Because this is the reason why we need to convert it into the analog signal.
+42:31 And now the fiber optics are coming.
+42:33 So we are not able to convert it into the analog signal.
+42:37 But in general, we need to convert it into the analog signal.
+42:41 Okay, you need to note something.
+42:45 If you know the modem, then you can do it.
+42:49 Modem, if it modulate and demodulate.
+42:52 If it modulate and demodulate signal, then it convert.
+42:56 The digital signal into analog and vice versa.
+43:00 It convert digital signal into analog and vice versa.
+43:10 It convert the digital signal into analog signal and vice versa.
+43:19 Now we need to convert it into a new device.
+43:29 It is a multiplexer.
+43:32 It is multiplexer.
+43:34 It is a multiplexer.
+43:36 Anyone has any idea about multiplexers?
+43:39 What do we do with multiplexers?
+43:41 We also call it a concentrator.
+43:43 We call it a concentrator.
+43:45 Now it is a multiplexer.
+43:48 Now it is a multiplexer.
+43:51 The next one is a multiplexer.
+43:54 We call it a multiplexer.
+43:57 You need a multiplexer.
+43:59 You will need a multiplexer.
+44:01 It is called a MUX.
+44:03 So all this is an analog signal.
+44:06 We call it a concentrator.
+44:09 And how do we call it a single generator?
+44:11 If we call it a DMAX, it merge at one end and separate at the other end.
+44:26 The next end is separated.
+44:28 You will also separate it.
+44:30 Okay.
+44:31 So multiplexer is a multiplexer.
+44:33 You can merge all this with multiplexers.
+44:38 And it also gets a concentrator.
+44:40 If you want to use a single generator here, then merge it and send it to a single generator.
+44:47 Then what will you do with it?
+44:49 Again, you need to separate it.
+44:51 Multiplexers and concentrators.
+44:53 So you can use a communication channel's capacity.
+44:57 It is an analog.
+44:59 It is an analog.
+45:00 Effective use of a communication channel.
+45:07 Effective use of a communication channel.
+45:10 You can use the capacity of a communication channel.
+45:14 You can use the capacity of a communication channel.
+45:16 You can use the capacity of a communication channel.
+45:20 Okay.
+45:21 So what is this?
+45:23 So let me show you.
+45:25 Multiplexers and concentrators.
+45:36 Merge at one end separates at other end.
+45:39 It enables effective use of communication channel capacity.
+46:05 Okay.
+46:06 Now page number 48.
+46:08 Now page 48 is here.
+46:10 So we have networked all the concepts.
+46:12 We have been familiar with the word segment.
+46:14 What is network?
+46:15 What is the benefit of the network?
+46:16 What is the benefit of the network?
+46:17 What is the benefit of the network?
+46:18 What is the issues and what is the devices?
+46:21 Okay.
+46:22 Now page 48 is the communication channel.
+46:24 Remember the topic we were talking about in the class.
+46:27 Application control.
+46:28 And in the application control, we covered 4 topics in the evening.
+47:03 3 are proof that we have obtained 3 things and said control over printing and the retension of 55%
+47:06 because in the application we are beginning to see.
+47:08 But before this time, the group of students is now looking for an additional form in the form of software tools.
+47:19 And why?
+47:20 When they go into the form of something, they start for a play.
+47:25 But the procedure is not done by families.
+47:27 We were thinking that, which is human beings income calculation.
+47:31 Please also explain that you are very strong on the鏡 below.
+47:33 Now, it is not a problem.
+47:35 If you don't remember, then I will play.
+47:37 Here, in the processing control, we read the reference point of FHR.
+47:41 There was a run to run total, edit check, fill initialization,
+47:45 an exception report, and a reason for verification.
+47:47 Because in output control, I told you in the 6th point,
+47:50 the print, the retention, the distribution,
+47:53 and the impentance, storage of sensitive form,
+47:55 locking of output program execution,
+47:57 and a spilling or key.
+47:59 Then, we read the input control, but we also read the input control.
+48:03 In input control, we read the input control.
+48:05 There were four points.
+48:07 Soil document control, data coding control,
+48:09 batch control, input validation control.
+48:11 We will have to read all of them.
+48:13 Soil document control, then we read the data coding control,
+48:17 batch control, input validation control.
+48:21 Soil document was three points.
+48:23 What is it?
+48:24 Then, pre-printed and sequentially numbered soil document,
+48:27 use of soil document in sequence, and a PIDODE examination,
+48:31 soil document.
+48:32 So, it was pre-printed by examination.
+48:34 So, after the data coding control, you read the data coding error.
+48:36 What was it? Transcription error, transposition error.
+48:39 The exam was in, in the month, in the month, in the month, in the month,
+48:42 remember, and then, what was it?
+48:44 What was it?
+48:45 Addition error, tankition error, substitution error.
+48:48 And then, after that, your transposition, single transposition,
+48:50 multi-part transposition.
+48:52 So, after that, in batch control, we read three total,
+48:54 what was it? Financial total, hash total, and a record count.
+48:58 And by the reason, control, you read three points.
+49:00 What was it?
+49:01 Five interrogation, record interrogation, file interrogation.
+49:05 Feed, record, and a file.
+49:07 And I explained all these meanings.
+49:09 What is the meaning of feed?
+49:11 What is the meaning of record?
+49:12 And what is the meaning of file?
+49:13 Feed, which is made in PDA, VLC player,
+49:17 VLC player, and what was it?
+49:19 What was it?
+49:20 It was a picture check, D-Meta, digit check, A-Meta, arithmetic check.
+49:25 VLC player, V-Meta, valid code check, L-Meta, limit check, and C-Meta, cross check.
+49:30 Remember?
+49:31 Right?
+49:32 So, after that, we read it in the record interrogation, VRS.
+49:35 VRS, what was it?
+49:36 Varied sign, Dijnamann is verification, and a sequence check.
+49:39 Dijnamann is checkable, and he will call it verification.
+49:41 And now, what is the next interrogation?
+49:43 Sequence check.
+49:44 It was in the file interrogation, VBIP file.
+49:46 VBIP file.
+50:17 I am going to highlight the relevant areas.
+50:20 You have come to connect the boundary control.
+50:23 And a feed interrogation.
+50:24 And a file interrogation.
+50:26 Thank you.
+50:27 So, the file is called FILE.
+50:29 VBIP file was in VMA.
+50:30 Varion usage.
+50:31 VMA before e-mail, in after e-mail logging.
+50:33 I am available.
+50:34 Internal external labeling.
+50:35 And here, VMA is check.
+50:37 And file is file security.
+50:39 And file is update and maintenance authorization.
+50:42 Okay?
+50:43 Come to communication control.
+50:44 You will know from a communication control.
+50:45 Any control.
+50:46 The communication control is further 7 controls.
+50:47 7 controls.
+50:48 What would be a physical component control?
+50:50 Line error control.
+50:51 Flow control.
+50:52 Link control.
+50:54 Topological control.
+50:55 Channel excess control.
+50:56 Inter networking controls.
+50:58 And then in the first, physical component control.
+51:01 Just like a line error control.
+51:03 Flow control.
+51:04 Link control.
+51:05 Topological control.
+51:06 Channel excess control.
+51:07 And then, inter networking control.
+51:09 Thank you, Patan.
+51:10 Okay?
+51:11 So, first of all, you understand what is the exposure in communication?
+51:17 What is threat?
+51:19 You see, threat is up here.
+51:21 Three major types of exposure.
+51:23 When a communication line is being transmitted through a transmission channel,
+51:29 then three types of exposure.
+51:31 First, transmission loss that can cause difference between data, send and data received.
+51:35 This exposure is being lost in transmission.
+51:39 This is the same data that is sent to the data.
+51:41 In fact, the data is being lost in a few days.
+51:43 One is seen.
+51:44 Second, data can be lost through component failure.
+51:46 It is being sent to some component failure.
+51:48 This is the data loss.
+51:49 This is the third part, there is hacker, etc.
+51:52 Can subvert, subvert what you remember?
+51:55 How we read the subvert what you remember?
+51:57 Where was the alert?
+51:59 Where was the asynchronous attack?
+52:01 Where was the asynchronous attack?
+52:03 In the asynchronous attack, you remember four points.
+52:05 Where was the data leakage, subversive threat, via taping, peak baking?
+52:10 Remember four points, where your data leakage is a subversive threat,
+52:15 via taping or peak baking.
+52:18 So, the third part is a subvert.
+52:20 I just said to show you subvert.
+52:22 This is going to be a subvert here.
+52:23 Data when they are in transmission.
+52:26 So, the data transmission is in there.
+52:28 There is a hacker, he is subverting and he is saying something through it.
+52:30 This is the first message, or the next message is modified.
+52:33 This is the first step, then it is modified.
+52:35 These three exposures are one of the transmission laws.
+52:39 This is the data center and data receiver.
+52:41 This is the first step, the data laws that are being made by the component filler.
+52:45 This is the third step, we have to submit.
+52:47 What we have to do is to implement the communication control implement.
+52:51 We have to put controls.
+52:53 This is the risk.
+52:55 Before we put controls, we have to explain the risk.
+52:57 What is the exposure?
+52:59 So these are all exposures.
+53:01 We have to put control.
+53:03 First we have to put control.
+53:05 The physical component is the network devices.
+53:07 The communication channel is the line.
+53:09 The model is multiplexers.
+53:11 The port is the line.
+53:13 We have to put all the data in the network.
+53:15 If we do a demo of the data,
+53:19 we can distribute the entire communication.
+53:23 The physical device is the control over the physical device.
+53:27 The physical component that is can affect the reliability of communication.
+53:31 If the physical component of the property is not the property,
+53:35 then the reliability of the communication will not be found.
+53:37 This has five points.
+53:39 A transmission media, a communication line,
+53:41 a modern, a port prediction device,
+53:43 and multiplexer and consider.
+53:45 The transmission media is the physical path along which a signal can be transmitted.
+53:51 The transmission media can be transmitted here.
+53:53 Either guided media or unguided media.
+53:55 Guided media means cable.
+53:57 The cable system used.
+53:59 Where it tells you that the data will be transmitted through this cable.
+54:01 When unguided means no cable system is used.
+54:05 The microwave, radio, etc.
+54:07 What is the use of unguided media?
+54:09 Because the signal will transmit.
+54:11 There is no fixed path available.
+54:13 The signal will transmit.
+54:15 There is no fixed path available.
+54:17 There is a cable in the guided media.
+54:19 And the signal will transmit through it.
+54:21 The guided media.
+54:23 The fiber optics, twisted pair,
+54:25 will be in the guided media.
+54:27 And the microwave, radio, etc.
+54:29 will be in the guided media.
+54:31 Next, we have a communication line.
+54:33 The reliability can be improved by selecting a lease line.
+54:35 Rather than public communication line.
+54:37 Then the public line will not be used.
+54:39 A lease line will be used.
+54:41 The reliability of your communication line.
+54:43 Other people cannot access it.
+54:45 Next, a modern, it increases speed in which the data can be transmitted.
+54:49 The speed of transmission will increase.
+54:53 Because the signal will convert the image into a signal.
+54:57 And the chances of error will also increase.
+54:59 Then the port will be protected.
+55:01 What is the port?
+55:03 What is the port?
+55:05 Connectors.
+55:07 Where we connect something.
+55:09 We call it a 2-pin port.
+55:11 We call it a 2-pin port.
+55:13 We call it a USB port.
+55:15 We call it a USB port.
+55:17 We call it a USB port.
+55:19 We call it a memory port.
+55:21 So, the place where you connect this device.
+55:25 What we call it a device is a port.
+55:27 We can access it by any means.
+55:29 It performs various security functions to authentic user.
+55:33 Basically, you can access the dial-up when you dial-up.
+55:37 Before that, we used to dial-up and do internal access.
+55:41 So, you have to put a good amount of dial-up port.
+55:43 And a multiplexer.
+55:45 It allows the capacity of a communication line to be used more effectively.
+55:49 So, these are five physical components.
+55:51 They are talking about the control.
+55:53 Transmission media, communication line, modern, multiplexer, and port-prediction devices.
+55:57 Comparable, huh, dear?
+55:59 Next line error control.
+56:01 You know, whenever a communication line is transmitted through a communication line.
+56:05 What I have said is that whenever a communication line is transmitted through a communication line.
+56:09 This can be error.
+56:11 It can be error.
+56:12 It is a noise.
+56:13 It can be distortion.
+56:14 So, this is why we have to edit this error.
+56:17 We have to correct the time limit.
+56:19 So, we have to edit the error detection.
+56:21 And error correction.
+56:23 Error detection.
+56:25 The technique is called.
+56:27 I don't understand the point.
+56:29 It is a eco-check or building some duplicity.
+56:32 And error correction.
+56:34 When it comes to knowledge.
+56:36 They must be corrected using either forward backward error correcting code.
+56:39 The technique is called.
+56:40 You can write in a simple way.
+56:42 You have to edit the error.
+56:44 You have to edit it.
+56:45 And you have to correct the time limit.
+56:47 The line error control.
+56:48 Next is flow control.
+56:49 What does flow control mean?
+56:51 What is flow?
+56:52 What is the transfer of your data?
+56:54 I am telling you.
+56:55 There is a micro computer.
+56:56 Micro computer.
+56:57 And a mainframe computer.
+56:59 Mainframe computer is a big computer.
+57:00 Mainframe is a big computer.
+57:02 The speed of the computer is very high.
+57:04 And a micro computer is a small computer.
+57:06 We use micro computers.
+57:08 This data is sent.
+57:09 This speed will send data.
+57:11 What micro computer can do in the speed?
+57:13 No.
+57:14 So, we have to write flow control.
+57:17 So that the data can be transmitted.
+57:19 That is the flow control.
+57:22 If there is water pipe.
+57:24 And water flow is very high.
+57:26 And the device is receiving.
+57:29 We have to write control.
+57:31 So that the water supply is accepted.
+57:35 And the flow control is accepted.
+57:37 The voltage stabilizer is used.
+57:39 And the voltage is coming out.
+57:41 So, what is the flow?
+57:42 The flow is regulated.
+57:44 And the voltage will transmit.
+57:46 That is the flow control.
+57:48 Example of flow control.
+57:49 But, the flow refers to the speed at which data can be sent.
+57:52 Flow controls are needed.
+57:54 Because speed difference between two nodes.
+57:56 For example, if a mainframe transmits data to the micro computer.
+58:00 It cannot display data at the same rate.
+58:03 It receives from the mainframe.
+58:05 There flow control should be used to prevent data loss due to speed difference.
+58:09 So, because of the speed difference of two devices.
+58:12 You can use the loss of data.
+58:14 What we have to do is to use flow control.
+58:17 Listen, son.
+58:18 We have to use flow control.
+58:20 The meaning is simple.
+58:21 Link control.
+58:22 Remember.
+58:23 Or, if you don't do anything.
+58:24 You have to use two protocols.
+58:26 One is HDLC.
+58:28 And the other is HDLC.
+58:29 HDLC means,
+58:31 HDLC means,
+58:32 Synchronous Data Link Control.
+58:34 Actually, this is the work of the Linear and Flow Control.
+58:37 But, this is a wide range network.
+58:39 Linear and Flow Control are important.
+58:41 That manage the link between two nodes.
+58:44 So, we have to use a network with two nodes.
+58:47 We have to use the Linear and Flow Control.
+58:50 We have to implement both the flow control.
+58:52 The link management component mainly uses two types of protocols.
+58:56 So, the components that are used.
+58:58 The link management that is used by both the protocols.
+59:01 What is HDLC and HDLC?
+59:04 The link management.
+59:05 The link.
+59:06 The link.
+59:07 The link from this node.
+59:09 The link to the flow control.
+59:11 The component that is used to manage the control.
+59:14 The protocol is used.
+59:15 HDLC and HDLC.
+59:18 Higher level data link control.
+59:20 And the Synchronous Data Link Control.
+59:22 Son, listen.
+59:23 We have to remember that we have read the topology of the topology.
+59:26 We have to remember that topology, start topology, bus topology, master topology, ring topology.
+59:32 Look here.
+59:33 First, there is a line and a wind.
+59:35 What is the local area network?
+59:37 What is the local area?
+59:38 We have to understand that we have a limited area.
+59:41 If there is a device in a limited area, what is the local area?
+59:44 What is the local area?
+59:45 If there is a lot of wind in multiple areas, what is the local area?
+59:48 So, both of them have been given the same.
+59:51 Then, there is a line.
+59:52 They are privately owned network.
+59:54 They are in a wide high speed communication and confined to limited geographical area.
+59:58 Building and within some view kilometer.
+60:00 They are implemented using four types of topology.
+60:02 Bus topology, tree topology, ring topology and a kestak.
+60:05 Actually, we have given here a tree topology.
+60:07 I am not giving you a tree topology.
+60:08 I am giving you a tree topology.
+60:09 Just like an inverted tree or a node.
+60:15 This node has two nodes.
+60:17 Two nodes have been added here.
+60:19 This has also been added here.
+60:21 This has also been added to a different node.
+60:24 And now, if another node were alltså a different node,
+60:27 It is a transfers a tree that is being visible on the tree.
+60:29 See the changes as seen in the tree topology.
+60:34 Have you heard?
+60:39 This is a tree topology.
+60:42 It is a tree topology.
+60:43 As far as I have posted a tree name, I have not given a mention of it.
+60:46 Does it confed that way?
+60:47 We do not use it, who does it?
+60:49 They do it for defense.
+60:51 They do not use it for defense.
+60:52 I will forget this.
+60:53 You should forget about the match topology.
+60:54 What is the match topology?
+60:55 It is very expensive.
+60:56 It is very expensive.
+60:57 Every node will be hit by the other node.
+60:59 They are multiple paths.
+61:00 Not possible for a driver organization.
+61:02 They are very costly.
+61:03 They all need it.
+61:04 They will lock it.
+61:05 They will lock it.
+61:06 When the expenses are much more.
+61:07 Now, you see,
+61:08 You are here.
+61:09 The other party in the car van
+61:10 was company owned by other party
+61:12 who had a telephone company.
+61:13 A relatively low speed communication
+61:15 There is a large figure area.
+61:16 Except bus topology.
+61:18 Bus topology is not used in the van.
+61:19 Bus topology will not be able to do it in the van.
+61:21 There is a continuous running cable
+61:22 with the plumber area.
+61:23 You cannot do it.
+61:24 All other topology can be used to implement the van.
+61:26 So, in the van,
+61:28 There will be a lot of other things.
+61:29 There will be a tree,
+61:30 There will be a star,
+61:31 There will be a ring,
+61:32 But there will be no bus.
+61:33 But there will be no bus.
+61:34 Even the bus can be used in the car.
+61:36 If the bus is here,
+61:37 Then the two of them will have a feature.
+61:39 Then who has the topology used in the van?
+61:41 They have said it.
+61:42 I told you about the channel access control.
+61:45 I told you that the channel access control was done.
+61:47 Yes or no.
+61:48 And the content was non-connest.
+61:50 Then I said,
+61:51 Inter network control.
+61:53 Yes, sir.
+61:54 What is written?
+61:55 Inter networking.
+61:56 Repeat the same word
+61:57 Inter networking.
+61:58 One is inter networking.
+62:00 This is inter networking.
+62:02 Inter is a network of a network.
+62:04 And the inter is between the network.
+62:06 I tell you,
+62:07 Who has the devices between the network?
+62:09 The bridge.
+62:10 The router.
+62:11 One is gateway.
+62:12 The gateway.
+62:13 The gateway is not there.
+62:14 One is gateway.
+62:15 But the problem is,
+62:16 You see,
+62:17 Inter networking is the process of connecting two or more.
+62:20 Rukyam is two or more.
+62:22 Communication device is written.
+62:25 Communication device is written.
+62:27 Communication is written.
+62:28 Communication is written.
+62:29 Network.
+62:30 Together to allow the user of one network to communicate with the user of other network.
+62:34 One network user of other network can use it.
+62:37 The network connected to each other.
+62:39 They might or might not employ the same under lane hardware.
+62:43 Well they say separate
+63:02 I will request it.
+63:05 Ok,
+63:07 All the banks are connected and any ATM company has a gateway.
+63:14 The entire network is connected.
+63:18 The portability is being added.
+63:20 The other company is continuing.
+63:23 The first company was not connected.
+63:25 Why are they connected?
+63:28 The common gateways are connected.
+63:30 You can also get a share of the other one.
+63:34 ICC bank is a car.
+63:36 I used the SVA gate.
+63:38 ICT is the train.
+63:40 How is that going through gateway?
+63:42 How is that possible?
+63:44 I have come here.
+63:45 I have come here.
+63:47 I have come here.
+63:48 I will make a summary of the break.
+63:52 We will make a summary of the main point.
+63:56 And we will cover the area.
+63:59 We will make a break for 20 minutes.

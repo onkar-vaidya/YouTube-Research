@@ -1,0 +1,288 @@
+{
+  "video_analyses": [
+    {
+      "video_id": "2eA2Koq6pTI",
+      "comments_count": 589,
+      "one_phrase_review": "Viewers overwhelmingly adore this ad-free, 'no-talking' routine for its immediate back pain relief, calming music, and the charming presence of the creator's dog.",
+      "repetitive_questions": [
+        "Can we do this twice a day?",
+        "Is it okay to do this during pregnancy?",
+        "What is the name of the piano song at the end?",
+        "Can I do this if I have a herniated disc/slip disc?",
+        "Is this suitable for beginners or plus-sized individuals?",
+        "What breed is the dog?"
+      ],
+      "pain_points": [
+        "Lower back pain (specifically L4/L5)",
+        "Stiffness from sitting/studying all day",
+        "Neck and shoulder tension",
+        "Sciatica pain",
+        "Inability to do the 'Yogi Squat' (heels won't touch ground)",
+        "Wrist pain during certain poses"
+      ],
+      "exact_quote_examples": [
+        "I have been struggling with getting into yoga for my back pain - I don’t have the brain space for 30-40min routines... I feel so happy that I completed this routine tonight.",
+        "This is the best stretch/workout channel I've ever found. I love that your routines are easy to follow, you don't use noisy party music, and the video is ad-free!",
+        "I recently found out I have Ankylosing Spondylitis. I put this on every morning when I wake up.",
+        "8:49 I couldn’t do it 😢",
+        "The amount of times I come back to this on particular video for my stretches. This cures all body aches I swear"
+      ],
+      "other_insights": "The 'No Talking' format with just music and timer beeps is a massive selling point. The dog (Nyle) is a huge engagement hook. Many users use this specifically for menstrual cramps or after heavy gym sessions (deadlifts). There is a high demand for a playlist of the music used."
+    },
+    {
+        "video_id": "2NZMaI-HeNU",
+        "comments_count": 586,
+        "one_phrase_review": "A highly praised, science-based guide to fixing Anterior Pelvic Tilt (APT) that users find effective, though some struggle with the specific mechanics of the exercises like the RKC plank.",
+        "repetitive_questions": [
+            "How long will it take to fix this?",
+            "Should I do these exercises before or after my workout?",
+            "Can I still do squats and deadlifts while fixing this?",
+            "Does fixing APT increase height?",
+            "How many times a day/week should I do this routine?",
+            "Where is the PDF link?"
+        ],
+        "pain_points": [
+            "Lower back pain while standing or lifting",
+            "Protruding belly despite being skinny ('skinny fat' look)",
+            "Tight hip flexors",
+            "Inability to activate glutes during exercises",
+            "Knee pain during the lunge stretch",
+            "Difficulty maintaining the posterior pelvic tilt during exercises"
+        ],
+        "exact_quote_examples": [
+            "I'm overweight but have anterior pelvic tilt making me look like I have a big belly.",
+            "I get called kardashian ass at work because of my anterior pelvic tilt I work out and it's still so confidence crushing",
+            "I just realized I did the lunge strecht wrong all my life lol",
+            "I have been able to do the lying pelvic tilt, but after a week I am still unable to do a single standing pelvic tilt.",
+            "4 years of back pain, no doctors or PTs mentioned anything about my APT. 2 weeks doing this and my pain is gone."
+        ],
+        "other_insights": "Users appreciate the visual overlays of muscles. There is a strong correlation between gamers/desk workers and this condition. Many users are confused about whether they have APT or just a 'big butt/belly'. There is a demand for a 'follow-along' version of this routine rather than just an instructional one."
+    },
+    {
+        "video_id": "oV41CwJ-kCc",
+        "comments_count": 595,
+        "one_phrase_review": "A viral, fear-inducing yet motivating video about sleep deprivation that has students panicked about their late-night study habits and seeking quick sleep hacks.",
+        "repetitive_questions": [
+            "Is 6 hours of sleep enough for a student?",
+            "What about night shift workers?",
+            "How to stop overthinking/thoughts before sleep?",
+            "Does sleeping in the afternoon actually cause early death?",
+            "How to wake up early without feeling tired?",
+            "What if I sleep 4 hours at night and 2 hours in the day?"
+        ],
+        "pain_points": [
+            "Insomnia / Inability to fall asleep quickly",
+            "Fear of death/heart attack due to lack of sleep (induced by the video)",
+            "Academic pressure forcing late-night studies",
+            "Phone addiction delaying sleep",
+            "Waking up tired despite sleeping long hours",
+            "Afternoon lethargy"
+        ],
+        "exact_quote_examples": [
+            "Bhaiya hum 10th class mein padh rahe hai hame to raat 12 baje tak padhan hi hai aur 4 baje uthna to padega hi",
+            "Mujhe to letne ke baad 2 se 2.5 ghante baad neend aati h",
+            "Bhaiya ye to bohot acchi cheej batayi aapne. CHANCES OF HEART ATTACK. Ab to mai bas 3 ghante sounga.",
+            "Sir mujhe bi nind nehi arahe menebhi bahut sara medicine bhi lechukihu likin nind bhi nehi ho rahe",
+            "Bhaiya please make a video which is how to speek like a pro"
+        ],
+        "other_insights": "The video successfully used fear (health risks of low sleep) to drive engagement, but it backfired slightly by causing anxiety among students who *have* to study late. There is a huge demand for 'How to manage school + coaching + sleep' content. The 'US Navy Sleep Technique' is a high-interest topic."
+    },
+    {
+        "video_id": "fpREuYVUYc8",
+        "comments": [
+            "Can I do these exercises if I have a frozen shoulder?",
+            "Is this safe after knee replacement surgery?",
+            "Can I do this sitting on a chair instead of the floor?",
+            "What is the alternative for the kneeling exercise?",
+            "Where can I buy the yoga belt?"
+        ],
+        "pain_points": [
+            "Knee pain (inability to sit on floor/kneel)",
+            "Frozen shoulder / Stiffness",
+            "Back pain (L4/L5 issues)",
+            "Cervical spondylitis",
+            "Difficulty moving hands behind the back",
+            "Age-related stiffness (many users are 60-80+)"
+        ],
+        "exact_quote_examples": [
+            "I am 70 yrs old i can't sit on the floor. How ca it be pl.",
+            "I have knee pain n I had done ur knee exercise today will do it for 7 days regularly",
+            "Sir mere ACL crack ho gaya so main neeche sir hone wali exercise nahi kar sakti other option",
+            "I am 83 years old.I am very interested yoga.",
+            "Belt wala karne me right shoulder khut khut karta hai and pain Hota hai"
+        ],
+        "other_insights": "The audience is predominantly senior citizens (60-80+ years old). They love the creator's calm, simple teaching style ('beta', 'sir'). The biggest barrier is mobility—many cannot sit on the floor or kneel, creating a huge demand for 'Chair Yoga' or 'Bed Yoga' variations."
+    },
+    {
+        "video_id": "GK3lNhU2_vU",
+        "comments_count": 591,
+        "one_phrase_review": "A highly trusted resource for cervical spondylosis relief where users report instant results, though many seek clarity on frequency and specific symptoms like dizziness.",
+        "repetitive_questions": [
+            "How many times a day should I do these exercises?",
+            "Can I do this if I have a bulging/herniated disc?",
+            "Will this cure dizziness/vertigo caused by cervical issues?",
+            "Can I do these exercises while I am currently in pain?",
+            "Is this a permanent cure or just pain relief?",
+            "Can I go to the gym/lift weights with this condition?"
+        ],
+        "pain_points": [
+            "Dizziness / Vertigo / Giddiness",
+            "Pain radiating to arms/hands/fingers (numbness)",
+            "Stiff neck / Inability to turn head",
+            "Headaches / Migraines originating from the neck",
+            "Young age diagnosis (20s) causing anxiety",
+            "Pain between shoulder blades"
+        ],
+        "exact_quote_examples": [
+            "I am suffering from last 3 years and last one year is extreme hard for me🥹 I am a phd student and everyday waking up this heavy pain is really painful",
+            "I just got diagnosed with this and these stretches just gave me our movement I can lift my freaking arm thank you so much",
+            "I'm 21 and I have it bruh",
+            "Can we do these when we are feeling dizzy? Coz I can’t even get up in that condition",
+            "I have pain in left side shoulder and neck radiating into the hand and fingers with cramping and numbness in the fingers."
+        ],
+        "other_insights": "A surprising number of young people (15-25 years old) are commenting about having this condition due to phone/laptop use. Dizziness/Vertigo is a major, scary symptom that users are desperate to fix. Users trust 'Dr. Jo' implicitly."
+    },
+    {
+        "video_id": "Ipw0uYn8Uws",
+        "comments_count": 594,
+        "one_phrase_review": "Viewers appreciate the natural/home remedies (hot/cold compress, Triphala) for cervical pain but are desperate for specific solutions regarding dizziness and gas/acidity links.",
+        "repetitive_questions": [
+            "How many days should I do the hot/cold compress?",
+            "Can I use an ice pack instead of a cold towel?",
+            "Does cervical pain cause dizziness/chakkar?",
+            "What is the remedy for gas/acidity related to cervical?",
+            "Can I take Triphala with water instead of milk?",
+            "Where is your clinic/contact number?"
+        ],
+        "pain_points": [
+            "Severe Dizziness/Vertigo (Chakkar aana)",
+            "Gas/Acidity worsening neck pain",
+            "Numbness in hands/fingers",
+            "Pain radiating to the head (Headache)",
+            "Anxiety/Panic attacks associated with the pain",
+            "Lump/Swelling on the neck"
+        ],
+        "exact_quote_examples": [
+            "Mam mujhe cervical pain aur chakkar aate hai hot or cold pad se thik ho jayega plz bataye",
+            "Mam ye janna tha garam thandi sikai roj krna h ya drd hone pr hi krna h",
+            "bilkul sahi bola madam...maine milk lena band kar diya..mera gas formation hota ta tha isi se..acidity bhi...maine arjunarisht liya mere pet ka samasya aur cholesterol kam hone lagi..apne aap cervical thik ho gaya",
+            "Mam kya carvical or hirayama disease ek hi hai",
+            "Mere 3 din se roj gardan aur sir me dard hota hai jo meri sahan se adhik hota hai mai kya karu"
+        ],
+        "other_insights": "There is a strong belief/experience among this audience that 'Gas/Vata' causes their neck pain. They prefer Ayurvedic/Naturopathic solutions over painkillers. The 'Hot and Cold' therapy is the most discussed technique. Many are asking for help with 'Hirayama disease' and 'Ankylosing Spondylitis'."
+    },
+    {
+        "video_id": "P5fBP-KSrdA",
+        "comments_count": 591,
+        "one_phrase_review": "Users are highly motivated by the 'belt/dupatta' hack for posture correction and are eager to know where to buy the specific belt shown.",
+        "repetitive_questions": [
+            "Where can I buy this belt? (Link please)",
+            "What is the name of this belt?",
+            "How long (how many hours/days) should I wear the belt?",
+            "Can I wear this belt while sleeping?",
+            "Will this fix a hunchback/kyphosis?",
+            "Can I use a dupatta instead of the belt?"
+        ],
+        "pain_points": [
+            "Hunchback / Kubda-pan",
+            "Rounded shoulders",
+            "Neck hump",
+            "Lower back pain from bad posture",
+            "Lack of confidence due to bad posture",
+            "Pain when trying to sit straight"
+        ],
+        "exact_quote_examples": [
+            "Mam plzz ye belt ka naam ka spelling bta dijiye..mujhe bhut dikkat h posture ki...kyphosis ho gya h",
+            "Jiii mai belt ka use krti hu... Pr jb belt htaati hu to mere back side me kamar ke pass bohot dard hota hai",
+            "Mere ko pata nahi chala ki maine kubedapan ki swikar ho gaya.",
+            "Im also suffering form this ..and I'm 25 ...sub log meko bolta h ki aap Kanda juka k chlti h ....muja bhot bura lgta h",
+            "Mam spinal surgery huyi thi d1 ,d2 ,d3 ,d4 segment me to kya ye exercise kr skte h ki nhi"
+        ],
+        "other_insights": "The 'Belt' is the star of this video. Viewers are desperate for a purchase link. There is a psychological pain point regarding 'looking old' or 'lacking confidence' due to posture. Users want to know if this works for scoliosis or structural deformities."
+    },
+    {
+        "video_id": "07VHKRRllTo",
+        "comments_count": 594,
+        "one_phrase_review": "A very positive, community-driven response from an older demographic who find the instructor's simple, cheerful teaching style highly effective for hunchback and back pain.",
+        "repetitive_questions": [
+            "Can I do these exercises if I have knee pain/replacement?",
+            "Can I do this sitting on a chair?",
+            "Is it safe for cervical spondylitis/spondylosis?",
+            "How many times a day should I do this?",
+            "Can I do this with a frozen shoulder?",
+            "What is the alternative to the 'Y-W-T' exercise if hands don't go back?"
+        ],
+        "pain_points": [
+            "Inability to kneel or sit on the floor (Knee issues)",
+            "Frozen shoulder / Stiffness preventing arm movement",
+            "Hunchback / Kyphosis",
+            "Back pain (L4/L5)",
+            "Vertigo (difficulty bending forward/lying down)",
+            "Wrist pain"
+        ],
+        "exact_quote_examples": [
+            "I am 70yrs i can't sit on the floor. How ca it be pl.",
+            "I am 80 years old and had back surgery and other disabilities... I am not stable on my feet and can not lie down on my stomach.",
+            "Sir, I cannot lean down on the table. I can do without lean down.",
+            "Making Y andW is difficult.hands are not moving.",
+            "I am 69 years old I doing yoga every day"
+        ],
+        "other_insights": "The audience is extremely loyal and affectionate ('God bless you beta'). They treat the comment section like an attendance sheet ('Day 1 done', 'Day 2 done'). There is a massive need for modifications for those who cannot get on/off the floor."
+    },
+    {
+        "video_id": "E7bC9Sxj2nw",
+        "comments_count": 591,
+        "one_phrase_review": "A highly engaged, elderly audience loves the simple posture exercises but struggles significantly with floor-based movements due to knee and joint issues.",
+        "repetitive_questions": [
+            "Can I do this on a bed/chair?",
+            "What if I can't kneel down?",
+            "Is this safe for someone with a pacemaker/heart surgery?",
+            "How to fix a neck hump?",
+            "Can I do this after eating?",
+            "What is the alternative for the 'Gomukhasana' (cow face) arms?"
+        ],
+        "pain_points": [
+            "Knee replacement / Severe knee pain (cannot kneel)",
+            "Frozen shoulder (cannot reach back)",
+            "Vertigo (cannot bend down)",
+            "Osteoporosis",
+            "Slip disc / Sciatica",
+            "Neck hump / Buffalo hump"
+        ],
+        "exact_quote_examples": [
+            "I am 80+, I exercise 3 days a week. But can't do the Chair mobility as I hv knee problems. Any alternatives?",
+            "I have a frizen shoulder so it was little painful.",
+            "Can't sit down in Gomukha asana to do Exercise 4...can I sit on chair and do?",
+            "I am 67 years old. I hve problem in taking my left hand to my back.",
+            "Sir mere ACL crack ho gaya so main neeche sir hone wali exercise nahi kar sakti other option"
+        ],
+        "other_insights": "This audience is actively tracking their streaks ('Day 12 ✅'). They are very vocal about their specific medical conditions (pacemakers, surgeries, arthritis) and seek personalized validation for safety. They love the 'Bonus' exercises."
+    },
+    {
+        "video_id": "UIJxHgnEQ8E",
+        "comments": [
+            "Which mattress is best for back pain (hard vs soft)?",
+            "How to sleep with sciatica pain?",
+            "How to get up from bed without pain?",
+            "Is sleeping on the floor better?",
+            "How to sleep if I have both neck and back pain?"
+        ],
+        "pain_points": [
+            "Morning stiffness/pain upon waking",
+            "Numbness in legs/arms while sleeping",
+            "Sciatica pain worsening at night",
+            "Difficulty turning sides in bed",
+            "Pain radiating to ribs/chest",
+            "L4/L5 Disc issues"
+        ],
+        "exact_quote_examples": [
+            "Jab so jao uske bad uthana kaise rahata hai dard deta hai uthate samay kamar mein to kaise uthana chahie",
+            "Raat mein mere ek per Aisa Ho jata hai bahut Bhari uth nahin paati mujhe Kisi chij ka Sahara lekar uthana padta hai",
+            "Sathiya ka dard mein kaun se bed mein kaun sa bed ka gadda use karna chahie",
+            "Sir mera back mai right side ke ribs mai bahut pain hota hai saas lena pa bhi aur ko hum so nhi pata kya kar sakte hsi",
+            "Lower back pain mein sar kaise sleep kre"
+        ],
+        "other_insights": "Sleep position is a critical pain point. People are terrified of waking up in pain. There is confusion about mattresses (hard vs. soft). Many users have co-morbidities (e.g., back pain AND neck pain) and don't know which pillow/position to prioritize."
+    }
+  ]
+}

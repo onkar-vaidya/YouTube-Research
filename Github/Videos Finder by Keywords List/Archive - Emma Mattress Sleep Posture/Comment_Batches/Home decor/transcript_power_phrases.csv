@@ -1,0 +1,60 @@
+Batch,Phrase,Context
+1N,Jugaad,"Used when creating a high-end look using cheap materials (e.g., cardboard for frames)."
+1N,Middle Class,Used in titles and hooks to signal affordability and relatability to the target audience.
+1N,Budget Friendly / Low Budget,Repeated constantly to reassure viewers that the makeover is achievable.
+1N,Rental Friendly,Used to justify non-permanent changes like stickers or command hooks.
+1N,Transformation / Makeover,The core keyword for the 'Reveal' segment to emphasize the dramatic change.
+1N,Aesthetic,"Used to describe the final look, often associated with specific styles like Boho or Vintage."
+1N,Not Sponsored,Used to build trust when recommending specific paints or products.
+2N,Jugaad,"Used when creating a DIY solution that saves money (e.g., making a mirror frame from cardboard)."
+2N,Middle Class,Used in the hook to establish relatability and manage expectations about budget.
+2N,Rented House / Rental Friendly,Used to justify non-permanent decor choices like stickers or command hooks.
+2N,Zero Cost / No Cost,Used to describe projects that utilize waste materials or existing items.
+2N,Waste Material,Used to build trust in the creator's resourcefulness and eco-friendliness.
+2N,Most Awaited Video,Used in the intro to create a sense of community demand and hype.
+3N,Middle Class Indian Home,Used in titles and intros to immediately establish relatability and manage expectations regarding budget.
+3N,Jugaad / Juggler,"Used when showing a DIY hack that saves money (e.g., making a mirror frame from cardboard instead of wood)."
+3N,Rented House / Rental Friendly,"Used to justify why they can't paint walls or drill holes, and to introduce adhesive hooks or temporary solutions."
+3N,Zero Budget / Low Budget,Repeated constantly to reassure the viewer that the transformation is achievable without spending much.
+3N,I haven't removed anything,Used to build trust that the makeover is realistic and they aren't just throwing away the family's belongings to make it look pretty.
+3N,Satisfying,Used during cleaning or peeling tape segments to engage the viewer's sensory response.
+4N,Jugaad,"Used when showing a DIY hack or a cheaper alternative to an expensive product (e.g., DIY mirror vs Amazon mirror)."
+4N,Middle Class / Budget Friendly,Used repeatedly in hooks to establish relatability and promise value for money.
+4N,Rented House / Rent Friendly,Used to justify non-permanent decor solutions (like stickers or tension rods) to reassure tenants.
+4N,Not Sponsored / Honest Review,Used during product hauls to build trust when criticizing a product's quality.
+4N,Links in description box,"The standard call-to-action for affiliate sales, usually said after showing the final look."
+4N,Before and After,Used to hype the transformation and keep viewers watching until the end.
+4N,Space Saving,"Critical keyword for small Indian apartments, used when introducing organizers or layout changes."
+5N,Maintenance free / Low maintenance,Used when choosing materials (like tiles or wardrobe finishes) to appeal to the practical Indian mindset regarding dust and cleaning.
+5N,Budget friendly / Cost effective,"Used constantly to justify design choices or product recommendations, making luxury accessible."
+5N,Space saving / Compact,"Crucial for urban Indian apartments; used when discussing sliding doors, sofa-cum-beds, or vertical storage."
+5N,Indian cooking style,Used to dismiss Western trends (like open shelves or certain hobs) that don't work with heavy oil/spice usage.
+5N,Rental friendly,"Used for non-permanent decor hacks (adhesive hooks, peel-and-stick wallpaper) to appeal to tenants."
+5N,Vastu compliant,"Used to validate layout decisions (bed direction, entrance placement) to align with cultural beliefs."
+6N,Budget-friendly / Affordable,"Used constantly to reassure viewers that the transformation is accessible (e.g., '90% under 300 rupees')."
+6N,Renter-friendly,Used to address a specific pain point for viewers who cannot make permanent changes to their homes.
+6N,Jugaad / Hack,"Used when presenting a clever, low-cost solution to a common problem (e.g., using a bottle to hold flowers upright)."
+6N,Pinterest-inspired / Pinteresty,Used to set a visual standard or aspiration for the makeover.
+6N,Transformation / Makeover,Used in hooks to promise a dramatic before-and-after result.
+6N,Space-saving / Compact,Used when addressing the common Indian urban problem of small apartments.
+6N,Festive vibe / Tyohar,"Used to evoke emotional connection during seasonal decor videos (Diwali, Ganpati)."
+1R,Sokoon (Peace/Calmness),"Used to describe the emotional goal of a home design, appealing to viewers seeking sanctuary."
+1R,Vastu / Vastu-compliant,"Frequently mentioned (e.g., 'North East corner', 'Daksina Murthy') to validate the layout for Indian cultural standards."
+1R,Jugaad / Budget-friendly,Implied in haul videos ('Only 90 rupees') to appeal to the value-conscious Indian middle class.
+1R,Netra-sukh (Visual treat),"Implied in phrases like 'Aesthetic', 'Premium look', used to justify decor purchases."
+1R,Sustainability / Eco-friendly,"Used in high-end tours to justify material choices like terracotta, oxide flooring, or reused wood."
+1R,Not Sponsored,Used early in review/haul videos to establish immediate trust and impartiality.
+1R,Working Triangle,Technical term used in kitchen videos to sound authoritative about layout efficiency.
+2R,But you are forgetting that we live in India.,Used to debunk western design trends that don't work with Indian dust/cooking.
+2R,Bought with my own hard-earned money.,"Used to build trust and relatability, showing they aren't just sponsored."
+2R,Totally worth it / Paisa vasool,"Used in hauls to justify a purchase, specifically for budget items."
+2R,Pinterest inspired,Used to set the aesthetic expectation immediately in the hook.
+2R,Most awaited video,Used to create a sense of community and demand.
+2R,Indian cooking style,Used to explain why certain appliances (like built-in hobs) might be difficult to clean.
+3R,Zero budget / Zero cost,Used to hook viewers who want to decorate without spending money (DIY videos).
+3R,Practically tried and tested,Used to build authority and trust that the hacks actually work.
+3R,Not sponsored,Used when recommending specific brands (like paints) to prove unbiased advice.
+3R,Mind blowing,Hyperbolic adjective used in hooks to generate excitement.
+3R,Say goodbye to clutter,Addresses a major pain point immediately to retain retention.
+3R,Hidden enemy,Used to personify abstract design mistakes to make them feel urgent to fix.
+3R,Desi / Indian Kitchen,Cultural grounding to make the content relatable to the specific demographic.

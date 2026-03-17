@@ -1,0 +1,1097 @@
+2025-12-12 05:34:25,060 [INFO] ✓ Configuration validation passed
+2025-12-12 05:34:25,061 [INFO] Found 0 already processed videos.
+2025-12-12 05:34:25,062 [INFO] Remaining to process: 2231
+2025-12-12 05:34:25,068 [INFO] Creating adaptive batches from 2231 videos...
+2025-12-12 05:34:25,068 [WARNING] Video k3XwLgaryWc exceeds token limit (407,847 tokens), processing separately
+2025-12-12 05:34:25,068 [WARNING] Video 93dHBe3U7-w exceeds token limit (355,033 tokens), processing separately
+2025-12-12 05:34:25,068 [WARNING] Video kyxwQMGdw04 exceeds token limit (351,285 tokens), processing separately
+2025-12-12 05:34:25,068 [WARNING] Video O3aCLkvgmVI exceeds token limit (347,898 tokens), processing separately
+2025-12-12 05:34:25,068 [WARNING] Video GOOqwc-bR34 exceeds token limit (331,072 tokens), processing separately
+2025-12-12 05:34:25,068 [WARNING] Video DaRyE_L7Cik exceeds token limit (321,954 tokens), processing separately
+2025-12-12 05:34:25,068 [WARNING] Video slfh7dktF6M exceeds token limit (293,575 tokens), processing separately
+2025-12-12 05:34:25,068 [WARNING] Video 7CLYXbqttC0 exceeds token limit (253,692 tokens), processing separately
+2025-12-12 05:34:25,068 [WARNING] Video kvr0Vqq-STM exceeds token limit (252,952 tokens), processing separately
+2025-12-12 05:34:25,068 [WARNING] Video Fbnw_8M8rN8 exceeds token limit (238,320 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video -RvrF3cungA exceeds token limit (227,327 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video ig4XUkOk_bo exceeds token limit (214,501 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video hUDEdlnKWEY exceeds token limit (214,296 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video lxyHZPGkDSM exceeds token limit (200,566 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video g9eAStnwtQ0 exceeds token limit (195,367 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video pcOL-V0PsXU exceeds token limit (191,699 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video Z_V_FdSsJwA exceeds token limit (183,229 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video xNcc0shneP0 exceeds token limit (173,084 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video bGiO0cqRc68 exceeds token limit (153,327 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video 27oOyBOMplk exceeds token limit (140,376 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video mfYejI9hnew exceeds token limit (139,734 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video 8NnwUbUYf30 exceeds token limit (135,666 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video j2Oaie9EUJQ exceeds token limit (135,264 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video GrIMR1nzwKU exceeds token limit (133,694 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video tbSytR22JVI exceeds token limit (130,371 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video EiqZi1bGPj0 exceeds token limit (127,762 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video 4ykUvnr_SPg exceeds token limit (127,460 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video qisK8dOWEfs exceeds token limit (126,825 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video QsqpOVUMBmg exceeds token limit (126,170 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video fG4L9JStXiU exceeds token limit (123,353 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video 9K9zTYj-20M exceeds token limit (117,646 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video L0S-YeXIwek exceeds token limit (114,291 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video u7Cb3l7q5pg exceeds token limit (113,783 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video RYumLzKsVFs exceeds token limit (112,585 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video haRzoAt3ypY exceeds token limit (110,136 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video eT7fZz0qqDk copy exceeds token limit (109,593 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video eT7fZz0qqDk exceeds token limit (109,593 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video PkiF39znSvk exceeds token limit (106,252 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video fLdk7G3x9NI exceeds token limit (105,087 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video aFS_JQWkPpQ exceeds token limit (104,644 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video G6u664yKbEM exceeds token limit (103,728 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video UnrBXk4rW2A exceeds token limit (102,605 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video EINxquHAGuY exceeds token limit (102,200 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video YaXm-1SJdS0 exceeds token limit (97,948 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video yFk_Ntzh-uE exceeds token limit (97,772 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video zKSoVP1Xtz0 exceeds token limit (97,428 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video 0Kl-N60kuSI exceeds token limit (96,909 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video Saf2ajJlPWc exceeds token limit (96,145 tokens), processing separately
+2025-12-12 05:34:25,069 [WARNING] Video U4ct3AKd0hU exceeds token limit (92,852 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video QgcQQVgY0FE exceeds token limit (91,922 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video E5sFpH_nlL8 exceeds token limit (91,860 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video 4ogciVdfKSc exceeds token limit (91,468 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video RvXZl-BAGZY exceeds token limit (90,956 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video Ysx3Uy7dz0E exceeds token limit (90,408 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video e5HFEbpHcq0 exceeds token limit (90,054 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video 2NGAeSgz0Hs exceeds token limit (89,623 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video B2M3i4meQhQ exceeds token limit (89,115 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video d-ySKolKva0 exceeds token limit (88,532 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video AFjKjmjqTxo exceeds token limit (87,656 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video BGiG8EYNCmk exceeds token limit (87,482 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video kPhTp4_Z-g4 exceeds token limit (87,457 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video _PGYAgfTWHA exceeds token limit (87,348 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video xkE_qr0YlI8 exceeds token limit (86,388 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video 7njgNLgaZAE exceeds token limit (83,520 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video 9KyOsmoBPpw exceeds token limit (83,002 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video l3xmChL1vAI exceeds token limit (82,838 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video ZH6cmKuyRlo exceeds token limit (82,040 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video TLbJj0vK1fE exceeds token limit (81,251 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video c9XvL-KxnaQ exceeds token limit (80,816 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video QoZ6KMPLuZk exceeds token limit (80,295 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video ZybjrWGnaBg exceeds token limit (79,828 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video wNcJNVPMHy4 exceeds token limit (79,723 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video a2mbhICvzwM exceeds token limit (77,925 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video Ppgt4JxLDss exceeds token limit (76,660 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video WJxl3u8L14k exceeds token limit (76,155 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video etI4UXgB3jg exceeds token limit (76,135 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video rxASYk4l8tw exceeds token limit (76,092 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video tgxM66fma1o exceeds token limit (75,284 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video S8HprnP1VBA exceeds token limit (75,273 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video vDZyoYkmOoI exceeds token limit (74,773 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video -pYEqcIHCD0 exceeds token limit (74,740 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video IlJpGXdgz4o exceeds token limit (74,480 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video 6o1lKnZAbXE exceeds token limit (74,123 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video Gc4V8_dcUXc exceeds token limit (73,041 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video 5ee8FV9Ix8c exceeds token limit (73,023 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video ZDJMbToSm9Y exceeds token limit (72,762 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video G9cwXehtMsU exceeds token limit (71,986 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video guBSMO3n48Q exceeds token limit (70,977 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video TLgKhMFhjQI exceeds token limit (70,921 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video K4ar1Il5Rtc exceeds token limit (70,057 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video XHEXRCYbOMc exceeds token limit (69,825 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video BNB9cbJ1nsk exceeds token limit (69,311 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video oQc9MlCqpj0 exceeds token limit (69,175 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video ZguBguDuRNQ exceeds token limit (68,636 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video Z3QgycS314Q exceeds token limit (67,664 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video BrwtZCrO29w exceeds token limit (67,457 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video xn4q1tg7PVY exceeds token limit (67,341 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video rd_JEZhk8dM exceeds token limit (67,004 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video ZAW56XLi0yM exceeds token limit (66,567 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video -d_Zdhf1rNI exceeds token limit (66,273 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video SkuWH97rCM0 exceeds token limit (65,992 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video N6a-GylRI3Q exceeds token limit (65,911 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video qRo9tQqCZNc exceeds token limit (65,580 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video 01fYjhWv6R8 exceeds token limit (65,505 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video j7QiIkfk4kI exceeds token limit (65,139 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video L8mwAzDPItw exceeds token limit (64,681 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video JP7yRdwph5k exceeds token limit (64,271 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video N_LbDafL-s4 exceeds token limit (63,798 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video F7kCwFU2Stc exceeds token limit (63,386 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video 5-A1NS0u1QA exceeds token limit (63,382 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video IlFLpzIFerA exceeds token limit (62,706 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video K80vI7Bb48w exceeds token limit (62,666 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video ohxoCulKOWY exceeds token limit (62,219 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video GVfuG_A9Aik exceeds token limit (62,114 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video aWK9cu3TGSU exceeds token limit (61,389 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video JtvzNBFQze0 exceeds token limit (61,366 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video Fru26Zg2Dnc exceeds token limit (61,325 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video 45B9st11JD0 exceeds token limit (61,051 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video 3E9jPIzhk4U exceeds token limit (60,719 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video shu0pxddwMw exceeds token limit (60,040 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video xrGAnBORUiM exceeds token limit (59,671 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video TE8B6KETrrc exceeds token limit (59,604 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video JHXoayIF9d8 exceeds token limit (59,482 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video fmwg_bqEP_A exceeds token limit (59,357 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video Tbn5RPmKLsY exceeds token limit (59,240 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video rSUBil6FHLM exceeds token limit (58,732 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video r7jyJx_V5_o exceeds token limit (58,558 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video t-ilDfxeOHs exceeds token limit (58,511 tokens), processing separately
+2025-12-12 05:34:25,070 [WARNING] Video R6DIwdj0jy4 exceeds token limit (57,859 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video Q3jQJ8Lvv6Y exceeds token limit (57,228 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video qi68MnQAlxM exceeds token limit (57,018 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video c-AvKn6Txj8 exceeds token limit (56,992 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video I4eI-LECS_o exceeds token limit (56,988 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video sqVmLlpDC64 exceeds token limit (56,922 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video WeCmZIhJx24 exceeds token limit (56,654 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 1NaGPCNKscs exceeds token limit (56,603 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video _YcZxJ7sx64 exceeds token limit (56,261 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video DeuO6Vzc_yU exceeds token limit (56,183 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video cgu15GZfXaI exceeds token limit (55,973 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video Nei_Oc8ZuZo exceeds token limit (55,590 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video CMhuez6n8Hc exceeds token limit (55,226 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video zbNQ6N93Naw exceeds token limit (54,959 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video e4H8LEcT_gI exceeds token limit (54,631 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video FckZDi_zuCs exceeds token limit (54,584 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video iw4IQ0oQURY exceeds token limit (54,424 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video DY0N7XXKbUs exceeds token limit (54,239 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video sPjLQ8RwxzU exceeds token limit (54,173 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 3b6zx1b5zCc exceeds token limit (54,019 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video Jl_9UVy33nc exceeds token limit (53,948 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video vVCWRzL5P38 exceeds token limit (53,894 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 3FwLr_YzMkE exceeds token limit (53,775 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video p5Edkq_ky4k exceeds token limit (53,721 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 3c_CE80FBhw exceeds token limit (53,519 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video woQ6vjXJyWo exceeds token limit (53,452 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video ZEvia_DbwnY exceeds token limit (53,410 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video MvX1bEBSyGs exceeds token limit (53,255 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video WUwqHzOe63E exceeds token limit (53,017 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video zQSPF_5kid4 exceeds token limit (53,015 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video GRBjD3PJx8s exceeds token limit (52,466 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video OTRF6jHQacs exceeds token limit (52,450 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video PSScP405w8g exceeds token limit (52,369 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 7WMg_0YyIJs exceeds token limit (52,133 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video Xe6XLSVBa6k exceeds token limit (51,966 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 2vg-N9UGH1k exceeds token limit (51,963 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 3vva3mf8iE4 exceeds token limit (51,958 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video IikXAp_msh4 exceeds token limit (51,726 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video KQvDI_s_PN4 exceeds token limit (51,669 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video qDG0CR0uKMc exceeds token limit (51,170 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video f6LZq66Cvzw exceeds token limit (50,845 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 8-2mJ27jUf4 exceeds token limit (50,762 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video pVRL40_bY9g exceeds token limit (50,315 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video T8UrTPo6LCE exceeds token limit (50,028 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video IqF9dUK9cIk exceeds token limit (49,940 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 9w38jIoCcMY exceeds token limit (49,731 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video zQk9N9yOlk0 exceeds token limit (49,651 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video yFpfY__5ymY exceeds token limit (49,518 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video B6PAAHDmBxY exceeds token limit (49,171 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video kGqTKlnVF8k exceeds token limit (49,108 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video OVKzeIIhiNU exceeds token limit (49,087 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video CL_EJgPWvsA exceeds token limit (49,037 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video lkZPskEmmxk exceeds token limit (48,954 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video OOCslAGZFq8 exceeds token limit (48,474 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video wvGSGRNw8Do exceeds token limit (48,467 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 3AGFx1N3AsA exceeds token limit (48,438 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video p65K2hLbhjg exceeds token limit (48,389 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video s9Yc-dI5j6s exceeds token limit (48,379 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 6zoLQn-hKFI exceeds token limit (48,237 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video T-WpN9tNXnM exceeds token limit (48,176 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video OOw-kbswaZ0 exceeds token limit (48,162 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video BJKtEVZJFhE exceeds token limit (47,974 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 5_nX0RqW6Vk exceeds token limit (47,967 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video x3M9ntseJCI exceeds token limit (47,922 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video -iDp1fwk5hc exceeds token limit (47,900 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video sOpot1nxRi0 exceeds token limit (47,886 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video qUTfj-owCZM exceeds token limit (47,879 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video jSlVoiIZUeU exceeds token limit (47,826 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video L53E4jbjJQg exceeds token limit (47,793 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video HrkMTQfVoCk exceeds token limit (47,763 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 3lhkR7rmGRM exceeds token limit (47,748 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video E_6Cjy2YjAA exceeds token limit (47,657 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video JsNXcpQNgHs exceeds token limit (47,620 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video CQTVftJP3Vk exceeds token limit (47,611 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video x8wFRCbltDM exceeds token limit (47,410 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video QjK1CxcKC4k exceeds token limit (47,389 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video sDv60fNfaf8 exceeds token limit (47,325 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video nge4Bjl9xM4 exceeds token limit (47,268 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video hjggCjL7Fvw exceeds token limit (47,219 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video gVPimCC8o5s exceeds token limit (47,181 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video JGmejnTieZc exceeds token limit (47,099 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video IsSuBQszPK0 exceeds token limit (47,007 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video wJGhFZtf8fw exceeds token limit (46,965 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video R7JyH8_m7Xw exceeds token limit (46,810 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video ANO27R8yQ_Q exceeds token limit (46,779 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video UeYjGJuVV1I exceeds token limit (46,764 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video 6v0VYXM0Vn8 exceeds token limit (46,716 tokens), processing separately
+2025-12-12 05:34:25,071 [WARNING] Video HIiJBWou2jg exceeds token limit (46,710 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video vuSscU18srM exceeds token limit (46,705 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video rWjqd3ljYNI exceeds token limit (46,593 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video p06oeH_8QV4 exceeds token limit (46,491 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video L48zheR5cKM exceeds token limit (46,469 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 5ZAys9lK0jg exceeds token limit (46,425 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video s5ZX5tmLvH8 exceeds token limit (46,340 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video CtdlA5Gsy9A exceeds token limit (46,232 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video WtAlNN8I5vw exceeds token limit (46,166 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video Jmb1cdsl-SA exceeds token limit (46,155 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video Yo0SlQ3U81A exceeds token limit (46,153 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video VzXE1xzCGv8 exceeds token limit (46,135 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video FpU0ZkpnC3A exceeds token limit (46,071 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video E3fPp7h_7qQ exceeds token limit (45,833 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video ZjlI8BQl7Ds exceeds token limit (45,707 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 4Db_zq26jfM exceeds token limit (45,673 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video V-6xiFvhLhM exceeds token limit (45,634 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video sJIU246LOgM exceeds token limit (45,615 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video kn8I3WCSrGo exceeds token limit (45,573 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 4LIGnf3W4Ss exceeds token limit (45,570 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video QodeKcUCxO0 exceeds token limit (45,558 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video Vbw-5bXGic8 exceeds token limit (45,497 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 0pDhAZhVfm0 exceeds token limit (45,490 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video EYsuYTMKnFQ exceeds token limit (45,465 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video OPEW-YhQCTs exceeds token limit (45,428 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video Eaqq6i5X1bc exceeds token limit (45,325 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video wqDYNickjPs exceeds token limit (45,221 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video ClKhjD6WBTY exceeds token limit (45,131 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video _HazZwW3m5o exceeds token limit (45,103 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video _7SaBULhA8k exceeds token limit (45,084 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 6hnEwnMqXpM exceeds token limit (45,010 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video PI7UCO9bhOs exceeds token limit (44,931 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video XTf2Dqbe0ns exceeds token limit (44,907 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 4_jsLzNCYBA exceeds token limit (44,837 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video xYQ21MQWRT0 exceeds token limit (44,643 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 9w5sF63Ueao exceeds token limit (44,549 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 0h2RHmIFxzo exceeds token limit (44,478 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 6Gw4qP7IfFk exceeds token limit (44,451 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video oUE49zWDakU exceeds token limit (44,431 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video TAoOH0tvEx8 exceeds token limit (44,266 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 4wrY0opTHCY exceeds token limit (44,130 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video M1g6aUxN3vs exceeds token limit (44,073 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video -3K2ARblHHs exceeds token limit (44,023 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 9-LrqjNVaQc exceeds token limit (44,021 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video uhhCEPWgLLM exceeds token limit (43,958 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video T5bmIH36amM exceeds token limit (43,881 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 2PyU_fYHLgw exceeds token limit (43,832 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video WQcBA2wQtg0 exceeds token limit (43,695 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video u2AcqNfEJUE exceeds token limit (43,693 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video HWk3jQEzDvo exceeds token limit (43,678 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video LERYE7L-YgY exceeds token limit (43,432 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video M5_ltCnWPFU exceeds token limit (43,383 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video tZCudpNjlOM exceeds token limit (43,294 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video iLDNcr-g11M exceeds token limit (43,289 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video JBMlQaqETsk exceeds token limit (43,264 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video u4JD1bc_5BU exceeds token limit (43,226 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video UAqPspVuacw exceeds token limit (43,206 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 9gfh7ccJPG0 exceeds token limit (43,194 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 6fVmqkxnR3k exceeds token limit (43,017 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video jaLgFF3v8yI exceeds token limit (42,978 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video SHB6d7nIkdk exceeds token limit (42,944 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video r2cIRGsYwWY exceeds token limit (42,884 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 2fJJzTO6ySI exceeds token limit (42,876 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video jblBQFOUvK8 exceeds token limit (42,834 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video HSqcDH06hmI exceeds token limit (42,762 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video ABFSLbuI1vM exceeds token limit (42,675 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video qUfL4vgZIMU exceeds token limit (42,560 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video gSlA7BcqGO8 exceeds token limit (42,534 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video NpRXMau0dkw exceeds token limit (42,461 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 6PEsy86UePk exceeds token limit (42,421 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 7rSc01mLmDs exceeds token limit (42,294 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video SmPt2GLylGU exceeds token limit (42,228 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 3iAn1TYvUP4 exceeds token limit (42,120 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video qs83DXVJr0g exceeds token limit (42,092 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video FGkuszLKFzY exceeds token limit (42,048 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video EsYWKulp5Vc exceeds token limit (42,042 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video WqSdaLCX9A0 exceeds token limit (41,985 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video AkvA5OFjn2Q exceeds token limit (41,983 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video L45N_Eg3Q3k exceeds token limit (41,880 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 5ZL0ODtN1zE exceeds token limit (41,856 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video zGZBn2-QsVs exceeds token limit (41,835 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video vLuDVyuzFeY exceeds token limit (41,793 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 6ZOFjzOXsT4 exceeds token limit (41,728 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video GGnL2cvtk3M exceeds token limit (41,666 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video KZ65Sikyloc exceeds token limit (41,602 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video gMOoPe9vz6s exceeds token limit (41,597 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video rozxwxjiNig exceeds token limit (41,564 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video K0zwOFhaEd8 exceeds token limit (41,554 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video OcvKd5zqW6o exceeds token limit (41,545 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video ZIuvzXACwmA exceeds token limit (41,509 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video xdOGFnRZTlE exceeds token limit (41,495 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 7Q42_FkVp-U exceeds token limit (41,487 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video jh45jMySB8g exceeds token limit (41,471 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 7LBv5n_rQ9Y exceeds token limit (41,444 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video vBX-kipR8cM exceeds token limit (41,411 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video CbjLzIiL0XI exceeds token limit (41,384 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video wuwAte6MwY0 exceeds token limit (41,331 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video NkYNkK86eUI exceeds token limit (41,303 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video vTkPwfv5KOE exceeds token limit (41,267 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video 2BxJhmsKe-4 exceeds token limit (41,259 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video HTaV96zaLRc exceeds token limit (41,249 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video VVU3nkSA5jg exceeds token limit (41,215 tokens), processing separately
+2025-12-12 05:34:25,072 [WARNING] Video hbKYpOsoNnk exceeds token limit (41,204 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video MlhW5Mf7jrA exceeds token limit (41,187 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video FRwhQ8wfV1w exceeds token limit (41,021 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video fdJ1bQkuVNM exceeds token limit (40,974 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video d9ACj87vU6E exceeds token limit (40,875 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video kZdNeQIwLec exceeds token limit (40,826 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video tCG6bOlJ1QU exceeds token limit (40,759 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video xHP0rdeAMPU exceeds token limit (40,609 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video _zEI9GTcZXM exceeds token limit (40,608 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video 7rhGVsCXyMI exceeds token limit (40,539 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video m4xkvIchlVk exceeds token limit (40,471 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video GTFMdJVS-sc exceeds token limit (40,415 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video wHEYnPNccwE exceeds token limit (40,398 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video phOSgrEC8nk exceeds token limit (40,326 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video 1pEY9fVL9sw exceeds token limit (40,274 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video BGEbQe_vIc4 exceeds token limit (40,252 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video N20pp0B-9fI exceeds token limit (40,218 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video 0kRtFXE0udo exceeds token limit (40,159 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video eok89vKw2sQ exceeds token limit (40,124 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video 2Yd6Kr9IBCU exceeds token limit (40,071 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video sCNqYuLWalw exceeds token limit (40,062 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video Bwp3xkMwG34 exceeds token limit (40,045 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video v_Vd7ZKNd_c exceeds token limit (40,007 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video X-fCR_iUcfQ exceeds token limit (39,997 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video A-zYU_1Bxm4 exceeds token limit (39,966 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video Czj3a2Lghg4 exceeds token limit (39,957 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video oXzkd8dhy5c exceeds token limit (39,947 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video 1de5PMobJJQ exceeds token limit (39,911 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video C36u1-Hl2VY exceeds token limit (39,796 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video jpgQA5MMXOA exceeds token limit (39,661 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video EimDJ7tF4PU exceeds token limit (39,648 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video RmYnM8uWsPo exceeds token limit (39,640 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video -gMsMSe4f6A exceeds token limit (39,638 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video 98wUwAEoGSg exceeds token limit (39,606 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video Pm9oIeieZME exceeds token limit (39,559 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video st5d5LElcb4 exceeds token limit (39,543 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video 1jBUSkLMs8I exceeds token limit (39,542 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video nTSV8H_OdLA exceeds token limit (39,406 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video ebhauxp8JJ4 exceeds token limit (39,397 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video opO6AB0WdOg exceeds token limit (39,384 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video vouDDoKUaqM exceeds token limit (39,382 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video BmKeUloyaFo exceeds token limit (39,340 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video Ne-KkxeL9O4 exceeds token limit (39,333 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video b93cUgbk_Jw exceeds token limit (39,272 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video 5PryUmAEqqU exceeds token limit (39,272 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video Eqf8yl7H1LM exceeds token limit (39,272 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video AnsMDUzUtl4 exceeds token limit (39,263 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video s4b5pShVpxQ exceeds token limit (39,222 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video 5x-wIErdrJ4 exceeds token limit (39,069 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video ooW97qj9RPk exceeds token limit (39,041 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video zTz6gTzlEzM exceeds token limit (38,951 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video A9qlldpRoc8 exceeds token limit (38,947 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video oFfm3YQ8K90 exceeds token limit (38,942 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video eX5tKOKrlY4 exceeds token limit (38,921 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video SGyyl_R5OfU exceeds token limit (38,917 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video wuJC7FdFOZI exceeds token limit (38,898 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video 2l70GrNy988 exceeds token limit (38,896 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video WwZEcbmz_0Y exceeds token limit (38,893 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video I9_HtYBxSgg exceeds token limit (38,885 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video HARQm_xVoTw exceeds token limit (38,875 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video P00eZPO0BIU exceeds token limit (38,850 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video ta68lmGh9X4 exceeds token limit (38,836 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video ERmohegtJbc exceeds token limit (38,821 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video MVwSEsKSQbw exceeds token limit (38,779 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video Rm3kjls0sEQ exceeds token limit (38,734 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video 9tkxb8cUM64 exceeds token limit (38,701 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video z2m3Oh-Thu0 exceeds token limit (38,675 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video frODwk-bgvs exceeds token limit (38,661 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video g2PudGrDAT8 exceeds token limit (38,598 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video FxhYtoo0tcs exceeds token limit (38,578 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video m5_-cgRLHos exceeds token limit (38,575 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video S2A8i-UQrnA exceeds token limit (38,542 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video BM3EKQxBjqo exceeds token limit (38,541 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video TS0jA8M8wYk exceeds token limit (38,488 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video s0YgiSi1Rpw exceeds token limit (38,471 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video yGbYP7ahuKY exceeds token limit (38,441 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video nB_DzVWeVWk exceeds token limit (38,417 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video xutDBH8_UY4 exceeds token limit (38,411 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video uxvbphLXMnk exceeds token limit (38,366 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video eAhDMdp1fuY exceeds token limit (38,364 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video m8YMYdy3X_8 exceeds token limit (38,329 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video jhxnQN3ln3I exceeds token limit (38,277 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video LRrEPBk9PP0 exceeds token limit (38,202 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video rrllisoJ7m0 exceeds token limit (38,201 tokens), processing separately
+2025-12-12 05:34:25,073 [WARNING] Video V2BrzmO0-OA exceeds token limit (38,196 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video tiFd7qmTOgg exceeds token limit (38,194 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video 8HbJyi7pEj8 exceeds token limit (38,143 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video 7XsH3_9vBw4 exceeds token limit (38,054 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video gR9symZHwE0 exceeds token limit (38,047 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video sCb_wnjoqCQ exceeds token limit (38,022 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video oUfHrO1iGAM exceeds token limit (37,988 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video 11F6Az-CiFg exceeds token limit (37,988 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video UwF7C-UObHQ exceeds token limit (37,910 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video br2n8-RZm8s exceeds token limit (37,900 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video QJPdkejb7bw exceeds token limit (37,878 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video jIvVSjbywoQ exceeds token limit (37,835 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video SCsectK6CHI exceeds token limit (37,790 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video T4Rwq6aAgPs exceeds token limit (37,749 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video e_9pq-IJH4c exceeds token limit (37,713 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video KhmLlunjP4o exceeds token limit (37,710 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video 2zRf3bWevc0 exceeds token limit (37,707 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video YqRqhh97taI exceeds token limit (37,680 tokens), processing separately
+2025-12-12 05:34:25,075 [WARNING] Video 0Up31GglkmE exceeds token limit (37,656 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video VZJg7H301QY exceeds token limit (37,581 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video MAjHojIPWGQ exceeds token limit (37,513 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video c9WuVdRZcF4 exceeds token limit (37,494 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video rORkNpK2Io8 exceeds token limit (37,488 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video 80QQ97TDZCQ exceeds token limit (37,483 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video gB49vzmikAk exceeds token limit (37,468 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video LiG08qrHn6g exceeds token limit (37,453 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video F8EMlhQRLbo exceeds token limit (37,425 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video QeLO693kt2c exceeds token limit (37,424 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video EYOlZhl6PCQ exceeds token limit (37,404 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video l0pZjxH1Sak exceeds token limit (37,394 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video 4XVgOHFini0 exceeds token limit (37,374 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video oallkewUES0 exceeds token limit (37,359 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video Q4lpSjZIKic exceeds token limit (37,358 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video VxW24qQMUQs exceeds token limit (37,334 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video xNQOYfHTes8 exceeds token limit (37,331 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video nQVzNmUUW6I exceeds token limit (37,329 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video 49ZzXlkNgBY exceeds token limit (37,324 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video ji8hJ18v43g exceeds token limit (37,319 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video sznOIF-7ohM exceeds token limit (37,266 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video gD2GChT1N-8 exceeds token limit (37,213 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video Nj6vpMRItY0 exceeds token limit (37,182 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video vug2FuvcV7I copy exceeds token limit (37,164 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video vug2FuvcV7I exceeds token limit (37,164 tokens), processing separately
+2025-12-12 05:34:25,076 [WARNING] Video eUFRDjvTEAg exceeds token limit (37,091 tokens), processing separately
+2025-12-12 05:34:25,077 [WARNING] Video dqUKxIftGHk exceeds token limit (37,062 tokens), processing separately
+2025-12-12 05:34:25,077 [WARNING] Video 9eccBOUowxk exceeds token limit (37,039 tokens), processing separately
+2025-12-12 05:34:25,077 [WARNING] Video o6tHC7VLH9k exceeds token limit (37,027 tokens), processing separately
+2025-12-12 05:34:25,077 [WARNING] Video nB-mtY3xQUw exceeds token limit (37,026 tokens), processing separately
+2025-12-12 05:34:25,077 [WARNING] Video d07hank-iDI exceeds token limit (36,996 tokens), processing separately
+2025-12-12 05:34:25,077 [WARNING] Video o_MaE3M8ua8 exceeds token limit (36,963 tokens), processing separately
+2025-12-12 05:34:25,077 [WARNING] Video _H22DoK9ys4 exceeds token limit (36,887 tokens), processing separately
+2025-12-12 05:34:25,077 [WARNING] Video ms8IiXhMRf4 exceeds token limit (36,879 tokens), processing separately
+2025-12-12 05:34:25,077 [WARNING] Video XFV2VsysS0c exceeds token limit (36,835 tokens), processing separately
+2025-12-12 05:34:25,077 [WARNING] Video lFvS9G2O_2g exceeds token limit (36,829 tokens), processing separately
+2025-12-12 05:34:25,077 [WARNING] Video 0OTgucV0GxY exceeds token limit (36,816 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video XbCRV3ME-KI exceeds token limit (36,778 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video 2wZ3EaHESBQ exceeds token limit (36,751 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video qJ2ZqoN7PJI exceeds token limit (36,745 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video 7GBXi9N9qz4 exceeds token limit (36,709 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video m6G6mDCl6wA exceeds token limit (36,704 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video PdK51oekLn8 exceeds token limit (36,703 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video dVYMaDJY4z8 exceeds token limit (36,674 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video wfly83bLMHA exceeds token limit (36,639 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video 1AKoKp1fWPg exceeds token limit (36,633 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video Rfu7X4SQ2b0 exceeds token limit (36,606 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video E_Kahj2mbJo exceeds token limit (36,568 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video 75D_k1C-ZKU exceeds token limit (36,549 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video FbTzMH7j-ms exceeds token limit (36,515 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video T3PVv1MV79Q exceeds token limit (36,487 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video RSFwseu4nKs exceeds token limit (36,483 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video lWCkPJECQZo exceeds token limit (36,444 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video 5-vH02Sd9Uk exceeds token limit (36,429 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video 0ketnnOWzmw exceeds token limit (36,414 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video -8M66UOq8_w exceeds token limit (36,398 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video -1UOc6ca1Dk exceeds token limit (36,394 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video ELLo0KYC95g exceeds token limit (36,387 tokens), processing separately
+2025-12-12 05:34:25,078 [WARNING] Video Dr4BJI5soCo exceeds token limit (36,350 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video h9DrlBFnKQM exceeds token limit (36,334 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video bJay1t673LY exceeds token limit (36,315 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video WRvgteeZDs4 exceeds token limit (36,278 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video a9F3r17vBcI exceeds token limit (36,195 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video Ud8fZXapZ2Q exceeds token limit (36,177 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video 7h7nUI8xvDA exceeds token limit (36,165 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video 8HrCApf0CtY exceeds token limit (36,154 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video S4njNiySPo0 exceeds token limit (36,088 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video 6ZSdEAq7iDM exceeds token limit (36,045 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video Fs-VvcHqEtE exceeds token limit (36,044 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video JiylCbkC4JU exceeds token limit (35,983 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video SOJhcY2s7z8 exceeds token limit (35,926 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video WCMnPV5okBY exceeds token limit (35,914 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video FAhVnOt4qx8 exceeds token limit (35,887 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video 5AQjz9uSwUA exceeds token limit (35,859 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video Psl-RICMwbU exceeds token limit (35,775 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video 1nnua8ITI00 exceeds token limit (35,744 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video XPO6uKVpzVI exceeds token limit (35,732 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video bV2rg5h0OXA exceeds token limit (35,730 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video v83u5DbauDI exceeds token limit (35,727 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video F1nQkLHyhXg exceeds token limit (35,587 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video t1NewGBwdtQ exceeds token limit (35,545 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video N34lnUq_LhY exceeds token limit (35,542 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video BKlmfPcub7s exceeds token limit (35,473 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video sLHDSGMYfnI exceeds token limit (35,430 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video tIOQ3C_YBmk exceeds token limit (35,425 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video qJGpOUfkrvI exceeds token limit (35,390 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video 7WmsPrzGtvw exceeds token limit (35,337 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video 6uEJB2uqDEU exceeds token limit (35,284 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video mv8XzkXfJjA exceeds token limit (35,277 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video SAFlS1JsG8E exceeds token limit (35,253 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video Pi2uuQo_7ww exceeds token limit (35,197 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video AuME11Rsa-U exceeds token limit (35,145 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video JA18zzjQlNY exceeds token limit (35,086 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video knUfWo22-no exceeds token limit (35,075 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video AyeJM1DgE_A exceeds token limit (35,071 tokens), processing separately
+2025-12-12 05:34:25,079 [WARNING] Video E56rTZJ2jKQ exceeds token limit (35,067 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video sgyw5IJrzAI exceeds token limit (35,045 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video RjL3hve7S1Y exceeds token limit (34,901 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video _gO-_mqG8wY exceeds token limit (34,896 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video _-SnYTFeBuY exceeds token limit (34,866 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video DfF2Q6zweFw exceeds token limit (34,865 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video 4hCTvxLSeY0 exceeds token limit (34,862 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video oKJ0790-HjI exceeds token limit (34,858 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video eWcdr6HA7zs exceeds token limit (34,818 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video MLkSsnrgrEU exceeds token limit (34,757 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video qd2qo9m8b18 exceeds token limit (34,756 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video ANhvhRfKoHw exceeds token limit (34,695 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video vH9Rz3xd1Dc exceeds token limit (34,692 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video XoOPPjxiJxc exceeds token limit (34,674 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video FMnKf-6gZkM exceeds token limit (34,563 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video R1-v7ClhuoI exceeds token limit (34,560 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video Qc3WD-FuuFE exceeds token limit (34,461 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video ZyxeLyF9KgE exceeds token limit (34,443 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video 2VriLgVUX0Y exceeds token limit (34,429 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video MCqjvcobjLE exceeds token limit (34,421 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video YVaEHt2-_sk exceeds token limit (34,413 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video jrWPgMZEvDI exceeds token limit (34,408 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video ghR51EiQdbc exceeds token limit (34,407 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video DCkcB1dGf00 exceeds token limit (34,383 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video tRFxzoxt_A0 exceeds token limit (34,377 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video CE_J3KeiC-s exceeds token limit (34,365 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video 8hEi2G79i98 exceeds token limit (34,363 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video dguvMQ-c_6I exceeds token limit (34,346 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video AhA8bzFucjM exceeds token limit (34,326 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video y0IttlLeXvU exceeds token limit (34,308 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video 7vQ-oxFhmho exceeds token limit (34,287 tokens), processing separately
+2025-12-12 05:34:25,080 [WARNING] Video DiS7DFpGVqI exceeds token limit (34,188 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video WG7_AwS7Eus exceeds token limit (34,180 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 7a3GwWhEdDw exceeds token limit (34,107 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video Q7GmLcwq1xo exceeds token limit (33,954 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video I-FDGpLcgmE exceeds token limit (33,952 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video mNtsHyUqJtw exceeds token limit (33,912 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video zWlg8CTmMQU exceeds token limit (33,909 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video CtKjA0rRMSI exceeds token limit (33,898 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video agwrUfI96wQ exceeds token limit (33,888 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video zJ_BMQWofD0 exceeds token limit (33,871 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 30FPg_-eL0k exceeds token limit (33,834 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video WzD7bTHlH7A exceeds token limit (33,811 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video Ul7-aSYhzn0 exceeds token limit (33,798 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video RzwQ7Zu8CM4 exceeds token limit (33,739 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video oQPSTwRomi0 exceeds token limit (33,721 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video cPnjESTpsM4 exceeds token limit (33,633 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video OdnQTSN9iQk exceeds token limit (33,606 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video x4dTawLxbiw exceeds token limit (33,583 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 49-kgUlIDU4 exceeds token limit (33,559 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video R4OyvPSxf4E exceeds token limit (33,526 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video WKtqDtFhNVQ exceeds token limit (33,510 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video aojkmWif5RU exceeds token limit (33,496 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video YbsBskP6VhY exceeds token limit (33,466 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video sjzujLUPZVU exceeds token limit (33,436 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video lpup0KhpxIw exceeds token limit (33,420 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video -j2LIGUi0_k exceeds token limit (33,398 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video afTZrCK2SqM exceeds token limit (33,350 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video yZjn5DQHyzg exceeds token limit (33,311 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video T9jEkuCWSJo exceeds token limit (33,290 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video JSNar0T8JNo exceeds token limit (33,283 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video vyfUeTWlcGw exceeds token limit (33,264 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video U7MxN3Sb84E exceeds token limit (33,262 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 4aC2CRsdf7U exceeds token limit (33,241 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video nw1s6KUOyFM exceeds token limit (33,228 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video beF4hbVBPxs exceeds token limit (33,168 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video qQQzFd15GLY exceeds token limit (33,144 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video o4jyQnL6Jak exceeds token limit (33,112 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video gFfjXg1rJmY exceeds token limit (33,044 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video TV6MqdJt4Bg exceeds token limit (33,002 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video nl0XbSoxVkU exceeds token limit (32,982 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video fctL-0vHDqE exceeds token limit (32,954 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video n70DCHbgZyA exceeds token limit (32,775 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video n33QybNJ8so exceeds token limit (32,769 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video M9kinV2CyiA exceeds token limit (32,755 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 4bXlv3NjJLM exceeds token limit (32,754 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 7ub96eIN3A4 exceeds token limit (32,736 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video b26qnuNXa7A exceeds token limit (32,666 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video og0xnAeKN4s exceeds token limit (32,633 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video -syI-M5_Oss exceeds token limit (32,565 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video -0BOv_fMRjY exceeds token limit (32,555 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video QXihUDvgIfI exceeds token limit (32,550 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video VMPKf5ctBDc exceeds token limit (32,518 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video pi6hK3ro0NM exceeds token limit (32,478 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video -nHEjn21EWk exceeds token limit (32,433 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 4IQTg0BuFyE exceeds token limit (32,382 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video pgHcqA6IZMo exceeds token limit (32,352 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video e6jr1xJOEfg exceeds token limit (32,302 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video L_iSv7A8HeI exceeds token limit (32,285 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 3VqWf90q0-g exceeds token limit (32,271 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video rGO0RM6sC8c exceeds token limit (32,244 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video gHzDATpxumg exceeds token limit (32,220 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video rjdh7AV6r7g exceeds token limit (32,172 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 5gDdeb5yCIc exceeds token limit (32,157 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video WhzKbH8YBOg exceeds token limit (32,124 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 14tUP0NOkow exceeds token limit (32,123 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video iLZh7gFyyYQ exceeds token limit (32,066 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 1x_ypO6kZsA exceeds token limit (32,022 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video XXCbUNE4dpE exceeds token limit (31,991 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 1yD5a53dTtQ exceeds token limit (31,990 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video gKBxSIn5pL4 exceeds token limit (31,954 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video uIAdQTUHxgU exceeds token limit (31,938 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video gWTOmLnlV9A exceeds token limit (31,887 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video CoyR2yUL9L0 exceeds token limit (31,852 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video gIXTpR7vMMM exceeds token limit (31,844 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video yNeD_G-ppOg exceeds token limit (31,828 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video UFFppkCv6Ww exceeds token limit (31,793 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video ewd7spcs30w exceeds token limit (31,782 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video grwl9ycpiVs exceeds token limit (31,734 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video ON1WxujwxrU exceeds token limit (31,656 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video JsKjKkX53L8 exceeds token limit (31,616 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video pQ-RjSf9r5w exceeds token limit (31,587 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video pHCI38ReYyY exceeds token limit (31,522 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 1-hy7MkqHxU exceeds token limit (31,509 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 8JFuQguNiMc exceeds token limit (31,473 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 7rkHswKbH_4 exceeds token limit (31,453 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video OI7DlKu0I-Q exceeds token limit (31,410 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video PbXn97oWkuo exceeds token limit (31,345 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video Z61bmlUrDDc exceeds token limit (31,341 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video rU4_07xVTPU exceeds token limit (31,327 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video PuDMwkbl71M exceeds token limit (31,299 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 15C_rtCcaDg exceeds token limit (31,291 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video xXzq-K-8JTA exceeds token limit (31,288 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video SqgncuAyblw exceeds token limit (31,253 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 1sa5kLto0_E exceeds token limit (31,206 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video s0JlQ2ySEI4 exceeds token limit (31,196 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video uHFqh1UqThk exceeds token limit (31,136 tokens), processing separately
+2025-12-12 05:34:25,081 [WARNING] Video 0RcHnR3KEp8 exceeds token limit (31,132 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video WlUln4lzAwE exceeds token limit (31,115 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video q6b0Ie4l_ug exceeds token limit (31,097 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video xzTFs9tWy-I exceeds token limit (31,092 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video HrdMrfBamrI exceeds token limit (31,091 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video vwstwFxWU3E exceeds token limit (31,076 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video Qiw1wtAur-o exceeds token limit (31,048 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video L7sK81_8dEw exceeds token limit (30,999 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video ficqHXUCI9s exceeds token limit (30,997 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video BCkm-MVg848 exceeds token limit (30,993 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video RctU_6qrZ9A exceeds token limit (30,982 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 7e06M9-QISs exceeds token limit (30,977 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video ne2mZqm1dLY exceeds token limit (30,976 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video JCtXPGbGmk0 exceeds token limit (30,964 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video NZeH-boBHCM exceeds token limit (30,833 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video lJtIeL2izEI exceeds token limit (30,779 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video SHPOABSk_Pg exceeds token limit (30,759 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video XwmjCzxLNOk exceeds token limit (30,748 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video FdJlJdbrN8M exceeds token limit (30,743 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video A_KJqivmeRw exceeds token limit (30,742 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video GAMG9nu0ylU exceeds token limit (30,685 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 2eA4DlqDsYs exceeds token limit (30,682 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video hvhXPAs7JkY exceeds token limit (30,676 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video aXSryHwCjzY exceeds token limit (30,671 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video PcmU7xkqdHE exceeds token limit (30,649 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video CMBAYZj699w exceeds token limit (30,634 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video f7HetyYyjpc exceeds token limit (30,570 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video liKZHAc1cHQ exceeds token limit (30,565 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video jSq2BYLkm3E exceeds token limit (30,564 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video gdZ3pEq6tbQ exceeds token limit (30,544 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video -_60yjSi2Oo exceeds token limit (30,532 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video sA9UhZlovvo exceeds token limit (30,519 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video hQdwPN7AZoE exceeds token limit (30,518 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video hgajRqOOrAw exceeds token limit (30,496 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video umbPVd9stCY exceeds token limit (30,491 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video NlPevj2Qq_o exceeds token limit (30,453 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video VDZt1zOb51s exceeds token limit (30,451 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video _Uw4t0ORiSU exceeds token limit (30,416 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video Qb_UDVgxcFo exceeds token limit (30,409 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video KUrqhQmZC_0 exceeds token limit (30,386 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video ocU7iTDNrUA exceeds token limit (30,356 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 0FHLJQpNXCI exceeds token limit (30,331 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video xXPcsU2au9U exceeds token limit (30,331 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video Zhe6NcWiadU exceeds token limit (30,287 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video gU9GC6oazZc exceeds token limit (30,252 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video PTudsSf0Yug exceeds token limit (30,241 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 4Jy0nSuPJe4 exceeds token limit (30,237 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video UBCqQQNFCBs exceeds token limit (30,237 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video qUuKjK9G2ao exceeds token limit (30,208 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video FfhuqMAWDeI exceeds token limit (30,202 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video GoG1SSVIkIE exceeds token limit (30,202 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video a_W2dYeLgwg exceeds token limit (30,201 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video pDyAAsp-8GQ exceeds token limit (30,164 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video Guf23zmdbgk exceeds token limit (30,148 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video vaYviuI3wWY exceeds token limit (30,123 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video WqxcM7dqUVQ exceeds token limit (30,105 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video X4XtKKS8D5o exceeds token limit (30,081 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 47ys6AbvxwQ exceeds token limit (30,077 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video -DiNyDpwrJM exceeds token limit (30,059 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video l7NLgBEf16o exceeds token limit (30,050 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video bkuk88tWHOc exceeds token limit (30,046 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video qBW9KL0TuuI exceeds token limit (30,045 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video yvwAkUTJ3Qc exceeds token limit (30,018 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video iLrZvFYKi0A exceeds token limit (30,005 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 389H54Rbz90 exceeds token limit (29,994 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video athWjv94A8c exceeds token limit (29,982 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video L4vB-QcIruc exceeds token limit (29,916 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video Q7E4mBIxZ1I exceeds token limit (29,885 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video dXaUU3eKHeg exceeds token limit (29,875 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video ISar9v4G4MY exceeds token limit (29,847 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video kRe_rSOHyTQ exceeds token limit (29,833 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video kYNZtnx97ms exceeds token limit (29,817 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video bz8xN_m8mMw exceeds token limit (29,776 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video OCEEEvrPCbw exceeds token limit (29,741 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video m9R40IQBcN0 exceeds token limit (29,717 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video dFDE9g8tXxk exceeds token limit (29,686 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video urCbcGCb46s exceeds token limit (29,658 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video m8vgiJ9S04I exceeds token limit (29,621 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 11YiEz046WM exceeds token limit (29,549 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 8wopfW7Aa5A exceeds token limit (29,548 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video Nbp0ANT5CM8 exceeds token limit (29,544 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video unnj0Az1hCk exceeds token limit (29,501 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video ngXPhnYp__4 exceeds token limit (29,487 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 0g1SXVQ_dQE exceeds token limit (29,483 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video -vxAFeIKw9k exceeds token limit (29,473 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 2T2A-kqCsls exceeds token limit (29,430 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video LMwaxw1-Td8 exceeds token limit (29,421 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video l8sjan5nFxg exceeds token limit (29,421 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video UF8WBOPck6s exceeds token limit (29,402 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video n6DsKxtfFT4 exceeds token limit (29,346 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 0vkJLXdWtU8 exceeds token limit (29,291 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video Hk7pmqGDq28 exceeds token limit (29,277 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video I6IHhhBC5vY exceeds token limit (29,271 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video TiP37srTRbg exceeds token limit (29,198 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video AL2AEDux0bQ exceeds token limit (29,193 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video a7Ys4L_812g exceeds token limit (29,165 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video KtSRmrZul3U exceeds token limit (29,161 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video xkq4ja5J_h4 exceeds token limit (29,068 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video HCSxj-eeTXc exceeds token limit (29,045 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 80iOGZnvrHU exceeds token limit (29,014 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video vvb55SRWAqE exceeds token limit (29,004 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video GtHdGhDSixo exceeds token limit (28,952 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video cUJCxCxlL00 exceeds token limit (28,944 tokens), processing separately
+2025-12-12 05:34:25,082 [WARNING] Video 3GnS1JX81ow exceeds token limit (28,890 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video 2PKjXXX1Wgs exceeds token limit (28,847 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video wCOhnSr_c2I exceeds token limit (28,831 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video kVw4KmSRzz8 exceeds token limit (28,824 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video Pv-yllmnLAg exceeds token limit (28,796 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video Eu6gIbEXGLU exceeds token limit (28,756 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video uftuQVBMYB8 exceeds token limit (28,714 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video WC0Ag-HwkRs exceeds token limit (28,706 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video r_puQFRLt74 exceeds token limit (28,701 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video H2aMaPhAspA exceeds token limit (28,664 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video 3Cigj7c75Mg exceeds token limit (28,644 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video YaMZR9x_JuQ exceeds token limit (28,516 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video PRnyKzH-0w8 exceeds token limit (28,490 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video 8W8UyzgEepw exceeds token limit (28,462 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video uZ3UnIx08ac exceeds token limit (28,450 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video mjpQsWX1J_w exceeds token limit (28,410 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video MToTA-LX68Y exceeds token limit (28,371 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video HIBpoxu577Q exceeds token limit (28,349 tokens), processing separately
+2025-12-12 05:34:25,083 [WARNING] Video C56vDQwxMGM exceeds token limit (28,333 tokens), processing separately
+2025-12-12 05:34:25,094 [INFO] Created 1446 batches
+2025-12-12 05:34:25,094 [INFO]   Videos/batch: min=1, max=132, avg=1.5
+2025-12-12 05:34:25,094 [INFO]   Chars/batch: min=47,273, max=1,359,491, avg=123,854
+2025-12-12 05:34:25,094 [INFO]   Tokens/batch (est): min=14,181, max=407,847, avg=37,155
+2025-12-12 05:34:25,094 [WARNING] ⚠️  Some batches approach token limit (407,847 tokens)
+2025-12-12 05:34:25,094 [INFO] Dry run complete. Exiting.
+2025-12-12 05:34:59,674 [INFO] ✓ Configuration validation passed
+2025-12-12 05:34:59,674 [INFO] Found 0 already processed videos.
+2025-12-12 05:34:59,675 [INFO] Remaining to process: 2231
+2025-12-12 05:34:59,682 [INFO] Creating adaptive batches from 2231 videos...
+2025-12-12 05:34:59,692 [INFO] Created 1200 batches
+2025-12-12 05:34:59,692 [INFO]   Videos/batch: min=1, max=170, avg=1.9
+2025-12-12 05:34:59,692 [INFO]   Chars/batch: min=80,025, max=1,359,491, avg=149,244
+2025-12-12 05:34:59,692 [INFO]   Tokens/batch (est): min=24,007, max=407,847, avg=44,772
+2025-12-12 05:34:59,692 [INFO] Dry run complete. Exiting.
+2025-12-12 05:36:28,615 [INFO] ✓ Configuration validation passed
+2025-12-12 05:36:28,615 [INFO] Found 0 already processed videos.
+2025-12-12 05:36:28,619 [INFO] Remaining to process: 10
+2025-12-12 05:36:28,619 [INFO] Creating adaptive batches from 10 videos...
+2025-12-12 05:36:28,619 [INFO] Created 7 batches
+2025-12-12 05:36:28,619 [INFO]   Videos/batch: min=1, max=3, avg=1.4
+2025-12-12 05:36:28,619 [INFO]   Chars/batch: min=88,811, max=146,746, avg=121,381
+2025-12-12 05:36:28,619 [INFO]   Tokens/batch (est): min=26,643, max=44,023, avg=36,414
+2025-12-12 05:36:28,619 [INFO] ⏱️  Estimated time: 1.8 min
+2025-12-12 05:40:04,585 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 05:40:04,596 [INFO] Progress saved successfully
+2025-12-12 05:42:08,574 [INFO] ✓ Configuration validation passed
+2025-12-12 05:42:08,574 [INFO] Found 0 already processed videos.
+2025-12-12 05:42:08,579 [INFO] Remaining to process: 2231
+2025-12-12 05:42:08,586 [INFO] Creating adaptive batches from 2231 videos...
+2025-12-12 05:42:08,586 [WARNING] Video k3XwLgaryWc exceeds token limit (407,847 tokens), processing separately
+2025-12-12 05:42:08,586 [WARNING] Video 93dHBe3U7-w exceeds token limit (355,033 tokens), processing separately
+2025-12-12 05:42:08,586 [WARNING] Video kyxwQMGdw04 exceeds token limit (351,285 tokens), processing separately
+2025-12-12 05:42:08,586 [WARNING] Video O3aCLkvgmVI exceeds token limit (347,898 tokens), processing separately
+2025-12-12 05:42:08,586 [WARNING] Video GOOqwc-bR34 exceeds token limit (331,072 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video DaRyE_L7Cik exceeds token limit (321,954 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video slfh7dktF6M exceeds token limit (293,575 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video 7CLYXbqttC0 exceeds token limit (253,692 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video kvr0Vqq-STM exceeds token limit (252,952 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video Fbnw_8M8rN8 exceeds token limit (238,320 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video -RvrF3cungA exceeds token limit (227,327 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video ig4XUkOk_bo exceeds token limit (214,501 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video hUDEdlnKWEY exceeds token limit (214,296 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video lxyHZPGkDSM exceeds token limit (200,566 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video g9eAStnwtQ0 exceeds token limit (195,367 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video pcOL-V0PsXU exceeds token limit (191,699 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video Z_V_FdSsJwA exceeds token limit (183,229 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video xNcc0shneP0 exceeds token limit (173,084 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video bGiO0cqRc68 exceeds token limit (153,327 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video 27oOyBOMplk exceeds token limit (140,376 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video mfYejI9hnew exceeds token limit (139,734 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video 8NnwUbUYf30 exceeds token limit (135,666 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video j2Oaie9EUJQ exceeds token limit (135,264 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video GrIMR1nzwKU exceeds token limit (133,694 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video tbSytR22JVI exceeds token limit (130,371 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video EiqZi1bGPj0 exceeds token limit (127,762 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video 4ykUvnr_SPg exceeds token limit (127,460 tokens), processing separately
+2025-12-12 05:42:08,587 [WARNING] Video qisK8dOWEfs exceeds token limit (126,825 tokens), processing separately
+2025-12-12 05:42:08,598 [INFO] Created 1200 batches
+2025-12-12 05:42:08,598 [INFO]   Videos/batch: min=1, max=170, avg=1.9
+2025-12-12 05:42:08,598 [INFO]   Chars/batch: min=80,025, max=1,359,491, avg=149,244
+2025-12-12 05:42:08,598 [INFO]   Tokens/batch (est): min=24,007, max=407,847, avg=44,772
+2025-12-12 05:42:08,598 [WARNING] ⚠️  Some batches approach token limit (407,847 tokens)
+2025-12-12 05:42:08,599 [INFO] Loaded progress: 0 completed, 0 failed
+2025-12-12 05:42:08,599 [INFO] Dry run complete. Exiting.
+2025-12-12 05:42:21,598 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 05:42:21,603 [INFO] Progress saved successfully
+2025-12-12 05:42:21,949 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 05:42:21,950 [INFO] Progress saved successfully
+2025-12-12 05:42:22,256 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 05:42:22,256 [INFO] Progress saved successfully
+2025-12-12 05:43:44,049 [INFO] ✓ Configuration validation passed
+2025-12-12 05:43:44,049 [INFO] Found 0 already processed videos.
+2025-12-12 05:43:44,053 [INFO] Remaining to process: 5
+2025-12-12 05:43:44,053 [INFO] Creating adaptive batches from 5 videos...
+2025-12-12 05:43:44,053 [INFO] Created 4 batches
+2025-12-12 05:43:44,053 [INFO]   Videos/batch: min=1, max=2, avg=1.2
+2025-12-12 05:43:44,053 [INFO]   Chars/batch: min=35,947, max=150,194, avg=113,551
+2025-12-12 05:43:44,053 [INFO]   Tokens/batch (est): min=10,784, max=45,058, avg=34,065
+2025-12-12 05:43:44,053 [INFO] Loaded progress: 0 completed, 0 failed
+2025-12-12 05:43:44,053 [INFO] ⏱️  Estimated time: 1.0 min
+2025-12-12 05:45:03,802 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 05:45:03,806 [INFO] Progress saved successfully
+2025-12-12 05:49:34,506 [INFO] ✓ Configuration validation passed
+2025-12-12 05:49:34,507 [INFO] Found 0 already processed videos.
+2025-12-12 05:49:34,511 [INFO] Remaining to process: 5
+2025-12-12 05:49:34,511 [INFO] Creating adaptive batches from 5 videos...
+2025-12-12 05:49:34,512 [INFO] Created 4 batches
+2025-12-12 05:49:34,512 [INFO]   Videos/batch: min=1, max=2, avg=1.2
+2025-12-12 05:49:34,512 [INFO]   Chars/batch: min=35,947, max=150,194, avg=113,551
+2025-12-12 05:49:34,512 [INFO]   Tokens/batch (est): min=10,784, max=45,058, avg=34,065
+2025-12-12 05:49:34,512 [INFO] Loaded progress: 0 completed, 0 failed
+2025-12-12 05:49:34,513 [INFO] ⏱️  Estimated time: 1.0 min
+2025-12-12 05:49:34,514 [INFO] [batch_0001] Starting Extraction...
+2025-12-12 05:49:34,514 [INFO] [batch_0000] Starting Extraction...
+2025-12-12 05:49:34,514 [INFO] [batch_0002] Starting Extraction...
+2025-12-12 05:52:08,776 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 05:52:08,804 [INFO] Progress saved successfully
+2025-12-12 05:53:37,725 [INFO] ✓ Configuration validation passed
+2025-12-12 05:53:37,725 [INFO] Found 0 already processed videos.
+2025-12-12 05:53:37,726 [INFO] Remaining to process: 5
+2025-12-12 05:53:37,726 [INFO] Creating adaptive batches from 5 videos...
+2025-12-12 05:53:37,726 [WARNING] Video -3K2ARblHHs exceeds token limit (44,023 tokens), processing separately
+2025-12-12 05:53:37,726 [WARNING] Video -1UOc6ca1Dk exceeds token limit (36,394 tokens), processing separately
+2025-12-12 05:53:37,726 [WARNING] Video -0BOv_fMRjY exceeds token limit (32,555 tokens), processing separately
+2025-12-12 05:53:37,726 [INFO] Created 4 batches
+2025-12-12 05:53:37,726 [INFO]   Videos/batch: min=1, max=2, avg=1.2
+2025-12-12 05:53:37,726 [INFO]   Chars/batch: min=77,624, max=146,746, avg=113,551
+2025-12-12 05:53:37,727 [INFO]   Tokens/batch (est): min=23,287, max=44,023, avg=34,065
+2025-12-12 05:53:37,727 [WARNING] ⚠️  Some batches approach token limit (44,023 tokens)
+2025-12-12 05:53:37,727 [INFO] Loaded progress: 0 completed, 0 failed
+2025-12-12 05:53:37,727 [INFO] ⏱️  Estimated time: 3.0 min
+2025-12-12 05:53:37,728 [INFO] [batch_0000_oversized] Starting Extraction...
+2025-12-12 05:53:37,749 [ERROR] Extraction failed for batch_0000_oversized (videos: ['-3K2ARblHHs']...): Prompt too large: 57,688 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,749 [WARNING] Batch batch_0000_oversized failed, attempting per-video fallback: Prompt too large: 57,688 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,749 [INFO] [batch_0000_oversized_-3K2ARblHHs] Starting Extraction...
+2025-12-12 05:53:37,760 [ERROR] Extraction failed for batch_0000_oversized_-3K2ARblHHs (videos: ['-3K2ARblHHs']...): Prompt too large: 57,688 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,760 [ERROR] Video -3K2ARblHHs failed even in fallback: Prompt too large: 57,688 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,761 [INFO] Saved batch of 1 videos.
+2025-12-12 05:53:37,762 [INFO] [batch_0001_oversized] Starting Extraction...
+2025-12-12 05:53:37,774 [ERROR] Extraction failed for batch_0001_oversized (videos: ['-1UOc6ca1Dk']...): Prompt too large: 48,005 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,774 [WARNING] Batch batch_0001_oversized failed, attempting per-video fallback: Prompt too large: 48,005 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,774 [INFO] [batch_0001_oversized_-1UOc6ca1Dk] Starting Extraction...
+2025-12-12 05:53:37,783 [ERROR] Extraction failed for batch_0001_oversized_-1UOc6ca1Dk (videos: ['-1UOc6ca1Dk']...): Prompt too large: 48,005 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,783 [ERROR] Video -1UOc6ca1Dk failed even in fallback: Prompt too large: 48,005 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,783 [INFO] Saved batch of 1 videos.
+2025-12-12 05:53:37,784 [INFO] [batch_0002_oversized] Starting Extraction...
+2025-12-12 05:53:37,792 [ERROR] Extraction failed for batch_0002_oversized (videos: ['-0BOv_fMRjY']...): Prompt too large: 42,890 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,792 [WARNING] Batch batch_0002_oversized failed, attempting per-video fallback: Prompt too large: 42,890 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,792 [INFO] [batch_0002_oversized_-0BOv_fMRjY] Starting Extraction...
+2025-12-12 05:53:37,799 [ERROR] Extraction failed for batch_0002_oversized_-0BOv_fMRjY (videos: ['-0BOv_fMRjY']...): Prompt too large: 42,890 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,799 [ERROR] Video -0BOv_fMRjY failed even in fallback: Prompt too large: 42,890 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,800 [INFO] Saved batch of 1 videos.
+2025-12-12 05:53:37,801 [INFO] [batch_0003] Starting Extraction...
+2025-12-12 05:53:37,806 [ERROR] Extraction failed for batch_0003 (videos: ['-32EM_al8Ms', '-3fdWCOqg5s']...): Prompt too large: 31,731 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,806 [WARNING] Batch batch_0003 failed, attempting per-video fallback: Prompt too large: 31,731 tokens (max: 30,000). Consider reducing batch size or transcript length.
+2025-12-12 05:53:37,807 [INFO] [batch_0003_-32EM_al8Ms] Starting Extraction...
+2025-12-12 05:58:08,954 [INFO] ✓ Configuration validation passed
+2025-12-12 05:58:08,955 [INFO] Found 3 already processed videos.
+2025-12-12 05:58:08,956 [INFO] Remaining to process: 5
+2025-12-12 05:58:08,956 [INFO] Creating adaptive batches from 5 videos...
+2025-12-12 05:58:08,956 [INFO] Created 3 batches
+2025-12-12 05:58:08,956 [INFO]   Videos/batch: min=1, max=2, avg=1.7
+2025-12-12 05:58:08,956 [INFO]   Chars/batch: min=77,624, max=139,156, avg=101,864
+2025-12-12 05:58:08,956 [INFO]   Tokens/batch (est): min=23,287, max=41,746, avg=30,559
+2025-12-12 05:58:08,957 [INFO] Loaded progress: 3 completed, 0 failed
+2025-12-12 05:58:08,957 [INFO] ⏱️  Estimated time: 0.8 min
+2025-12-12 05:58:08,958 [INFO] [batch_0000] Starting Extraction...
+2025-12-12 05:58:08,959 [INFO] [batch_0002] Starting Extraction...
+2025-12-12 05:58:08,959 [INFO] [batch_0001] Starting Extraction...
+2025-12-12 05:59:49,484 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 05:59:49,486 [INFO] Progress saved successfully
+2025-12-12 06:01:18,041 [INFO] ✓ Configuration validation passed
+2025-12-12 06:01:18,042 [INFO] Found 3 already processed videos.
+2025-12-12 06:01:18,043 [INFO] Remaining to process: 5
+2025-12-12 06:01:18,043 [INFO] Creating adaptive batches from 5 videos...
+2025-12-12 06:01:18,043 [INFO] Created 1 batches
+2025-12-12 06:01:18,043 [INFO]   Videos/batch: min=5, max=5, avg=5.0
+2025-12-12 06:01:18,043 [INFO]   Chars/batch: min=305,591, max=305,591, avg=305,591
+2025-12-12 06:01:18,043 [INFO]   Tokens/batch (est): min=91,676, max=91,676, avg=91,676
+2025-12-12 06:01:18,043 [WARNING] ⚠️  Some batches approach token limit (91,676 tokens)
+2025-12-12 06:01:18,043 [INFO] Loaded progress: 3 completed, 0 failed
+2025-12-12 06:01:18,043 [INFO] Dry run complete. Exiting.
+2025-12-12 06:01:51,695 [INFO] ✓ Configuration validation passed
+2025-12-12 06:01:51,696 [INFO] Found 3 already processed videos.
+2025-12-12 06:01:51,697 [INFO] Remaining to process: 3
+2025-12-12 06:01:51,697 [INFO] Creating adaptive batches from 3 videos...
+2025-12-12 06:01:51,697 [INFO] Created 1 batches
+2025-12-12 06:01:51,697 [INFO]   Videos/batch: min=3, max=3, avg=3.0
+2025-12-12 06:01:51,697 [INFO]   Chars/batch: min=45,000, max=45,000, avg=45,000
+2025-12-12 06:01:51,697 [INFO]   Tokens/batch (est): min=13,500, max=13,500, avg=13,500
+2025-12-12 06:01:51,697 [INFO] Loaded progress: 3 completed, 0 failed
+2025-12-12 06:01:51,697 [INFO] ⏱️  Estimated time: 0.2 min
+2025-12-12 06:01:51,699 [INFO] [batch_0000] Starting Extraction...
+2025-12-12 06:10:14,857 [INFO] ✓ Configuration validation passed
+2025-12-12 06:10:14,858 [INFO] Found 0 already processed videos.
+2025-12-12 06:10:14,859 [INFO] Remaining to process: 3
+2025-12-12 06:10:14,859 [INFO] Creating adaptive batches from 3 videos...
+2025-12-12 06:10:14,859 [INFO] Created 1 batches
+2025-12-12 06:10:14,859 [INFO]   Videos/batch: min=3, max=3, avg=3.0
+2025-12-12 06:10:14,859 [INFO]   Chars/batch: min=45,000, max=45,000, avg=45,000
+2025-12-12 06:10:14,859 [INFO]   Tokens/batch (est): min=13,500, max=13,500, avg=13,500
+2025-12-12 06:10:14,859 [INFO] ⏱️  Estimated time: 0.2 min
+2025-12-12 06:10:14,860 [INFO] [batch_0000] Starting Extraction...
+2025-12-12 06:16:45,192 [INFO] Received signal 15. Saving progress and shutting down...
+2025-12-12 06:16:45,193 [INFO] Received signal 15. Saving progress and shutting down...
+2025-12-12 06:16:45,193 [INFO] Received signal 15. Saving progress and shutting down...
+2025-12-12 06:16:45,195 [INFO] Progress saved successfully
+2025-12-12 06:16:45,197 [INFO] Progress saved successfully
+2025-12-12 06:16:45,198 [ERROR] Failed to save progress: [Errno 2] No such file or directory: 'progress.pkl.tmp' -> 'progress.pkl'
+2025-12-12 06:16:45,202 [INFO] Progress saved successfully
+2025-12-12 06:17:35,521 [INFO] ✓ Configuration validation passed
+2025-12-12 06:17:35,521 [INFO] Found 0 already processed videos.
+2025-12-12 06:17:35,522 [INFO] Remaining to process: 3
+2025-12-12 06:17:35,522 [INFO] Creating adaptive batches from 3 videos...
+2025-12-12 06:17:35,522 [INFO] Created 1 batches
+2025-12-12 06:17:35,522 [INFO]   Videos/batch: min=3, max=3, avg=3.0
+2025-12-12 06:17:35,522 [INFO]   Chars/batch: min=45,000, max=45,000, avg=45,000
+2025-12-12 06:17:35,522 [INFO]   Tokens/batch (est): min=13,500, max=13,500, avg=13,500
+2025-12-12 06:17:35,523 [INFO] Loaded progress: 3 completed, 0 failed
+2025-12-12 06:17:35,523 [INFO] ⏱️  Estimated time: 0.2 min
+2025-12-12 06:17:35,524 [INFO] [batch_0000] Starting Extraction...
+2025-12-12 06:26:25,555 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:25,577 [INFO] Progress saved successfully
+2025-12-12 06:26:26,007 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:26,008 [INFO] Progress saved successfully
+2025-12-12 06:26:26,025 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:26,025 [INFO] Progress saved successfully
+2025-12-12 06:26:26,466 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:26,467 [INFO] Progress saved successfully
+2025-12-12 06:26:26,482 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:26,483 [INFO] Progress saved successfully
+2025-12-12 06:26:26,902 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:26,902 [INFO] Progress saved successfully
+2025-12-12 06:26:26,902 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:26,903 [INFO] Progress saved successfully
+2025-12-12 06:26:27,354 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:27,354 [INFO] Progress saved successfully
+2025-12-12 06:26:27,469 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:27,469 [INFO] Progress saved successfully
+2025-12-12 06:26:31,202 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:31,206 [INFO] Progress saved successfully
+2025-12-12 06:26:31,629 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:31,629 [INFO] Progress saved successfully
+2025-12-12 06:26:31,632 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:31,632 [INFO] Progress saved successfully
+2025-12-12 06:26:31,789 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 06:26:31,789 [INFO] Progress saved successfully
+2025-12-12 06:31:43,949 [INFO] ✓ Configuration validation passed
+2025-12-12 06:31:43,949 [INFO] Found 0 already processed videos.
+2025-12-12 06:31:43,950 [INFO] Remaining to process: 3
+2025-12-12 06:31:43,950 [INFO] Creating adaptive batches from 3 videos...
+2025-12-12 06:31:43,950 [INFO] Created 1 batches
+2025-12-12 06:31:43,950 [INFO]   Videos/batch: min=3, max=3, avg=3.0
+2025-12-12 06:31:43,950 [INFO]   Chars/batch: min=45,000, max=45,000, avg=45,000
+2025-12-12 06:31:43,950 [INFO]   Tokens/batch (est): min=13,500, max=13,500, avg=13,500
+2025-12-12 06:31:43,950 [INFO] ⏱️  Estimated time: 0.2 min
+2025-12-12 06:31:43,952 [INFO] [batch_0000] Starting Extraction...
+2025-12-12 19:22:25,180 [INFO] ✓ Configuration validation passed
+2025-12-12 19:22:25,180 [INFO] Found 0 already processed videos.
+2025-12-12 19:22:25,181 [INFO] Remaining to process: 3
+2025-12-12 19:22:25,181 [INFO] Creating adaptive batches from 3 videos...
+2025-12-12 19:22:25,181 [INFO] Created 1 batches
+2025-12-12 19:22:25,181 [INFO]   Videos/batch: min=3, max=3, avg=3.0
+2025-12-12 19:22:25,181 [INFO]   Chars/batch: min=45,000, max=45,000, avg=45,000
+2025-12-12 19:22:25,181 [INFO]   Tokens/batch (est): min=13,500, max=13,500, avg=13,500
+2025-12-12 19:22:25,181 [INFO] ⏱️  Estimated time: 0.2 min
+2025-12-12 19:22:25,183 [INFO] [batch_0000] Starting Extraction...
+2025-12-12 19:26:14,719 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:26:14,728 [INFO] Progress saved successfully
+2025-12-12 19:26:22,749 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:26:22,750 [INFO] Progress saved successfully
+2025-12-12 19:26:57,559 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:26:57,560 [INFO] Progress saved successfully
+2025-12-12 19:27:14,640 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:27:14,641 [INFO] Progress saved successfully
+2025-12-12 19:27:28,501 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:27:28,502 [INFO] Progress saved successfully
+2025-12-12 19:28:57,678 [INFO] ✓ Configuration validation passed
+2025-12-12 19:28:57,678 [INFO] Found 0 already processed videos.
+2025-12-12 19:28:57,679 [INFO] Remaining to process: 1
+2025-12-12 19:28:57,679 [INFO] Creating adaptive batches from 1 videos...
+2025-12-12 19:28:57,679 [INFO] Created 1 batches
+2025-12-12 19:28:57,679 [INFO]   Videos/batch: min=1, max=1, avg=1.0
+2025-12-12 19:28:57,679 [INFO]   Chars/batch: min=15,000, max=15,000, avg=15,000
+2025-12-12 19:28:57,679 [INFO]   Tokens/batch (est): min=4,500, max=4,500, avg=4,500
+2025-12-12 19:28:57,680 [INFO] Loaded progress: 0 completed, 0 failed
+2025-12-12 19:28:57,680 [INFO] ⏱️  Estimated time: 0.2 min
+2025-12-12 19:28:57,681 [INFO] [batch_0000] Starting Extraction...
+2025-12-12 19:31:26,629 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:31:26,632 [INFO] Progress saved successfully
+2025-12-12 19:31:51,348 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:31:51,349 [INFO] Progress saved successfully
+2025-12-12 19:31:51,565 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:31:51,565 [INFO] Progress saved successfully
+2025-12-12 19:40:54,084 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:40:54,086 [INFO] Progress saved successfully
+2025-12-12 19:40:54,728 [INFO] ✓ Configuration validation passed
+2025-12-12 19:40:54,728 [INFO] Found 0 already processed videos.
+2025-12-12 19:40:54,732 [INFO] Remaining to process: 1
+2025-12-12 19:40:54,732 [INFO] Creating adaptive batches from 1 videos...
+2025-12-12 19:40:54,732 [INFO] Created 1 batches
+2025-12-12 19:40:54,732 [INFO]   Videos/batch: min=1, max=1, avg=1.0
+2025-12-12 19:40:54,732 [INFO]   Chars/batch: min=15,000, max=15,000, avg=15,000
+2025-12-12 19:40:54,732 [INFO]   Tokens/batch (est): min=4,500, max=4,500, avg=4,500
+2025-12-12 19:40:54,732 [INFO] Loaded progress: 0 completed, 0 failed
+2025-12-12 19:40:54,732 [INFO] ⏱️  Estimated time: 0.2 min
+2025-12-12 19:40:54,733 [INFO] [batch_0000] Starting Extraction...
+2025-12-12 19:43:18,408 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:43:18,411 [INFO] Progress saved successfully
+2025-12-12 19:43:29,165 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:43:29,167 [INFO] Progress saved successfully
+2025-12-12 19:43:29,376 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:43:29,377 [INFO] Progress saved successfully
+2025-12-12 19:43:30,561 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:43:30,561 [INFO] Progress saved successfully
+2025-12-12 19:46:20,980 [INFO] ✓ Configuration validation passed
+2025-12-12 19:46:20,980 [INFO] Found 0 already processed videos.
+2025-12-12 19:46:20,984 [INFO] Remaining to process: 3
+2025-12-12 19:46:20,984 [INFO] Creating adaptive batches from 3 videos...
+2025-12-12 19:46:20,984 [INFO] Created 1 batches
+2025-12-12 19:46:20,984 [INFO]   Videos/batch: min=3, max=3, avg=3.0
+2025-12-12 19:46:20,984 [INFO]   Chars/batch: min=45,000, max=45,000, avg=45,000
+2025-12-12 19:46:20,984 [INFO]   Tokens/batch (est): min=13,500, max=13,500, avg=13,500
+2025-12-12 19:46:20,985 [INFO] Loaded progress: 0 completed, 0 failed
+2025-12-12 19:46:20,985 [INFO] ⏱️  Estimated time: 0.2 min
+2025-12-12 19:46:20,986 [INFO] [batch_0000] Starting Extraction...
+2025-12-12 19:51:39,269 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:51:39,277 [INFO] Progress saved successfully
+2025-12-12 19:51:39,544 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:51:39,544 [INFO] Progress saved successfully
+2025-12-12 19:51:39,837 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-12 19:51:39,838 [INFO] Progress saved successfully
+2025-12-15 14:23:59,651 [INFO] ✓ Configuration validation passed
+2025-12-15 14:23:59,652 [INFO] Found 0 already processed videos.
+2025-12-15 14:23:59,653 [INFO] Remaining to process: 5
+2025-12-15 14:23:59,653 [INFO] Creating adaptive batches from 5 videos...
+2025-12-15 14:23:59,653 [INFO] Created 1 batches
+2025-12-15 14:23:59,653 [INFO]   Videos/batch: min=5, max=5, avg=5.0
+2025-12-15 14:23:59,653 [INFO]   Chars/batch: min=75,000, max=75,000, avg=75,000
+2025-12-15 14:23:59,653 [INFO]   Tokens/batch (est): min=22,500, max=22,500, avg=22,500
+2025-12-15 14:23:59,654 [INFO] Loaded progress: 0 completed, 0 failed
+2025-12-15 14:23:59,654 [INFO] ⏱️  Estimated time: 0.8 min
+2025-12-15 14:23:59,656 [INFO] [batch_0000] Starting Extraction...
+2025-12-15 14:24:35,079 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-15 14:24:35,081 [INFO] Progress saved successfully
+2025-12-15 14:24:36,020 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-15 14:24:36,021 [INFO] Progress saved successfully
+2025-12-15 14:24:36,388 [INFO] Received signal 2. Saving progress and shutting down...
+2025-12-15 14:24:36,389 [INFO] Progress saved successfully

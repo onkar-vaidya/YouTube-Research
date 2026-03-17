@@ -1,0 +1,126 @@
+{
+  "market_overview": {
+    "total_videos_analyzed": 68,
+    "most_common_viewer_need": "Practicality for Indian conditions (Dust, Oil, Heat, Pests) vs. 'Pinterest Aesthetics' (White, Open Shelves, Cardboard DIYs).",
+    "least_addressed_need": "Detailed, transparent cost breakdowns (Labor + Materials) for specific small plot sizes (600-900 sq ft) and micro-rooms (under 10x10).",
+    "winning_video_pattern": "The 'Mess to Miracle' Arc: Emotional Hook (Embarrassment/Need) → The Struggle (Cleaning/Decluttering) → The Jugaad (Low-cost fix) → The Reveal."
+  },
+  "content_opportunities": [
+    {
+      "opportunity_rank": 1,
+      "content_idea": "The 'Anti-Turmeric' Kitchen: Designing for Heavy Indian Cooking",
+      "why_its_a_gap": "Creators keep showing white, open-shelf kitchens. Viewers aggressively reject this due to oil, dust, and turmeric stains, asking for 'Indian-proof' solutions.",
+      "evidence": {
+        "repetitive_questions": [
+          "How to keep white countertops clean? (Video ID: a4LytE4v9wM)",
+          "How to clean oil stains on wooden stands? (Video ID: a4LytE4v9wM)",
+          "Which chimney brand is best? (Video ID: oNFFGCofmI0)"
+        ],
+        "pain_points": [
+          "White kitchen... difficult to maintain especially our Indian kitchens (Video ID: B6AYOAbIq9Y)",
+          "Open shelves are a terrible idea! Dust and grease will ALWAYS get on the shelves (Video ID: fCmv8FjEeJM)",
+          "Bartan wash karne par upar ki almirah face pe lagegi (Video ID: l8Z77oWKGVc)"
+        ],
+        "market_size": "Mentioned in 12+ kitchen-specific videos; 'Maintenance' is the #1 keyword in negative reviews.",
+        "competition_level": "Low - Most videos defend white kitchens rather than offering alternatives."
+      },
+      "recommended_structure": "Use 'Simplfy Your Space' structure (Problem → Hack → Maintenance Tip) but focus entirely on 'Oil-Proofing' and 'Stain-Proofing'.",
+      "target_audience": "Middle-class families cooking daily Indian meals (Roti/Curry) without house help for deep cleaning.",
+      "monetization_potential": "High - Affiliate links for 'Chimneys', 'Dark Quartz', and 'Oil-proof stickers' will convert well."
+    },
+    {
+      "opportunity_rank": 2,
+      "content_idea": "The 10x10 Puzzle: Exact Furniture Layouts for Micro-Bedrooms",
+      "why_its_a_gap": "Creators define 'Small' as 12x12 or larger. Viewers are screaming that they have 9x9 or 10x10 rooms where standard furniture blocks wardrobes.",
+      "evidence": {
+        "repetitive_questions": [
+          "How will you open the almirah/wardrobe? (Video ID: oY0PAXa6hIU)",
+          "Design for 10x12 / 12x14 / 9x11 room? (Video ID: XM4jYYWUgtI)",
+          "Bed placement if window is behind? (Video ID: XM4jYYWUgtI)"
+        ],
+        "pain_points": [
+          "Everything is amazing but the charpai place is uncomfortable, kz each time u open the Almira u need to remove charpai (Video ID: oY0PAXa6hIU)",
+          "In 10 feet, you can't place a queen-size bed and a wardrobe in the same line (Video ID: XM4jYYWUgtI)",
+          "Bro it takes 2 steps to get to the other side of my room (Video ID: VLshKUsTxks)"
+        ],
+        "market_size": "Universal struggle across all 'Budget Makeover' videos. The 'Blocked Wardrobe' complaint appears in 5+ top videos.",
+        "competition_level": "Moderate, but existing videos fail to address the specific 'Blocked Wardrobe' friction point."
+      },
+      "recommended_structure": "Apply 'Unity Interiors' technical breakdown style (Layout Options → Measurements → Visual Proof) specifically for 10x10 rooms.",
+      "target_audience": "Urban dwellers in small apartments, students, and joint families with small individual rooms.",
+      "monetization_potential": "High - Promote 'Space Saving Furniture', 'Sliding Wardrobes', and 'Sofa-cum-beds'."
+    },
+    {
+      "opportunity_rank": 3,
+      "content_idea": "Roach-Proof DIY: Organization Without Cardboard",
+      "why_its_a_gap": "The #1 complaint on DIY videos is that cardboard/waste material attracts cockroaches and silverfish. Viewers want budget solutions that are hygienic.",
+      "evidence": {
+        "repetitive_questions": [
+          "How to wash/clean the vinyl-wrapped items? (Video ID: a4LytE4v9wM)",
+          "Is the vinyl sheet heat/water resistant? (Video ID: q9TsQ8U7T8E)"
+        ],
+        "pain_points": [
+          "Cardboard boxes increase cockroaches a lot (Video ID: a4LytE4v9wM)",
+          "Cardboard boxes are attracting termites coz they have cellulose (Video ID: a4LytE4v9wM)",
+          "Hygiene concerns (Cardboard attracting roaches) (Video ID: q9TsQ8U7T8E)"
+        ],
+        "market_size": "High - Appearing in almost every 'Best out of Waste' video comment section.",
+        "competition_level": "Zero - Creators ignore this hygiene concern to push the 'Zero Cost' narrative."
+      },
+      "recommended_structure": "Use 'Home-tastic' structure (Context → Prep → Execution) but swap materials: 'Plastic Waste' or 'Metal Wire' instead of Cardboard.",
+      "target_audience": "Mothers and homemakers concerned about hygiene and durability.",
+      "monetization_potential": "Medium - driven by high retention and trust building."
+    },
+    {
+      "opportunity_rank": 4,
+      "content_idea": "The 'Renter-Safe' Lab Test: Which Tapes Actually Peel Off?",
+      "why_its_a_gap": "Viewers are terrified of losing security deposits. They see 'Rental Friendly' videos but comment that double-sided tape ruins walls.",
+      "evidence": {
+        "repetitive_questions": [
+          "Doesnt the two way tape damage the wall paint?? (Video ID: lHQfa-RaET4)",
+          "Which tape did you use for the wall? (Video ID: lHQfa-RaET4)",
+          "How to remove double-sided tape residue? (Video ID: 7Mhg3P2i_dw)"
+        ],
+        "pain_points": [
+          "Items falling off (tape durability) (Video ID: lHQfa-RaET4)",
+          "Peel n stick wallpaper buckles and wrinkles over time (Video ID: xi2gIbIxsu8)",
+          "Landlord permission issues (Video ID: xi2gIbIxsu8)"
+        ],
+        "market_size": "Huge - Every rental makeover video has this fear expressed in comments.",
+        "competition_level": "Low - Creators claim it works; few show the *removal* process months later."
+      },
+      "recommended_structure": "Experiment/Review Style: 'I applied 5 tapes 6 months ago, let's remove them today.'",
+      "target_audience": "Renters, Students, Hostel dwellers.",
+      "monetization_potential": "High - Affiliate revenue for the ONE tape that actually works."
+    }
+  ],
+  "quick_wins": [
+    {
+      "idea": "How to Clean Artificial Plants & Vertical Gardens",
+      "why": "Massive pain point across 15+ videos. Viewers love the look but fear the dust.",
+      "expected_impact": "High engagement from existing decor owners. Solves 'Dust accumulation' complaints."
+    },
+    {
+      "idea": "The 'Duvet Cover' Hack Short",
+      "why": "Multiple comments offering advice on the 'Inside-Out' method implies a hunger for this specific life hack.",
+      "expected_impact": "Viral potential (Shorts/Reels) due to 'Ah-ha' moment."
+    },
+    {
+      "idea": "Switch Board Placement Checklist",
+      "why": "Video ID 6GwvvggGQOk had high engagement specifically on the 'who will switch off the light' pain point.",
+      "expected_impact": "High shareability among people currently renovating."
+    }
+  ],
+  "innovation_zones": [
+    {
+      "theme": "Regional/Vernacular Pride (Non-English/Hindi)",
+      "evidence": "Strong emotional response to Marathi narration in 'Wada' video (XJJuj1frLSI) and Assamese culture in 'Mumma's Way' (jqjo1TFR2kE). Quotes: 'Kudos to Buildofy... to keep the narration in Marathi'.",
+      "suggested_approach": "Create content specifically highlighting regional architecture with native language narration (or subtitles) to tap into 'Cultural Pride'."
+    },
+    {
+      "theme": "Middle-Class Vastu Solutions",
+      "evidence": "Constant friction between modern design and Vastu. Quotes: 'Bed should NOT be infront of a window' (XM4jYYWUgtI), 'Sink hob ke taraf... hona chahiye' (B6AYOAbIq9Y).",
+      "suggested_approach": "Address Vastu for *existing* apartments where walls cannot be moved. 'Correction' remedies rather than 'Demolition' advice."
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "hook_analysis": {
+    "winning_patterns": [
+      "The 'Budget Challenge' Hook (High Value, Low Cost)",
+      "The 'Relatable Struggle' Hook (Small Space/Renter Issues)",
+      "The 'Transformation' Hook (Before vs. After)",
+      "The 'Urgency' Hook (Festival/Event Preparation)"
+    ],
+    "exact_hook_examples": [
+      "In one video, you will be able to show you 100 meesho home decor items... I can bet on this... That too 90% under 300.",
+      "What's worse than having a tiny apartment? A tiny studio apartment that is badly designed... So what can we do?",
+      "I lived for seven years in a poorly designed garage and now this. And the best part, I transformed these spaces on a budget.",
+      "If there's anybody who knows what we really look like without any filters... it's this bathroom... In this edition we will show you how to make your bathroom look fabulous.",
+      "Do you want to show your family to rich people? ... How do rich people design their own house?",
+      "It feels like Diwali just came and went... I will be taking down all the festive decorations... storage hacks..."
+    ]
+  },
+  "universal_structure_analysis": {
+    "identified_pattern": "The 'Value-Packed Walkthrough' (Hook -> Context/Problem -> Sequential Solutions -> Final Reveal/Summary)",
+    "video_breakdowns": [
+      {
+        "video_id": "s_otiJSe2fc",
+        "video_title": "Meesho 100 Home Decor Items😱 | घर को सजाएं Budget मे",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Promise",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Host challenges herself to show 100 items in one video, emphasizing the 'under 300 rupees' price point to hook budget-conscious viewers."
+          },
+          {
+            "segment_name": "Context Setting",
+            "timestamp_start": "1:03",
+            "what_happens_exact": "Explains the logic: A massive sale is live (urgency), and sets ground rules (won't do deep reviews to save time, asks viewers to count items for engagement)."
+          },
+          {
+            "segment_name": "The Solution Showcase",
+            "timestamp_start": "3:47",
+            "what_happens_exact": "Rapid-fire product showcase starting with a cake stand. She shows the item, mentions the material (metal), and suggests uses (decor vs functional)."
+          },
+          {
+            "segment_name": "The Payoff/Reveal",
+            "timestamp_start": "87:25",
+            "what_happens_exact": "Asks viewers how they felt about the recommendations and reminds them to comment the total count for the giveaway."
+          }
+        ]
+      },
+      {
+        "video_id": "mceboaN9Y6M",
+        "video_title": "Dream Home in 650 sq ft | 2BHK Interiors for NRI Client",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Promise",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Architect introduces a 650 sq ft flat transformation, promising to show how they changed everything from flooring to windows."
+          },
+          {
+            "segment_name": "Context Setting",
+            "timestamp_start": "0:33",
+            "what_happens_exact": "Defines the constraint: 'Very compact flat' and the goal: 'Maximum storage with limited space'."
+          },
+          {
+            "segment_name": "The Solution Showcase",
+            "timestamp_start": "0:58",
+            "what_happens_exact": "Walks through specific design solutions, like a slit in the safety door to allow opening in a cramped corridor, and rounded corners on furniture for safety."
+          },
+          {
+            "segment_name": "The Payoff/Reveal",
+            "timestamp_start": "30:59",
+            "what_happens_exact": "Concludes the tour, asking viewers to comment on their favorite room, reinforcing the transformation success."
+          }
+        ]
+      },
+      {
+        "video_id": "ukAhuHy7MwY",
+        "video_title": "10 Home Decor Tricks That Look Expensive (But Cost Almost Nothing!)",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Promise",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Shows a dramatic before/after of her living situation (garage to home) and promises 10 simple tricks that changed everything."
+          },
+          {
+            "segment_name": "Context Setting",
+            "timestamp_start": "0:14",
+            "what_happens_exact": "Brief backstory of living in a 'garage house' to build relatability and authority on budget decorating."
+          },
+          {
+            "segment_name": "The Solution Showcase",
+            "timestamp_start": "0:46",
+            "what_happens_exact": "Tip #1: Swapping light fixtures. Explains the problem ('boob lights') and the solution (budget fixtures from Amazon/IKEA), showing the visual difference."
+          },
+          {
+            "segment_name": "The Payoff/Reveal",
+            "timestamp_start": "12:03",
+            "what_happens_exact": "Reflects on the journey and emphasizes that you don't need a design degree or money to have a cozy home."
+          }
+        ]
+      },
+      {
+        "video_id": "Ng3lIafDgUo",
+        "video_title": "BATHROOM MAKEOVER! 🫧 shopping for decor, cleaning & organising",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Promise",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "States the goal: 'Pinterest inspired bathroom makeover' and lists the tasks (shopping, cleaning, organizing)."
+          },
+          {
+            "segment_name": "Context Setting",
+            "timestamp_start": "0:46",
+            "what_happens_exact": "Takes the viewer shopping at Mr. DIY, showing the selection process for rugs and cleaning supplies to set the stage."
+          },
+          {
+            "segment_name": "The Solution Showcase",
+            "timestamp_start": "3:05",
+            "what_happens_exact": "The cleaning montage begins. She explains her struggle with chemical cleaners and shows the process of scrubbing tiles and glass."
+          },
+          {
+            "segment_name": "The Payoff/Reveal",
+            "timestamp_start": "12:00",
+            "what_happens_exact": "Final reveal of the decorated bathroom, expressing personal satisfaction ('My best bathroom makeover')."
+          }
+        ]
+      },
+      {
+        "video_id": "ujWKjmtp8rE",
+        "video_title": "🛕Easy & Affordable Ganpati Backdrop Decoration",
+        "insufficient_data": false,
+        "segments": [
+          {
+            "segment_name": "The Hook & Promise",
+            "timestamp_start": "0:00",
+            "what_happens_exact": "Addresses the timing (Ganpati is coming) and the problem (haven't thought of decoration yet?), promising an easy 2-day solution."
+          },
+          {
+            "segment_name": "Context Setting",
+            "timestamp_start": "0:16",
+            "what_happens_exact": "Explains the theme: 'Himalayas in the middle of the hill' featuring Shiv Ji and Ganpati."
+          },
+          {
+            "segment_name": "The Solution Showcase",
+            "timestamp_start": "0:46",
+            "what_happens_exact": "Step-by-step DIY tutorial starts: cutting cardboard, making the Shivling, using paper tape and tissue for texture."
+          },
+          {
+            "segment_name": "The Payoff/Reveal",
+            "timestamp_start": "12:04",
+            "what_happens_exact": "Shows the final lighted look of the decoration and asks for viewer feedback."
+          }
+        ]
+      },
+      {
+        "video_id": "ns0uOu3eAm0",
+        "video_title": "Eco friendly Ganpati Decoration",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "zxa8ds9UIlE",
+        "video_title": "Beautiful Decoration Idea for Festival",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "3ctv3B16khs",
+        "video_title": "Ganpati decoration making 2024",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "nhtIJ-2ISvQ",
+        "video_title": "diy ganpati decoration ideas for home",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "H1DBN8wYz1I",
+        "video_title": "Ganpati Decoration ideas for home",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "ROavJPProtc",
+        "video_title": "गजरथ Ganpati Decoration idea for home",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "Piev-h9P7-A",
+        "video_title": "DIY Plastic Bottle Christmas Tree",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "jQ-7CyWqPwU",
+        "video_title": "Christmas Crib | St. Francis Xavier's Church",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "YYuTnR6CBXA",
+        "video_title": "Most Beautiful Bedroom Decoration",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "prwgIgwXxh0",
+        "video_title": "Best ganpati decoration ideas 2021",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "9YBoSNWmFbU",
+        "video_title": "Ganpati Decoration Ideas at home 2024",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "35vjlZN98SQ",
+        "video_title": "Ganpati decoration ideas | Make mountains",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      },
+      {
+        "video_id": "GTv4GANWRCQ",
+        "video_title": "2 Easy Ganpati decoration ideas",
+        "insufficient_data": true,
+        "inferred_structure": "Based on title and limited transcript, this is likely a music-driven DIY timelapse without spoken narration."
+      }
+    ]
+  },
+  "power_phrases": [
+    {
+      "phrase": "Budget-friendly / Affordable",
+      "context": "Used constantly to reassure viewers that the transformation is accessible (e.g., '90% under 300 rupees')."
+    },
+    {
+      "phrase": "Renter-friendly",
+      "context": "Used to address a specific pain point for viewers who cannot make permanent changes to their homes."
+    },
+    {
+      "phrase": "Jugaad / Hack",
+      "context": "Used when presenting a clever, low-cost solution to a common problem (e.g., using a bottle to hold flowers upright)."
+    },
+    {
+      "phrase": "Pinterest-inspired / Pinteresty",
+      "context": "Used to set a visual standard or aspiration for the makeover."
+    },
+    {
+      "phrase": "Transformation / Makeover",
+      "context": "Used in hooks to promise a dramatic before-and-after result."
+    },
+    {
+      "phrase": "Space-saving / Compact",
+      "context": "Used when addressing the common Indian urban problem of small apartments."
+    },
+    {
+      "phrase": "Festive vibe / Tyohar",
+      "context": "Used to evoke emotional connection during seasonal decor videos (Diwali, Ganpati)."
+    }
+  ],
+  "product_pitch_technique": "The 'Problem-Solution' Integration: They rarely just say 'buy this.' Instead, they introduce a specific annoyance or gap in their home (e.g., 'my counter was messy,' 'I needed more storage'), and then present the product as the specific tool that solved that problem. They often validate the purchase by mentioning price ('very affordable') or utility ('I use this daily')."
+}

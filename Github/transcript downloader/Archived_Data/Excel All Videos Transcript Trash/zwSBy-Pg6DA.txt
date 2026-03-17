@@ -1,0 +1,3240 @@
+0:00 I have covered the package of networks related concepts.
+0:06 Packet, repeater, hub, breach, make address, switch, router, network topology and transmission mode.
+0:14 We have covered this whole process.
+0:16 Along with this, we have read that today's network is needed to address four issues.
+0:22 We have read it, we can read the connection related to network.
+0:26 We have read the benefits, we have read the benefits, we have read the benefits of network.
+0:32 We have read the benefits of network.
+0:35 What are the benefits of the application?
+0:38 We will get answers if we ask.
+0:41 Next, we have read the network concept, packet, repeater and the other points.
+0:47 We have read the communication control.
+0:53 We have read the words used in the communication control.
+0:57 When you understand the concept, let us start with.
+1:01 Now, I will give you a brief.
+1:04 Let us read the concepts of networks.
+1:07 Let us start from here.
+1:10 Page number 19, network's definition was defined.
+1:14 It was called a network, the computer network, collection of computers.
+1:17 Collection of computers and other hardware.
+1:21 Interconnected by a communication channel.
+1:24 That communication channel is either wire, cable, fiber optics.
+1:30 Allow sharing of resources and information.
+1:33 I said, resources, hardware resources and software resources and information.
+1:38 Or, there are some common printers in order to share.
+1:41 Or, there are some common scanner in order to share.
+1:44 Or, there are some common information in the server in order to share.
+1:48 It is a center database store.
+1:52 The computer network is simply a collection of computers and hardware connected through a communication channel.
+1:59 To allow sharing of resources and information.
+2:03 In network its group of devices connected to each other.
+2:08 It is a group of devices connected to each other.
+2:11 What is the purpose of connection, sharing of resources?
+2:16 sharing of resources so that other resources can be shared in the future.
+2:19 One of the other resources can be shared.
+2:21 Next, we will talk about the other two things.
+2:23 This is not the case.
+2:25 We will talk about the other things.
+2:27 Next, we can analyze the network.
+2:29 We can analyze the network in two ways.
+2:31 One is the connection-oriented network and the connection-less network.
+2:35 What is the connection-oriented network?
+2:38 What he said in the connection-oriented meeting?
+2:40 First, the sender and receiver connected.
+2:43 The connection-to-the-tour connection-establisher will be your communication.
+2:46 This is an example of mobile network.
+2:49 This is telephone network.
+2:50 What was in the connection-less network?
+2:52 It will not be your connection.
+2:54 Next, we will talk about our route.
+2:56 Then, we will talk about our next route.
+2:58 This way, the destination will reach.
+2:59 So, there was no prior connection-to-the-tour connection-establisher.
+3:02 There is a co-ordage connection-less network.
+3:04 Let's give it a try.
+3:05 Connection-oriented network will be very connected first established.
+3:08 Where the connection-to-the-tour connection-establisher will be.
+3:10 Then, the data exchange will be like the telephone network.
+3:15 Connection-less network will be there.
+3:17 No prior connection-age-made before the data exchange.
+3:20 There is no connection-establisher before the data exchange.
+3:22 Data exchange is a complete contact information and a recipe.
+3:26 The data is found in the community.
+3:28 The whole thing is known to know where to reach.
+3:31 The whole thing is known to know where to reach.
+3:33 The internet switch will be in the future.
+3:36 The whole thing is known to know where to reach.
+3:39 It is the postal network.
+3:41 At each intermediate destination,
+3:43 the whole thing is known to know where to reach.
+3:46 We decided how to proceed further in every intermediate switch.
+3:50 How to proceed further in every intermediate switch.
+3:52 Like it happens in the case of postal network.
+3:54 We said in the last one,
+3:56 this was a separate ticket to the separate ticket.
+4:01 The real world network is the basic issue.
+4:07 The real world network is the basic issue.
+4:10 RBC has two points.
+4:12 Routing and a resilience.
+4:14 B, bandwidth, C, content.
+4:17 The entire network is connected to the network.
+4:22 I think the content was not there.
+4:25 We have cleared the evening.
+4:27 The bandwidth is known to know about the routing.
+4:30 And which was the resilience?
+4:34 We know about the resilience.
+4:36 Let's see.
+4:37 So, the routing was made.
+4:39 It is a process of deciding how to communicate data from the source to destination.
+4:45 So, from any source to any destination,
+4:47 how the data will be routed,
+4:49 this is the routing.
+4:51 So, the source will be routed from the destination to the destination.
+4:54 How the data will be routed, this is the routing.
+4:57 Then, the bandwidth was made in the amount of data.
+5:00 And the quantity of data was made in the amount of data.
+5:03 That can be sent across a network at a given time,
+5:06 per second or per minute, at a given time.
+5:09 For 30 seconds, how much the data will be transmitted?
+5:11 I remember that I said,
+5:12 Information carrying capacity of the communication channel,
+5:14 which is measured in KBS and MBS.
+5:17 Then, the resilience.
+5:18 The resilience was also mentioned in the previous video.
+5:20 The resilience is simply, if I explain it,
+5:22 then it is a fault tolerance capacity.
+5:24 A fault tolerance capacity.
+5:26 It is a recover from a disruption.
+5:28 If there is a disruption in someone's way,
+5:30 then it is a disturbance.
+5:31 It is a recover.
+5:32 It is a recover.
+5:33 It is a recover.
+5:34 The reason is called the resilience.
+5:35 How resilient your network is.
+5:37 How resilient your network is.
+5:39 It refers to the ability of the network to recover from any kind of error.
+5:43 Like connection failure, a loss of data.
+5:45 So, in some way, it is a recovery from the errors.
+5:47 It is a recovery from the resilience.
+5:48 And, I remember that content.
+5:50 I understood that content was in the form of a content.
+5:52 I understood that content was in the form of a content.
+5:53 The people who were present today,
+5:54 who were present today,
+5:55 So, what was the meaning of content?
+5:56 When there was a more node,
+5:58 for one particular resource,
+6:00 for one particular resource,
+6:01 they used it.
+6:02 So, you get a content to see.
+6:04 Then, you will get a content.
+6:05 To control this content,
+6:07 remember,
+6:08 there was a communication channel in the community.
+6:09 There were two types of content methods.
+6:11 And, there were non-contenties.
+6:12 They also called it a polling method.
+6:14 They also called it a polling method.
+6:15 So, the content,
+6:17 the content,
+6:18 they will give a free hand.
+6:19 They all give an immediate right
+6:21 to access the communication channel.
+6:22 If you are using a common communication channel
+6:25 in many ways,
+6:26 they are using it.
+6:27 They are using a common communication channel.
+6:28 So, they can be content in between.
+6:30 They can access it.
+6:31 They can access it.
+6:32 They can access it.
+6:33 So, the content method will give an immediate right to them.
+6:35 Now,
+6:36 one node is using it.
+6:38 It will depend on the other node's activity.
+6:40 One node is using it.
+6:42 It will depend on the other node's activity.
+6:44 It will depend on the other node's activity.
+6:45 It is a non-contenties method.
+6:47 We call it a polling method.
+6:48 What is there?
+6:49 It will be a order.
+6:50 It will be a order.
+6:51 Each node is given an order.
+6:53 In which they,
+6:54 they have to be access to the communication channel.
+6:56 We can say,
+6:58 a channel, etc.
+6:59 So, how will they do the access?
+7:00 They will give an order.
+7:01 They will give an order.
+7:02 They will give an order.
+7:03 I have explained to you that
+7:05 the content method will be a little bit more interesting.
+7:07 They will give a free hand.
+7:09 Now, here is the condition.
+7:11 Now,
+7:12 it refers to the situation that arise
+7:14 when there is a conflict for some common resources.
+7:16 When there is a conflict for some common resources.
+7:19 Thank you, Buddha.
+7:20 When there is a conflict for some common resources.
+7:22 When there is a conflict for some common resources.
+7:24 When there is a conflict for some common resources.
+7:26 There is a conflict for some common resources.
+7:27 For example,
+7:28 Network content arises.
+7:29 Network content arises.
+7:31 When 2 or more computers are trying to communicate at the same time.
+7:34 When 2 or 2 computer systems are using one,
+7:37 when 2 or 3 computer systems are using the same.
+7:38 If these are using the same.
+7:39 A lot of networks can be used for connecting networks.
+7:41 You can connect here to RBC or RBC from RBC.
+7:44 Some of you may recall.
+7:45 There is two points.
+7:46 There is one routing.
+7:47 There is one layout.
+7:48 Two points in BC.
+7:49 There is one bandwidth
+7:51 and one contention.
+8:51 If you can rely on a network, then you can do your work.
+8:58 If you have a standard alarm system, then you can do it.
+9:05 So, you can do it in the network.
+9:08 And you can do it in the network.
+9:14 There would be many situations where information must be distributed geographically.
+9:21 For example, in case of banking company, accounting information of various customers could be distributed across various brands.
+9:28 But to make constituted balance sheet, it would need networking to access all information from all its branches.
+9:37 Now, what is the point?
+9:39 Bank is maintaining its information in the bank, and the end of the year is the same.
+9:47 So, when we need to consider all the information, then all the networks will be distributed across all the information.
+9:54 So, we can do all the information and make a constituted balance sheet.
+10:00 So, the information is distributed across all the information.
+10:04 Now, if you are maintaining all the information in the branch, then you can do it.
+10:07 You can do it in case of video call.
+10:09 And this problem was solved in video call.
+10:11 Because every branch is maintaining its data in every department.
+10:13 At the end of the year, when data is being constituted in 7 people,
+10:17 it is being constituted in the network.
+10:20 So, what is the point?
+10:22 All the brands will be in the network.
+10:24 So, we can do it in the same way.
+10:26 So, when you consider all the data, you need a network.
+10:30 So, all the data can be bring together and that can be constituted in the form of a balance sheet of profit.
+10:36 Second, we have a resource sharing.
+10:38 We know that data could be stored at central location and that can be shared across the different system.
+10:44 So, the benefit of the network is that the entire organization's data will be stored in the same place.
+10:49 And they can access multiple systems, and they can share multiple systems.
+10:55 Even resource sharing could be in terms of sharing of peripheral or sharing hardware like printer.
+11:01 We have already mentioned that.
+11:03 Which are normally shared by many systems.
+11:05 In case of CBS core banking system, bank data is stored in the central data center.
+11:09 And could be accessed by all branch, as well as ATM, as well as internet banking, as well as mobile banking.
+11:15 Are you getting my point?
+11:16 So, this is happening here. The resources are sharing.
+11:18 The data is the same.
+11:19 You can see through the ATM, you can see through the branch, you can see through the internet banking.
+11:23 This is happening here. This is happening here.
+11:25 Because there is a network.
+11:27 So, what is the point?
+11:29 Distributed nature of information and resource.
+11:32 I told you, I will get the data ready.
+11:36 So, the computational power will increase.
+11:39 The computational power will increase.
+11:41 Think of greed. Think of cloud.
+11:44 The computational power of most of the applications would increase drastically.
+11:51 If the processing distributed among the computer systems, for example,
+11:55 processing in an ATM machine, in a bank, distributed between ATM machine,
+11:59 and the central computer system in the bank, that is reducing the load on both.
+12:03 So, it is the same thing.
+12:04 If a computer is connected to a computer, then if we give it a data, we give it a processing.
+12:08 So, the entire proportion is not done.
+12:10 The third person is also done by the second person.
+12:12 Which is less than the load.
+12:14 ATM is also doing a process.
+12:16 The central computer is also doing a process.
+12:18 What is the load coming from the sharing?
+12:20 We can also say that the computational power is increasing.
+12:23 The computational power is increasing.
+12:25 And you are doing better work because you are helping the computer to get the help of you.
+12:28 You are connected with the module.
+12:30 Okay? Can you write it?
+12:32 We have no problem with the rest.
+12:33 Next is the reliability.
+12:34 The many critical applications should be available 24 into 7.
+12:38 If such applications are run across the different system, which are distributed across the network,
+12:42 then the reliability of applications would be high.
+12:45 We see the making system.
+12:47 24 into 7 is running.
+12:48 Now, you see what happens?
+12:51 If you run through the network, if you run through the network, then the reliability of the system will increase.
+12:57 If there is no node failure, then what will happen?
+13:00 The second person will continue to continue to work.
+13:02 But in a city, there could be multiple ATM machines.
+13:05 So that if one ATM phase, one could withdraw the money from another ATM.
+13:09 If you have one ATM, then it will be shown.
+13:11 So, if there is multiple ATM, then the network is network.
+13:14 That is the number.
+13:15 So, you know, your reliability and the user communication network,
+13:19 we are going to communicate with them.
+13:21 Network allows users to communicate using e-mail, news group, video conferencing etc.
+13:25 So, the network is the network.
+13:26 You can communicate with many other people.
+13:28 But, thank you very much.
+13:30 Ben Infants are the network.
+13:31 There is no problem.
+13:32 There is five points.
+13:33 What is the five points?
+13:34 Distributed nature of information, resource sharing, computational power, reliability and the user communication.
+13:41 If there is no problem, if you have no number, then explain to each other.
+13:44 You can explain your language in English.
+13:46 All the examples are added.
+13:48 Everyone has an example.
+13:49 All the points are examples.
+13:50 So, you can use this as an example.
+13:51 You can use it as an example.
+13:53 Now, you can use it as an example.
+13:54 Now, you can see, we have come to the network related concept.
+13:58 I will explain it in detail.
+14:00 But, I have come to the packet.
+14:02 What was the data packet?
+14:03 I said, it is a small estimate.
+14:04 We know that whenever the data is transmitted in the internet,
+14:07 the entire message or the entire data is transmitted.
+14:11 But, the data is divided in the packet.
+14:14 The data packets are divided.
+14:16 So, the fundamental unit of the data transmitted over the internet,
+14:20 when the device is sent to send a message to another device,
+14:24 it breaks the message into small pieces.
+14:26 It breaks the message into smaller pieces.
+14:29 So, we will divide the entire message into small pieces.
+14:32 What we will do is, we will have a packet.
+14:34 And, every packet has a center address.
+14:36 The destination address is a sequence number.
+14:39 And, the entire message is kept there.
+14:42 The entire message will be kept there.
+14:44 I told you that I had given you the data packet switching.
+14:47 I told you that I had given you the data transmitted in the internet.
+14:51 The packet is transmitted through the packet switching technique.
+14:54 I told you that I have given you the packet switching technique.
+14:57 Let me do one thing.
+14:58 We have no syllabus.
+15:00 So, we will do that.
+15:01 Now, if we study the packet switching,
+15:03 we will study the packet switching in page number 24.
+15:05 I have given you the data in the packet switching technique.
+15:08 You can see that there is a diagram here.
+15:10 You can see that there is a center device and a message of the center device.
+15:14 Look, your packet is converted into a packet.
+15:17 Now, if the packet is going from a different direction,
+15:21 something is going from a packet to a different direction,
+15:23 something is following the packet.
+15:25 This is the router.
+15:26 The router is the symbol of router.
+15:28 The router is all set here.
+15:30 And, the entire message is being kept there.
+15:32 And, the receiver is being found.
+15:33 This is what we call the packet switching.
+15:34 What we call the packet switching?
+15:35 The packet switching.
+15:36 But, when a packet is sent from one device to another,
+15:40 over the internet.
+15:41 But, the switch technique is there.
+15:43 Where is the user?
+15:44 The internet.
+15:45 Where is the user?
+15:46 The internet.
+15:47 I will read it over the internet.
+15:49 I will read it over the internet.
+15:52 It does not follow straight path to the destination.
+15:56 It is not followed straight path to the destination.
+15:59 Instead, it is passed from one router to another
+16:03 across the internet until it reaches its destination.
+16:07 So, one router is the other router.
+16:09 The other router is the same.
+16:10 In fact, sometimes, two packets from the same message
+16:14 will take different routes.
+16:16 One message is divided into two kilometers.
+16:18 So, both will follow the same route.
+16:20 This is not the same.
+16:21 They can follow the other route.
+16:22 The router.
+16:23 Sometimes, the packet will arrive at the destination out of order.
+16:26 The second part of the message will arrive first.
+16:29 The first part will arrive later.
+16:31 Then, what happens there?
+16:32 It will be arranged there.
+16:33 When this happens, the receiving device
+16:35 restore them to their proper order.
+16:37 Then, what will be the receiving device?
+16:39 It will restore the proper order.
+16:41 And, the message will be sent there.
+16:43 It will be displayed there.
+16:44 Are you getting my point?
+16:45 The packet is divided.
+16:46 The packet is not there in the sequence.
+16:49 It can be passed by any other route.
+16:51 But, if you go back there,
+16:53 it will be arranged.
+16:54 And, the message will be sent there.
+16:56 Listen to me.
+16:57 And, the picture is getting clear.
+16:59 What is happening?
+17:00 It is very simple.
+17:01 It is not possible to write it in the evening.
+17:03 It is not possible to write it in the evening.
+17:04 The packet is searching.
+17:05 Let us return.
+17:06 Next to you, the repeater.
+17:07 Yes, a second.
+17:08 What was the repeater in the case yesterday?
+17:10 The signal is regenerated.
+17:12 The signal is regenerated.
+17:13 The long distance transfer is generated.
+17:15 The signal is reduced.
+17:16 It doesn't amplify.
+17:17 The signal doesn't amplify.
+17:19 The signal is regenerated.
+17:21 It works as a regenerated.
+17:22 Very good.
+17:23 The repeater generates the signal over the same network.
+17:26 Before the signal becomes 2 weeks or corrupted.
+17:28 They do not amplify the signal.
+17:30 However, when signal becomes weak,
+17:32 they copy the signal bit by bit.
+17:33 And, regenerate to its original strength.
+17:36 And, it can be regenerated to its original strength.
+17:39 So, what is the reason for it to regenerate in its original strength?
+17:42 It works as a regenerated.
+17:43 Thank you, dear.
+17:44 Yes, tell me about this.
+17:45 What was the reason for it to happen?
+17:47 What was the reason for it to happen?
+17:49 Many devices are connected.
+17:51 And, it flows freely.
+17:53 This is the reason for it to not filter.
+17:55 It is not working properly.
+17:56 It is not working properly.
+17:58 The reason for it to happen is that,
+18:00 it allows all the devices.
+18:02 So, it connects to a network.
+18:04 It connects to a network.
+18:05 Not across network.
+18:07 But, among networks.
+18:08 In between the networks.
+18:09 It connects to a network.
+18:11 The switch is connected to a network.
+18:13 It connects to a network.
+18:16 It connects to a network.
+18:18 How is it connected to a network?
+18:20 Router and bridge.
+18:22 Thank you, dear.
+18:23 The bridge and router are connected to a network.
+18:26 But, the switch and the hub are connected to a regular device.
+18:30 The network is inside.
+18:31 But, what is happening is that,
+18:34 the hub is not filtering.
+18:37 But, what is the reason for it to filter?
+18:39 What is the reason for it to filter?
+18:40 The bridge and the router,
+18:42 the local network is connected to a network.
+18:45 It is working on the same protocol.
+18:47 Router is connected to a network.
+18:49 Otherwise, it is working on a protocol.
+18:51 Now, it is a difference.
+18:53 So, see,
+18:54 this simple network,
+18:56 it is simple network device.
+18:57 It connects to a network.
+18:59 The network connects to a network.
+19:02 How is it connected?
+19:05 How is it connected?
+19:07 How is it connected?
+19:09 It connects to a network.
+19:11 And, send packet to the entire network.
+19:13 Send packet to all the devices connected to it.
+19:14 to it and it is connected to it.
+19:17 All package will be sent to you.
+19:19 Basically, a multipot repeater that connect multiple wire coming from the different branch.
+19:23 If the wire is connected to the branch, the wire is connected to the entire wire.
+19:28 This is a dozen filter data.
+19:31 Only send data package to all connected device.
+19:34 It does not filter data.
+19:36 I repeat, it does not filter data.
+19:38 It simply sends the package to all connected device.
+19:43 It is not intelligent to find out the best path.
+19:46 It is written in efficiency and is given a function.
+19:49 It is a little better.
+19:51 All of it will be sent to you.
+19:54 What I said about the bridge?
+19:57 I said about the bridge.
+19:58 Two local network.
+20:00 Which will work in the same protocol.
+20:02 What will I do to make them join?
+20:04 Bridge.
+20:05 Bridge is a communication device.
+20:06 That connects two Tw2.
+20:08 There is a small gap between two networks.
+20:10 It is not multiplied.
+20:12 Two local network.
+20:15 What is more important?
+20:18 The same protocol.
+20:19 The same protocol.
+20:21 I have put some data in the diagram.
+20:24 This is what you have to visualize.
+20:27 I have given some data in the diagram.
+20:30 You can visualize it.
+20:32 Every repeater has an extra functionality.
+20:35 It is done by reading the content by reading the MAC address.
+20:38 I have done it by doing the MAC address.
+20:41 I have done it by doing the MAC address.
+20:43 Who is the sign?
+20:45 Who is the sign?
+20:47 The sign is the manufacturer.
+20:49 The store needs hardware.
+20:51 It is a hardware store.
+20:53 The ROM memory is read on the memory.
+20:55 The MAC address is stored there.
+20:57 It will be stored in the permanent storage.
+20:59 The register identification number is encoded.
+21:03 It is in the web.
+21:05 It is in the ETA network device.
+21:07 It connects multiple devices together.
+21:10 It connects multiple network together.
+21:14 It connects multiple devices together.
+21:16 What happens when you are using multiple devices?
+21:19 It is the filter.
+21:21 It is the filter that is the packet.
+21:23 It connects the destination with the connected device.
+21:26 It will filter the switch.
+21:28 It will filter the switch.
+21:30 It will not filter the switch.
+21:32 The router device that receives and innerizes the packet.
+21:36 The router is the destination.
+21:40 The router is the network.
+21:42 There are many devices.
+21:44 The device is the data from which it will go.
+21:48 It will be stored in the internet.
+21:50 Where to send it?
+21:52 It will be sent to the router.
+21:54 It will be connected directly.
+21:56 I will send it to the router device.
+21:58 It will be used to do such analysis.
+22:00 You can go ahead and send it to the router.
+22:02 It will be stored in 4 router devices.
+22:04 There is a traffic police
+22:10 network in theylie coupled masses.
+22:12 You can go there and send it to the router right now.
+22:14 necessary router for rout that are to go there.
+22:16 Distination of these devices connects with the source.
+22:18 If you send it to its router device or its device if the device is connected to the router device directly.
+22:24 But if you render the device inöstries and release the Hotion device
+22:24 tele zasion for single Hertz oscillates from the router.
+22:27 It will comeback to one way or another from the router.
+22:29 dumbbell ie to one Both two are connected directly.
+22:30 Nothing to compare the entire device we can find Liu支持 write из свис Koат.
+22:30 It will send it directly directly to the caller.
+22:32 In the next episode, I had told you about the topology.
+22:37 The link of the electrical arrangement of the network is linked to the device.
+22:42 The link is shown geometrically.
+22:44 The shape of the network is shown geometrically.
+22:47 The link is shown here.
+22:49 It is the geometric representation of the relationship of the linking device.
+22:55 What do we call the linking device?
+22:57 Note.
+22:58 What do we call it? Note.
+22:59 Note.
+23:00 The geometric representation is shown here.
+23:05 The geometric representation is shown here.
+23:08 What do we call it?
+23:10 Start topology, bus topology, ring topology, master topology.
+23:16 Once again, star, bus, ring and a mess.
+23:20 What was in the start topology?
+23:22 All the devices and the connected devices are connected.
+23:25 In the form of a star.
+23:27 What is in the bus?
+23:29 It is a continuous running cable.
+23:30 All the devices are connected to the form of a bus.
+23:33 If you leave the bus and drop the bus, then what will be the ring topology?
+23:41 All the multiple devices are connected directly to each device.
+23:45 If you have a connected battery, then what will be the master topology?
+23:49 The star is in the involve center unit with number of terminals.
+23:53 The single length of cable is connected to several computers.
+23:57 The ring is connected to the bus.
+23:59 The accept length of cable is connected to the form of a loop.
+24:02 The mess is connected to each node by a dedicated point to point link by a final.
+24:07 The point link of a pilot will be here.
+24:10 What is the explanation?
+24:12 The transmission mode.
+24:13 What was the transmission mode?
+24:15 The simplex.
+24:16 The simplex.
+24:17 The simplex.
+24:18 The simplex.
+24:19 The simplex.
+24:20 The simplex.
+24:21 What happens in simplex?
+24:23 The only direction will be in the root.
+24:25 The center will be received.
+24:27 If you want to get received, you need to get received.
+24:29 No.
+24:30 Only in one direction.
+24:31 Only in one direction.
+24:32 There is no acknowledgement from the receiver to the center.
+24:35 There is no acknowledgement from the receiver.
+24:36 Let me tell you an example.
+24:37 TV, radio.
+24:38 Which direction is the function?
+24:40 The mode mode is the direction of signal.
+24:43 You have a head head.
+24:44 It is used to define the direction of signal flow.
+24:47 You must have created the width.
+24:49 Now you understand that it refers to the direction of signal flow.
+24:51 Signal flow.
+24:52 pectre, signal flow.
+24:53 What is the earlier itself?
+24:54 The first scene in the signal flow is simplex.
+24:57 So, which must be the series of signals?
+24:58 The series.
+25:00 But the whole set and passing division is simplex alike andでも 3 times.
+25:01 But the vuelковrances of five parentheses can beavas across the spreading point are done.
+25:04 The first, minus one signal can be stroke and minus one signal.
+25:05 and simultaneously there is 40 flex.
+25:08 Now you can see in the bagel, you can see the TV is ready.
+25:13 You can see the time is given here.
+25:15 And here too, here too, here too, here too, here too, here too, here too,
+25:18 but what is happening here?
+25:19 Both are simultaneously.
+25:20 Okay?
+25:21 So, it is now in simple.
+25:22 Where data flow in only one direction, where data flow in one direction or other,
+25:27 but not both at the same time, or fully duplexed,
+25:30 data flow in both directions simultaneously.
+25:32 Next slide, protocol, you asked me about protocol,
+25:35 what I had said about protocol, you have set up rules.
+25:38 But in computer networking, protocol is a set that allow two devices
+25:43 to exchange information back and forth across the network.
+25:47 So, the rule, the rule with the whole network,
+25:49 how can we get data transfer through which layer,
+25:52 how can we get data transfer through which layer,
+25:53 so, the set up rules are created, like the internet has its HTTP,
+25:56 hypertext transfer protocol.
+25:57 So, the first thing that we have to do is,
+26:00 so, the rule is set up rules, it also has a set up rule,
+26:02 which I am talking to you.
+26:03 So, maybe, the language is used, it is a bit of a mess,
+26:06 it is said in English, it is said in Hindi,
+26:08 whatever is written, it is set up rules,
+26:09 so, you can get data transfer through which you have to go to,
+26:12 what is the proper answer,
+26:13 so, it is made of a set up rule between computer devices,
+26:16 and what would people call it with which they will call it protocol.
+26:19 So, set up rules that allow two, two, two or more devices,
+26:22 two exchange information back and forth across the network.
+26:25 So, I think, I have to address,
+26:27 So, all the Terminaries have cleared the Terminaries.
+26:32 All the Terminaries have cleared the Terminaries.
+26:34 Many times, we use the Terminaries.
+26:36 Remember, what is the full form of IP? Internet Protocol Address.
+26:39 IP is Internet Protocol Address.
+26:42 But you must have seen, what I have also done in this class.
+26:45 Some of them are typing the website.
+26:47 You can see that the connecting 101.22.36.9 is written.
+26:53 The IP address is connected to the computer.
+26:58 Once connected to the internet, it will be assigned a specific address.
+27:06 The IP address is called as the IP address.
+27:09 This is 32-bit.
+27:11 32-bit is an address.
+27:12 This is 32-bit.
+27:14 Now, if we have improved it, it is 4 slots of 8-bit.
+27:19 The IP address is 8-bit.
+27:26 This is 32-bit.
+27:28 The IP address is 8-bit.
+27:32 The IP address is 8-bit.
+27:35 This is 32-bit.
+27:36 Now, if we have improved it, it will be updated.
+27:40 Every device comes on the internet.
+27:44 The IP address is on the internet.
+27:47 it will be a PC, tablet, smartphone or anything else.
+27:53 Any device that you are using is connected to the internet.
+27:56 It is assigned a unique identification number.
+28:01 You will repeat the sign of a unique identification number,
+28:05 which is called IP address.
+28:07 If you have any information, you need to use the IP address.
+28:11 Any device that you are using is connected to the internet.
+28:14 It is a smartphone, laptop, tablet, PC, desktop,
+28:20 and any unique identification number.
+28:23 What will be assigned to it?
+28:24 IP address.
+28:26 Historically, the IP address is standard.
+28:29 It is used as IP version 4.
+28:32 We used the IP version 4.
+28:34 It is the format of 4.
+28:36 This is ourother IP number between 0 to 255,
+28:40 by topics in��o yellow which means 0 equals 0 is 0,
+28:50 other are 0,2,0,2,2 and other are 2,
+28:57 the IP address for example the IP version 4 standard has a limit of it and it has a possible
+29:07 address in it however IP version 6 standard which is concurrently being phased in as formatted
+29:14 8 group of 4 hexadecima digit such as this is now being made so version 6 standard has
+29:21 limit it is not possible but it is possible at this time you will be possible.
+29:25 the number of sites is going up, the number of computer is going up so the first one is signed
+29:29 what will be done now? what will be done? it will be done at the time of 10th digit
+29:32 so the permission combination will be done there but if it is done there is another number
+29:36 then what will you have to do? you have to extend it so far so we are using version 4
+29:39 further version 6 is going to be done which is the number of possibilities which will be done
+29:42 further the possibility of the permission combination will be done and it will be done
+29:46 it is not done, it is not done, I think we have understood the meaning
+29:48 and typically we are using the IP version 4 which is the number of 3 speed
+29:53 next to it is domain name but what is domain name? will it be heard? will it be an idea?
+29:59 domain name? every website in the end see dot org dot com dot in dot com dot in dot com dot in
+30:06 or dot edu dot edu so the netage called is domain name what is your domain name?
+30:11 so like an ICI dot org, ICI is the domain name and it is called domain length
+30:18 so let me explain it to you guys
+30:22 a domain name is a human friendly name for a device on the internet
+30:25 I will show you a human friendly name on the device on the internet
+30:29 human friendly name on the device internet, this name generally consists of a description
+30:34 text followed by a top level domain, so you will see that top level domain
+30:38 you dot com dot org there is called a TLD top level domain
+30:43 for example wiki pdr domain name is wiki pdr dot org
+30:48 now wiki pdr describe the organization and dot org is the top level domain
+30:53 so wiki pdr just an ICI so ICI is the organization dot org is the top level domain
+30:58 in this case the org dot org TLD means the top level domain is designed for non-profit organization
+31:04 other well known TLDR dot com dot net dot jov
+31:09 you see the site of the government is dot jov and incomplexindia dot jov
+31:13 gst dot jov dot in, it means India
+31:16 and your jov is the site of the government
+31:19 incomplexindia, e-filing incomplexindia dot jov dot in sf file
+31:23 all the income is on the site
+31:24 mca dot jov dot in, so all these are your government sites
+31:28 and commercial site is dot com organization dot org
+31:32 icsi site is company secretary
+31:34 icsi dot edu
+31:38 so edu is the site of the top level domain
+31:42 so you see the domain name is listed
+31:44 it comes as an advertisement
+31:46 you will see it in your team go daddy
+31:48 go daddy dot com
+31:49 so you call it domain name here
+31:51 secure it here
+31:52 99 rupees
+31:53 so you must make your website
+31:55 we will place it in the server
+31:57 then we will place it in the server
+31:59 the domain name you will get in the server
+32:02 it is called as an advertisement
+32:04 go daddy is the company
+32:07 the website provides you web services
+32:10 to make your website
+32:12 to host it
+32:13 and to do space purchase
+32:15 to download your domain name
+32:16 icsi dot com
+32:18 i go to my shop
+32:20 and place it in the website
+32:22 you can go to go daddy dot com
+32:26 and place it in the web services
+32:28 you can get it from the website
+32:30 and place it in the server
+32:32 so you will get your domain name
+32:34 so what is the domain name?
+32:36 a human friendly name
+32:38 human friendly name of a device on the internet
+32:42 the human friendly name is on the internet
+32:44 you can easily understand it
+32:46 and a daddy supported by a top level domain
+32:49 and the dot com dot org
+32:51 top level domain
+32:52 t, a, d
+32:53 and the capital
+32:54 and the domain name server
+32:56 so the domain name system
+32:58 so what is the domain name system?
+33:00 this is the directory
+33:02 we do not need it today
+33:04 you will see that the directory
+33:06 was not created by a single layer
+33:08 the section where all the phone numbers
+33:10 were created there
+33:12 the department of telephone
+33:14 was created by BSNL
+33:16 and the name and the number of all the people
+33:18 if we have any number of people
+33:20 we have the directory of doctors
+33:22 doctors, doctors, doctors, doctors
+33:24 and doping doctors
+33:26 and other workplaces
+33:28 so the person who knew
+33:30 is exactly what is the same
+33:32 when you request a site
+33:34 for example, I have
+33:36 a dot i c i dot org
+33:38 and I have access to the domain name
+33:40 first the domain name server
+33:42 the domain name system
+33:44 first the domain name system
+33:46 then the domain name system
+33:48 because the computer
+33:50 will open the domain name
+33:52 but this is not known
+33:54 I am not
+33:56 type 1.23.56
+33:58 I am not type 1.23.56
+34:00 I am not type 1.23.56
+34:02 I have access to the domain name
+34:04 I cannot do the number
+34:06 now I will explain
+34:08 i c i dot org
+34:10 i c i dot org
+34:12 so this is linked
+34:14 we will use the name
+34:16 but the computer will not
+34:18 but the computer will not
+34:20 access the domain name
+34:22 so the domain name will not access the i c i dot org
+34:24 so the i c i dot org
+34:26 means this domain name
+34:28 which works as the domain name system
+34:30 so when you do the i c i dot org
+34:32 you will see
+34:34 connecting 1.36.95.23
+34:36 the domain name system
+34:38 which was created
+34:40 which means the domain name system
+34:42 first the domain name system
+34:44 then we will do the field
+34:46 so this is the domain name system
+34:48 so if this is a domain name system
+34:50 then this is the domain name system
+34:52 but this is the directory
+34:54 on the internet
+34:56 which i have found out
+34:58 if this is a directory
+35:00 then it requires to access a device
+35:02 with the domain name is given
+35:04 if you have any device
+35:06 to access it
+35:08 then you will ask a DNS server
+35:10 querit
+35:12 what is the issue
+35:14 I say dot to I see what was the answer. I say dot to I see what was the answer.
+35:18 This is your 101.36.95.98.
+35:21 I will go there and put it there.
+35:23 So now it return the IP address of the device requested.
+35:26 And having proper routing.
+35:28 So that proper jg of information is taken.
+35:30 So I have taken the diagram and I have taken it out of the net.
+35:32 You can see the data on the data.
+35:34 This is the user.
+35:38 The user asked who is the UBNT.com.
+35:43 He replied that UBNT.com is 52.40.57.158.
+35:50 What will he do?
+35:52 He sent a web server.
+35:55 He said he wants to come here.
+35:59 Are you getting?
+36:00 So whenever you access a site,
+36:03 then who goes to query first?
+36:05 Domain Name System.
+36:06 So he typed UBNT.com.
+36:09 I say I see I dot to RG.
+36:11 I type I see I dot to RG.
+36:13 So DNS query will go to DNS server.
+36:15 DNS server asks me what is the meaning of I see I dot to RG.
+36:18 So I will tell you.
+36:20 I see dot to RG.
+36:21 This is your 52.40.57.6.98.
+36:24 Then I will tell you.
+36:25 Then I will access the site.
+36:26 Then connecting to the site where the information is.
+36:28 I will press it.
+36:30 So I have come to DNS server system.
+36:33 Next packet switching.
+36:34 I have already told you.
+36:35 I have told you packet switching.
+36:36 Next Wi-Fi.
+36:37 Now see Wi-Fi is turned on.
+36:39 You will remember.
+36:40 What is that?
+36:41 802.1.
+36:43 802.2.1.
+36:44 Your IP is there.
+36:46 It goes there.
+36:47 But what is the Wi-Fi technology?
+36:49 Actually Wi-Fi is called.
+36:51 Wireless Filiity.
+36:52 Wireless Filiity.
+36:54 So these technologies take an internet signal.
+36:57 And convert into radio waves.
+36:59 One thing at a time..
+37:00 what happens to those apps?
+37:01 Anyone who sends their internet signals to the radio waves?
+37:04 Who's the immediate descendants of a thought to you before they store.
+37:07 During that timeovic analysis or weather test.
+37:08 The next is a Wi-Fi program for AT&B,
+37:13 when it is too tight and it starts bulky.
+37:14 So while we are doing it,
+37:16 the goal is,
+37:17 when you want to indicate an ongoing API in travel,
+37:21 it creates a particular feature.
+37:23 In the first few weeks,
+37:24 once a server alternately uses the same problem,
+37:25 when it comes to this method,
+37:27 over the years starting with 802.11,
+37:30 we were also making it in the same way.
+37:32 Followed by 802.11 G in 2013 and 802.11 N in 2000.
+37:38 No, okay. Each new specification improved the speed and range of Wi-Fi.
+37:43 Irreving for more user, as you can see,
+37:45 the entire company is getting connected with Wi-Fi.
+37:48 The company is getting a campus, 10 times,
+37:50 the campus is getting a Wi-Fi.
+37:52 So, these are the new improvements standards,
+37:54 and the new improvements are getting improved.
+37:56 The range is also getting improved,
+37:57 and the speed is also getting improved.
+37:59 One of the primary places where Wi-Fi is being used in the home,
+38:03 however, with increased smartphone sales,
+38:05 Wi-Fi hotspot services are being provided
+38:08 in various public places to provide better customer service.
+38:11 As we have seen,
+38:12 the entire organization is getting connected with the Google
+38:15 and Google is getting connected with the Google
+38:17 and Google is getting connected with the Google
+38:19 and Google is getting connected with the Google
+38:22 as I found that this compliance project is working.
+38:24 She is都 providing the Google Wi-Fi.
+38:26 So, this is the way to give it as it pumpkin.
+38:28 This is also the way to give the Home will on side to the designed tools.
+38:31 This way that we are getting And this system also gets this big treatment for Wi-Fi.
+38:35 So, these are all the components mentioned in our system.
+38:37 In which we have come to an end,
+38:38 and this is the three rules出3 g,
+38:41 and this is the end so that the Girl will be got across,
+38:43 on the intention of the child running in the year 2000
+38:45 and on the 1st Starth of 2019.
+38:46 And on the 1st Starth,
+38:49 the child will get on his own.
+38:51 Next is Voice Over IP.
+38:53 But today we are using it.
+38:55 We are using WhatsApp calling.
+38:57 So WhatsApp calling is what is happening.
+38:59 Who is it? Voice Over IP.
+39:01 That is Internet Protocol. Voice Over Internet Protocol.
+39:04 We are using the phone.
+39:06 And the entire data calling is used.
+39:10 So what was the first time we called it?
+39:12 The idea of the Air Tele or Telecom Internet.
+39:15 Now we are calling it on the Internet.
+39:17 That is Voice Over IP.
+39:19 This is a growing class of data being transferred over the Internet is Voice Data.
+39:24 But today we see the most important data.
+39:26 The data is transmitted over the Internet.
+39:27 And the data is Voice Data.
+39:29 A protocol called VOIP.
+39:31 That is Voice Over Internet Protocol.
+39:33 And then the sound is converted into digital format.
+39:36 And then the sound is converted into digital format.
+39:39 So we are converting the sound into digital format.
+39:42 For transmission over the Internet.
+39:44 And then recreated at the other end.
+39:47 So I have some board here.
+39:49 Sound is used.
+39:50 The digital signal is converted.
+39:52 Then it is returned to the device.
+39:54 And then it is returned to the digital signal.
+39:56 And then what is returned to the device?
+39:58 It is converted into voice.
+39:59 You are talking about something.
+40:00 There is been converted into digital format.
+40:02 And again digital format is transmitted.
+40:05 And again there is converted into sound format.
+40:07 So this is Voice Over IP.
+40:09 By using many existing technology and software.
+40:11 Voice communication over the Internet is now available to everyone with a browser.
+40:16 We are seeing Skype, Google Hangout, WhatsApp calls.
+40:19 All these are examples of this.
+40:21 What is Voice Over IP?
+40:22 I have understood.
+40:24 I have come to the company.
+40:25 So there are two minutes of time.
+40:27 You can see the point where you are getting a little bit of a delay.
+40:29 And then we will move on to the next level.
+40:33 That is Modem.
+40:34 It is a device that we call Modem.
+40:37 Okay?
+40:38 What is Modem?
+40:39 Anyone has any idea?
+40:40 What is Modem?
+40:42 What is Modem?
+40:45 I'll go to the inside and out, in this video to see if it survives.
+40:47 So this is the Modem type if it survives
+40:50 which is it is the Modem type or Modem bodily type.
+40:52 It is known as Modem type.
+40:54 It is Difficult to read if it survives.
+40:56 Modem type could be Mordulation.
+40:58 Modem type could be Mordulation whether it survives,
+41:01 Modem, Modulation or ModChristian type could be Mordulation.
+41:04 The Modem type could be Mordulation if it survives.
+41:08 Mordulation can be Mordulation type.
+41:11 This is of course, the system.
+41:13 But the telecommunication line cannot carry the signal.
+41:20 It carries analog signal.
+41:27 We have to put a modem here.
+41:32 What will modem do?
+41:33 We will convert the digital to analog.
+41:35 Now the analog will go back to the receiver device.
+41:40 The digital will convert the modulation to the digital.
+41:53 The modulation is demodulation.
+41:56 It modulates and demodulate.
+41:58 The rich college modem.
+42:00 Now the communication control will be in the modulation.
+42:08 The modulation is demodulate and demodulate.
+42:12 The digital signal is converted into the analog signal.
+42:18 And again this analog signal is converted into the digital signal.
+42:21 Because this is the reason why we need to convert the telecommunication line.
+42:26 The telecommunication line does not carry the digital signal.
+42:29 It carries the cons signal.
+42:31 It carries the analog signal.
+42:32 The fiber optics are coming.
+42:34 We cannot convert the digital signal.
+42:37 But in general, we need modem.
+42:40 Because it is the reason why we need to convert the telecommunication line.
+42:43 Okay?
+42:44 If we want to convert the telecommunication line, we need to convert the telecommunication line.
+42:49 Modem is demodulate and demodulate.
+42:52 It modulates and demodulate the signal.
+42:54 The digital signal is converted into the analog and vice versa.
+43:00 It converts the digital signal into the analog and vice versa.
+43:08 It converts the digital signal into the analog and vice versa.
+43:26 Okay, my dear.
+43:27 It is another device.
+43:28 I have to tell you something about it.
+43:30 This is multiplexer.
+43:32 It is multiplexer.
+43:34 It is a device.
+43:35 It is multiplexer.
+43:36 Yes.
+43:37 Anyone has any idea about multiplexer?
+43:39 What do we do about multiplexer?
+43:40 We also call it a concentrator.
+43:42 We call it a concentrator.
+43:44 These are multiplexers.
+43:47 You understand?
+43:48 They are multiplexers.
+43:49 Now they are multiplexers.
+43:51 The first one is coming.
+43:54 The first one is going to be accessed here.
+43:57 You need a multiplexer.
+43:59 You will have a multiplexer here.
+44:01 We call it a max.
+44:03 This is the first one.
+44:05 You will have to know what to do.
+44:08 You will have to concentrate and calculate.
+44:11 And then again, if we press D max,
+44:15 it merge at one end,
+44:19 and separate at other end.
+44:26 You will have to separate at the other end.
+44:31 The multiplexer is merged with each other.
+44:35 And then separate at the same time.
+44:37 It is multiplexers.
+44:39 And it is called a concentrator.
+44:41 If we use a single channel,
+44:45 we will merge it and send it to each other.
+44:48 Then we will do it again.
+44:50 We will do it again.
+44:51 Multiplexers and concentrators.
+44:53 You can use a communication channel's capacity.
+44:57 It enables effective use of a communication channel.
+45:07 Effective use of a communication channel.
+45:12 You can use a communication channel's capacity.
+45:15 So, the capacity of the communication channel can be used effectively.
+45:21 What is the problem?
+45:23 So, it will be better.
+45:27 Multiplexers or concentrators.
+45:36 Merge at one end separates at other end.
+45:39 It enables effective use of communication channel's capacity.
+45:51 It is better to use a communication channel's capacity.
+45:56 It enables effective use of communication channel's capacity.
+46:02 It enables effective use of communication channel's capacity.
+46:06 Okay, I have come to the next question.
+46:08 Page number 48.
+46:10 Page 48.
+46:11 The whole concept of networking has been read.
+46:14 The whole concept of networking has been read.
+46:18 Networks and devices can be discussed.
+46:23 Page number 48 has passed in communication control.
+46:25 Be друзья手tapisam we used to run the communication control classroom class.
+46:29 We used to cover 4 topics last evening.
+46:33 Counter çünkü cheNarrator
+46:35 ınınav home runvoor candle
+46:38 Nvidia Proין duck
+46:40 persona Cesta
+46:41 ừa
+46:43 Kr самый
+46:46 5.5, RIF, RIF, RIF, R into run total, E into edit check, F into feed initialization, E metha exception report, R metha, regional one is verification.
+46:59 Regional one is verification.
+47:00 There is 6 point in output control.
+47:02 3 point is the government.
+47:03 Control over printing, control over retention, control over distribution.
+47:08 3 point is SLS.
+47:09 Storage of sensitive form, logging of output program execution, spilling or keeping.
+47:15 Many people are not interested in this.
+47:17 What was the last 3 point? Storage of sensitive form, logging of output program execution and spilling or keeping.
+47:24 You have to take a page and you will be confused.
+47:33 If you do not remember the exam, then you will be done.
+47:35 The process in the processing control was in RIF, R onto run total, edit check, feed initialization, E metha exception report and regional verification.
+48:16 You have to take a page and control over data coding control, batch control, input validation control.
+48:20 But the search document was in 3 point.
+48:22 What was the last 3 point?
+48:23 Pre-printed end sequentially number search document, use of search document in sequence and a PIDOD examination.
+48:31 So, it was a pre-interpreter examination.
+48:33 So, after data coding control, you had to read data coding error.
+48:36 What was the transcription error?
+48:37 Transpiration error.
+48:39 The exam was in the month of August, and you remember that the transcription error was in the addition error, the addition error, the addition error, the substitution error.
+48:47 And after that, the transcription error was in single transposition, multiple transposition.
+48:51 So, after that, the total was in batch control.
+48:54 What was the financial total, hash total and a record count.
+48:58 And by addition control, you have to remember the 3 point.
+49:00 What was the 5-interrogation?
+49:01 Sorry, failed interrogation, record interrogation, file interrogation.
+49:05 Failed, record or a file.
+49:07 And I explained all these meanings.
+49:10 What is the meaning of the field, what is the meaning of the record, and what is the meaning of the file.
+49:13 In the field, the way you make it, you have to run a VLC player in PDA.
+49:16 In PDA, you have to run a VLC player.
+49:18 What was the P in this?
+49:19 The picture check, D in the digit check, A in the arithmetic check.
+49:24 V in the V in the V, valid code check, L in the limit check, and C in the cross check.
+49:30 Remember, right?
+49:31 When we read that, we read it in the record interrogation, VRS.
+49:34 VRS, what was it called, varied sign, digit number is verification and a sequence check.
+49:39 The digit number is checkable and the region number is verification.
+49:41 And your next interrogation is a sequence check.
+49:43 In the file interrogation, VBIP file.
+49:45 VBIP file.
+49:46 V in the V, what was it called, version usage.
+49:48 Before image and after image logging, I met internal and external labeling.
+49:52 And here, P met the parity check.
+49:54 In the file, there was a file security and a file update and maintenance authorization.
+49:59 VBIP file, I will give you an important information tomorrow.
+50:01 I have given you an information because in the final, I have all these questions.
+50:05 And you will ask.
+50:06 And the last thing I have come to this, is the question of the final.
+50:09 So, I am going to highlight those areas that are related to the relevant areas.
+50:13 So, I have selected the boundary control.
+50:16 And I have selected a free interrogation and a file interrogation.
+50:19 Thank you.
+50:20 So, the file is called VBIP file.
+50:22 And there is a free interrogation and a file interrogation.
+50:25 Thank you.
+50:26 So, the file is called VBIP file.
+50:28 V in the V, what was it called, version usage.
+50:30 V in the V, before image and after image logging.
+50:32 I met internal and external labeling.
+50:34 And here, P met the parity check.
+50:37 And there is a file security and a file update and maintenance authorization.
+50:41 So, come to the communication control.
+50:43 Come to the communication control.
+50:44 Come to the communication control.
+50:45 The communication control is further 7 control.
+50:47 7 control.
+50:48 Because there is a physical component control.
+50:50 Line error control, flow control, link control, topological control, channel access control, inter networking control.
+50:58 Then, the physical component control, a line error control, flow control, link control, topological control, channel access control and an inter networking control.
+51:09 Thank you.
+51:10 So, first of all, let me explain to you what is the exposure in communication, threat.
+51:17 What is the threat?
+51:19 Here, we have written, three major types of exposure.
+51:22 A communication, when a data, a communication line is being transmitted.
+51:25 A transmission, through a transmission, is being transmitted.
+51:28 So, three types of exposure.
+51:30 Because, first, transmission loss, that can cause difference between data, send and data receive.
+51:35 This exposure is being transmitted.
+51:36 The transmission data is being lost.
+51:38 The loss is being lost.
+51:39 The data that is being sent, it is being sent.
+51:40 In fact, it is being kept in a lower state.
+51:42 One is shown.
+51:43 Second, data can be lost through component failure.
+51:46 Or, third party, hacker, etc.
+51:49 Can subvert, subvert what you remember.
+51:53 Where was the asynchronous attack?
+52:00 Where was the asynchronous attack?
+52:02 In the asynchronous attack, remember four points.
+52:04 Data leakage, subversive threat, via taping, peak, peak, peak, you remember.
+52:10 What was the fourth point?
+52:11 Where was your data leakage?
+52:13 A subversive threat, via taping, or peak, peak, peak.
+52:17 So, the third party's subvert, I just told you,
+52:20 Subvert means to show that, there is a subvert here.
+52:23 Data, when they are in transmission.
+52:25 So, the data is in transmission.
+52:26 There is a hacker, subvert, and then it is being transmitted.
+52:29 Or, the first message is being transmitted.
+52:32 Or, the first message is being modified.
+52:35 These three exposures.
+52:37 One is transmission loss.
+52:39 This is the data send and data receive.
+52:41 One is data loss.
+52:43 Which is being transmitted by component failure.
+52:45 This is a third party subvert.
+52:47 For this, we have to do something.
+52:50 We have to implement the communication control.
+52:52 We have to put controls.
+52:53 So, this is the risk.
+52:54 Before the control, you explain to us what is the risk.
+52:57 What is the exposure?
+52:58 So, these are all exposures.
+52:59 We have to do this to save this exposure.
+53:01 We have to control.
+53:02 We have to do something.
+53:03 First, we have to do physical component control.
+53:05 So, the physical component is network devices.
+53:07 The communication channel is a line.
+53:09 In the model, multiplexers are port.
+53:11 So, we have to do this in the network.
+53:13 After this, we have to do the entire data communication.
+53:15 If we do this in the network, if we do this in the network,
+53:18 then the entire communication control can be distributed.
+53:21 But, you can see that.
+53:22 That is, control over the physical communication device.
+53:24 The physical device.
+53:25 That is, the physical component that can affect the reliability of communication.
+53:30 If the physical component of your property is not properly distributed,
+53:33 then you will not get the reliability of communication.
+53:36 It has 5 points.
+53:37 1 transmission media.
+53:39 1 communication line.
+53:40 1 modern.
+53:41 1 port prediction device.
+53:43 1 multiplexer and consider.
+53:45 So, transmission media.
+53:46 It is a physical path along which a signal can be transmitted.
+53:50 And, transmission media can be here.
+53:52 Either guided media or unguided media.
+53:54 Guided media means cable.
+53:56 The cable system used in cable,
+53:58 where it is known that the data will be through the same cable.
+54:01 Which means that no cable system is used.
+54:04 Which is microwave, radio waves.
+54:06 What is this?
+54:07 Unguided media.
+54:08 Because, how will signal transmit?
+54:10 Is there any fixed path available there?
+54:12 No.
+54:13 How will signal transmit?
+54:14 Is there any fixed path available there?
+54:16 Which is in guided media.
+54:17 It is a cable.
+54:18 And, signal is through the same transmit.
+54:20 It is called as guided media.
+54:22 Okay?
+54:23 The fiber optics.
+54:24 The twisted pair.
+54:25 All of them will be in guided media.
+54:26 And, the microwave radio waves will be in guided media.
+54:29 Okay?
+54:30 Next, you see, communication line.
+54:32 Reliability can be improved by selecting a lease line.
+54:35 Rather than public communication line.
+54:36 So, public line is not used.
+54:38 You can use a lease line.
+54:39 Which means, your communication line will be in the library.
+54:42 Other people cannot access it.
+54:43 Next, a modem.
+54:44 It increases speed in which the data can be transmitted.
+54:47 And, the reduced line error.
+54:50 If the modem is in the modem, the speed of transmission will be increased.
+54:53 Because, it will convert the signal immediately.
+54:55 It will enable it.
+54:56 And, the error of the chances of error will also be reduced.
+55:28 No one can access it.
+55:29 It performs various security functions to authenticate user.
+55:32 Basically, associated with the dial up axis,
+55:34 when you dial up and access some device.
+55:36 That is how it used to be.
+55:37 We used to dial up and access the internet.
+55:39 So, what do you have to do in dial up port?
+55:41 You have to put it well.
+55:42 And, a multiplexer.
+55:43 It allows the capacity of a communication line to be used more effectively.
+55:47 So, these are five physical components.
+55:49 They are talking about the control.
+55:50 Transmission media.
+55:51 Communication line.
+55:52 Modem.
+55:53 Multiplexer.
+55:54 And, a port prediction devices.
+55:56 Comparable hub or down.
+55:57 Next line error control.
+55:58 You know, whenever data is transmitted through a communication line.
+56:02 What I have also said?
+56:04 Whenever data is transmitted through a communication line,
+56:07 it can be error.
+56:08 It cannot be error.
+56:09 It can be error.
+56:10 Sometimes, this is not the reason for error.
+56:12 It can be noise, distortion.
+56:13 That is why, we have to retake the time and we have to correct it.
+56:17 So, we have to retake the time and we have to correct it.
+56:18 First, we have to create error detection and error correction.
+56:21 Error detection is something that I have given the technique.
+56:26 I don't need to explain about that.
+56:28 It is a eco-check or building some duplicity.
+56:31 Error correction is there.
+56:33 When you will know that they must be correct using either forward backward error correcting code.
+56:38 So this is the technique that I have given.
+56:40 You can write in the correct order.
+56:42 You have to detect the error and you have to correct the time limit.
+56:46 You have to detect the right error control.
+56:47 What is the flow control?
+56:50 What is the flow control?
+56:52 The data is transferred.
+56:54 I have a micro computer.
+56:56 Micro computer and a mainframe computer.
+56:59 Mainframe computer is a big computer.
+57:02 The speed is very high.
+57:04 We use micro computers to send data.
+57:08 The speed will send data.
+57:10 Micro computer can be accessed in the speed.
+57:13 We will have to also record the flow control there so that all processes can receive data.
+57:20 It seems like that the flow control means if you FAV system is hot, then the water will be veryPart.
+57:26 If you know that it is a device or receiving the data, it should be a bit too low.
+57:31 The fliling of water Try to comfortably adjust its backing.
+57:35 The flow control was circulated right in this interview.
+57:38 The flow control is very dynamic.
+57:40 The flow of the voltage can be adjusted and the voltage can be transferred to the voltage.
+57:47 The flow control is called as flow control.
+57:49 The flow refers to the speed at which the data can be sent.
+57:52 Flow controls are needed because speed difference between two nodes.
+57:56 For example, if a mainframe transfer the data to the microcomputer,
+58:00 it cannot display data at the same rate it received from the mainframe.
+58:04 Their flow control should be used to prevent data loss due to speed difference.
+58:08 So, the speed difference of two devices can be adjusted due to the speed difference.
+58:12 For that, we have to use the flow control to prevent data loss due to speed difference between two nodes.
+58:16 The flow control means simple.
+58:19 The link control is needed to be used.
+58:22 There is no need to use the name of two protocols.
+58:25 There is a HDLC and a HDLC.
+58:28 The HDLC is called as high level data link control.
+58:33 The HDLC is called as synchronous data link control.
+58:35 This is the line error and flow control.
+58:38 This is the wide range network.
+58:41 Line error control and flow control are important.
+58:43 That manage the link between two nodes.
+58:45 So, we have to use a network with two nodes.
+58:48 We have to use the line error control and flow control to prevent data loss.
+58:52 The link management component mainly uses two types of protocols.
+58:56 The components are used to manage the link.
+58:59 They use both the protocols.
+59:01 So, the HDLC and the HDLC are used to manage the link from both the nodes.
+59:08 The component work to manage the flow control.
+59:12 These are the two protocols.
+59:14 The HDLC and HDLC are used to manage the link control and flow control.
+59:21 Now, we have read the topology of the topology of the topology.
+59:25 So, we have to remember that,
+59:26 topology, start topology,
+59:27 bus topology,
+59:28 master topology,
+59:29 ring topology.
+59:30 So, here,
+59:31 first,
+59:32 we have to say,
+59:33 when and when,
+59:34 what happened to both of them?
+59:35 Local area network,
+59:36 and we have to say,
+59:37 local area,
+59:38 we have to say,
+59:39 if there is a meeting,
+59:40 or a limited area,
+59:41 if there is a device,
+59:42 then what happened to the network?
+59:43 Local area.
+59:44 If there is a lot of
+59:45 further,
+59:46 then what happened to the network?
+59:47 So, both of them
+59:48 have been given the same time.
+59:50 Then,
+59:51 they have to say,
+59:52 they are privately owned network,
+59:53 they provide high speed communication,
+59:54 and confined to limited
+59:56 geographical area,
+59:57 building,
+59:58 and within some view kilometer,
+59:59 they are implemented using
+60:00 four type of topology,
+60:01 bus topology,
+60:02 tree topology,
+60:03 ring topology,
+60:04 and a cache.
+60:05 So, here,
+60:06 tree topology is given,
+60:07 tree is nothing,
+60:08 I will give you,
+60:09 tree topology is just out there.
+60:11 Just like,
+60:12 inverted tree,
+60:13 and a node,
+60:14 this node,
+60:15 you have two nodes,
+60:17 two nodes are added here,
+60:18 this is also the
+60:19 two nodes are added here,
+60:21 this is also the
+60:22 different node.
+60:23 Then,
+60:24 the yellow node.
+60:26 Then, the love story,
+60:27 new one turns you on.
+60:29 There is so much period,
+60:31 you have to say.
+60:32 You have to say.
+60:33 So I am giving you
+60:34 a very small amount.
+60:35 I am giving you a little
+60:38 bit of a distance,
+60:38 right?
+60:38 I tried twice,
+60:39 any other type of
+60:42 section,
+60:43 that one node.
+60:44 Number of nodes,
+60:45 building that project,
+60:46 that one node,
+60:47 have to have one node.
+60:48 Consider Tanja's
+60:50 invitation,
+60:51 So, you must forget the message. You must forget the message.
+60:54 What is the message? It is very expensive.
+60:56 It is very expensive. Every node will be directly connected to each other.
+60:59 They are a multiple path, not possible for a private organization.
+61:02 They are very costly.
+61:03 They all need them. They are the ones who make money.
+61:05 Where the expenses are much higher.
+61:07 See, now, what happened here?
+61:08 The other party, the company that was in the car van,
+61:10 the component owned by other party,
+61:12 which was the telephone company.
+61:13 The relatively low speed communication,
+61:15 the large-socrafting area,
+61:16 the except bus stopperage.
+61:18 The bus stopperage is not available in the car van.
+61:19 The bus stopperage will not be available in the car van.
+61:21 There is a continuous running cable with the plumber area.
+61:23 You cannot do that.
+61:24 All other topology can be used to implement the van.
+61:26 So, the van will be available in the car van.
+61:29 The trailer will be available, the star will be available,
+61:31 the ring will also be available, but the bus will not be available.
+61:33 The bus can be used in the car van.
+61:36 When the car van came in the car van,
+61:37 the two of them said that the future is told.
+61:39 Then, who has the topology system in the car van?
+61:41 They said that.
+61:42 Now, my dear, I had told you about the channel access control.
+61:45 I had done the channel access control.
+61:47 I had said.
+61:48 And, the content was non-connestional.
+61:50 Then, I had said.
+61:51 Then, I had said.
+61:52 Inter-network control.
+61:53 Yes, dear.
+61:54 What is the problem?
+61:55 Inter-network.
+61:56 Repeat the same word.
+61:57 Inter-network.
+61:58 One is inter-network.
+62:00 This is inter-network.
+62:02 One is inter-network.
+62:04 And, the inter-network between the network.
+62:06 I mean, who is the device that connects between the network and the bridge?
+62:10 The router.
+62:11 One is Gateway.
+62:12 The one is not home.
+62:14 One is Gateway.
+62:15 But, it is bad.
+62:16 See.
+62:17 Inter-network is the process of connecting two or more.
+62:21 Rukyam will have two or more.
+62:24 Communication device is written.
+62:26 Communication device is written.
+62:27 Communication is written.
+62:29 Network.
+62:30 Together, to allow the user of one network to communicate with the user of other network.
+62:34 One network user, the user of other network user can use.
+62:37 The network connected to each other might or might not employ the same honorary hardware.
+62:42 Software platform.
+62:43 Those are the hardware platform separate.
+62:45 Same.
+62:46 They call it different protocol.
+62:47 They call it different protocol.
+62:48 It is called the bridge router switch and gateway.
+62:51 And, some of the inter-network devices.
+62:55 If you look at the switch, you will not see any switch.
+62:57 Switch is inter-network.
+62:58 Switch is a shortcut.
+62:59 You can see the switch is confined to other network.
+63:00 Now, you see the switch is called the bridge router gateway.
+63:03 It is connected to the multiple network.
+63:05 It is also connected to multiple networks.
+63:07 This is a bank, where all the data are connected.
+63:09 And, some of the ATMs, some of the company, some of the banks,
+63:12 So, who is connected to it?
+63:13 Gateway.
+63:14 The same is the big area where all network is connected.
+63:18 The portability is being added.
+63:20 You are continuing the same number from the other company.
+63:23 So, who was the first person to be connected?
+63:25 No, it was not.
+63:26 Now, why is this possible?
+63:27 They are connected through a gateway.
+63:29 Common gateways are connected.
+63:31 You can also use the same network of other people.
+63:34 You can use the ICS bank account.
+63:36 And I am using the SBA gate.
+63:38 How can I use the SBA gate?
+63:39 I am using the ICS gate.
+63:40 How can I get through the gateways?
+63:42 Okay, how possible?
+63:43 I have come in a very big situation.
+63:45 I am going to use the ICS control area.
+63:47 I will give you a little summary of the break.
+63:52 We will make a summary of the main point.
+63:56 And you will cover the area.
+63:59 Let's keep the break for 20 minutes.
+64:02 Let's prepare the summary.
+64:04 You can come in a copy.
+64:05 Then, you can put a page on the landscape.
+64:09 You can see the page on the landscape.
+64:12 And the seven different heading,
+64:15 the seven different heading,
+64:18 you can see the page on the landscape.
+64:21 The whole topic is connected.
+64:24 Let's take a look at the heading.
+64:27 It contains a full page of the landscape.
+64:31 Let's take a look at the heading.
+64:34 The communication controls.
+64:35 And the communication controls.
+64:37 You can divide the heading according to the seven different heading.
+64:44 First, physical component controls.
+64:50 Physical component controls.
+64:54 There are a line error controls.
+64:58 Line error controls.
+65:01 You can see the flow control.
+65:04 The flow control is a link control.
+65:08 The link control is a topological control.
+65:14 Topological controls.
+65:18 You can see the channel access control.
+65:21 Channel access controls.
+65:27 And then, inter-network controls.
+65:33 Inter-network controls.
+65:41 Physical component controls.
+65:43 Line error controls.
+65:44 Flow control.
+65:45 Link control.
+65:46 Topological controls.
+65:48 Channel access controls.
+65:49 And then, inter-network controls.
+65:52 Physical component.
+65:54 What happened inside?
+65:56 First, transmission media.
+66:01 Transmission media.
+66:02 Next, transmission lines.
+66:05 I am doing transmission line in communication line.
+66:07 So, it will be connected.
+66:08 Transmission media.
+66:09 And then, transmission line.
+66:11 Next, modem.
+66:14 Modem, multiplexer.
+66:17 Multiplexer.
+66:19 And finally, port protection device.
+66:25 Port protection device.
+66:30 A.C. transmission media.
+66:32 Transmission line.
+66:33 Modem multiplexer.
+66:35 Or, A.C. port protection devices.
+66:38 A.C. transmission media.
+66:40 Transmission line.
+66:41 Modem multiplexer.
+66:42 Or, A.C. port protection device.
+66:44 Line error controls.
+66:45 2.0.
+66:46 A.C. error detection.
+66:48 Error detection.
+66:51 Or, A.C. error correction.
+66:55 Error detection.
+66:57 Or, A.C. error correction.
+67:01 Okay.
+67:02 Usquit with flow control.
+67:03 I am going to take a line here.
+67:05 That is,
+67:07 Ampli-co.
+67:10 Due to speed difference.
+67:13 Due to speed difference between two nodes.
+67:20 Now, flow control is needed.
+67:25 Flow control is needed.
+67:28 Due to the speed difference between two nodes.
+67:31 We need to control flow control.
+67:33 We need to control the link control.
+67:35 Two protocols.
+67:38 Two protocols.
+67:40 A.C. HDLC.
+67:42 Or, A.C. HDLC.
+67:44 Higher level detailing control.
+67:46 Or, A.C. Synchronous detailing control.
+67:48 Higher level detailing control.
+67:50 And, a.C. Synchronous detailing control.
+67:52 Now, in topological control.
+67:54 We need to divide it in two parts.
+67:57 One is local area network.
+67:59 And, the other is wide area network.
+68:01 Okay.
+68:02 The difference between two nodes.
+68:03 We will write here in the short term.
+68:05 The first is,
+68:06 privately owned.
+68:07 privately owned.
+68:09 And,
+68:11 here,
+68:13 owned by others.
+68:15 privately owned.
+68:17 privately owned.
+68:19 privately owned.
+68:20 Here,
+68:21 high speed.
+68:23 Here,
+68:24 high speed.
+68:25 Here,
+68:26 low speed.
+68:27 Low speed.
+68:29 Here,
+68:31 limited area.
+68:34 Limited area.
+68:36 Here,
+68:37 Large area.
+68:40 Large geography area.
+68:42 Large geography area.
+68:44 And, here,
+68:46 are four.
+68:48 Which means,
+68:50 the only equal length in theorgway area
+68:53 is,
+68:56 one.
+68:58 In this line,
+69:00 first,
+69:02 A.C.',
+69:05 secondhaps would be,
+69:08 and,
+69:11 This is the private-learned, high speed, low speed, limited area, large area, and which concept is topology and which concept is topology.
+69:23 How are we making this?
+69:26 Let us write in the XS control, a contention method, a contention method, and a non-contention method.
+69:37 We also call this as a polling method.
+69:42 If you look at the internet working, you can see the bridge, router, and gateway.
+69:53 bridge and Kartva.
+70:06 Get away from your high speed.
+70:16 will be the same.
+70:17 The bridge router is the gateway.
+70:23 Okay, what is it?
+70:24 In the channel access, there are two parts.
+70:26 One is the contents method and the other is the non-content method.
+70:30 The one written here is the node.
+70:32 The contents method and the non-content method are the contents method.
+70:46 Okay, what is it?
+70:58 There is a large amount of text information in the visual component.
+71:01 Transmission line, modem, multiplexer and port protection devices.
+71:05 The error is in line.
+71:06 Error detection, error correction.
+71:08 In flow control, you have to use the speed difference.
+71:12 The link control is in the node.
+71:15 You have to use the line error and flow control.
+71:18 We have two protocols.
+71:20 HDLC and HDLC.
+71:22 In topology, you have to say that the length, the length and the width of the topology.
+71:25 What is the difference between the two?
+71:26 And where is the topology of the core?
+71:28 In the channel access, when multiple nodes are accessed.
+71:33 In the middle, you have to use the channel access control.
+71:36 The two types of content method and the non-content method.
+71:39 Today, we have a lot of content.
+71:41 Internet network.
+71:42 Internet network is connected to the network.
+71:44 There is a bridge router and a gateway.
+71:47 We have covered it here.
+71:49 Now, we have come to the point.
+71:50 Okay, this application control is in the control of the last control.
+71:53 The one we have to read is the data base control.
+71:57 The one we have to read is the data base control.
+72:00 One second.
+72:01 What is the meaning of the data base control?
+72:03 Basically, you will protect the integrity of the data stored in the database.
+72:08 What is the purpose?
+72:09 Basically, you will protect the integrity of the data stored on the database.
+72:13 So, the detail of the database is that be Pak discovered that not only the functions but also those very different ones.
+72:23 These feature details are data base control.
+72:26 I am going to make several accessories for hands down into database control.
+72:30 And we have to make zusammened in the class section once again.
+72:33 It is up to you to provide new headquarters intelligence.
+72:35 And StandForm.
+73:06 between master file and transaction file.
+73:13 So whether sequence check between master file and transaction file,
+73:20 ensure all records in a file are processed.
+73:34 So in file, you will need to know the record file.
+73:45 So there is a record file.
+73:47 Now you will ensure that all the records are processed.
+73:50 Next.
+73:51 Process multiple transaction.
+73:54 Process multiple transaction.
+73:58 Process multiple transaction.
+74:01 In the correct order, maintain a suspense account.
+74:22 maintain a suspense account.
+74:29 Okay.
+74:30 Each of the points is recorded.
+74:31 The record is called standing data.
+74:34 The first is standing data.
+74:38 The print run to run control total.
+74:52 Print suspense account entry.
+74:56 Print suspense account entries.
+75:04 Existence or recovery control.
+75:14 If you have some ribbon on the top.
+75:16 The two are at the right.
+75:18 Update control, report control.
+75:20 Update control may be a sequence check between transaction file and master file.
+75:23 Read note carefully.
+75:34 Read note carefully.
+75:44 Read note carefully.
+75:54 Read note carefully.
+76:14 Read note carefully.
+76:16 Okay.
+76:17 So in database control, there are two parts.
+76:19 Update control and report control.
+76:21 In update control, there are sequence check between master file and transaction file.
+76:25 Ensure all records in a file.
+76:28 There are so many records in a file.
+76:30 You can make it in the class tomorrow.
+76:32 There are so many records in the customer file.
+76:35 Extraord, ABC, PQR.
+76:37 You can make it in May 2018.
+76:40 You can make a file in the students.
+76:42 You have records, records, records, all the records serving there.
+76:46 That constituted file.
+76:47 So file is a collection of records.
+76:49 If you are taking a file for processing, ensure that all the records you have to be properly done.
+76:55 Process multiple transaction in the proper order and correct order.
+76:59 It should be in the correct order.
+77:01 The first process should be done.
+77:03 If the process is done, it will be done.
+77:06 The database will be updated.
+77:08 And the maintenance of the suspension.
+77:10 If you have any entry, you have to add your own.
+77:13 Now you have to add your own.
+77:14 Now you have to get a debit entry.
+77:16 If you don't get a credit, then the database is not up to date.
+77:18 What is it?
+77:19 The maintenance of the suspension.
+77:21 What is the maintenance of the suspension?
+77:23 No, it is up to you.
+77:24 In report control, there is standing data.
+77:26 Do you remember what is the standing data?
+77:28 What is the standing data?
+77:30 Yes.
+77:31 What is the standing data?
+77:32 What is the class?
+77:33 Do you remember one thing?
+77:35 What is the class?
+77:36 No, no.
+77:37 No.
+77:38 The standing data means the term of your permanent.
+77:41 The time is not the same.
+77:42 The price data is the interest data.
+77:45 So, it says standing data.
+77:47 Like the interest data.
+77:48 The interest data will be fixed in all the data.
+77:49 So, the interest data.
+77:50 If the item is the price list, then the price is fixed in all the data.
+77:54 I think if someone has been charged in that,
+77:57 if someone has been charged in that,
+78:00 then what will happen in the entire process?
+78:02 It will be a mistake.
+78:03 So, it is standing data, but it is written.
+78:05 After that, the print run-to-run control total.
+78:07 But the run-to-run control total is the same.
+78:09 We read it in the post.
+78:10 Run-to-run total.
+78:11 After that, print suspension account entries.
+78:13 So, the suspension account will be maintained here.
+78:15 The entry will be maintained here.
+78:17 So, you can see,
+78:18 which concept has been read in the suspension?
+78:20 The corresponding entry will not be found.
+78:22 And, you can see, the existence control and the recovery control.
+78:25 So, the suspension will be divided into two places.
+78:27 The maintenance account will be maintained here.
+78:28 The print suspension account entries.
+78:30 Let us see.
+78:31 The point is simple.
+78:32 If you read it, you will understand something.
+78:34 You see.
+78:35 But, what is the meaning of the print run-to-run control?
+78:37 Protecting the integrity of database.
+78:40 When application software,
+78:42 Actagen interface to interact between the user and database.
+78:44 Are called update control and report control.
+78:47 So, the data is kept in the integrity of the database control.
+78:50 The main part of the database control.
+78:51 And, the database control.
+78:52 We have divided it into two parts.
+78:53 What happened?
+78:54 One is update control.
+78:55 And, the other is report control.
+78:57 Let us take a look at the report control.
+78:58 What is the update control?
+78:59 What is the update control?
+79:00 The sequence check between transaction file and master file.
+79:02 Synchronization.
+79:03 Now, what is the update?
+79:05 Let us start here.
+79:06 Let us start here.
+79:07 The correct sequence of processing between master file and transaction file.
+79:12 Is critical to maintain the integrity of the update.
+79:16 Or insertion or deletion of record in the master with respect to transaction.
+79:22 The correct sequence process is very important.
+79:25 Yes, I am telling you.
+79:27 I have a customer here.
+79:29 And, the master of the customer is maintained.
+79:31 Now, the address has changed.
+79:33 The address has changed.
+79:34 So, the address should be in the database control.
+79:37 If we change the address and the address.
+79:40 Then, if we change the address.
+79:44 If we update the address.
+79:45 And, if we update the address.
+79:47 Then, the recent file will be shown in the database.
+79:52 So, the master file is updated to the transaction.
+79:56 And, in the database point.
+79:58 We update the transaction entries.
+80:01 If we update the transaction.
+80:03 The user will be updated.
+80:05 The data editor will be balanced.
+80:07 The stock is reduced.
+80:08 So, the customer will be updated to the customer.
+80:11 So, the user will be updated to the customer and inventory.
+80:15 So, the proper sequence will be not updated.
+80:18 If the proper sequence will be not updated.
+80:20 What will happen in the database?
+80:22 The first step is to check the sequence between transaction file and master file.
+80:28 Now, if error in this stage is overlooked.
+80:32 It reached to corruption of the critical.
+80:34 So, the error here is being made.
+80:36 The master file is being updated to the transaction file.
+80:38 If error is being made there.
+80:40 If the error is overlooked.
+80:42 If you have overlooked that error in that stage.
+80:44 Then, the ultimate error will be made.
+80:47 So, the sequence between transaction file and master file will be passed.
+80:51 The second step is to ensure all records in the file are correctly processed.
+80:55 Now, ensure that if any file is updating in the database.
+80:59 So, the records that are updated.
+81:01 What happened?
+81:03 What was the database?
+81:05 The collection of files.
+81:07 When you were telling me that the database was fully highlighted.
+81:10 The collection of files.
+81:12 The collection of records.
+81:14 The collection of files.
+81:16 The collection of character.
+81:18 The collection of bits.
+81:20 This is it.
+81:22 I told you that the individual file was fully highlighted.
+81:26 What happened to the file?
+81:28 What happened to the record?
+81:30 What happened to the file?
+81:32 The database.
+81:34 The database is stored in the database.
+81:36 You have to ensure that all the files are recorded.
+81:40 All the records are processed.
+81:42 While processing the transaction file record.
+81:45 Map to the respective master file.
+81:47 So, every transaction must be met with respective master.
+81:50 If I am entering the cell.
+81:52 So, I am telling you that the cell transaction.
+81:54 Who is with the master?
+81:56 Who is the customer master?
+81:58 And the inventory master.
+82:00 So, the inventory will not be as good as the one we have sent.
+82:03 And the customer who has bought the customer will be able to update.
+82:05 Are you getting?
+82:06 So, that must be properly mapped.
+82:08 If there is any more update.
+82:10 Then, what will happen?
+82:11 Okay.
+82:12 End of the file transaction.
+82:14 The end of the file of the transaction.
+82:16 With respect to the end of the file of the master file,
+82:19 it should be ensure.
+82:20 So, the end of the file.
+82:21 I will have to ensure that if there is a record in the file.
+82:24 So, the end of the file.
+82:26 The entire process must be recorded.
+82:28 And the process of the corresponding master.
+82:31 So, the end of the master file must be correlated with the end of the transaction file.
+82:35 So, the entire transaction.
+82:36 You also enter the inventory.
+82:37 So, you enter the inventory.
+82:39 Then, you have to buy four items from the market.
+82:41 So, it will be the end of the file.
+82:42 I will do it.
+82:43 So, the file is the end of the file.
+82:44 So, the four transactions will be kept in your hands.
+82:47 Now, it will be kept.
+82:48 So, the end to end.
+82:49 Your whole rate should be completed.
+82:50 So, ensure that all file, sorry, all records in a file are correctly processed.
+82:56 Okay.
+82:57 Next.
+82:58 Process multiple transaction.
+82:59 For a single record.
+83:00 In the correct order.
+83:01 In the correct order,
+83:02 I will have to arrange all records.
+83:03 Process multiple transaction in the correct order.
+83:06 It should be in correct order.
+83:07 But, here.
+83:08 Multiple transactions can occur based on single master record.
+83:12 One master record can be multiplied by transaction.
+83:14 Like, here, the dispatch of a product to different distribution center.
+83:17 One product of a few distribution centers.
+83:19 You are sending it in the correct order.
+83:21 Here, the order in which transaction are processed against the product master must be done based on sorted transaction code.
+83:29 So, like, you have to send something to the market.
+83:32 So, the proper sequence should be in the correct order.
+83:34 If you send it here before, then it will be in the correct order.
+83:38 So, what will happen?
+83:39 It will get wrong.
+83:40 It will be in sequence.
+83:41 We can send it again.
+83:43 It should be in sequence.
+83:45 This code has been passed.
+83:47 This code has been passed.
+83:48 As the further the code went, the second one was passed.
+83:51 This code was passed.
+83:53 If you don't do sequence, then what will happen?
+83:56 Where will be the product and which branch will be passed?
+83:59 The code will be passed.
+84:00 If you just understand.
+84:01 So, what is here?
+84:02 The process of multiple transactions is correct.
+84:05 It should be in the proper order.
+84:08 Or it should be in the order of the next.
+84:10 This will be the case.
+84:11 You send 5 refreaders to the branch.
+84:15 The number of the 5 refreaders is the code number.
+84:18 If the property is not updated,
+84:20 the code is here.
+84:22 The refreader is here.
+84:24 It was not like that.
+84:25 The code was there again.
+84:27 So, this is the proper order.
+84:29 And the last thing is maintenance and suspension.
+84:32 When mapping between the master record and the transaction record,
+84:35 the result is mismatch due to failure of the corresponding record.
+84:38 You have to show the name of the mixture of the cell.
+84:41 You have to show the name of the mixture of the cell.
+84:43 So, what will you tell about the error?
+84:46 In that case, the corresponding record entering the master record,
+84:49 then the transaction and maintenance of the transaction is the suspension.
+84:52 What should be done?
+84:53 The suspension should be maintained.
+84:54 The non-zero balance of the suspension is the reference of the error.
+84:58 If I don't show the zero balance in the suspension,
+85:01 then there is no balance.
+85:03 Now, what we have to do is to fix the problem.
+85:06 The accounting is also there.
+85:08 If you don't have any corresponding entry,
+85:10 then you can put it in the suspension.
+85:12 And there is something in the suspension.
+85:14 You have to fix it later.
+85:16 So, the 4th point is that,
+85:18 check the sequence of the master and transaction.
+85:21 Check the entire process of the entire record and the end to end.
+85:26 The process of the multiple transactions will be the correct order.
+85:31 And if you don't get any corresponding entry,
+85:33 then the suspension should be maintained.
+85:35 Next, report control.
+85:37 What is the most important thing in report control?
+85:39 Standard data.
+85:40 The permanent data.
+85:41 The fixed data.
+85:43 The interest data.
+85:44 The cell data.
+85:45 What is all this?
+85:46 If someone has charged the master data in 6th state,
+85:49 if someone has charged the master data in 6th state,
+85:51 then whatever processing will be done,
+85:53 then everything will be done.
+85:55 But application program used many internal tables
+85:59 to perform various functions like gross pay calculation,
+86:03 billing calculation, based on price table, bank interest calculation, etc.
+86:07 Maintaining integrity of the pay rate table, price rate table,
+86:12 or interest table is critical within the organization.
+86:16 And any changes or error in this table
+86:19 would have an adverse effect on the organization basic function.
+86:22 Yes or no?
+86:23 The price list table.
+86:24 Interstate table.
+86:25 The cell data table.
+86:26 If someone has charged the master data in 6th state,
+86:29 then what will be the process?
+86:31 What will be the process?
+86:32 The periodic monitoring of the internal table.
+86:42 By manual check and calculating control total is mandatory.
+86:46 All these internal tables have to be monitoring for the periodic.
+86:49 When you check manually, or calculate control total,
+86:52 what is all this?
+86:54 In the middle, check is necessary.
+86:56 Is the data here correct?
+86:58 No.
+86:59 No, no.
+87:00 The print run control total helps in identifying any error
+87:05 and irregularity like any record dropped erroneously
+87:09 or wrong sequence of the observation
+87:12 or application software pressing error.
+87:14 So, if any error is being done,
+87:16 it is necessary to identify the error and measure the error.
+87:20 The internal table that has produced the user
+87:22 is also not able to print out.
+87:24 So, it will be explained that where the error is being done?
+87:27 Where the error is being done?
+87:28 Or the concept of the transaction dropped?
+87:30 It did not process.
+87:31 Then the result of the process is being done.
+87:33 So, the result of the result is being done.
+87:35 So, the error is being done in the application system.
+87:37 It is not able to calculate the error.
+87:39 So, the step by step is being done to complete the total.
+87:41 The internal table should be printed out between the results of the interval.
+87:44 And the way it should be done is that the observation is not done.
+87:46 If you know where the error is going to be,
+87:48 you will know it.
+87:50 So, listen to it.
+87:51 Next, we will have a print assessment account entry.
+87:53 Similar to the update control, the assessment account entries
+87:56 are to be periodically monitored.
+87:58 With respect to error file and action must be taken on time.
+88:02 So, with error file, you will count the assessment account.
+88:04 The error file will be taken.
+88:06 This process was not done.
+88:07 And the same amount will be added to the assessment.
+88:39 This is the same amount of error.
+88:40 The current database is to be recovered with previous version.
+88:41 This is the current version of previous state database.
+88:46 So, the last, when we have the current version,
+88:51 I mean, you are simply here.
+88:53 Let us assume that the backup and recovery study must be implemented.
+88:56 So, if you get a data loss,
+88:57 what do you do with the database,
+88:59 you just need to recover.
+89:01 So, the current is quickly recovered.
+89:02 The fourth point is, what do I do?
+89:04 The report part is comparatively easy.
+89:06 is a very easy one standing data, a print run to run control total, a print suspension
+89:11 account entry and recovery control.
+89:13 Now recovery control is very important.
+89:14 What is the point?
+89:15 The standing data, a print run to run total, a print suspension account entries and recovery
+89:21 control.
+89:22 Because what was said in the four points?
+89:24 I am sure, sorry, the sequence check between the master file and transaction file, ensure
+89:30 all the code and the file process, process multiple transactions in the correct order and
+89:34 a maintenance account.
+89:35 Recall the data, a sequence check between transaction and master, ensure all record on
+89:41 the file process, process multiple record in the correct order and a maintenance account.
+89:46 So, in our language, we can cover the things here.
+89:49 So, this is the update control and report control.
+89:52 In the application control, part clear, in the application control, we have 6 control,
+89:57 we have a boundary control, input control, processing control, output control, communication
+90:04 control, database control.
+90:05 The communication has 7 points, database has 2 points.
+90:08 Now, we saw the main 4 in the input control.
+90:11 We have seen the process in the output.
+90:12 We have made a grouping of 3.5 in the output.
+90:15 Control over printing, control over retention, control over distribution, storage of sensitive
+90:19 forms, logging of output program execution and a case pooling and giving.
+90:23 This was the output control.
+90:24 So, this is the complete application control measure that we have covered.
+90:27 So, we have covered the IP control area of the IS control.
+90:30 The IP control area of the IS control area of the IS control is completed.
+90:33 The IP control has divided 3 parts.
+90:35 On the basis of objective, on the basis of nature of IP resource and on the basis of audit
+90:39 function.
+90:40 So, nature of the IP system is in the positive and negative.
+90:44 On the basis of nature of IP resources, environmental, physical, and logical access.
+90:49 On the basis of audit function, managerial and application.
+90:52 We have seen the application control in the 7 managerial and application control.
+90:57 We have seen the pending in the 7 managerial.
+90:59 On the basis of the top management, IS management, system development management, programming
+91:06 management, data resource management, quality assurance management, a case security management
+91:10 and a case operational management.
+91:11 We have seen the application control in the 6-way and the input processing, output, a
+91:17 case communication and a database.
+91:19 6 hours have passed.
+91:21 We have seen the information system auditing.
+91:28 The control is part of the application control.
+91:29 Now, look, page number 49 is the complete application.
+91:33 The page number 46 is 49.
+91:37 The page number is the total application control.
+91:41 The total application is 25 pages.
+91:44 The total is 5'4'.
+91:46 The total is 25 pages.
+91:48 Where I.S. controls had started this way.
+91:50 We have seen 26 basis.
+91:52 On the basis of that, we have seen 29 basis.
+91:54 We have seen 5 basis.
+91:56 We have seen 25 basis.
+91:58 On the basis of that, we have seen 20 basis.
+92:01 The page number 50 is the complete application.
+92:03 We have seen 25 basis.
+92:05 The page number 50 is the complete application.
+92:07 This is the complete application.
+93:09 I will read the question.
+93:11 What is the question number?
+93:13 The question number 3 is also,
+93:15 Read the question,
+93:17 Read the question,
+93:19 What was the water?
+93:21 Objectives of the information system.
+93:25 There is one question.
+93:27 There is a question in page 149.
+93:29 What was the number of 4?
+93:31 It was 4.
+93:33 So in the same age,
+93:35 which one you have also said 3?
+93:37 Take notice,
+93:39 I remember
+93:41 Shorter it was in chapter 2.
+93:43 The concept of concept was
+93:45 Est gears advertising
+93:47 An attestation of gives
+93:48 An attestation of gives
+93:49 An attestation of gives
+93:50 An attestation of is
+93:52 An attestation of is
+93:53 An attestation of gives
+93:54 An attestation of is
+93:55 An attestation of give
+93:56 Forowards
+93:57 Forowards
+93:58 forowards
+93:59 forowards
+94:00 forowards
+94:01 forowards
+94:02 forowards
+94:03 Forowards
+94:05 2.2 of external auditor that focus on asset safeguarding data integrity and management
+94:11 auditive, 2.2 of internal auditor, that include effectiveness and efficiency both.
+94:16 But I have explained this in the concept.
+94:18 I have explained this in the concept of chapter 2 or chapter 1.
+94:21 I had read some of the topics.
+94:22 So I had explained this in the concept of this.
+94:24 This enable the organization to better achieve 4 major objectives.
+94:28 So 4 of our objectives are to achieve.
+94:30 What is the asset safeguarding of your team?
+94:32 A data integrity, a system effectiveness and efficiency.
+94:36 But I have read this in the video.
+94:46 It for audit.
+94:47 Why is the need of audit?
+94:50 We have to understand the need of audit and control.
+94:54 Why are both of these two?
+94:55 If you look at this point,
+94:57 you will see the point where we read the point.
+95:00 The point where the audit is covered.
+95:03 You can see the use of value of computer hardware, software, personal.
+95:08 This point was also there.
+95:10 So I am not going to explain the cost of data loss.
+95:13 I am not going to explain it.
+95:14 I have also explained the point where the page number 4.2 is open.
+95:16 Why did you do that?
+95:17 I have understood that you understand that.
+95:18 Because the point is common.
+95:20 The control objectives are also being made here.
+95:23 The need for control in an organization.
+95:26 So this point is also there.
+95:28 Computer abuse.
+95:29 I think computer abuse point was there too.
+95:33 There was a computer error point.
+95:35 Computer error point is there too.
+95:37 See the point of the computer error.
+95:39 Cost of incurred decision making.
+95:41 You have noticed.
+95:42 The start point is very common.
+95:44 The 4 point is also common here.
+95:46 Cost of hardware, software, personal, cost of data loss.
+95:50 Cost of computer error.
+95:52 Cost of incorrect decision making.
+95:54 This 4 point is exactly the same.
+95:55 And the 4 point was there.
+95:57 There was 8 point.
+95:58 There is 2-3 point next.
+95:59 There is a cost of computer abuse.
+96:01 Cost of use of undilibrable system.
+96:03 And a maintenance of privacy.
+96:05 What are you saying in the summary?
+96:07 Make a summary of one thing.
+96:08 You are making a page.
+96:09 What are you making a comparison?
+96:11 You can come to a page.
+96:13 Show us the page.
+96:14 Here, see.
+96:16 Chapter 4.
+96:17 E-commerce.
+96:20 M-commerce.
+96:23 And here, see.
+96:25 Chapter 3.
+96:27 Information system and its components.
+96:30 And its components.
+96:33 As I said, there are 2 such columns in a page.
+96:36 1.
+96:37 Chapter 4.
+96:38 E-commerce.
+96:39 Chapter 3.
+96:40 Information system and its components.
+96:41 Here, the headings.
+96:43 Here, the headings.
+96:44 They are control objectives.
+96:47 Here, the headings.
+96:48 Control objectives.
+96:49 What is our aim to control?
+96:51 Control objectives.
+96:52 Here, the country.
+96:53 Apply.
+96:54 Like I said, apply.
+96:55 Apply.
+96:56 A set safeguarding.
+97:00 A set safeguarding.
+97:03 A set safeguarding.
+97:06 Next, click on data integrity.
+97:10 Data integrity.
+97:13 Next, click on system effectiveness objective.
+97:17 And next, go to system efficiency objective.
+97:24 And here, see.
+97:26 And here, see.
+97:27 Here, this is your major objective of IS auditing.
+97:36 Same point.
+97:38 Same point.
+97:40 Major objective.
+97:43 Of same point given in major objectives of IS auditing.
+97:53 This is the same 4 point.
+97:55 There is a major objective of IS auditing.
+97:57 We also know that there is logical.
+98:00 Okay.
+98:01 Now, click on the other point.
+98:02 I will show you.
+98:03 Cost of hardware.
+98:05 Commands of 2nd and personal.
+98:10 Next, go cost of data loss.
+98:15 Next, go cost of computer error.
+98:22 Next, go cost of incorrect decision making.
+98:27 Cost of incorrect decision making.
+98:30 Cost of incorrect decision making.
+98:33 Click on HR.
+98:34 Cost of incorrect decision making.
+98:36 Click on the same point given under heading.
+98:50 Same point given under heading.
+98:53 Factor influencing and organization.
+98:55 Heading point.
+98:56 Click on the command.
+98:57 Factor influencing and organization.
+99:04 Towards control.
+99:07 Towards control.
+99:09 And audit of computer.
+99:18 Okay.
+99:20 Factor influencing and organization.
+99:23 Plus, there is another point.
+99:25 Click on the other point.
+99:27 Here, click on the cost of computer abuse.
+99:30 Cost of computer abuse.
+99:33 Click on the cost of use of undiliable system.
+99:37 Use of undiliable system.
+99:41 Cost of use of undiliable system.
+99:43 And again maintenance of privacy.
+99:47 Maintenance of privacy.
+99:51 Maintenance of privacy.
+99:54 Okay.
+99:55 What is working?
+99:56 I am going to do.
+99:57 So, this is three point and extra.
+100:00 This is four points.
+100:02 And this is three point extra.
+100:04 And this is eight point.
+100:06 This is four point and extra is eight point.
+100:08 Okay.
+100:10 Do it fully.
+100:11 And do it fully.
+100:12 Do it fully.
+100:13 Do it fully.
+100:14 Do it fully.
+100:17 And this is eight point and extra is common.
+100:21 Okay.
+100:22 This is not covered in one question.
+100:24 This four point is covered in audit.
+100:27 IS audit cover.
+100:29 Which can be asked separately.
+100:32 And it is logical.
+100:34 Okay.
+100:37 This four point is cost of hardware, software, personal and data.
+100:45 These four information systems components are hardware, software, personal data.
+100:50 This is computer error.
+100:52 One person can use computer abuse.
+100:55 One is incurred in decision making.
+100:57 And one is use of undiliable system.
+100:59 And one is maintenance of privacy.
+101:01 So, this is three point and extra.
+101:03 If we have a question of six number.
+101:05 This is a question of this.
+101:06 What are the factors influencing and organization towards control and audit?
+101:11 This is a question of this.
+101:13 What are the factors influencing and organization towards control and audit of computer system?
+101:19 Okay.
+101:20 So, which factors are factors influencing and organization towards control and audit of computer?
+101:28 So, we will go here and see the whole thing.
+101:31 Now, let us go to the point where cost of hardware, software, personal, cost of data loss, cost of computer abuse, cost of computer error.
+101:39 Cost of computer error, cost of incurred in decision making, cost of use of undiliable system and maintenance of privacy.
+101:45 But, there is an important point in this.
+101:48 I am showing you a point in this.
+101:49 Is there any point?
+101:50 What?
+101:51 What is the cause involved?
+101:52 So, what is the cause involved?
+101:55 I mean, this is a sign that we have to pay the price for everything.
+101:59 We have to pay the price.
+102:00 If we do not have controls, we will not have control.
+102:03 I mean, I understand you.
+102:05 I mean, we have to incur the cost.
+102:09 We will not have control if we do not have control.
+102:13 We will not have control.
+102:14 That means, we will incur this cost.
+102:15 The cost of which we will direct contrarock while providing control should not be controlled.
+102:20 But, if it does not have control then it will be we have to provide the equipment.
+102:24 Therefore, we cannot have itholy for definit the order cap only.
+102:27 When we have to obtain merk, we may Że the cost to cannot be 100% formula.
+102:29 This term can be followed.
+102:31 This term can be followed statement.
+102:32 If we do not have audit, we cannot be done.
+102:34 We might have control if we only had an effort to conduct the item of robots.
+102:36 Now, let us fix this.
+102:38 See the whole of a point here over here.
+102:39 This is a whole tab of most of parent-related trends within the lab.
+103:12 So, this is the 4 SECs.
+103:14 240 is 250, 550 is 500, 500 is 500.
+103:17 240 is 250, 550 is 500.
+103:19 400 is 400.
+103:20 So, we have 250 fraud, 550 related party transaction, 250 non-compliance with law regulation
+103:26 and 550 is done.
+103:27 Indicator or condition that cause an entity to continue as going consign.
+103:31 So, this is your own audit path.
+103:33 The same topic, the same topic, you have written here.
+103:35 So, this is the same.
+103:36 So, overall, the objective of the individual auditor and conduct of the party in accordance with
+103:39 any opinion formed by the auditor is subject to imminent immigration audit.
+103:43 Any auditor who gives an opinion, in which this is the limitation of the law,
+103:46 we have to do that.
+103:47 Nature of financial reporting, nature of audit was here.
+103:49 Limitation of this respect to time and cost.
+103:51 And now, we have to take this 4 point.
+103:53 1. A fraud, a related party relationship.
+103:56 What will happen here?
+103:57 There is a chance of a mistake here.
+103:59 There is a chance of a detachment of the law to detect the law.
+104:02 There is a chance of a detachment of the law.
+104:03 There is a chance of a detachment of the law.
+104:04 There is a chance of a detachment of the law.
+104:05 And this is not necessary to tell you, but our next step is to
+104:08 conduct audit or necessary.
+104:11 But, IMP Marker, this area is also also.
+104:13 This area is also marked by IMP Marker.
+104:14 Because, here too, any questions are made.
+104:17 I will tell you in the final of this.
+104:19 What is the area cover of this?
+104:21 5 techniques.
+104:23 1. Snapshot.
+104:24 1. Integrated test facility.
+104:26 1. Carc system, control, audit and review file.
+104:29 1. CIS. Continuous and intermittent simulation.
+104:32 1. Audit hook.
+104:34 Listen.
+104:35 But, there is a full background or there is a full concept.
+104:38 I have explained it.
+104:39 Okay?
+104:40 Continuous auditing technique or concurrent audit module.
+104:47 Concurrent, concurrent auditing techniques.
+104:53 Here, continuous auditing techniques or auditing techniques.
+104:57 Or continuous auditing modules.
+105:04 We all are aware that now most of the computerized environment
+105:15 are online real time.
+105:18 Today, we see that our computerized environment is processing environment.
+105:23 We see that online real time.
+105:25 We see that online real time is processing.
+105:28 You are watching the vision system.
+105:30 Online real time.
+105:31 дев.
+105:38 Information about the Completion....
+105:42 Information is running while working.
+105:46 Information is running.
+105:48 Information ethical.
+105:49 Information ethical.
+105:50 AI on information ethical attached to the system series.
+105:53 Information ethics problem.
+105:57 to audit the challenge. In such an environment, it is challenging for the auditor to conduct audit.
+106:07 Because your application is not being closed. The application is also working. You are also doing audits.
+106:13 Normally, we audit, we talk about the year end, all the books are closed.
+106:18 All the registers are closed. They are all in the balance final. They are doing the handover of the book.
+106:23 We also audit the application. We do not have any work to do. But what is happening here?
+106:28 The system is working. The application is running. You are also doing audits.
+106:32 We know that we have to check the application control. We have to check the input control.
+106:37 We have to check the output control. We have to check the processing control.
+106:40 The transaction is doing the check. In such an environment, the challenges are in the process.
+106:44 So, we use some audit module. We use audit module.
+106:51 We used to use it in other modules.
+106:54 Finance module, controlling module, plant maintenance module, material maintenance module, sales and distribution module, HR module.
+107:04 What is the module? Software. We are talking about software module.
+107:07 We are using software for audit.
+107:13 We are using software for audit. We have studied one of the audits in the EDPN environment.
+107:18 We have studied CAA, WT, computer, assisted auditing techniques.
+107:22 We have studied this. What is the difference?
+107:25 We have studied the EDPN environment.
+107:28 Computer audited auditing techniques.
+107:35 The computer is going from the right to the right.
+107:38 So, these audits are module. These audits are module.
+107:42 These software modules are used to use.
+107:46 They perform an online real-time environment.
+107:49 They have to study five modules.
+107:51 One is Snapshot module.
+107:53 One is Snapshot module.
+107:55 One is ITF. Integrated test facility.
+107:58 One is SCARF auditing module.
+108:00 System control, audit and review file.
+108:02 I will listen to it.
+108:04 ITF SCARF is available.
+108:06 Next is CIS.
+108:08 Continuously intermittent simulation.
+108:10 Audit hook.
+108:12 Audit hook.
+108:14 What is our audit module?
+108:16 What is the audit module?
+108:18 Audit modules. These are software.
+108:20 What is the audit module in real-time environment?
+108:24 What is the audit module in real-time environment?
+108:26 What is the audit module in real-time environment?
+108:28 Auditor helps to audit.
+108:31 They have used the audit module in real-time environment.
+108:35 They use the audit module.
+108:37 They use the audit module.
+108:39 You perform the auditing work.
+108:42 What is the name of the auditing work?
+108:44 The current auditing techniques.
+108:47 It is called Satsat.
+108:49 The work is also going on.
+108:51 They are continuous audit module.
+108:54 They are performing the audits.
+108:55 They are doing the auditing work.
+108:57 They are checking and reporting the error.
+108:59 They are doing the auditing work.
+109:02 This is how the audit module works.
+109:04 Now, let's start with the first one by one.
+109:06 First, the Snapshot.
+109:08 We speak of Snapshot Audit module.
+109:11 First, we talk about Snapshot Audit module.
+109:13 This is what we talk about.
+109:15 Snaps, not only the snap, but also the photo.
+109:18 We talk about the snap.
+109:20 What we do here?
+109:23 This is what we do here.
+109:25 Like, I have a computer, now there is an application running within that computer.
+109:32 There is an application running within this computer.
+109:36 Now, this is the application, such as CBS, for example, the core banking system.
+109:41 Now, core banking system, CBS, this application, which is not available for your information.
+109:47 The infosite is a finical application.
+109:49 So, it is a finical application.
+109:51 Now, the finical software, for example, I said finical, now I have to do the finical research.
+109:57 Because I know that if the finical software is processing from the right side, then I have no tension.
+110:02 Because, there is no finical research.
+110:04 Application, application, which processes the transaction.
+110:08 Application, which is giving the work to the processing of the transaction.
+110:12 Listen to my viewers.
+110:14 The application, which is giving the work to the processing of the transaction,
+110:18 is making the transaction accurately process.
+110:21 Is making the transaction completely process.
+110:26 Now, if the transaction is making the transaction very very process, I have to do this.
+110:34 The extraterrestrial examines, whether the transaction processed by the application,
+110:40 is accurate, valid and complete.
+110:43 Here, you know, CAB, one gets complete, accurate and valid.
+110:48 Now, we have an example, Authenticate.
+110:51 The transaction is authenticated.
+110:53 It is Authenticity.
+110:54 It is made of Authenticity, it is made of verity and completeness.
+110:59 So, completeness, authenticity and verity.
+111:02 Is it made of this?
+111:03 Is it made of this?
+111:04 What is it made of?
+111:05 What is it made of?
+111:06 It is made of a before image and after image.
+111:09 If you don't add any transaction here,
+111:12 if you add any transaction here,
+111:14 the snapshot module, capture the before image,
+111:19 before image, and it also captures the after image.
+111:24 It captures the after image.
+111:26 And what will it do?
+111:27 And it will save it from a record.
+111:31 It will record in a file.
+111:34 It will record in a file.
+111:36 What is the order?
+111:37 It will take that file printout.
+111:39 It will take that file printout.
+111:41 It will take printout.
+111:42 It will be able to know how the transaction was before processing.
+111:45 What happened after processing?
+111:47 Then it will be able to find out that it is not processing from its own money.
+111:51 But, where do you need to apply the snapshot?
+111:56 Where do you need to apply the snapshot?
+111:58 This will take the order.
+112:00 Where do you need to apply the snapshot?
+112:02 And the order will take that.
+112:03 And the order will take that.
+112:05 Where the material processing is going on.
+112:07 Where the significance is going on.
+112:09 Where the snapshot will take that.
+112:11 You can add more snapshot points.
+112:13 You can add more snapshot points.
+112:16 It is open the order to decide the location of snapshot.
+112:20 Time of capturing.
+112:22 And the way of reporting.
+112:24 Now, you have to decide the order.
+112:26 In this case, the order has to decide.
+112:29 The order has to decide.
+112:31 The location of snapshot.
+112:33 Where will you need to apply the snapshot?
+112:35 What will the location of snapshot take?
+112:37 You have to take the order.
+112:39 When will you capture the time of capturing?
+112:42 You have to take the order.
+112:44 And the way of reporting.
+112:47 You can say all the way of reporting.
+112:49 How will you report?
+112:51 How will you report?
+112:52 You have to take the order.
+112:54 For example, I am using a computer software.
+112:58 I am using a computer software.
+113:00 Now, the computer software is called Calculation.
+113:03 How is the calculation?
+113:05 You know.
+113:06 First, you put 5 head income on the computer.
+113:10 This 5 head income is combined.
+113:13 First, it computes gross total income.
+113:16 GTI.
+113:17 Then, it reduces the total income.
+113:19 The section is allowed in the 80s.
+113:21 Then, it computes total income.
+113:23 Textable income.
+113:24 Then, it computes text.
+113:26 It is the same as the slab.
+113:28 Then, it computes text.
+113:31 TDS.
+113:33 It adjusts all the text.
+113:34 Finally, it computes text.
+113:37 It calculates the text.
+113:39 Now, I want to see whether it is doing this process or not.
+113:43 Now, I want to use the snapshot.
+113:45 I will do the snapshot point.
+113:48 Where should I put the snapshot point?
+113:50 I have not seen that the crucial processing is that.
+113:54 The total income is not using the slab.
+113:58 I have put the snapshot point.
+114:00 I have put the snapshot point.
+114:02 I have put the snapshot point.
+114:05 I think the reduction of the ATC is the same.
+114:09 I have put the snapshot point.
+114:11 The section that is allowed in the slab.
+114:15 I have put the snapshot point.
+114:19 Now, I will do the same thing.
+114:22 What will I do?
+114:23 I said, what was the input on the ATC?
+114:26 How much did the ATC calculate?
+114:28 I will take a few before and after.
+114:30 I will save it in a file.
+114:32 How much total income was, how much text was it computed?
+114:34 I will store it in a file.
+114:35 Then, I will print it out.
+114:37 I will also manage it.
+114:39 It was so much, so it works with the computer.
+114:41 If it works with the computer, it works with the computer.
+114:44 I will know the authenticity of the data and the completeness of the data.
+114:48 I will know the amount of the snapshot point.
+114:51 How will I do the reporting?
+114:54 I will do the reporting.
+114:56 I will do the snapshot.
+114:57 Now, I will do the snapshot point.
+114:59 I will do the snapshot point.
+115:01 Before image, after image.
+115:05 I have cleared it.
+115:07 I understood it clearly.
+115:09 I will read the language.
+115:11 I will read the language.
+115:12 I have read the snapshot point.
+115:14 What will happen in pressing?
+115:17 I will identify.
+115:18 What is the name of the name?
+115:19 Pressing and transaction.
+115:21 Now, this computer, this computer system.
+115:23 Now, this computer.
+115:24 Now, this computer.
+115:25 Now, this computer.
+115:26 Now, this computer.
+115:28 Can be performed with the help of snapshot or extended.
+115:31 The snapshot is after it is beaten into the system, and then it is beaten into the system.
+115:37 You will beat it up.
+115:39 You will develop it in a system.
+115:41 At two points, where material processing occurs.
+115:45 Yes, my dear.
+115:46 What is the material processing of the occurs?
+115:50 I have given you an example.
+115:51 I have also seen that one material processing is happening here.
+115:55 One material processing is happening here.
+115:57 So what I have done here is build the snapshot.
+115:59 I have developed the snapshot in this system.
+116:02 I have developed it here.
+116:03 Which take image of the flow of any transaction.
+116:07 Which take image of the flow of any transaction.
+116:10 As it moves through the application.
+116:13 So just say, if a transition of the application moves through the flow of any transaction,
+116:20 then this image can be utilized to assess or evaluate authenticity, accuracy and completeness
+116:29 of the processing carried out on the transaction.
+116:32 The main area to dwell upon while involving such a system are to locate the snapshot point,
+116:40 locate the snapshot point based on materiality of transaction.
+116:45 Whether snapshot will be captured and reporting system design and implementation to present
+116:49 the data in a meaningful way.
+116:51 Where the data capture will be captured and how it will be kept.
+116:56 So that it can be meaningful and can be represented in a very all about your snapshot.
+117:00 It is very comfortable.
+117:01 You can write in your language if you have not told the story.
+117:05 So you have done two or three words in your under name.
+117:07 One is to be in the system.
+117:09 At two point where material processing occurs, one point is to be done.
+117:12 Here it takes image of the flow of transaction.
+117:15 As it moves through the application.
+117:17 And then the same image will be used to evaluate authenticity, accuracy and completeness of the processing.
+117:24 And another point is to think of something.
+117:26 One is to have a location of snapshot, one is to have time of capturing and one is to have to report.
+117:31 The other is to have to be judged by the author.
+117:35 You have to take these three judgments.
+117:37 As you are a normal judge,
+117:39 you have to believe in the order of the audience
+117:41 whether it is appropriate or not.
+117:43 This is the most acceptable level of this.
+117:45 This is the most acceptable level of this.
+117:47 You have to perform your own subsidy process
+117:49 and you have to perform your test-up control.
+117:51 You have to take the judgment of these three judgments.
+117:53 This is the third judgment.
+117:55 You have to take the altercord.
+117:57 The clear one,
+117:59 I have heard this from you.
+118:01 This is simple.
+118:03 You will be able to finish the trial.
+118:04 Next, we will move on to ITF.
+118:06 There is a point.
+118:08 We will have to explain the concept of this.
+118:10 It is a little strange.
+118:12 But once you go through,
+118:14 you can get a clear idea.
+118:16 What is the full form of ITF?
+118:18 Integrated test facility.
+118:20 First, we have to integrate it.
+118:22 We have to talk about it again.
+118:24 Integrated test facilities.
+118:26 We have to understand a little bit.
+118:28 Integrated test facilities.
+118:30 Integrated test.
+118:32 Integrated test.
+118:33 Integrated test.
+118:35 I mean complete test.
+118:37 Here is the same thing.
+118:39 This is the same thing.
+118:41 You can check the three applications.
+118:43 One is complete test.
+118:45 One is authenticity.
+118:47 Authenticity.
+118:49 And one is accuracy.
+118:51 And one is accuracy.
+118:53 So, the work that was used to snapshot.
+118:55 The work that was used to snapshot.
+118:57 The work that we used to use to snapshot.
+119:01 And it is the same.
+119:03 This is the same.
+119:05 You can check the accuracy and authenticity of this.
+119:09 What was she doing?
+119:11 She was doing an image.
+119:13 She had a transaction through through through through through through through through...
+119:15 She was doing an image.
+119:17 And she was reporting from that image.
+119:19 She was doing a reporting from that image.
+119:21 And she was in the way.
+119:23 And she was in the way.
+119:25 And she became a little bit different.
+119:27 This is our computer system.
+119:31 This is the computer system.
+119:33 Now, we are working on a application in the computer system.
+119:37 Now, I am preparing an application for this.
+119:45 What is the test case?
+119:47 That involve test data.
+119:49 That involve test data.
+119:51 And that test data involves valid data,
+119:55 valid data,
+119:57 edge of LH,
+119:58 invalid data.
+119:59 In this, we have two different data.
+120:01 valid data, edge of invalid data.
+120:03 Now, we will put both data here and see what is happening with the system.
+120:09 What is happening with the system?
+120:11 If a system is also processing valid data,
+120:15 and invalid data is processing,
+120:17 then it is also working.
+120:19 It is also doing a valid project,
+120:21 but it is also doing a valid project.
+120:23 It is also doing a valid project.
+120:25 When a valid data is identified,
+120:27 and invalid data is generated,
+120:29 then it is given a problem in the exam.
+120:31 There is a figure in the element,
+120:33 it is inserted in the same way.
+120:35 In the practical,
+120:37 there is a figure in the question,
+120:39 it is not possible to do anything.
+120:41 You have processed all of it.
+120:43 You have also made a mistake.
+120:45 You have also made a mistake.
+120:47 You have not made a mistake.
+120:49 You have to make a mistake.
+120:51 I have made a mistake.
+120:53 I have made a mistake.
+120:55 What is the data in the element,
+120:57 and what is the element that I have to avoid?
+120:59 So, you can find out that I am a knowledge.
+121:01 You have to make a concept of your concept of your element.
+121:03 What is this?
+121:05 Integrated test facility.
+121:09 It is testing all the components.
+121:11 By putting valid data, edge of invalid data,
+121:13 and the computer, and the order c,
+121:15 what is the computer is doing?
+121:17 What is this?
+121:19 It supports some distributed academic or
+121:23 distributed academic to the kaga rules,
+121:25 and has a4 system carried on,
+121:27 and it també has the m命 on the 5th,
+121:31 which has 3 limits.
+121:33 So, yeah.
+121:42 The procedure is withissors,
+121:43 and use that.
+121:45 employee does not know that the author is doing something.
+121:49 Even here employee does not know that the author is doing something.
+121:52 He will create a dummy account, and then he will put data there.
+121:56 And now what is he doing?
+121:57 That he is not doing the dummy account process.
+121:59 That he is not doing the job of the unit.
+122:01 That he is not doing the dummy process.
+122:03 And that report is not done.
+122:04 Then after that, when your testing is also done,
+122:06 testing is done.
+122:07 Then what do you do?
+122:08 Do you do any additional entry pass
+122:10 that the dummy account created?
+122:12 Do you do the effect?
+122:13 Like you pass an error entry pass.
+122:15 If an error is wrong, then you pass an error entry pass
+122:18 and then the effect is done.
+122:20 Then what is the effect?
+122:22 What is the effect?
+122:23 Integrated test facility.
+122:25 You should not do that in your mind.
+122:27 What is the dummy entity?
+122:29 What is the dummy entity?
+122:31 The dummy entity and the dummy account.
+122:33 And then you have to put the test data in it.
+122:35 And the embedded data is also in it.
+122:38 I have heard that you have done it.
+122:40 Now, let us read the information.
+122:42 I have read it.
+122:43 I have read it.
+122:44 The ITF technique involved creation of dummy entity.
+122:50 I have heard that you have to do the higher ed.
+122:53 What is the point of creation of dummy entity?
+122:56 In the application system files and processing of audit test data.
+123:01 Haji Patak, process of audit test data against the entity
+123:06 as a means of verifying.
+123:08 The processing authenticity, accuracy and completeness.
+123:15 What I have told you is that I have kept the word higher ed.
+123:18 But it is clear.
+123:19 Now, you can write it in your copy.
+123:21 Now, if you can write it in your copy, then it will be clear.
+123:24 What was the diagram?
+123:26 What was the answer?
+123:27 What was the data?
+123:28 What was the dummy account?
+123:29 What was the dummy account?
+123:30 I will tell you the entire theory.
+123:32 You will get a framework.
+123:33 This is the theory that you will get a framework.
+123:35 I will tell you the whole theory.
+123:37 All this will be easy.
+123:38 You will understand that.
+123:39 You will understand that.
+123:40 Okay?
+123:41 Let us make it.
+123:42 Let me show it.
+123:43 I have written it in the form of a script.
+123:45 Let me show it.
+123:46 When the exam is done, it will be clear.
+123:48 So, you will get a clear.
+123:49 This is 4-5.
+124:07 This is 4-5.
+124:32 Then, you will get a test data.
+124:34 It will be embedded in the first test data.
+124:35 The dummy is not entry, but the dummy is okay.
+124:39 It is a different entity.
+124:41 They are creating an account.
+124:42 And we will see what is being done with the system.
+124:44 What is being done with the entity?
+125:01 You have already done it.
+125:02 You can do it quickly.
+125:03 Then, you have to do it again.
+125:04 Why do you have to do it again?
+125:05 Why do you have to do it again?
+125:06 See, it is done.
+125:10 Now, this test data would be included in the normal production data used.
+125:16 The normal production data is used with it.
+125:18 They enter it with it.
+125:19 You enter it in the normal way.
+125:21 Into the application system.
+125:23 In such cases, the Auditoral decide what would be the method to be used to enter test data.
+125:58 We will do the effect of the Auditoral entry.
+126:00 I will tell you that the final book was an additional.
+126:03 We will do the effect of the Auditoral entry.
+126:06 You have to write this two things.
+126:08 You can write this with somebody.
+126:10 The Degra is the one to decide.
+126:12 The Degra is the one to decide.
+126:14 The complete one is the one that is not written here.
+126:17 The first is the method to use the method to enter test data.
+126:23 The second is the method of the method to use the method to enter test data.
+126:32 The second is the methodology.
+126:34 What is the methodology?
+126:37 The methodology is the methodology for removal of the effect of ITF transaction.
+126:50 What I am writing is coming in the summary.
+126:52 You can write it in the summary.
+126:54 I will tell you the way.
+126:56 The rest is the same.
+126:58 The method to use the method to enter the test data.
+127:01 The methodology is the method of the test data.
+127:03 The methodology is the method of the method to remove it.
+127:05 We will use the methodology of the methodology.
+127:07 We will do the effect of the methodology.
+127:14 This is the ITF integrated rest facility.
+127:18 Next is the ITF integrated rest facility.
+127:20 Next is the SCARF.
+127:22 SCARF.
+127:24 SCARF.
+127:26 The system control.
+127:28 System control.
+127:30 Audit review file.
+127:33 Review file.
+127:35 System control audit review file.
+127:38 System control audit review file.
+127:41 I repeat system control audit review file.
+127:46 SCARF.
+127:47 What is this?
+127:49 This means that there is no completeness, authenticity, accuracy.
+127:54 This does not happen.
+127:56 The two we read before.
+127:59 There was a snapshot and ITF.
+128:01 They do everything.
+128:03 This is not happening.
+128:04 What is this?
+128:05 We put SCARF module in the computer.
+128:08 We put SCARF module in the computer.
+128:11 What is this?
+128:12 It captures the information and transactions.
+128:22 Which are important from auditor.
+128:27 Which are important for auditing purpose.
+128:34 This is the information capture.
+128:39 This is the important for auditing purpose.
+128:44 And it is saved in SCARF master file.
+128:48 And save into SCARF master file.
+128:53 It will maintain SCARF master file.
+128:56 And auditor.
+128:58 Then it will take the printout of SCARF master file.
+129:02 And it will decide on that transaction.
+129:05 To decide whether follow up or to be taken.
+129:15 Is it necessary to take another transaction or to take another one?
+129:21 So this transaction will identify.
+129:25 This task is to identify the transaction.
+129:28 It is to be taken.
+129:30 I am taxing.
+129:32 I have to take tax on the transaction.
+129:36 And I think that the transaction is over 20,000.
+129:42 The cash is in the case.
+129:44 Otherwise the transaction is over.
+129:48 I have to take another one.
+129:50 In SCARF module, I will put in SCARF file.
+129:54 So I will take the transaction and give it to you.
+129:58 And the cash is over 20,000.
+130:00 Then I will put in SCARF file.
+130:03 Then I will put in SCARF file.
+130:06 And I will put in SCARF file.
+130:09 Then I will put in SCARF file.
+130:13 And that information gives you the information that is relevant to your audit.
+130:21 What I have done is relevant to your audit.
+130:25 But I have heard all of them.
+130:27 Now let us read it.
+130:30 SCARF technique involves embedding.
+130:33 What do you mean embedding?
+130:35 Attach.
+130:37 Embedding audit software module.
+130:39 If you add an audit software module or an audit software module.
+130:42 Within the host application.
+130:44 The main application is CBS or Relveary Abation System.
+130:48 So the main application is the host application.
+130:50 So provide continuous monitoring of systems.
+130:54 I will take continuous monitoring of systems.
+130:57 The monitoring of systems is done by the system.
+131:00 I will take continuous monitoring of systems.
+131:03 The information collected is written on to a special audit file.
+131:08 Coiledage.
+131:10 Coiledage.
+131:12 But I have to say, Coiledage SCARF master file.
+131:14 So the information collected by the system.
+131:16 It will store it in a special audit file.
+131:18 What is its name?
+131:20 SCARF master file.
+131:21 And it has an examines the information contained on this file.
+131:24 To see if some aspects of the application system need to follow.
+131:29 Do I have to follow any other thing?
+131:31 Do I think this is wrong?
+131:33 This is the way I am coming out.
+131:35 So I take this and follow it.
+131:37 I check it out.
+131:38 I see some mistakes here.
+131:39 I am coming.
+131:40 Like that.
+131:41 Anyway, in many ways, the SCARF technique is like snapshot along with the data collection capability.
+131:48 So for this, the data collection capability is the transition capability.
+131:51 This will create a data and then it will create a data.
+131:54 It will create a data.
+131:55 Make it in the diagram.
+131:56 This is the data.
+131:57 And this is the important point.
+131:58 I have already told you that I have already created a chart.
+132:01 I have told you that I am coming.
+132:03 I am telling you that I will recall all the things that I am telling you.
+132:06 And keep this diagram in mind.
+132:07 Because if you read the data,
+132:09 If you read it, you will see what it has been said.
+132:12 You will get a feature like this.
+132:14 I will explain it to you in a moment.
+132:16 Then I will take it.
+132:17 It is clear.
+132:18 I have read it for 3 years.
+132:20 What was it?
+132:21 It was a snapshot.
+132:22 It is an ITF and it is a SCARF.
+132:24 Wait a second.
+132:25 What was it said in the snapshot?
+132:26 What was it said?
+132:27 It was said in the snapshot.
+132:29 You can see it.
+132:30 In the snapshot, before image, you can see it.
+132:32 The third one is checked.
+132:33 Completness, accuracy and authenticity.
+132:35 The third one is the look.
+132:37 Location of snapshot point, time of capturing and manner of reporting.
+132:40 You will have to check.
+132:41 And the flow of the transaction is of the image.
+132:44 ITF.
+132:45 ITF is a dummy entity.
+132:47 ITF says that you have to check.
+132:49 What is the dummy entity?
+132:51 So, it is a dummy entity.
+132:52 And you will create a dummy account.
+132:53 The test data will be there.
+132:54 It will be very embedded.
+132:55 It will be there.
+132:56 But you will have to decide.
+132:58 How to test it.
+133:00 And how to do the effect.
+133:01 How to do the effect.
+133:02 You will have to check.
+133:03 It is done.
+133:04 You should have done the effect.
+133:06 You should have done the effect.
+133:07 You should have done the effect.
+133:08 Scar Master-Hike.
+133:09 And information, information collection capability.
+133:12 What should be done?
+133:13 Collection capability.
+133:15 So, here, the effect.
+133:17 So, Scar Master-Hike is an embedded audit module.
+133:20 An attached, okay, and an audit module.
+133:23 The host application system will be attached.
+133:26 The host application will be attached.
+133:28 And that is where the monitoring of the system will be.
+133:32 What I have just said.
+133:40 And then, the transaction will capture.
+133:42 The transaction will capture.
+133:43 The important thing is that the user is the user.
+133:45 And then, the user will see if we can find out what is the effect.
+133:48 Is there any other fault of the test?
+133:50 You will get information about the system.
+133:52 You will get information about the system.
+133:54 You will get information about the system.
+133:55 You will see that everything is going to be going well.
+133:57 So, what will we do about the other fault of the test?
+133:59 This will tell us.
+134:00 And the author, who has written a letter here,
+134:03 is very similar to the one in the past.
+134:05 But, there are data collection capabilities.
+134:07 So, what is next?
+134:10 CIS.
+134:11 Tell us the full form of CIS.
+134:13 We have to say that again.
+134:15 We have to say that,
+134:17 continuous and intermittent simulation.
+134:20 Again, continuous and intermittent simulation.
+134:23 Again, continuous and intermittent simulation.
+134:27 I.N.T.R.M.I.W.T.E.N.T.
+134:30 Intermittent simulation.
+134:34 Now, let me give you a big thanks.
+134:36 Actually, this is how it works in application.
+134:40 This is how it works in application.
+134:42 That huge DBMS.
+134:45 So, CIS, what do you want to know about your device?
+134:47 DBMS.
+134:48 This is where it is working.
+134:49 This is where it is working.
+134:51 DBMS.
+134:52 So, the DBMS,
+134:53 which is a software in DBMS,
+134:55 is working in DBMS.
+134:57 What is the difference?
+134:58 There is no transaction.
+135:00 There is no transaction.
+135:01 We are entering through DBMS software.
+135:04 We are entering DBMS.
+135:06 Now, DBMS is entering.
+135:08 So, here,
+135:09 we are entering DBMS.
+135:10 So, here,
+135:11 we are entering DBMS.
+135:13 Here, we are entering DBMS.
+135:15 And here,
+135:16 there is no transaction.
+135:17 We put it on the input.
+135:18 Now, we put no tension.
+135:19 We put it on the input.
+135:20 Then, we will see that.
+135:21 We will see the CIS.
+135:22 I will also see the process.
+135:24 So, what should be the most important thing?
+135:26 The transaction will not be in the input.
+135:28 It seems that,
+135:29 I should check it.
+135:30 Because, DBMS is not working.
+135:32 So, that transaction will be processed.
+135:34 And the result of the result.
+135:36 The result of the result.
+135:37 The result of the result will be stored.
+135:39 And, what is the process of DBMS processing?
+135:41 It is working.
+135:42 And, it will be seen.
+135:43 And, what will the result be doing?
+135:45 It will compare.
+135:46 It will compare both the results.
+135:47 If it is working,
+135:48 it is working.
+135:49 It is working again and again.
+135:51 So, it is working.
+135:53 And, DBMS can also be processed by processing the transaction.
+135:57 So, continuous and intermittent simulation.
+136:01 So, it is working.
+136:03 It is working.
+136:04 And, in a little interval.
+136:06 It is not working.
+136:07 It seems that it is necessary.
+136:09 What will it be doing?
+136:10 It will be processed.
+136:11 It will be working.
+136:12 It is working.
+136:13 I will also do it.
+136:14 What are you doing?
+136:15 What should be the most important thing?
+136:16 What should be the most important thing?
+136:17 Now, how much is the result?
+136:18 Okay.
+136:19 I will also check it.
+136:20 What should be the most important thing?
+136:21 What should be the most important thing?
+136:22 So, what will I do in the story?
+136:23 I am simulating it.
+136:24 What is it?
+136:25 Maybe simulating the DBMS which is doing it.
+136:26 So, it is the continuous simulation.
+136:28 Intermittent simulation.
+136:29 Intermittent means,
+136:31 come to an interval.
+136:32 Come to an interval.
+136:33 I will try to do this.
+136:34 You do it.
+136:35 It is important.
+136:36 I will try to do this.
+136:37 I will also do it in this.
+136:38 This is the text calculation.
+136:39 I have to do it.
+136:40 I will see what it should be doing.
+136:41 I will see what will be the most important thing.
+136:43 I will also see what it should be done.
+136:45 I will also see what is happening.
+136:46 It is not happening.
+136:47 the continuous and intermittent simulation.
+136:49 What should be done in CIS?
+136:51 DBMS.
+136:52 What should be done?
+136:53 DBMS.
+136:54 Are you getting?
+136:55 Are you getting?
+136:56 And then you have to do this.
+136:57 Then do something.
+137:18 What is the need to repeat this?
+137:20 Do you have any lines?
+137:23 Next we have the audit hook.
+137:25 There is nothing else.
+137:27 There is only one line here.
+137:28 There is only one line here.
+137:30 The audit hook.
+137:31 We used some hooks to catch something.
+137:34 You just tap the hook to capture something.
+137:38 This simply shows what it will do.
+137:40 You just put a hook to capture something.
+137:43 This simply will make it to flag Suspicious Transaction.
+137:51 So the downfall of the transaction will give you a flag.
+137:55 If you put a flag in the copy, the imprint page, if you put a flag in the print,
+137:59 you put a flag here, and you will identify the pages to make a flag like that.
+138:05 So, here you have a whole discussion about the example.
+138:08 This is a whole discussion about the example.
+138:10 As I said, there is an insurance company's application.
+138:13 There is an insurance company's application.
+138:16 Now, the author has also said that whenever an insurance company's name and address are changed,
+138:25 immediately the author's account is taken out.
+138:29 A author finds that whenever an address of a policy order changes,
+138:35 immediately money is withdrawn from the account.
+138:39 So, he has put an order in the insurance company's system.
+138:45 He said that as soon as an address of a policy order changes,
+138:50 immediately you will identify my terminal.
+138:53 This is the terminal of the author.
+138:54 This is the terminal of the auditor, where the auditor is sitting.
+138:57 This is the terminal of the insurance company's other computer.
+139:02 The other computer of the insurance company's other computer is the other one.
+139:05 He is monitoring the system, monitoring the other computer.
+139:09 He said that as soon as the computer changes,
+139:14 immediately you will have a message to give me a message that this is also a change in the account of the policy order.
+139:17 So, immediately, if there is a fraud, then you will be admitted to the audit hook.
+139:22 You just simply put a hook to identify the transaction, which are suspicions, which are fraud.
+139:27 That can involve fraud.
+139:29 But better.
+139:35 The suspicions of the transaction will flex.
+139:37 This is not a job, but a line is a job.
+139:39 The whole example is not a discussion.
+139:43 The topic is being explained through examples.
+140:22 You can say it in the internal audit.
+140:25 Because if you want to do fraud, then there is no work in our system.
+140:28 This part of the concurrent audit or internal audit.
+140:34 You can see that both the things in the IAS are in the external audit.
+140:39 External audit and internal audit.
+140:41 It works with both of the audit.
+140:43 It works with both of the audit.
+140:46 It works with both of the audit.
+140:52 Yes.
+140:54 Yes.
+140:55 No.
+140:56 The authenticity of your company checker or external audit.
+140:59 The system's application's processing capability is the same.
+141:03 We should also see that.
+141:05 You have to check the efficiency effectiveness.
+141:14 Read it.
+141:22 Read it.
+141:37 We have covered two important parts.
+141:39 The maximum area is covered.
+141:41 One is IAS controls and the other is the IAS auditing.
+141:44 If you look at the question behind you,
+141:46 you can see the cover here.
+141:49 Let's see the question behind you.
+141:51 Read it.
+142:01 Read it.
+142:02 Read it.
+142:03 Read it.
+142:04 Read it.
+142:05 What do you understand by boundary control?
+142:07 Explain major boundary control techniques.
+142:09 Remember, CBI is not connected to the pin or password.
+142:12 We used to remember that.
+142:14 Cryptography, biometric, identity card, pin and one password.
+142:18 We used to make an exam.
+142:21 We used to make an exam.
+142:23 Explain major data report control.
+142:25 We used to read it.
+142:27 We used to read it.
+142:29 We used to update the report control.
+142:31 We used to remember the point of update control.
+142:33 We used to say, sequence check-up, transaction file and master file.
+142:36 We used to ensure that all the recording files are correct and processed.
+142:39 We used to say,
+142:41 we used to order the person.
+142:44 We used to say,
+142:45 we used to maintain the suspense account file.
+142:48 We used to confirm that and the board doesn't know any security sensor.
+142:53 We used to report that and the
+143:11 The question is 11.
+143:13 Agents, I.S. or Eater of the company, you want to use the car of technique for collecting information, which you want to utilize for discharging some other function.
+143:21 Briefly, it is type of information.
+143:24 If you take second hand, this is your honey in syllabus.
+143:27 Type of information, actually the question is to copy this final copy, but the second part is not in the syllabus.
+143:33 So, give the second part to the second.
+143:35 If you have a CFHANA in syllabus, you have to use it in the 6th point, which means that you collect information.
+143:41 But if you have not a syllabus, then give the second part to the third.
+143:43 The question is 12.
+143:45 What are the factors influencing an organization towards control and audit?
+143:49 We have also done this.
+143:50 We have already done this.
+143:51 Now we have to read.
+143:52 Cost of computer hardware.
+143:53 Cost of computer hardware, software and personnel.
+143:56 Cost of computer abuse.
+143:57 Cost of computer data loss.
+143:59 Cost of computer error.
+144:01 Cost of computer abuse.
+144:02 Cost of use of undilibrable system.
+144:04 Cost of inquiry decision making.
+144:05 And maintenance of privacy.
+144:07 It was 7.5.
+144:08 Okay?
+144:09 The second part I covered, this 7.5 will be here.
+144:12 What is the factor influencing an organization towards control and audit?
+144:15 Now, you know, this is the entire area.
+144:17 Boundary controls.
+144:19 This is the factor influencing an organization towards control and audit of the auditor's computers.
+144:25 Okay?
+144:26 So, we have kept 10 minutes.
+144:27 Then we will do something.
+144:29 And this is the topic.
+144:31 Let us make a quick look.
+144:32 10.5.
+144:33 12.

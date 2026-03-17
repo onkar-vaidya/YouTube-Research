@@ -1,0 +1,1616 @@
+[
+  {
+    "id": "DhR5Tf8Au-4",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode SOUL60 to get additional 15% off.'",
+    "score": 100
+  },
+  {
+    "id": "1HTlLlAZGWY",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use my Promo code ANIL50 to get additional 15% off'.",
+    "score": 100
+  },
+  {
+    "id": "E9zTAt8NTms",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode *MW60* to get additional 15% off.'",
+    "score": 100
+  },
+  {
+    "id": "clS5KvRfbv0",
+    "status": "sponsored",
+    "evidence": "Description contains a custom tracking link 'https://emmasleep.me/SIMPLE60'.",
+    "score": 100
+  },
+  {
+    "id": "ujCGq0ACMMA",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use my promocode TT65 to get additional 15% off.'",
+    "score": 100
+  },
+  {
+    "id": "FkFE84KpUl8",
+    "status": "sponsored",
+    "evidence": "Video is a promotional piece for 'Indofrench' mattress, explicitly comparing and criticizing competitors.",
+    "score": 95
+  },
+  {
+    "id": "mhy9iYRYNwA",
+    "status": "sponsored",
+    "evidence": "Description contains 'Coupon Code - GUIDE60' and a tracking link.",
+    "score": 100
+  },
+  {
+    "id": "wxBTQulAAho",
+    "status": "sponsored",
+    "evidence": "Description contains a tracking link with 'utm_code=AKHIL60'.",
+    "score": 100
+  },
+  {
+    "id": "mt_fymi0MiM",
+    "status": "affiliate",
+    "evidence": "Description explicitly states 'Below are my Affiliate Links, I get a small commission'.",
+    "score": 100
+  },
+  {
+    "id": "MP3Nyk0GZpo",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use this Coupon Code For Extra 15% Off : Code \"TECHTV60\"'.",
+    "score": 100
+  },
+  {
+    "id": "sBMsSydpzTU",
+    "status": "sponsored",
+    "evidence": "Description contains 'Coupon Code: TELUGU60'.",
+    "score": 100
+  },
+  {
+    "id": "wqV4JzCX6Ps",
+    "status": "sponsored",
+    "evidence": "Description contains 'Coupon Code - GUIDE55'.",
+    "score": 100
+  },
+  {
+    "id": "lQadE3JmWhE",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use Code: NAATU55 for an extra 15% off!'.",
+    "score": 100
+  },
+  {
+    "id": "i3UiKwRFzMo",
+    "status": "sponsored",
+    "evidence": "Description contains 'COUPON CODE : VISHWA55'.",
+    "score": 100
+  },
+  {
+    "id": "vfSVCH6CcI4",
+    "status": "sponsored",
+    "evidence": "Description contains 'extra 15% off with code CHAI60'.",
+    "score": 100
+  },
+  {
+    "id": "r2N3wSFcZv0",
+    "status": "sponsored",
+    "evidence": "Description contains custom link 'https://emmasleep.me/SIMPLE60'.",
+    "score": 100
+  },
+  {
+    "id": "BAUZ1mrM6ug",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode TEL60 to get additional 15% off.'",
+    "score": 100
+  },
+  {
+    "id": "WoTd_WDR7nY",
+    "status": "sponsored",
+    "evidence": "Description contains 'Coupon Code : EATFOOD55'.",
+    "score": 100
+  },
+  {
+    "id": "a1CfCTI-E2g",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode *KIRAN15* to get additional 15% off.'",
+    "score": 100
+  },
+  {
+    "id": "57Ylq-E1Bpo",
+    "status": "sponsored",
+    "evidence": "Description contains 'use my promocode TE55 to get additional 15% off.'",
+    "score": 100
+  },
+  {
+    "id": "aTQMXjPXtY0",
+    "status": "sponsored",
+    "evidence": "Description contains 'Extra 15% OFF with code VENKY55'.",
+    "score": 100
+  },
+  {
+    "id": "JpoKG26oeG8",
+    "status": "brand_content",
+    "evidence": "Description reads like a press release from the brand ('Emma spent the last two years...').",
+    "score": 90
+  },
+  {
+    "id": "WiIZEFaJNoU",
+    "status": "sponsored",
+    "evidence": "Description contains promotional ad copy for Emma Mattress.",
+    "score": 85
+  },
+  {
+    "id": "XFVZGUYVARA",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use BF50 coupon code for special discounts.'",
+    "score": 100
+  },
+  {
+    "id": "2C88RhtOKwA",
+    "status": "affiliate",
+    "evidence": "Description states 'Above links are amazon & flipkart affiliate links'.",
+    "score": 100
+  },
+  {
+    "id": "3fKSIdY9W28",
+    "status": "affiliate",
+    "evidence": "Description states 'Above links are amazon & flipkart affiliate links'.",
+    "score": 100
+  },
+  {
+    "id": "nkJqLlF6oes",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode AY60 to get additional 15% off.'",
+    "score": 100
+  },
+  {
+    "id": "LmzyMPBJKvk",
+    "status": "sponsored",
+    "evidence": "Description contains 'Code -TECH60'.",
+    "score": 100
+  },
+  {
+    "id": "M5ncTR5zAQg",
+    "status": "affiliate",
+    "evidence": "Description explicitly marks the buy link as '(affiliate link)'.",
+    "score": 100
+  },
+  {
+    "id": "g5IAlN6P4Zc",
+    "status": "brand_content",
+    "evidence": "Video description uses 'We' referring to the brand ('We are super proud to officially launch in India!').",
+    "score": 100
+  },
+  {
+    "id": "MzdVwNSOKLk",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use our Coupon Code - “VAS45”'.",
+    "score": 100
+  },
+  {
+    "id": "tQvnwsrlXQg",
+    "status": "sponsored",
+    "evidence": "Description contains 'coupon: SLEEPYS5'.",
+    "score": 100
+  },
+  {
+    "id": "BDKjYoWFfPA",
+    "status": "brand_content",
+    "evidence": "Video title includes 'Emma Germany' and description is official brand marketing copy.",
+    "score": 100
+  },
+  {
+    "id": "9U83skqQGsI",
+    "status": "brand_content",
+    "evidence": "Video title includes 'Emma Germany' and description is official brand marketing copy.",
+    "score": 100
+  },
+  {
+    "id": "LhVV3YrQr5Q",
+    "status": "brand_content",
+    "evidence": "Title is 'Emma Sleep India - Europe's Best Mattress', likely a brand account.",
+    "score": 95
+  },
+  {
+    "id": "uXgwlTKetek",
+    "status": "ad_archive",
+    "evidence": "Title identifies video as a 'Digital Ad'.",
+    "score": 100
+  },
+  {
+    "id": "gud1q-d6Ks0",
+    "status": "sponsored",
+    "evidence": "Description tags '@ph.emmasleep' and uses promotional language.",
+    "score": 80
+  },
+  {
+    "id": "Y_Ia9CM1h20",
+    "status": "sponsored",
+    "evidence": "Description tags '@emma.mattress_india' and lists brand benefits.",
+    "score": 80
+  },
+  {
+    "id": "dIeMQ6BAn7o",
+    "status": "ad_portfolio",
+    "evidence": "Description lists 'Brand: Muscle Mat' and production details, indicating it's a portfolio piece for an ad.",
+    "score": 100
+  },
+  {
+    "id": "8617YHuhi-o",
+    "status": "brand_content",
+    "evidence": "Video title includes 'Emma Germany' and description is official brand marketing copy.",
+    "score": 100
+  },
+  {
+    "id": "0FnaQRrNxzM",
+    "status": "sponsored",
+    "evidence": "Description contains 'extra 15% off with code MM50'.",
+    "score": 100
+  },
+  {
+    "id": "CTBzBTb1I4E",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode SRI55 to get additional 15% off.'",
+    "score": 100
+  },
+  {
+    "id": "GDvK8NXJB1s",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode DV15 to get additional 15% off.'",
+    "score": 100
+  },
+  {
+    "id": "kQmMD2HB8VQ",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use our Coupon Code - “ABA45”'.",
+    "score": 100
+  },
+  {
+    "id": "zz5tDet8uUo",
+    "status": "sponsored",
+    "evidence": "Description contains '5% Off Everything With Coupon LIFESTYLE5'.",
+    "score": 100
+  },
+  {
+    "id": "nDjKCMktM8w",
+    "status": "sponsored",
+    "evidence": "Title says 'Use my code to order'.",
+    "score": 100
+  },
+  {
+    "id": "jVmnmeTpnsI",
+    "status": "sponsored",
+    "evidence": "Title tags '@emma.mattress_india' and uses promotional language.",
+    "score": 80
+  },
+  {
+    "id": "wQk5iDYCIuo",
+    "status": "ad",
+    "evidence": "Title contains the website URL 'www.emma-sleep.in'.",
+    "score": 90
+  },
+  {
+    "id": "FWf_v1GgMmo",
+    "status": "coupon_spam",
+    "evidence": "Title and description are keyword stuffed with 'Coupon Code', 'Promo Codes', and links to coupon sites.",
+    "score": 100
+  },
+  {
+    "id": "OdL5JEnyLJ0",
+    "status": "sponsored",
+    "evidence": "Description contains 'extra 15% off with code MM50'.",
+    "score": 100
+  },
+  {
+    "id": "gmsRGzxQf3o",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode VV55 to get additional 15% off.'",
+    "score": 100
+  },
+  {
+    "id": "a3MzZH2_MEg",
+    "status": "sponsored",
+    "evidence": "Title says 'Use D50 coupon code get 15% extra Off'.",
+    "score": 100
+  },
+  {
+    "id": "d1pGZOWO6CQ",
+    "status": "affiliate",
+    "evidence": "Description contains 'Buy From Amazon' link.",
+    "score": 90
+  },
+  {
+    "id": "QvqXLIsLwZA",
+    "status": "sponsored",
+    "evidence": "Description contains 'code EATS3%'.",
+    "score": 100
+  },
+  {
+    "id": "H2KUR-AOVXE",
+    "status": "affiliate",
+    "evidence": "Description contains 'Link to buy' with tracking parameters.",
+    "score": 90
+  },
+  {
+    "id": "-yaSMvI5pgI",
+    "status": "sponsored",
+    "evidence": "Description contains 'using code: @-Nasmina'.",
+    "score": 100
+  },
+  {
+    "id": "Wl-l54ricfw",
+    "status": "affiliate_spam",
+    "evidence": "Description contains generic 'Best Deals on Amazon' links.",
+    "score": 95
+  },
+  {
+    "id": "UX2UIDeD8w4",
+    "status": "coupon_spam",
+    "evidence": "Title is 'HOW TO GET BEST EMMA MATTRESS DISCOUNT PROMO CODES'.",
+    "score": 100
+  },
+  {
+    "id": "rhYtc9k8nG8",
+    "status": "coupon_spam",
+    "evidence": "Title is 'Emma Mattress Coupon Code That Works'.",
+    "score": 100
+  },
+  {
+    "id": "CyrJuPHdtn0",
+    "status": "coupon_spam",
+    "evidence": "Title is 'HOW TO FIND EMMA MATTRESS DISCOUNT PROMO CODES'.",
+    "score": 100
+  },
+  {
+    "id": "1fBo8YXtQWM",
+    "status": "coupon_spam",
+    "evidence": "Title is 'Best Emma Mattress Discount Codes'.",
+    "score": 100
+  },
+  {
+    "id": "2vC5UpjsiTU",
+    "status": "coupon_spam",
+    "evidence": "Title is 'HOW TO GET BEST EMMA MATTRESS DISCOUNT PROMO CODES'.",
+    "score": 100
+  },
+  {
+    "id": "7ctMV0bonQc",
+    "status": "coupon_spam",
+    "evidence": "Title is 'Best Emma Mattress Discount Codes'.",
+    "score": 100
+  },
+  {
+    "id": "1GSZaQHO4as",
+    "status": "coupon_spam",
+    "evidence": "Title is 'Emma Mattress Discount Codes'.",
+    "score": 100
+  },
+  {
+    "id": "7IlUXccst2g",
+    "status": "sponsored",
+    "evidence": "Description contains 'utm_code=LAESENCIABF' in the link.",
+    "score": 100
+  },
+  {
+    "id": "nc4bpkaIyP0",
+    "status": "coupon_spam",
+    "evidence": "Title is 'Emma Sleep Coupon Code 50% OFF'.",
+    "score": 100
+  },
+  {
+    "id": "HAW6A3Ezx_c",
+    "status": "sponsored",
+    "evidence": "Description contains 'using code ASHREID at checkout'.",
+    "score": 100
+  },
+  {
+    "id": "wNUMJa5ia0o",
+    "status": "sponsored",
+    "evidence": "Description contains 'D I S C O U N T C O D E HEALTH40'.",
+    "score": 100
+  },
+  {
+    "id": "qMZgIZdTRe8",
+    "status": "coupon_spam",
+    "evidence": "Title is 'Emma Mattress Coupon Code That Works'.",
+    "score": 100
+  },
+  {
+    "id": "mIJkt-6xC0E",
+    "status": "sponsored",
+    "evidence": "Description contains 'use my code SULLIVAN09'.",
+    "score": 100
+  },
+  {
+    "id": "SjRvf8aqaKw",
+    "status": "sponsored",
+    "evidence": "Description contains 'using coupon code NERD'.",
+    "score": 100
+  },
+  {
+    "id": "tJkCEl3KFGg",
+    "status": "affiliate",
+    "evidence": "Description states 'Mattress Clarity maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "3WKIqe94GQU",
+    "status": "affiliate",
+    "evidence": "Description states 'Mattress Clarity maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "Xd7oXuHJqYI",
+    "status": "coupon_spam",
+    "evidence": "Title is 'Emma Sleep CA coupon code'.",
+    "score": 100
+  },
+  {
+    "id": "Zh4-rVhqwKU",
+    "status": "affiliate",
+    "evidence": "Description states 'Sleepopolis maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "y0qXAAI2G_s",
+    "status": "sponsored",
+    "evidence": "Description contains 'Get 60% off with code: CLARITY'.",
+    "score": 100
+  },
+  {
+    "id": "X2lUEUyiMWs",
+    "status": "sponsored",
+    "evidence": "Description contains 'used my DISCOUNT CODE \"YTGENESIS10\"'.",
+    "score": 100
+  },
+  {
+    "id": "F9ZkpA9q1Wk",
+    "status": "coupon_spam",
+    "evidence": "Title is 'HOW TO FIND EMMA MATTRESS DISCOUNT PROMO CODES'.",
+    "score": 100
+  },
+  {
+    "id": "sxSLd1IAuoo",
+    "status": "sponsored",
+    "evidence": "Description contains 'Save up to 65% with code: CLARITY'.",
+    "score": 100
+  },
+  {
+    "id": "-glQsj9rBos",
+    "status": "affiliate",
+    "evidence": "Description states 'Mattress Nerd maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "bxx7rhqfrIU",
+    "status": "sponsored",
+    "evidence": "Description contains 'get up to 55% OFF with code: CLARITY'.",
+    "score": 100
+  },
+  {
+    "id": "OhgB1KJ9l3E",
+    "status": "sponsored",
+    "evidence": "Description contains 'Coupon code: KUSUM5'.",
+    "score": 100
+  },
+  {
+    "id": "WSzsSr3LfOw",
+    "status": "sponsored",
+    "evidence": "Title contains 'Promo Code EAT15'.",
+    "score": 100
+  },
+  {
+    "id": "E1W5KyV_tH8",
+    "status": "sponsored",
+    "evidence": "Title contains 'code Emma Bishop'.",
+    "score": 100
+  },
+  {
+    "id": "pco7n1raHUM",
+    "status": "sponsored",
+    "evidence": "Title contains 'coupon code JUUJEE'.",
+    "score": 100
+  },
+  {
+    "id": "neClNnJrIWk",
+    "status": "sponsored",
+    "evidence": "Title contains 'Coupen code: Lash55'.",
+    "score": 100
+  },
+  {
+    "id": "9fl8Wrmb_UA",
+    "status": "ad",
+    "evidence": "Video is a promotional clip for 'ClicknBuyAustralia'.",
+    "score": 90
+  },
+  {
+    "id": "Zw187obw1Fc",
+    "status": "sponsored",
+    "evidence": "Title contains 'use my code EMMABISHOP'.",
+    "score": 100
+  },
+  {
+    "id": "HJCpS5eqgMg",
+    "status": "sponsored",
+    "evidence": "Title contains 'use code LAYA15'.",
+    "score": 100
+  },
+  {
+    "id": "hkbf6hQnum4",
+    "status": "sponsored",
+    "evidence": "Title contains 'Use promocode CB15'.",
+    "score": 100
+  },
+  {
+    "id": "tsICNNxcxQQ",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use Code: LAURENKATE'.",
+    "score": 100
+  },
+  {
+    "id": "asDx7RvxzWw",
+    "status": "sponsored",
+    "evidence": "Title contains 'Use promocode SKILL55'.",
+    "score": 100
+  },
+  {
+    "id": "2BjCtsqXA2Q",
+    "status": "sponsored",
+    "evidence": "Title contains 'Use my couponcode SALIH60'.",
+    "score": 100
+  },
+  {
+    "id": "m20K2wnMUKM",
+    "status": "sponsored",
+    "evidence": "Title contains 'MON50 Extra Discount Code'.",
+    "score": 100
+  },
+  {
+    "id": "Uogjovctnfs",
+    "status": "brand_content",
+    "evidence": "Video is from 'EMMAS' brand channel.",
+    "score": 100
+  },
+  {
+    "id": "hP6UIyAW20E",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use my code \"SUN45\"'.",
+    "score": 100
+  },
+  {
+    "id": "qwie345CDt0",
+    "status": "sponsored",
+    "evidence": "Description contains 'Coupon code : KK65'.",
+    "score": 100
+  },
+  {
+    "id": "B1Ps5vu6tgU",
+    "status": "affiliate",
+    "evidence": "Description contains Amazon affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "BQzgIbrRoUg",
+    "status": "affiliate",
+    "evidence": "Description contains 'ekaro.in' affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "wRVmQG5GxkQ",
+    "status": "affiliate",
+    "evidence": "Description contains 'We are also part of the Amazon Affiliate Program'.",
+    "score": 100
+  },
+  {
+    "id": "WFpUvGndzDw",
+    "status": "brand_content",
+    "evidence": "Video appears to be a product showcase from the brand.",
+    "score": 90
+  },
+  {
+    "id": "kS5HcI7zoO8",
+    "status": "affiliate",
+    "evidence": "Description contains Amazon affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "yPNTD-tLFQU",
+    "status": "affiliate",
+    "evidence": "Description contains Amazon affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "1_n3Xhe85ZA",
+    "status": "affiliate",
+    "evidence": "Description states 'we will earn a small commission'.",
+    "score": 100
+  },
+  {
+    "id": "deu_mKK6i5k",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use my promocode VISH60'.",
+    "score": 100
+  },
+  {
+    "id": "knVHnqcxp_U",
+    "status": "affiliate",
+    "evidence": "Description contains a tracking link.",
+    "score": 90
+  },
+  {
+    "id": "OGv_vuPPmPU",
+    "status": "affiliate",
+    "evidence": "Description contains a 'rebrand.ly' tracking link.",
+    "score": 90
+  },
+  {
+    "id": "U2tLM0Xt1og",
+    "status": "sponsored",
+    "evidence": "Title contains 'Use my coupon code PRAMOD15'.",
+    "score": 100
+  },
+  {
+    "id": "BqM8xfWN0UY",
+    "status": "affiliate",
+    "evidence": "Description states 'We maintain an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "5IvJu2K7Fqw",
+    "status": "affiliate",
+    "evidence": "Description states 'Sleepopolis maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "uPd0tr6lM1o",
+    "status": "sponsored",
+    "evidence": "Description contains 'don't forget my code, MIKHILASLEEP'.",
+    "score": 100
+  },
+  {
+    "id": "BKi28wTIeaI",
+    "status": "affiliate",
+    "evidence": "Description contains Amazon affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "w9GNbWf7EX8",
+    "status": "sponsored",
+    "evidence": "Description contains 'using my coupon code TAYT15'.",
+    "score": 100
+  },
+  {
+    "id": "vXYIEEKi6fs",
+    "status": "affiliate",
+    "evidence": "Description states 'we will earn a small commission'.",
+    "score": 100
+  },
+  {
+    "id": "1RL3rSJI-Jk",
+    "status": "affiliate",
+    "evidence": "Description states 'WE'RE ALSO PART OF THE AMAZON AFFILIATE PROGRAM'.",
+    "score": 100
+  },
+  {
+    "id": "fByaK5hFkE0",
+    "status": "brand_content",
+    "evidence": "Description uses 'Our sleep experts' referring to the brand.",
+    "score": 100
+  },
+  {
+    "id": "xTaV5W0MbGo",
+    "status": "ad",
+    "evidence": "Video is a segment from 'The Balancing Act', likely a paid integration.",
+    "score": 90
+  },
+  {
+    "id": "6exhSFsu48Q",
+    "status": "affiliate",
+    "evidence": "Description contains a 'bit.ly' link likely for tracking/affiliate.",
+    "score": 80
+  },
+  {
+    "id": "xv1v1IknVSw",
+    "status": "affiliate",
+    "evidence": "Description states 'As an Amazon Associate I earn'.",
+    "score": 100
+  },
+  {
+    "id": "BjxJwoU7u4w",
+    "status": "sponsored",
+    "evidence": "Title contains 'use code HH50'.",
+    "score": 100
+  },
+  {
+    "id": "zq-LDA2Ia_Q",
+    "status": "affiliate",
+    "evidence": "Description contains a 'bit.ly' buy link.",
+    "score": 80
+  },
+  {
+    "id": "Qg7Kke9Ox4w",
+    "status": "affiliate",
+    "evidence": "Description contains 'goto.now' affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "mQPxdUj9lmE",
+    "status": "sponsored",
+    "evidence": "Title contains 'Use my code SV40'.",
+    "score": 100
+  },
+  {
+    "id": "T8BGkyTDt9A",
+    "status": "affiliate",
+    "evidence": "Description contains Amazon affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "jzAHHwhcBv4",
+    "status": "affiliate",
+    "evidence": "Description contains 'CLAIM YOUR DISCOUNT HERE' link.",
+    "score": 90
+  },
+  {
+    "id": "f0Sv4NHSRBw",
+    "status": "sponsored",
+    "evidence": "Video features a celebrity endorsement (Ravichandran Ashwin) for the brand.",
+    "score": 100
+  },
+  {
+    "id": "Yjuh2BoaSSA",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use coupon code : Poli55'.",
+    "score": 100
+  },
+  {
+    "id": "xq8zY3runWc",
+    "status": "sponsored",
+    "evidence": "Description contains 'use my coupon code THENU60'.",
+    "score": 100
+  },
+  {
+    "id": "0_-M0r0NQAU",
+    "status": "self_promo",
+    "evidence": "Video promotes 'Mattress Own Manufacturer' with contact details.",
+    "score": 100
+  },
+  {
+    "id": "3Z66ML3FNlY",
+    "status": "brand_content",
+    "evidence": "Video appears to be official brand content.",
+    "score": 90
+  },
+  {
+    "id": "Af3u6BzmQNM",
+    "status": "affiliate",
+    "evidence": "Description states 'Mattress Clarity maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "qFHQGBqsJZo",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use our Coupon Code - “KK55”'.",
+    "score": 100
+  },
+  {
+    "id": "EZl3FSdEz9M",
+    "status": "sponsored",
+    "evidence": "Description contains 'Usa mi código \"HOMERO\"'.",
+    "score": 100
+  },
+  {
+    "id": "H-744l1G9AM",
+    "status": "sponsored",
+    "evidence": "Description contains 'CUPOM: ESCOLHA10'.",
+    "score": 100
+  },
+  {
+    "id": "mIfgw2KOYMM",
+    "status": "affiliate",
+    "evidence": "Description states 'Above links are amazon & flipkart affiliate links'.",
+    "score": 100
+  },
+  {
+    "id": "hTvKwB_JpqY",
+    "status": "sponsored",
+    "evidence": "Description contains 'use o cupom CUSTOBENEFICIO10'.",
+    "score": 100
+  },
+  {
+    "id": "Tl2Rds25Fyk",
+    "status": "affiliate",
+    "evidence": "Description links to a retailer 'landofbeds.co.uk'.",
+    "score": 80
+  },
+  {
+    "id": "KH1PDuFBZto",
+    "status": "sponsored",
+    "evidence": "Description contains 'use o cupom CUSTOBENEFICIO10'.",
+    "score": 100
+  },
+  {
+    "id": "bNXhBJqtqos",
+    "status": "sponsored",
+    "evidence": "Description contains 'USE O CUPOM 10% OFF: SONOSELETO'.",
+    "score": 100
+  },
+  {
+    "id": "iNpLf1pQGXQ",
+    "status": "sponsored",
+    "evidence": "Description contains 'USE O CUPOM: CUSTOBENEFICIO10'.",
+    "score": 100
+  },
+  {
+    "id": "FV5-piIz1FA",
+    "status": "affiliate",
+    "evidence": "Description contains an Amazon affiliate link.",
+    "score": 90
+  },
+  {
+    "id": "juvYV-XkvOk",
+    "status": "sponsored",
+    "evidence": "Description contains 'usando el código BEDLAB10'.",
+    "score": 100
+  },
+  {
+    "id": "n37WSNUsBTw",
+    "status": "affiliate",
+    "evidence": "Description states 'Los enlaces en la descripción son enlaces de afiliados'.",
+    "score": 100
+  },
+  {
+    "id": "OWF5kcRkRk0",
+    "status": "affiliate",
+    "evidence": "Description contains Amazon and Mercado Livre affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "cTryd6qgt-A",
+    "status": "brand_content",
+    "evidence": "Description uses 'Our highest selling' referring to the brand.",
+    "score": 100
+  },
+  {
+    "id": "MDz31l_RgY4",
+    "status": "affiliate",
+    "evidence": "Description contains a link with 'utm_campaign' parameters.",
+    "score": 80
+  },
+  {
+    "id": "-Tj54k9Qdeg",
+    "status": "brand_content",
+    "evidence": "Video title includes 'Emma Germany' and description is official brand marketing copy.",
+    "score": 100
+  },
+  {
+    "id": "sbMS-Z82jbU",
+    "status": "affiliate",
+    "evidence": "Description contains a 'bit.ly' buy link.",
+    "score": 80
+  },
+  {
+    "id": "nWu9D1InVr8",
+    "status": "sponsored",
+    "evidence": "Description contains 'extra 5% off with SLEEPYS5'.",
+    "score": 100
+  },
+  {
+    "id": "aFOMEDzRbfM",
+    "status": "affiliate",
+    "evidence": "Description states 'NapLab is supported by readers... we may earn a commission'.",
+    "score": 100
+  },
+  {
+    "id": "9D20wOrSw6Y",
+    "status": "affiliate",
+    "evidence": "Description states 'we might get a commission'.",
+    "score": 100
+  },
+  {
+    "id": "7vowsauiGW4",
+    "status": "affiliate",
+    "evidence": "Description states 'Purchasing through these links may earn us a commission'.",
+    "score": 100
+  },
+  {
+    "id": "FfS1Vi6nMI4",
+    "status": "sponsored",
+    "evidence": "Description contains 'extra 5% off with SLEEPYS5'.",
+    "score": 100
+  },
+  {
+    "id": "BqX_QCX_EWA",
+    "status": "affiliate",
+    "evidence": "Description states 'These links might earn us a commission'.",
+    "score": 100
+  },
+  {
+    "id": "4miACEACjl4",
+    "status": "affiliate",
+    "evidence": "Description states 'we may get a commission'.",
+    "score": 100
+  },
+  {
+    "id": "CInVdP-0djo",
+    "status": "affiliate",
+    "evidence": "Description states 'Buying through these links could result in us earning a commission'.",
+    "score": 100
+  },
+  {
+    "id": "8iy1QJISty0",
+    "status": "affiliate",
+    "evidence": "Description states 'Above links are amazon & flipkart affiliate links'.",
+    "score": 100
+  },
+  {
+    "id": "wMnMmw0g9DI",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use coupon code - CMT55'.",
+    "score": 100
+  },
+  {
+    "id": "hPMdKPd5xO8",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use the code TAMMIE5'.",
+    "score": 100
+  },
+  {
+    "id": "jT911dwTPC0",
+    "status": "affiliate",
+    "evidence": "Description states 'Mattress Clarity maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "ubST4s9TGjQ",
+    "status": "affiliate",
+    "evidence": "Description states 'As an Amazon Associate, I earn'.",
+    "score": 100
+  },
+  {
+    "id": "UPqHiOoE0Vg",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use the code LFYCIRER0PHR'.",
+    "score": 100
+  },
+  {
+    "id": "-4PxFrhDT9Q",
+    "status": "self_promo",
+    "evidence": "Description promotes 'our products' and lists contact email.",
+    "score": 100
+  },
+  {
+    "id": "tER35kwTI90",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode RAM60'.",
+    "score": 100
+  },
+  {
+    "id": "fubEge52LSQ",
+    "status": "self_promo",
+    "evidence": "Video promotes 'Blue Star Matress Manufacturing Company' with contact details.",
+    "score": 100
+  },
+  {
+    "id": "cs-mzwrIDYE",
+    "status": "sponsored",
+    "evidence": "Description states 'This Emma mattress was supplied to me free of charge'.",
+    "score": 90
+  },
+  {
+    "id": "uJAigvhCnq8",
+    "status": "affiliate",
+    "evidence": "Description marks links as '*affiliate links'.",
+    "score": 100
+  },
+  {
+    "id": "-ESr1fnAtrg",
+    "status": "affiliate",
+    "evidence": "Description states 'Sleepopolis maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "A9X6btM871Q",
+    "status": "affiliate",
+    "evidence": "Description states 'Mattress Nerd maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "dGFWovUBg0k",
+    "status": "affiliate",
+    "evidence": "Description states 'we may receive a referral fee'.",
+    "score": 100
+  },
+  {
+    "id": "IYk8cwdyOmM",
+    "status": "sponsored",
+    "evidence": "Title contains 'using code JAS65'.",
+    "score": 100
+  },
+  {
+    "id": "QUXupWxdpL0",
+    "status": "sponsored",
+    "evidence": "Description contains 'Get 55% OFF with code: Clarity'.",
+    "score": 100
+  },
+  {
+    "id": "ZJIMUgCDa2M",
+    "status": "sponsored",
+    "evidence": "Description contains 'using coupon code ADVISOR'.",
+    "score": 100
+  },
+  {
+    "id": "HGSopHhujqI",
+    "status": "sponsored",
+    "evidence": "Title contains 'Use my coupon code SHILPA55'.",
+    "score": 100
+  },
+  {
+    "id": "VUbuT1dlfaQ",
+    "status": "sponsored",
+    "evidence": "Description contains 'with my code: MICAH10'.",
+    "score": 100
+  },
+  {
+    "id": "-35QSHFO2z0",
+    "status": "brand_content",
+    "evidence": "Video title includes 'Emma Germany' and description is official brand marketing copy.",
+    "score": 100
+  },
+  {
+    "id": "6l5HQ5pxf9I",
+    "status": "sponsored",
+    "evidence": "Description contains 'Save 15% with MANJULA55'.",
+    "score": 100
+  },
+  {
+    "id": "Lmy9VcTWD9k",
+    "status": "sponsored",
+    "evidence": "Description contains 'extra 15% with SD50'.",
+    "score": 100
+  },
+  {
+    "id": "ielvU1Vad_c",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promo code -IRA55'.",
+    "score": 100
+  },
+  {
+    "id": "uq2C8us969M",
+    "status": "sponsored",
+    "evidence": "Description states 'My sponsor, BetterHelp'.",
+    "score": 100
+  },
+  {
+    "id": "XX7PdJIGiCw",
+    "status": "sponsored",
+    "evidence": "Description states 'Sponsored by Hostinger'.",
+    "score": 100
+  },
+  {
+    "id": "683pPsWMnUk",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode \"AV50\"'.",
+    "score": 100
+  },
+  {
+    "id": "wgZfpyJaIJs",
+    "status": "affiliate",
+    "evidence": "Description mentions using 'topcashback' and provides a referral link.",
+    "score": 90
+  },
+  {
+    "id": "Y4jkjiHYfeE",
+    "status": "sponsored",
+    "evidence": "Description contains 'extra 5% off with SLEEPYS5'.",
+    "score": 100
+  },
+  {
+    "id": "CFEDJJeQQRo",
+    "status": "affiliate",
+    "evidence": "Description contains 'swiy.io' affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "qenneeIbaRM",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use this code: FRP15232'.",
+    "score": 100
+  },
+  {
+    "id": "53Cz4mQfEx4",
+    "status": "affiliate",
+    "evidence": "Description states 'Mattress Nerd maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "5nTnUoWEMfQ",
+    "status": "sponsored",
+    "evidence": "Description contains 'utm_code=INDORI60'.",
+    "score": 100
+  },
+  {
+    "id": "JKnFT0H-T3I",
+    "status": "self_promo",
+    "evidence": "Video promotes 'Indofrench' and warns against 'Duplicate latex foam mattress'.",
+    "score": 100
+  },
+  {
+    "id": "_C9_7sW5wPw",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use my exclusive code VS15'.",
+    "score": 100
+  },
+  {
+    "id": "C51frzdmYl0",
+    "status": "affiliate",
+    "evidence": "Description states 'we added the affiliate links'.",
+    "score": 100
+  },
+  {
+    "id": "j_TDK4Jyki4",
+    "status": "affiliate",
+    "evidence": "Description contains Amazon affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "mqq4tHIaolo",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode -SAT55'.",
+    "score": 100
+  },
+  {
+    "id": "nj3QenGGAH0",
+    "status": "affiliate",
+    "evidence": "Description contains 'tag=shark00f' affiliate link.",
+    "score": 90
+  },
+  {
+    "id": "GkjW_6SBvKA",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode *PB15*'.",
+    "score": 100
+  },
+  {
+    "id": "qnKMrJ8VivQ",
+    "status": "affiliate",
+    "evidence": "Description contains 'bit.ly' links for discount codes.",
+    "score": 80
+  },
+  {
+    "id": "dpMDlQmBB9g",
+    "status": "affiliate",
+    "evidence": "Description contains 'cfjump' affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "dWLKHLISwJw",
+    "status": "sponsored",
+    "evidence": "Description contains 'using my code KIPCROSSING'.",
+    "score": 100
+  },
+  {
+    "id": "ReYytRkvy20",
+    "status": "sponsored",
+    "evidence": "Description contains 'extra 5% off with SLEEPYS5'.",
+    "score": 100
+  },
+  {
+    "id": "AOsa5CA-hXY",
+    "status": "affiliate",
+    "evidence": "Description states 'we will earn a small commission'.",
+    "score": 100
+  },
+  {
+    "id": "VJNOl2u3cwY",
+    "status": "affiliate",
+    "evidence": "Description states 'we will earn a small commission'.",
+    "score": 100
+  },
+  {
+    "id": "EOM6dJt7SCM",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use code \"SLEEPYS5\"'.",
+    "score": 100
+  },
+  {
+    "id": "_k1SaUCb74c",
+    "status": "affiliate",
+    "evidence": "Description states 'we will earn a small commission'.",
+    "score": 100
+  },
+  {
+    "id": "vUaYF6DIJLY",
+    "status": "affiliate",
+    "evidence": "Description states 'I’ll receive a small commission'.",
+    "score": 100
+  },
+  {
+    "id": "8TlPXsqWbWs",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use SLEEPYS5 for an extra 5% off'.",
+    "score": 100
+  },
+  {
+    "id": "QwouoUknSLg",
+    "status": "sponsored",
+    "evidence": "Description contains '60% OFF with code 'SLEEPYS5''.",
+    "score": 100
+  },
+  {
+    "id": "A3YAxvZ-zwY",
+    "status": "brand_content",
+    "evidence": "Video description uses 'Emma's newest mattress' and links to official site.",
+    "score": 95
+  },
+  {
+    "id": "189bmKkgqAA",
+    "status": "sponsored",
+    "evidence": "Description contains 'with my code: 'SARAHMAYAN''.",
+    "score": 100
+  },
+  {
+    "id": "PAhrA-LmatQ",
+    "status": "sponsored",
+    "evidence": "Description contains 'with my code \"JAZZROSE\"'.",
+    "score": 100
+  },
+  {
+    "id": "-JfjjcgxM_M",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use code \"SLEEPYS5\"'.",
+    "score": 100
+  },
+  {
+    "id": "3q1b0V8ihYc",
+    "status": "affiliate",
+    "evidence": "Description contains 'tag=cheapsearch' affiliate link.",
+    "score": 90
+  },
+  {
+    "id": "TRwd2B8w5L0",
+    "status": "affiliate",
+    "evidence": "Description states 'we will earn a small commission'.",
+    "score": 100
+  },
+  {
+    "id": "TYlm51oJzDw",
+    "status": "affiliate",
+    "evidence": "Description states 'Mattress Clarity maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "QjUbxs1uty4",
+    "status": "affiliate",
+    "evidence": "Description states 'Mattress Clarity maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "Ca74J1lywPs",
+    "status": "affiliate",
+    "evidence": "Description states 'I’ll receive a small commission'.",
+    "score": 100
+  },
+  {
+    "id": "d-n-0Dtj3QY",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use SLEEPYS5 for an extra 5% off'.",
+    "score": 100
+  },
+  {
+    "id": "Deiqh0YEzEI",
+    "status": "affiliate",
+    "evidence": "Description states 'Sleepopolis earns a commission'.",
+    "score": 100
+  },
+  {
+    "id": "DiMgwgQumU0",
+    "status": "self_promo",
+    "evidence": "Video promotes 'Sleep dot mattress' with contact details.",
+    "score": 100
+  },
+  {
+    "id": "qyg_U4GpgaM",
+    "status": "giveaway",
+    "evidence": "Video is a 'mattress giveaway' promotion.",
+    "score": 100
+  },
+  {
+    "id": "HJC2qB0CbWg",
+    "status": "affiliate",
+    "evidence": "Description states 'Mattress Clarity maintains an affiliate relationship'.",
+    "score": 100
+  },
+  {
+    "id": "576XOzLpeyQ",
+    "status": "affiliate",
+    "evidence": "Description states 'NapLab is supported by readers... we may earn a commission'.",
+    "score": 100
+  },
+  {
+    "id": "0BdNKvQ1xSk",
+    "status": "sponsored",
+    "evidence": "Description contains 'Extra 15% OFF with code MAYA55'.",
+    "score": 100
+  },
+  {
+    "id": "ahBWcoWeazw",
+    "status": "affiliate",
+    "evidence": "Description states 'we may receive a referral fee'.",
+    "score": 100
+  },
+  {
+    "id": "OElcjXIx-BA",
+    "status": "sponsored",
+    "evidence": "Description contains 'use our code SULLIVANBF'.",
+    "score": 100
+  },
+  {
+    "id": "0T6IA_UOWqs",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use SLEEPYS5 for an extra 5% off'.",
+    "score": 100
+  },
+  {
+    "id": "ccCyl4qaGyw",
+    "status": "brand_content",
+    "evidence": "Video description uses promotional language typical of brand content.",
+    "score": 90
+  },
+  {
+    "id": "LIVgEvPYX0I",
+    "status": "affiliate",
+    "evidence": "Description states 'we may receive a referral fee'.",
+    "score": 100
+  },
+  {
+    "id": "gPD48w5_EYw",
+    "status": "sponsored",
+    "evidence": "Description contains custom link 'https://emmasleep.me/SIMPLE60'.",
+    "score": 100
+  },
+  {
+    "id": "CJPIRKWSfxo",
+    "status": "affiliate",
+    "evidence": "Description contains 'affiliate links'.",
+    "score": 100
+  },
+  {
+    "id": "Mnl5OAmznwE",
+    "status": "sponsored",
+    "evidence": "Description contains 'Extra 15% OFF with code AW50'.",
+    "score": 100
+  },
+  {
+    "id": "Qdmt0Qpkepo",
+    "status": "affiliate",
+    "evidence": "Description states 'I’ll receive a small commission'.",
+    "score": 100
+  },
+  {
+    "id": "XQNQeK7tpnw",
+    "status": "affiliate",
+    "evidence": "Description contains 'tag=shark00f' affiliate link.",
+    "score": 90
+  },
+  {
+    "id": "_DPR-gqBgqg",
+    "status": "affiliate",
+    "evidence": "Description states 'we may receive a referral fee'.",
+    "score": 100
+  },
+  {
+    "id": "KPl_jDSuhGg",
+    "status": "affiliate",
+    "evidence": "Description states 'As an Amazon Associate, I earn'.",
+    "score": 100
+  },
+  {
+    "id": "z4lD9ouHE08",
+    "status": "affiliate",
+    "evidence": "Description contains 'tidd.ly' affiliate link.",
+    "score": 90
+  },
+  {
+    "id": "YF7N-QNp_d0",
+    "status": "affiliate",
+    "evidence": "Description states 'I use affiliate links'.",
+    "score": 100
+  },
+  {
+    "id": "ENyV9Zjwom8",
+    "status": "brand_content",
+    "evidence": "Video features 'D Gukesh x Emma Sleep', a brand partnership.",
+    "score": 100
+  },
+  {
+    "id": "PNYHKxMTIvw",
+    "status": "ad_archive",
+    "evidence": "Title is 'Emma Mattress Advert 2022'.",
+    "score": 100
+  },
+  {
+    "id": "LLhMDLEl89E",
+    "status": "ad_archive",
+    "evidence": "Title is 'Emma Mattress Advert 2022'.",
+    "score": 100
+  },
+  {
+    "id": "U9YSHQmSfCw",
+    "status": "brand_content",
+    "evidence": "Video appears to be a commercial.",
+    "score": 90
+  },
+  {
+    "id": "_0EjfupjciY",
+    "status": "ad_archive",
+    "evidence": "Title is 'EMMA Mattress Advert'.",
+    "score": 100
+  },
+  {
+    "id": "wzGalD5lD-4",
+    "status": "brand_content",
+    "evidence": "Video features 'Shruti Haasan Shares Her Secret', likely a celebrity endorsement.",
+    "score": 100
+  },
+  {
+    "id": "lzXCMeaT03o",
+    "status": "ad_archive",
+    "evidence": "Title is 'Emma Mattress Advert 2023'.",
+    "score": 100
+  },
+  {
+    "id": "P_CiWTzMKiA",
+    "status": "brand_content",
+    "evidence": "Video features 'Kalidas Jayaram | Upgrade to Emma', a celebrity endorsement.",
+    "score": 100
+  },
+  {
+    "id": "9Wd89t1eIXg",
+    "status": "brand_content",
+    "evidence": "Video features 'Kerala Blasters Football Club x Emma Sleep', a brand partnership.",
+    "score": 100
+  },
+  {
+    "id": "yLTnFf9OKBQ",
+    "status": "ad_archive",
+    "evidence": "Title is 'Emma Matress Advert 2021'.",
+    "score": 100
+  },
+  {
+    "id": "cZMVvNKyfg0",
+    "status": "ad_archive",
+    "evidence": "Title is 'Emma Matress Advert 2021 V2'.",
+    "score": 100
+  },
+  {
+    "id": "SkOGCZ9l3p8",
+    "status": "brand_content",
+    "evidence": "Video title includes 'Emma Germany' and description is official brand marketing copy.",
+    "score": 100
+  },
+  {
+    "id": "y6xmyETps6I",
+    "status": "ad_archive",
+    "evidence": "Title identifies video as a 'Digital Ad'.",
+    "score": 100
+  },
+  {
+    "id": "JpUx2jIRpcY",
+    "status": "ad_archive",
+    "evidence": "Title identifies video as a 'Digital Ad'.",
+    "score": 100
+  },
+  {
+    "id": "1mCs8LCyp4o",
+    "status": "ad_concept",
+    "evidence": "Title is 'Portuguese Emma Mattress Concept Commercial'.",
+    "score": 100
+  },
+  {
+    "id": "7UsugBQPvik",
+    "status": "ad_archive",
+    "evidence": "Title identifies video as a 'Digital Ad'.",
+    "score": 100
+  },
+  {
+    "id": "prhHVJl679U",
+    "status": "brand_content",
+    "evidence": "Video title 'Emma. Awaken Your Best.' and description indicate official brand content.",
+    "score": 100
+  },
+  {
+    "id": "tFPuuTDImoo",
+    "status": "brand_content",
+    "evidence": "Video is about 'Emma opens world's first flagship store', likely brand PR.",
+    "score": 100
+  },
+  {
+    "id": "U2hhh2TLztA",
+    "status": "ad_archive",
+    "evidence": "Description states 'Jayson Bernard as the \"Sleep Fairy\" in the Emma Sleep Mattress ads.'",
+    "score": 100
+  },
+  {
+    "id": "hzUTDW2XRMw",
+    "status": "ad_archive",
+    "evidence": "Title is 'Emma's Design Platform Bed Ads'.",
+    "score": 100
+  },
+  {
+    "id": "xzgDW4Dyk6s",
+    "status": "affiliate",
+    "evidence": "Description states 'As an Amazon Associate I earn'.",
+    "score": 100
+  },
+  {
+    "id": "jOmeHF7d2ow",
+    "status": "ad_archive",
+    "evidence": "Title is 'Emma Sleep Commercial'.",
+    "score": 100
+  },
+  {
+    "id": "VfE2wbggut0",
+    "status": "ad_archive",
+    "evidence": "Description lists 'Client: Emma' and agency details.",
+    "score": 100
+  },
+  {
+    "id": "j5fuxdxG9Mo",
+    "status": "ad_archive",
+    "evidence": "Title identifies video as a 'Digital Ad'.",
+    "score": 100
+  },
+  {
+    "id": "9G8onXA8CQM",
+    "status": "ad_archive",
+    "evidence": "Title identifies video as a 'Digital Ad'.",
+    "score": 100
+  },
+  {
+    "id": "weFbgh5zNxw",
+    "status": "ad_archive",
+    "evidence": "Title is 'EMMA - UKs best selling mattress Advert'.",
+    "score": 100
+  },
+  {
+    "id": "45HjidEJ_TQ",
+    "status": "brand_content",
+    "evidence": "Video description uses promotional language typical of brand content.",
+    "score": 90
+  },
+  {
+    "id": "-GJ68rMt2wA",
+    "status": "competitor_ad",
+    "evidence": "Video is an ad for Saatva, explicitly comparing against 'mattress in a box' companies like Emma.",
+    "score": 100
+  },
+  {
+    "id": "Ti4p3y0JC5c",
+    "status": "ad_archive",
+    "evidence": "Title identifies video as a 'Digital Ad'.",
+    "score": 100
+  },
+  {
+    "id": "bYtEcC2xdP8",
+    "status": "sponsored",
+    "evidence": "Description contains 'Ojeong X Emma Mattress' and 'Exclusive secret code: ojeong'.",
+    "score": 100
+  },
+  {
+    "id": "3qJAV3-utLM",
+    "status": "ad_archive",
+    "evidence": "Title identifies video as a 'Digital Ad'.",
+    "score": 100
+  },
+  {
+    "id": "9QthQHJqHis",
+    "status": "sponsored",
+    "evidence": "Description contains 'Use promocode *IRC60*'.",
+    "score": 100
+  },
+  {
+    "id": "aSY29yhWf3Q",
+    "status": "ad_archive",
+    "evidence": "Title identifies video as a 'Digital Ad'.",
+    "score": 100
+  }
+]

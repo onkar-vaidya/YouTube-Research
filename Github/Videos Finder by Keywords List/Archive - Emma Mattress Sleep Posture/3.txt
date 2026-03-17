@@ -1,0 +1,1712 @@
+[
+  {
+    "id": "KbzsXM9J99g",
+    "status": "sponsored",
+    "evidence": "Hashtag #emmamattress in title, promotional tone.",
+    "score": 70
+  },
+  {
+    "id": "sAoTvT6xtb4",
+    "status": "sponsored",
+    "evidence": "Title 'Emma Sleep x Gukesh' implies an official collaboration or partnership.",
+    "score": 95
+  },
+  {
+    "id": "I5XGzuTT8bM",
+    "status": "sponsored",
+    "evidence": "Official brand content from Emma Germany channel.",
+    "score": 100
+  },
+  {
+    "id": "msCBHAGVutw",
+    "status": "sponsored",
+    "evidence": "Tags brand handle @Emma and uses promotional hashtags.",
+    "score": 60
+  },
+  {
+    "id": "1pzVuXPSXy8",
+    "status": "sponsored",
+    "evidence": "Official brand content from Emma Germany channel.",
+    "score": 100
+  },
+  {
+    "id": "EsrYnFHLPdw",
+    "status": "sponsored",
+    "evidence": "Contains affiliate links and UTM tracking codes in description.",
+    "score": 85
+  },
+  {
+    "id": "9ckv2DSr1t4",
+    "status": "sponsored",
+    "evidence": "Commercial content from a furniture retailer promoting Emma products.",
+    "score": 90
+  },
+  {
+    "id": "J-iC12Z5oPY",
+    "status": "sponsored",
+    "evidence": "Description states 'NapLab is supported by readers... we may earn a commission' and includes affiliate links.",
+    "score": 95
+  },
+  {
+    "id": "IK8J30JmYds",
+    "status": "sponsored",
+    "evidence": "Video title and description read like a product listing/advertisement.",
+    "score": 80
+  },
+  {
+    "id": "IS6TgUrF7Jg",
+    "status": "sponsored",
+    "evidence": "Description contains detailed product specs and sales copy.",
+    "score": 75
+  },
+  {
+    "id": "jibdvlZYzDs",
+    "status": "sponsored",
+    "evidence": "Instructional video focused on the brand product, likely brand-supported or affiliate.",
+    "score": 60
+  },
+  {
+    "id": "ZCJx2ZQfwTI",
+    "status": "sponsored",
+    "evidence": "Contains discount code 'SLEEPYS5' and affiliate links.",
+    "score": 95
+  },
+  {
+    "id": "OpGCzazIvWk",
+    "status": "sponsored",
+    "evidence": "Unboxing video focusing on specific brand product.",
+    "score": 50
+  },
+  {
+    "id": "LZCseimt3uA",
+    "status": "sponsored",
+    "evidence": "Title 'Upgraded my comfort with Emma Sleep PH' sounds promotional.",
+    "score": 65
+  },
+  {
+    "id": "4hu1y_BxWKg",
+    "status": "sponsored",
+    "evidence": "Description reads like official ad copy listing features and warranty.",
+    "score": 80
+  },
+  {
+    "id": "aDO2a1ySWpc",
+    "status": "sponsored",
+    "evidence": "Includes discount codes 'MONSOON' and 'MOM55'.",
+    "score": 95
+  },
+  {
+    "id": "KRY0Pk153KY",
+    "status": "sponsored",
+    "evidence": "Explicitly states 'Affiliate Link, Thank You' in description.",
+    "score": 95
+  },
+  {
+    "id": "wO7cCocgGfM",
+    "status": "sponsored",
+    "evidence": "Contains Shopee affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "8tqIyACwIQE",
+    "status": "sponsored",
+    "evidence": "Description states 'kindly gifted the opportunity' and '*video contains a gifted item*'.",
+    "score": 100
+  },
+  {
+    "id": "SgzvLnLfmPQ",
+    "status": "sponsored",
+    "evidence": "Mentions a referral scheme for a £50 voucher.",
+    "score": 90
+  },
+  {
+    "id": "Ko6uoIlWZ8Y",
+    "status": "sponsored",
+    "evidence": "Official brand content promoting Emma in India.",
+    "score": 100
+  },
+  {
+    "id": "USXRYvXRD1g",
+    "status": "sponsored",
+    "evidence": "Promotes 'Shop Emma Sleep' link and mentions specific store locations.",
+    "score": 85
+  },
+  {
+    "id": "mD4Be2aI1OI",
+    "status": "sponsored",
+    "evidence": "Disclaimer states 'companies pay me a small referral fee' and products were given.",
+    "score": 95
+  },
+  {
+    "id": "4DSeGYVz-iA",
+    "status": "sponsored",
+    "evidence": "Explicitly states 'This video was sponsored by Emma Mattresses' and includes affiliate links.",
+    "score": 100
+  },
+  {
+    "id": "f5SnBSQzA7s",
+    "status": "sponsored",
+    "evidence": "Influencer unboxing with business enquiry email listed.",
+    "score": 70
+  },
+  {
+    "id": "Nf0nAxpSgpU",
+    "status": "sponsored",
+    "evidence": "Content style matches official brand educational material.",
+    "score": 80
+  },
+  {
+    "id": "i2NAh9xabkk",
+    "status": "sponsored",
+    "evidence": "Marked as '*AD' and includes discount code 'TASHAGLAYSHERWS'.",
+    "score": 100
+  },
+  {
+    "id": "kRjfwRrk93I",
+    "status": "sponsored",
+    "evidence": "Disclaimer states 'As an Amazon Associate, I earn from qualifying purchases'.",
+    "score": 90
+  },
+  {
+    "id": "21tyshEkotU",
+    "status": "sponsored",
+    "evidence": "Disclaimer states 'As an Amazon Associate, I earn from qualifying purchases'.",
+    "score": 90
+  },
+  {
+    "id": "vrFCw5D54bM",
+    "status": "sponsored",
+    "evidence": "Official brand video 'How to Unbox The Emma Mattress - US'.",
+    "score": 100
+  },
+  {
+    "id": "lrcyaUYaSI8",
+    "status": "sponsored",
+    "evidence": "Promotional video for 'Emma Sleep Clearance Sale'.",
+    "score": 90
+  },
+  {
+    "id": "Gk_kG839L6U",
+    "status": "sponsored",
+    "evidence": "Promotes 'CLAIM YOUR DISCOUNT HERE' link.",
+    "score": 90
+  },
+  {
+    "id": "bF_U85GWzdc",
+    "status": "sponsored",
+    "evidence": "Includes hashtag #ad.",
+    "score": 100
+  },
+  {
+    "id": "iV1yXzSJ7o8",
+    "status": "sponsored",
+    "evidence": "Short promotional video highlighting the brand.",
+    "score": 60
+  },
+  {
+    "id": "yWrMt7O6Vac",
+    "status": "sponsored",
+    "evidence": "Contains multiple coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "N5_CNiXThXo",
+    "status": "sponsored",
+    "evidence": "Commercial video for 'POORVIKA BED HOUSE' with contact numbers.",
+    "score": 95
+  },
+  {
+    "id": "BMhqERk3wuI",
+    "status": "sponsored",
+    "evidence": "Review video with direct product links.",
+    "score": 70
+  },
+  {
+    "id": "kGIr6zyuO9I",
+    "status": "sponsored",
+    "evidence": "Includes coupon code 'CONNECT55' and buy link.",
+    "score": 95
+  },
+  {
+    "id": "DfUqvTSPrp0",
+    "status": "sponsored",
+    "evidence": "Manufacturer promotional video with contact number.",
+    "score": 90
+  },
+  {
+    "id": "fiz6BXUnaic",
+    "status": "sponsored",
+    "evidence": "Review with Amazon affiliate product link.",
+    "score": 85
+  },
+  {
+    "id": "-RMlLK7_cMk",
+    "status": "sponsored",
+    "evidence": "Description reads like marketing copy.",
+    "score": 75
+  },
+  {
+    "id": "iqnlXIPqfMw",
+    "status": "sponsored",
+    "evidence": "Positive review stating 'Worth Buying', likely user or micro-influencer.",
+    "score": 60
+  },
+  {
+    "id": "zQK8sDmnirI",
+    "status": "sponsored",
+    "evidence": "Vlog style unboxing, potentially gifted or affiliate.",
+    "score": 50
+  },
+  {
+    "id": "HBLKtaloGf8",
+    "status": "sponsored",
+    "evidence": "Short review video, potentially promotional.",
+    "score": 50
+  },
+  {
+    "id": "GY5qbVC_Dww",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'AM65' for extra 15% off.",
+    "score": 95
+  },
+  {
+    "id": "Bx9dws0krRo",
+    "status": "sponsored",
+    "evidence": "Official brand video explaining technology.",
+    "score": 100
+  },
+  {
+    "id": "blX_jENqJqE",
+    "status": "sponsored",
+    "evidence": "Contains affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "40SXPmETz5s",
+    "status": "sponsored",
+    "evidence": "Influencer style video promoting 'Sale' and 'Best sleep'.",
+    "score": 70
+  },
+  {
+    "id": "R3TVb1E57M4",
+    "status": "sponsored",
+    "evidence": "Review from a review site, likely affiliate based.",
+    "score": 80
+  },
+  {
+    "id": "ye2Ip8k2Jow",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "gcZF-Yk-Y_k",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "4HcgYOeJ_G8",
+    "status": "sponsored",
+    "evidence": "Promotional tone 'Upgrade your sleep'.",
+    "score": 60
+  },
+  {
+    "id": "MruV7wGrEhw",
+    "status": "sponsored",
+    "evidence": "Commercial video with phone number for sales.",
+    "score": 90
+  },
+  {
+    "id": "Xc0mfgJneBI",
+    "status": "sponsored",
+    "evidence": "Prompts to 'click the link below', likely affiliate.",
+    "score": 80
+  },
+  {
+    "id": "UXxHWo2JfDo",
+    "status": "sponsored",
+    "evidence": "Reviewer/Influencer content with contact info.",
+    "score": 75
+  },
+  {
+    "id": "wvawCoRCk2o",
+    "status": "sponsored",
+    "evidence": "Unboxing video, potentially gifted.",
+    "score": 50
+  },
+  {
+    "id": "qkosUwsZLWc",
+    "status": "sponsored",
+    "evidence": "Retailer 'Land of Beds' promoting products.",
+    "score": 90
+  },
+  {
+    "id": "_JZzA0fl-ik",
+    "status": "sponsored",
+    "evidence": "Includes discount code '5JOSH'.",
+    "score": 95
+  },
+  {
+    "id": "blgflFw80gY",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "uPHVJkuGISY",
+    "status": "sponsored",
+    "evidence": "Review video promoting specific features.",
+    "score": 70
+  },
+  {
+    "id": "gAj5tczSG5o",
+    "status": "sponsored",
+    "evidence": "Title uses ad-like language 'Europe number one selling mattress'.",
+    "score": 65
+  },
+  {
+    "id": "FJIr9cTW74w",
+    "status": "sponsored",
+    "evidence": "Includes promocode 'TEJAS60'.",
+    "score": 95
+  },
+  {
+    "id": "qJO4aUm_2Lw",
+    "status": "sponsored",
+    "evidence": "Mentions 'thanks @ph.emmasleep', implies gifted/sponsored.",
+    "score": 90
+  },
+  {
+    "id": "FUj3BYu2mpY",
+    "status": "sponsored",
+    "evidence": "Comparison review with affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "JonxRKJhiEM",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'SLEEPYS5'.",
+    "score": 95
+  },
+  {
+    "id": "hGyEmFYBYyk",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'SLEEPYS5'.",
+    "score": 95
+  },
+  {
+    "id": "qVojnWS1gb4",
+    "status": "sponsored",
+    "evidence": "Title 'Joyce Ching x Emma Bed' implies collaboration.",
+    "score": 90
+  },
+  {
+    "id": "_KjGhihmxSI",
+    "status": "sponsored",
+    "evidence": "Disclaimer mentions referral fees.",
+    "score": 90
+  },
+  {
+    "id": "7eusuluLLgo",
+    "status": "sponsored",
+    "evidence": "Includes promocode 'MM55'.",
+    "score": 95
+  },
+  {
+    "id": "SjDG8lSr1wg",
+    "status": "sponsored",
+    "evidence": "Includes Coupon Code 'ASIA55'.",
+    "score": 95
+  },
+  {
+    "id": "_O77YcK50R0",
+    "status": "sponsored",
+    "evidence": "Review video, likely affiliate.",
+    "score": 70
+  },
+  {
+    "id": "o9qyz7k5OM0",
+    "status": "sponsored",
+    "evidence": "Includes Coupon Code 'FC60'.",
+    "score": 95
+  },
+  {
+    "id": "rsjQXhaWgQk",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "Mn_hA6yR3O8",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "u5enCxbeJJ8",
+    "status": "sponsored",
+    "evidence": "Contains Amazon affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "vmrc9B0p81A",
+    "status": "sponsored",
+    "evidence": "Contains Amazon affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "LticDiPqEHk",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "loH8r594N3g",
+    "status": "sponsored",
+    "evidence": "Commercial video for 'ORTHO BLISS MATTRESS' with phone numbers.",
+    "score": 95
+  },
+  {
+    "id": "96G-GL119DU",
+    "status": "sponsored",
+    "evidence": "Review video, potentially affiliate.",
+    "score": 60
+  },
+  {
+    "id": "RnFQm2NH4ws",
+    "status": "sponsored",
+    "evidence": "Includes Coupon Code 'GT55'.",
+    "score": 95
+  },
+  {
+    "id": "v1US1nEbySs",
+    "status": "sponsored",
+    "evidence": "Review video, likely affiliate.",
+    "score": 70
+  },
+  {
+    "id": "vt6WTxWiwZk",
+    "status": "sponsored",
+    "evidence": "Ad copy in title/description.",
+    "score": 80
+  },
+  {
+    "id": "qeAFM1IueME",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "_5ncOfqXDc8",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "CP0vDORfJik",
+    "status": "sponsored",
+    "evidence": "Official product video.",
+    "score": 90
+  },
+  {
+    "id": "AEN00qKpFGA",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "pl93grUSMnQ",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "rV3fxuNCsGE",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "ZiJP6rrH_wo",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "XipFHZa4ANI",
+    "status": "sponsored",
+    "evidence": "Tags brand accounts, likely influencer/gifted.",
+    "score": 60
+  },
+  {
+    "id": "mBiHoOB3wAo",
+    "status": "sponsored",
+    "evidence": "Mentions 'Emma mattress discount codes' and links to review site.",
+    "score": 90
+  },
+  {
+    "id": "7Ka8yDbtF2A",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'HAPPYLOVE10'.",
+    "score": 95
+  },
+  {
+    "id": "T8USmqxefZI",
+    "status": "sponsored",
+    "evidence": "Links to review article.",
+    "score": 70
+  },
+  {
+    "id": "BWMfVCcoaDY",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'DAREOL10'.",
+    "score": 95
+  },
+  {
+    "id": "hM4fviubnwQ",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "briWT6riaTE",
+    "status": "sponsored",
+    "evidence": "Review video, likely affiliate.",
+    "score": 70
+  },
+  {
+    "id": "BQPRm6rULOM",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "7bb-NFkYLq0",
+    "status": "sponsored",
+    "evidence": "Includes promocode 'SUN15'.",
+    "score": 95
+  },
+  {
+    "id": "7lNYbl0DaDY",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'RAJ40'.",
+    "score": 95
+  },
+  {
+    "id": "8qxBp_BZ7OE",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "h6yoPzYB5AU",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "iFr4FF74930",
+    "status": "sponsored",
+    "evidence": "Review video.",
+    "score": 60
+  },
+  {
+    "id": "MPgB2dAMXeo",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'LFYCIRER0PHR'.",
+    "score": 95
+  },
+  {
+    "id": "EQUBPAd3_Rs",
+    "status": "sponsored",
+    "evidence": "Includes affiliate link.",
+    "score": 85
+  },
+  {
+    "id": "oBn5xO-b2ug",
+    "status": "sponsored",
+    "evidence": "Includes direct buy link.",
+    "score": 70
+  },
+  {
+    "id": "bqsYSBGV5aQ",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "jSrhHnZBoiE",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "VIPsUT5abd8",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "XDnb8bXnI-c",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "UYo1ni385E8",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "a7KCvaBqzQU",
+    "status": "sponsored",
+    "evidence": "Includes promocode 'TEJA60'.",
+    "score": 95
+  },
+  {
+    "id": "bwEGDMy1QlE",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "n3PG8mT6bLU",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "4C1MN41tvfY",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "Y98X7-Mkr38",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "A58GhcUaAK4",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'KOL55'.",
+    "score": 95
+  },
+  {
+    "id": "uMQrxhOq-3Y",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'YTKRISTINE10'.",
+    "score": 95
+  },
+  {
+    "id": "zE1kAttuQDE",
+    "status": "sponsored",
+    "evidence": "Influencer video with business contact info.",
+    "score": 70
+  },
+  {
+    "id": "MiTQb04kXac",
+    "status": "sponsored",
+    "evidence": "Influencer video with business contact info.",
+    "score": 70
+  },
+  {
+    "id": "MI038WIPjDo",
+    "status": "sponsored",
+    "evidence": "DIY assembly video, potentially gifted.",
+    "score": 50
+  },
+  {
+    "id": "V00MNgQgX4E",
+    "status": "sponsored",
+    "evidence": "Commercial video with shop contact.",
+    "score": 90
+  },
+  {
+    "id": "05bzR7uG-mU",
+    "status": "sponsored",
+    "evidence": "Review with affiliate disclosure.",
+    "score": 90
+  },
+  {
+    "id": "3fTSh9Lt1tE",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "iTZ5lddwGOY",
+    "status": "sponsored",
+    "evidence": "Ad copy in description.",
+    "score": 80
+  },
+  {
+    "id": "UffgqSjqAqg",
+    "status": "sponsored",
+    "evidence": "Includes affiliate link.",
+    "score": 85
+  },
+  {
+    "id": "tewjP2U4K1w",
+    "status": "sponsored",
+    "evidence": "Commercial video with shop contact.",
+    "score": 90
+  },
+  {
+    "id": "hPnAVAf-pt8",
+    "status": "sponsored",
+    "evidence": "Short promotional video.",
+    "score": 60
+  },
+  {
+    "id": "PXwQ21VA8-E",
+    "status": "sponsored",
+    "evidence": "Short promotional video.",
+    "score": 60
+  },
+  {
+    "id": "I8p1vPEZ-mo",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "RPVpXmn2TD0",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "_PzeKsKe3yo",
+    "status": "sponsored",
+    "evidence": "Includes coupon code 'VOVA'.",
+    "score": 95
+  },
+  {
+    "id": "ODu_ph2K0JM",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "qAVprC6_Ds4",
+    "status": "sponsored",
+    "evidence": "Video about getting discount codes, includes affiliate links.",
+    "score": 90
+  },
+  {
+    "id": "l1hgqNjrcqE",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "HaN2XeclkSg",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "svqrKOFppYs",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "S2IWAqW7oMo",
+    "status": "sponsored",
+    "evidence": "Includes coupon code 'HOMET60'.",
+    "score": 95
+  },
+  {
+    "id": "zhhdzTTIfCQ",
+    "status": "sponsored",
+    "evidence": "Includes coupon code 'BETZY60'.",
+    "score": 95
+  },
+  {
+    "id": "mW7lPPIsOcs",
+    "status": "sponsored",
+    "evidence": "Sponsored by MyProtein.",
+    "score": 100
+  },
+  {
+    "id": "LaFGWuN7Olo",
+    "status": "sponsored",
+    "evidence": "Disclaimer mentions referral fees.",
+    "score": 90
+  },
+  {
+    "id": "dbq5Wi6IaqY",
+    "status": "sponsored",
+    "evidence": "Includes affiliate link.",
+    "score": 85
+  },
+  {
+    "id": "BbEPSZ9Yehg",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "BcddvZPaDTw",
+    "status": "sponsored",
+    "evidence": "Influencer unboxing with contact info.",
+    "score": 70
+  },
+  {
+    "id": "-lRZFvWzYvI",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "DOp62uxtbp4",
+    "status": "sponsored",
+    "evidence": "Marked as 'AD' and includes discount code 'WARRIORSLEEP'.",
+    "score": 100
+  },
+  {
+    "id": "mnn_gXeDMdk",
+    "status": "sponsored",
+    "evidence": "Archive of a TV advertisement.",
+    "score": 100
+  },
+  {
+    "id": "xyIfOpTMeE8",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "IybLFgObZxs",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "J21md68RqL8",
+    "status": "sponsored",
+    "evidence": "Archive of a TV advertisement.",
+    "score": 100
+  },
+  {
+    "id": "9LGqTVswei4",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "zAxKv3GJsFU",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "jgC7CT9RU5w",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "CpgtuwAd4ks",
+    "status": "sponsored",
+    "evidence": "Archive of a TV advertisement.",
+    "score": 100
+  },
+  {
+    "id": "b5nbDjRMDPo",
+    "status": "sponsored",
+    "evidence": "Mentions sponsorship.",
+    "score": 100
+  },
+  {
+    "id": "yeOS6Nt_SxY",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "D-t-39J8UF0",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "RluBTtTsdXQ",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "4WeJGMeqwcw",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "lsuSiAoErcE",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "Z-OtPXSKC8Q",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "1UznSzaSrU0",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "1LJQ48zTRx4",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "8ZGahe4JMeo",
+    "status": "sponsored",
+    "evidence": "Ad agency portfolio video.",
+    "score": 100
+  },
+  {
+    "id": "U-Lt8iAXd8k",
+    "status": "sponsored",
+    "evidence": "Commercial video for furniture store.",
+    "score": 90
+  },
+  {
+    "id": "1OXz-MolAKs",
+    "status": "sponsored",
+    "evidence": "Promotional tone 'Dora APPROVED'.",
+    "score": 60
+  },
+  {
+    "id": "TSbUUt5aITo",
+    "status": "sponsored",
+    "evidence": "Marked as '#ad' and includes coupon code 'CEG55'.",
+    "score": 100
+  },
+  {
+    "id": "brL7x1UNSKs",
+    "status": "sponsored",
+    "evidence": "Influencer video promoting 'Best selling Mattress'.",
+    "score": 70
+  },
+  {
+    "id": "bAEz0QJyl4Y",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "yrUqqKaXkrc",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "AL7eQtT4YPk",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "FrBCm2EiE3Q",
+    "status": "sponsored",
+    "evidence": "Influencer tagging brand account.",
+    "score": 70
+  },
+  {
+    "id": "NzqnrbkIIyc",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "DnPL7CQHEtk",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller link.",
+    "score": 90
+  },
+  {
+    "id": "9SRT4pQ6kzs",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller link.",
+    "score": 90
+  },
+  {
+    "id": "07aJp8uEN7g",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "_DUhBxp9SG8",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "mVt7i8OHY8w",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'ELANHELO'.",
+    "score": 95
+  },
+  {
+    "id": "bdYTwe5DFig",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "7iTTfydQ9Ps",
+    "status": "sponsored",
+    "evidence": "Review site video.",
+    "score": 60
+  },
+  {
+    "id": "OoigONwYp6w",
+    "status": "sponsored",
+    "evidence": "Commercial video from 'Godiva's Secret Wigs'.",
+    "score": 100
+  },
+  {
+    "id": "fre4Abdde0Y",
+    "status": "sponsored",
+    "evidence": "Review site video.",
+    "score": 60
+  },
+  {
+    "id": "2RnojYmBBQE",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "784WxCS2wt4",
+    "status": "sponsored",
+    "evidence": "Review site video.",
+    "score": 60
+  },
+  {
+    "id": "KRABgzGZI4k",
+    "status": "sponsored",
+    "evidence": "Archive of a TV advertisement.",
+    "score": 100
+  },
+  {
+    "id": "UaCXE6WSxBg",
+    "status": "sponsored",
+    "evidence": "News/Ad style video about deals.",
+    "score": 70
+  },
+  {
+    "id": "nMtB0GjJ0SI",
+    "status": "sponsored",
+    "evidence": "Review video.",
+    "score": 60
+  },
+  {
+    "id": "RHRIWx3I3Ag",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "DqPhSGzYPWg",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "L9g0LIe95-E",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "T3j-in8tvPw",
+    "status": "sponsored",
+    "evidence": "Review site video.",
+    "score": 60
+  },
+  {
+    "id": "7eu4gn3ZVy4",
+    "status": "sponsored",
+    "evidence": "Marked as 'AD' and includes discount code 'AMYBETHBF'.",
+    "score": 100
+  },
+  {
+    "id": "Upe7KjOreMQ",
+    "status": "sponsored",
+    "evidence": "Commercial video from retailer 'Sleepfast'.",
+    "score": 90
+  },
+  {
+    "id": "6IRRt9K4K9U",
+    "status": "sponsored",
+    "evidence": "Sponsored by ProtectaPet.",
+    "score": 100
+  },
+  {
+    "id": "u0GjSoqN0Gg",
+    "status": "sponsored",
+    "evidence": "Review site video.",
+    "score": 60
+  },
+  {
+    "id": "JJaHe_XCLio",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "jgzTFh2OYd0",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "NSji498ekCM",
+    "status": "sponsored",
+    "evidence": "Commercial video for 'Emma Glow'.",
+    "score": 90
+  },
+  {
+    "id": "lm0kequcTJQ",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller link.",
+    "score": 90
+  },
+  {
+    "id": "vMSh_ZzNvB0",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller phone number.",
+    "score": 90
+  },
+  {
+    "id": "xodxhaD9VYc",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller phone number.",
+    "score": 90
+  },
+  {
+    "id": "hkKaSYNl944",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller phone number.",
+    "score": 90
+  },
+  {
+    "id": "LgSmwkMr-aw",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "vo_RknVB31k",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller contact.",
+    "score": 90
+  },
+  {
+    "id": "n2lp_8pWsV0",
+    "status": "sponsored",
+    "evidence": "Review video.",
+    "score": 60
+  },
+  {
+    "id": "JTYJCAe2PEs",
+    "status": "sponsored",
+    "evidence": "Commercial video with price.",
+    "score": 90
+  },
+  {
+    "id": "HaF33oVmdM4",
+    "status": "sponsored",
+    "evidence": "Promotional tone '100 Days free trail'.",
+    "score": 60
+  },
+  {
+    "id": "GN0I0veKxs4",
+    "status": "sponsored",
+    "evidence": "Mentions 'DM for extra 15%off'.",
+    "score": 90
+  },
+  {
+    "id": "YPBJnnirN3E",
+    "status": "sponsored",
+    "evidence": "Promotional tone 'Europe's best selling'.",
+    "score": 60
+  },
+  {
+    "id": "06SHQEIlmpE",
+    "status": "sponsored",
+    "evidence": "Includes promocode 'TECH65'.",
+    "score": 95
+  },
+  {
+    "id": "5KBuPrwx6i0",
+    "status": "sponsored",
+    "evidence": "Includes promocode 'M15'.",
+    "score": 95
+  },
+  {
+    "id": "BB5q4s03aIw",
+    "status": "sponsored",
+    "evidence": "Includes affiliate link.",
+    "score": 85
+  },
+  {
+    "id": "UMMmqld-qOI",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "vubVthfrVXk",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "Zsndzl7FpIU",
+    "status": "sponsored",
+    "evidence": "Official/Ad style video.",
+    "score": 90
+  },
+  {
+    "id": "HI4TH5GUsdo",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "OH4cZ41q2OY",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "lul4xLcJaUQ",
+    "status": "sponsored",
+    "evidence": "MiniVlog featuring product, likely gifted/influencer.",
+    "score": 60
+  },
+  {
+    "id": "JtbAFRqIeAA",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "Cp9VrsFCfvo",
+    "status": "sponsored",
+    "evidence": "Influencer video with business contact info.",
+    "score": 70
+  },
+  {
+    "id": "Qg8epYas9Nc",
+    "status": "sponsored",
+    "evidence": "Commercial video from retailer 'HomeChoice'.",
+    "score": 90
+  },
+  {
+    "id": "rWfl7w_2uao",
+    "status": "sponsored",
+    "evidence": "States 'kindly gifted to me'.",
+    "score": 100
+  },
+  {
+    "id": "jevaUEH9Qvo",
+    "status": "sponsored",
+    "evidence": "Includes coupon code 'AN40'.",
+    "score": 95
+  },
+  {
+    "id": "oUJtbXeRaLE",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'BEDLAB10'.",
+    "score": 95
+  },
+  {
+    "id": "17JYuomk7-Q",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "_rpIYZakVpg",
+    "status": "sponsored",
+    "evidence": "Review video.",
+    "score": 60
+  },
+  {
+    "id": "hyY7OWY-_Ko",
+    "status": "sponsored",
+    "evidence": "Promotional video.",
+    "score": 60
+  },
+  {
+    "id": "nELVMoe6xiU",
+    "status": "sponsored",
+    "evidence": "Influencer video with business contact info.",
+    "score": 60
+  },
+  {
+    "id": "LBM392wKrfw",
+    "status": "sponsored",
+    "evidence": "Includes promocode 'DA55'.",
+    "score": 95
+  },
+  {
+    "id": "-zrMeykkaok",
+    "status": "sponsored",
+    "evidence": "Ad copy in description.",
+    "score": 80
+  },
+  {
+    "id": "bw9FFl4T-B4",
+    "status": "sponsored",
+    "evidence": "Giveaway video.",
+    "score": 80
+  },
+  {
+    "id": "PJL1FCgc97o",
+    "status": "sponsored",
+    "evidence": "Influencer video.",
+    "score": 50
+  },
+  {
+    "id": "vbOoNmkQ2eE",
+    "status": "sponsored",
+    "evidence": "Review video.",
+    "score": 60
+  },
+  {
+    "id": "eB5WWvCDGFY",
+    "status": "sponsored",
+    "evidence": "Includes affiliate link.",
+    "score": 85
+  },
+  {
+    "id": "tqttrQnb_Dc",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "z2j6rUmDCOQ",
+    "status": "sponsored",
+    "evidence": "Commercial video from furniture store.",
+    "score": 90
+  },
+  {
+    "id": "d_lnd_DeoPk",
+    "status": "sponsored",
+    "evidence": "Commercial video from furniture store.",
+    "score": 90
+  },
+  {
+    "id": "xynmq136n44",
+    "status": "sponsored",
+    "evidence": "Review video.",
+    "score": 60
+  },
+  {
+    "id": "8twKMDXwkZM",
+    "status": "sponsored",
+    "evidence": "Ad copy in title.",
+    "score": 80
+  },
+  {
+    "id": "8wUvPrsKefI",
+    "status": "sponsored",
+    "evidence": "Includes promocode 'NH50'.",
+    "score": 95
+  },
+  {
+    "id": "-s-NlreVPBc",
+    "status": "sponsored",
+    "evidence": "Disclaimer states 'Paid Promotion'.",
+    "score": 100
+  },
+  {
+    "id": "kupnkGM7A2w",
+    "status": "sponsored",
+    "evidence": "Includes promocode 'KC15'.",
+    "score": 95
+  },
+  {
+    "id": "ZqBACaSKf3M",
+    "status": "sponsored",
+    "evidence": "Includes promocode 'NISH55'.",
+    "score": 95
+  },
+  {
+    "id": "NR_bKrEH--0",
+    "status": "sponsored",
+    "evidence": "Ad copy in description.",
+    "score": 80
+  },
+  {
+    "id": "_QTs0PXtKJA",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "CZOv4LKq-KI",
+    "status": "sponsored",
+    "evidence": "Includes promocode 'CM65'.",
+    "score": 95
+  },
+  {
+    "id": "zxZ9Cm7alzk",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "-kRjKqgtXek",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "Kq05zIiswEc",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "vpWHSo94wxo",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "oIMJhYCjxfs",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "qMZehQ1l6Ww",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "55tUzhUiMhQ",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "Tbpq3_zKK4c",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "zNKIQRcZXwE",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "0MAzW6b0ZSQ",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "TWsM0wACrSA",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "thwESlMiNO0",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "pSExu3W39Ds",
+    "status": "sponsored",
+    "evidence": "Archive of a digital advertisement.",
+    "score": 100
+  },
+  {
+    "id": "dM4TssD06o0",
+    "status": "sponsored",
+    "evidence": "Unboxing video, potentially gifted.",
+    "score": 50
+  },
+  {
+    "id": "h6ED-_p2cwI",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "ykUKeDkzLjU",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "m4CWhifP0Ag",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "UNyZ-xt_c5Y",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'DYMUND'.",
+    "score": 95
+  },
+  {
+    "id": "uqxtbYBwi3U",
+    "status": "sponsored",
+    "evidence": "Contains coupon links and affiliate disclosure.",
+    "score": 95
+  },
+  {
+    "id": "2SVbwoGKCkA",
+    "status": "sponsored",
+    "evidence": "Short video showing new bed, potentially gifted.",
+    "score": 50
+  },
+  {
+    "id": "j1RBmBUL_Ik",
+    "status": "sponsored",
+    "evidence": "Link to product in description.",
+    "score": 70
+  },
+  {
+    "id": "hMNk8THLtb0",
+    "status": "sponsored",
+    "evidence": "Includes Coupon Code 'JOSE60'.",
+    "score": 95
+  },
+  {
+    "id": "o6TAgLeO4kA",
+    "status": "sponsored",
+    "evidence": "Unboxing video, potentially gifted.",
+    "score": 50
+  },
+  {
+    "id": "wuQ34myr5nU",
+    "status": "sponsored",
+    "evidence": "Commercial video with shop contact.",
+    "score": 90
+  },
+  {
+    "id": "WQXk85N48fw",
+    "status": "sponsored",
+    "evidence": "Review video.",
+    "score": 60
+  },
+  {
+    "id": "ZxY2O6hFGWA",
+    "status": "sponsored",
+    "evidence": "Ad copy in title.",
+    "score": 80
+  },
+  {
+    "id": "v1CV0aJfw2s",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "qbvnlYfNscw",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "Zc01LsT7bYw",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "A10XyheEAV0",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'ND15'.",
+    "score": 95
+  },
+  {
+    "id": "WnKhYDbRUvQ",
+    "status": "sponsored",
+    "evidence": "Includes affiliate links.",
+    "score": 85
+  },
+  {
+    "id": "Dzml4x-vlC4",
+    "status": "sponsored",
+    "evidence": "Official brand video.",
+    "score": 100
+  },
+  {
+    "id": "lWhiKGdQb7Q",
+    "status": "sponsored",
+    "evidence": "Includes discount code 'MOLLYEMMA'.",
+    "score": 95
+  },
+  {
+    "id": "MIVpvnzPSFY",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "WcuO8s7ezWg",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "ZBuKcY_tNUs",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "gcpVWLAOz9o",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "YbYiAGFIZUA",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "aJJ1dVUmkOg",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  },
+  {
+    "id": "TTNp2sYyw_A",
+    "status": "sponsored",
+    "evidence": "Commercial video with seller email.",
+    "score": 90
+  }
+]

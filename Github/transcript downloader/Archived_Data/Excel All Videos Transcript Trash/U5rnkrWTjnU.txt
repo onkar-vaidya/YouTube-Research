@@ -1,0 +1,514 @@
+0:00 Recently, I came to the 8th number in my 7th number.
+0:04 A company selling 3 types of products namely A, B and C to 2 different types of customers.
+0:12 A company has 3 types of products, ABC, 2 different types of customers, dealers and retailers.
+0:19 To promote the sales, the company is offering the following discount.
+0:23 And I will offer it like this.
+0:26 10% discount is allowed on product A, irrespective of the category of customer and value of order.
+0:34 Value of order is also a category of customer.
+0:37 10% discount is available on product A, B and C.
+0:41 Now, the first condition is that there is no further condition.
+0:45 On product B, where there is also a question, 8% discount is allowed to retailers and 12% discount to dealers.
+0:53 Here, if there is a category of customer and a discount is made, dealer is 12%, retail is 8%, irrespective of the value of order.
+1:01 On product C, 15% discount is allowed to retailers.
+1:06 Irrespective of the value of order, retailers will get 15% value of order.
+1:11 And 20% discount to dealers.
+1:13 If the value of order is minimum, minimum of Rs. 10,000.
+1:17 If the value of order is less than 10,000, then 20% discount will be available on product A.
+1:24 If the value of order is less than 10,000, then it will not be available on product A.
+1:28 So, dealer will get 20% discount if the value of order is less than 10,000.
+1:33 If the value of order is less, then it will not be available on product A.
+1:36 Drive flow chart is a very good discount for the public.
+1:39 There is no point in showing it.
+1:40 But, there is no further condition.
+1:43 First, start the product.
+1:45 This is the clear and working location.
+1:47 You can see what is available in the input.
+1:52 What is available in the input?
+1:55 In the input, there is a customer type, product type and value of order.
+2:00 There is a 3GN variable.
+2:02 We will have to buy a company input.
+2:04 There is a value of order, customer type and product type.
+2:10 The product type and the value of order are the same.
+2:14 So, we have to solve the problem.
+2:16 What is the product type and the value of order?
+2:19 You will be able to make a discount.
+2:21 It will be available on the product.
+2:23 Because there is no further condition.
+2:25 You will get a print box.
+2:27 If the type and the value of order is not the same, then what is the reason?
+2:30 If the reason is the reason, then the seller has given the order.
+2:33 8% discount, dealer is 10% discount, dealer is 10% discount.
+2:36 If the customer type is dealer, then how much is the discount?
+2:39 12% value of order is not the same.
+2:41 If the customer type is not dealer, then what is the reason?
+2:44 So, how much is the return?
+2:46 8% value of order is not the same.
+2:48 Now, you understand, if you have made the product, then answer it.
+2:51 Let us relate.
+2:52 There is no product type here.
+2:56 What is the reason?
+2:58 The price is C.
+2:59 You can ask the seller.
+3:01 What is the price?
+3:02 What is the price?
+3:04 15% discount, value of order is also something.
+3:07 Who is the retailer?
+3:08 And 20% discount, dealer is 10% if the order is less than 10%.
+3:12 We will have to ask here.
+3:14 What is the customer type retailer?
+3:16 If the retailer is.
+3:17 If yes.
+3:18 So, 15% discount is given.
+3:20 Because the value of order is also something.
+3:22 There is no return.
+3:24 What is the dealer?
+3:26 There is no further condition.
+3:28 There is no further condition.
+3:30 If the value of order is 10%, then we will ask.
+3:32 If the value of order is 10% more than 10%, then we will get 20% discount.
+3:39 Or we will get 20% discount.
+3:41 We have added all the discount in the company.
+3:43 We have added print discount and stop.
+3:45 You see, you have made your own product.
+3:47 If you try, then there is no such thing in this question.
+3:50 But where will you get the decision box?
+3:52 You have to solve the decision box here.
+3:55 You should take the first condition where there is no further condition.
+3:59 The first condition is that you have a product type A.
+4:02 If there is A, then the price is 10% value of order.
+4:06 If there is a product type B, then you will ask.
+4:09 If there is C, then if there is C, then there will be a price.
+4:13 If there is no value of order, then the price will be 10%.
+4:16 This is the same.
+4:17 And the price is 24%.
+4:19 You have tried it.
+4:20 You have tried it.
+4:21 You have done it.
+4:22 You have done it.
+4:23 If you have not tried it, then it is difficult.
+4:25 You should try it later.
+4:26 23% discount.
+4:28 Drive flow chart for the following process.
+4:30 Let us see.
+4:31 Libya is a new e-commerce website that is setting up business in India.
+4:36 Like eBay company, the same company has been told.
+4:39 Libya and their partner bank, Pexis bank.
+4:43 Let us ask for the Pexis bank.
+4:44 So, the partner bank has Pexis.
+4:46 Have come up with a joint promotion plan for which the following offer serving proposed.
+4:51 Look, look, look, these numbers are in 8 numbers.
+4:54 eBay is a new e-commerce company that has set up business in India.
+4:58 And the partner bank has Pexis.
+5:00 They are coming in a promotion of a mill.
+5:02 Customers can either login through mobile app and directly from the website.
+5:06 Or they can go through the website and purchase it.
+5:08 Or they can login through mobile app.
+5:10 If the payment mode chooses a Pexi credit, if you have to choose a Pexi credit, then 20% discount is given to the user.
+5:20 If the payment mode chooses a Pexi debit, then 10% discount is given to the Pexis company.
+5:26 If you are using a debit card, then 10% discount will be given.
+5:29 If you are using a credit card, then 20% discount will be given.
+5:32 If you see in the websites, you see there, if you see in the SBI, then 5% discount will be given.
+5:39 If you see this bank, then 10% discount will be given.
+5:42 And if you have to buy a Furbled card, then if other payment modes are used, then no discount is given.
+5:48 And if you are using another one, then no discount will be given.
+5:54 Also, to promote the downloads of the new smartphone app, or to promote the download of the smartphone app,
+6:02 The company decided to give the following offer.
+6:05 If the purchase mode is available, then no search charge is levied on the user.
+6:11 If the mobile app is available, then no search charge will be given.
+6:14 If the company's F is available, then no search charge will be given.
+6:21 If any other purchase mode is used, then no search charge will be given.
+6:26 This search charge is applied on the bill after all necessary discount has been applied.
+6:31 After all the discount has been applied, then no search charge will be given.
+6:35 With bill amount, payment mode, and purchase mode as input, drive flowchart for the billing procedure furtherly.
+6:42 This is a good question.
+6:45 I think you have made it.
+6:48 We have been working for 2 minutes.
+6:51 Let's make this question.
+6:53 I have come to the question.
+6:55 I will try it.
+6:56 And you will see the same questions.
+6:58 You will see the same questions.
+7:01 You will have to arrange the digital box and focus on the whole of the whole.
+7:06 So, you will have to pay attention to the input.
+7:09 Let's start with the point.
+7:12 We will start here.
+7:14 After that, we have done all working locations.
+7:18 I will tell you about the input.
+7:21 We will see what we will do in the read.
+7:23 We will see the payment mode.
+7:26 With bill amount, payment mode and purchase mode as input, you will see.
+7:30 Payment mode, we will do it.
+7:33 Payment mode, PURM, M.M.
+7:37 I will do this again.
+7:40 I will do this again.
+7:43 What else is the bill amount?
+7:46 You have already given the bill amount.
+7:49 You have to see that the bill amount, payment mode and purchase mode as input,
+7:54 drive flowchart for the billing procedure furtherly.
+7:57 Let's first see.
+7:59 If the payment mode is pexy, then you will get 20% discount.
+8:03 Let's see here.
+8:05 I will do this again.
+8:08 Payment mode is equal to pexy credit.
+8:13 I will do this again.
+8:16 We will have to show you the bill.
+8:19 Let's make this bill.
+8:21 Let's make a bill and then leave it.
+8:24 If yes.
+8:28 How much discount is there?
+8:38 20%.
+8:40 I will show you the percentage.
+8:43 We will go to the total.
+8:46 If no.
+8:47 If the payment mode is not pexy, then it is not pexy credit.
+8:52 We will have to buy pexy credit.
+8:55 If the payment mode is pexy debit, then how much discount is there?
+9:04 Discount is equal to 10%.
+9:07 If there is another mode, then what will be the discount?
+9:14 This is the first three.
+9:18 I have added these three.
+9:22 What is the discount?
+9:25 The news smartphone is also promoting the download of the news.
+9:28 The company decided to give following up.
+9:31 If the purchase mode is mobile, then no search.
+9:34 If there is another mode, then 5% of the search will be available.
+9:37 But the search will be available after or after the discount.
+9:40 Let's calculate the bill amount.
+9:43 Discount is equal to the bill amount.
+9:48 Discount is equal to the bill amount.
+9:53 We will have to buy bill amount.
+9:56 Now bill amount is equal to bill amount.
+9:58 The first is the minus discount amount.
+10:00 We have calculated the bill amount of the device figure.
+10:03 We can buy this.
+10:05 The old figure is in demand.
+10:07 The bill amount will be in demand.
+10:09 If you want to buy this, then you can buy net bill amount.
+10:12 If you want to buy bill amount, then you can buy it.
+10:15 We have calculated the search for the bill amount.
+10:20 This is the purchase mode of the device.
+10:23 If the purchase mode is mobile app, then what is the purchase mode?
+10:33 No search.
+10:35 Then the purchase is equal to zero.
+10:39 If the purchase mode is if yes, if no, then it is not mobile app.
+10:44 What is the purchase mode?
+10:46 The bill amount will be here.
+10:48 The purchase mode is equal to the bill amount of the device.
+10:52 We have calculated the bill amount of the device.
+10:55 Now we will combine these two.
+10:59 Now we will have to combine these two.
+11:04 We can call it net bill amount.
+11:09 The bill amount will be here.
+11:11 The bill amount will be here.
+11:13 The bill amount will be here.
+11:16 Okay, okay.
+11:18 See, there is no small area here.
+11:20 If you have made it, then you can check it.
+11:23 See.
+11:25 You have already cleared the first.
+11:28 The search will be there.
+11:30 The bill amount will be there after the purchase.
+11:32 We have to calculate the first and second bill amount.
+11:35 Then we have to calculate the search.
+11:37 We can do the last steps here.
+11:40 See, see.
+11:43 The answer is, I have not seen it yet.
+11:46 What is the reason for this?
+11:48 The bill amount will be here.
+11:50 The bill amount will be here.
+11:52 No one will know whether the bill amount will be there.
+11:55 The bill amount will be here.
+11:58 There is no problem.
+13:30 phone app initial discount up 20% given on the bill amount. So if you buy the phone app, then the
+13:36 start discount will be 20% directly. If done by any other mode, any other percentage mode,
+13:41 the customer is not eligible for any discount. But if you are buying someone else, then you
+13:46 will not get any discount. Every purchase eligible to discount is given 10 reward points, every
+13:52 purchase eligible to discount. Means what happened? You can buy firster second. You can buy firster
+13:57 second. Because if you are buying on the website or on the phone app, then you will get discount.
+14:02 These two will be sold separately. You will have to keep the third one. Because there is no other
+14:06 percentage mode. Every purchase eligible to discount is given 10 reward points. So that is the
+14:13 reward point. If the reward point is between 100 and 200. If the reward point is
+14:18 sold separately, then the customer is eligible for a further 30% discount. So initial discount
+14:24 will be 30% discount on the bill amount after initial discount. After initial discount,
+14:29 you will get the extra discount of the bill amount. If the reward point exceeds 200 points,
+14:36 if the reward point is more than 200 points, then the customer is eligible for a further 40% discount.
+14:45 If the bill amount after initial discount is available, then the initial discount will be
+14:52 available. You will get 40% discount on the bill amount and number of purchase input.
+14:58 You have to tell what is the input. The bill amount and number of purchase input drive
+15:04 so that you can calculate and display total reward points and total bill amount payable by the
+15:09 customer after all the discount calculation. So the two things are written to print.
+15:13 One is total reward point and the total bill amount. So now you have to pay the reward point
+15:49 of the bill amount and number of purchase input drive. You have to write down all the numbers here.
+15:54 You have to write down all the numbers here. What you have to do is, you have to write out all the numbers.
+15:58 Now first, keep the purchase mode website. If your purchase mode website is initial discount
+16:03 because there are two discount. One is your further discount and one is your initial discount.
+16:08 There is one initial discount and one is your further discount. So in this case, you have to pay
+16:14 you have to pay the reward point. So you have to pay the reward point of the initial discount.
+16:17 If your phone is through the app, then you have to pay the reward point of the initial discount.
+16:20 If you are not there, then how much is the discount? 0. Now look what was written here.
+16:24 The next one is written here. The discount which was written here, every purchase eligible to
+16:29 discount is given 10 reward points. So there will be no reward point here. Where will the reward point be?
+16:35 So what they have given? The reward point is connected with the reward point. Why they have connected?
+16:40 Now, these two have connected because, there is no reward point here because, these two have connected since
+16:45 I have put an 8 and 10 reward point. And 12 and 12 are visible on the screen.
+16:56 And you have taken 12 as the reward points for the next two and 12 movement for the additional numbers
+16:59 the reward point was set to 12. Now these two are connected.
+17:00 The reward point-10 means if someone will come to help you, then, if they will calculate,
+17:06 If there is an error, then no reward point will be found.
+17:10 You have to know that the reward point is only for the discount.
+17:15 This is the special point.
+17:17 But if you make it, you will see how it will be connected.
+17:20 Now, the initial discount was calculated by the first one.
+17:25 The first one was the initial discount.
+17:29 The initial discount was given by the further discount.
+17:33 The initial discount was given by the further discount.
+17:37 Now, if the reward point is 100, then it is equal to total.
+17:43 The total is equal to 200.
+17:46 The total reward point is 100 and it is less than 200.
+17:52 We had said that it is 100 and 200.
+17:55 How will you set it?
+17:56 How will you set it?
+17:58 If the reward point is 100 and it will be in 200, then it will be in 200.
+18:01 You can do it as well.
+18:03 How will you set it?
+18:05 How will you set it?
+18:07 How will you set it?
+18:09 You can set it in 200.
+18:11 You can set it in 200.
+18:13 If the reward point is 100 and 200, then it will be in 200.
+18:17 You will not get the reward point.
+18:19 Now, ask me.
+18:21 What is the value of the initial discount?
+18:25 What is the value of the initial discount?
+18:29 What is the value of the initial discount?
+18:31 1.
+18:33 2.
+18:34 2.
+18:37 2.
+18:40 2.
+18:42 2.
+18:45 2.
+18:48 2.
+18:51 2.
+18:53 2.
+18:55 2.
+18:57 If you have a 100 equal to TRP, then you can do it like this.
+19:03 You can divide it by 2 blocks.
+19:05 What is total development?
+19:06 If you have 100, then you can discount it.
+19:10 If you have a 200, then you can get 30% discount.
+19:17 If you have a 200, then you can get 40% discount.
+19:20 Then you can add it to your amount.
+19:22 If we make it by ourselves, then we will make it by ourselves.
+19:25 You can do it by yourself.
+19:27 Now you can move it by yourself.
+19:31 We will make it by ourselves.
+19:33 You will get a 100, then you can make it by yourself.
+19:35 You will get a 100, then you can make it by yourself.
+19:41 Let's start.
+19:43 Start.
+19:45 Clear all working location.
+19:48 Clear all working location.
+19:52 What happened to zero?
+19:54 We can cover it in this step.
+19:56 Next read.
+19:58 Now the quality is given.
+20:01 Perchage mode.
+20:03 Perchage mode.
+20:05 Next to bill amount.
+20:07 Next to bill amount.
+20:09 Number of purchase.
+20:10 You can make it by yourself.
+20:11 You can make it by yourself.
+20:13 You can make it by yourself.
+20:15 You can make it by yourself.
+20:17 Then you will see.
+20:19 Input drive.
+20:22 Search for the desired point.
+20:24 If the purchase mode is via website,
+20:26 initial discount is 10% given.
+20:28 If it is 2% discount, then you will get a name properly.
+20:31 If the purchase mode is...
+20:34 If the purchase mode is via website,
+20:38 if the purchase mode is via website,
+20:40 I am just taking ID.
+20:43 Initial discount.
+20:45 Initial discount is...
+20:47 Initial discount is...
+20:50 I can do it like this.
+20:52 You can multiply the bill amount.
+20:55 You can multiply the bill amount.
+20:58 You can multiply the bill amount.
+21:01 You can multiply it by yourself.
+21:04 We can calculate the desired amount.
+21:07 This will be done.
+21:09 Do you see?
+21:12 Shall we multiply the needed amount?
+21:15 If the percentage is more than 20% of the initial discount, then the percentage is more than 20% of the initial discount.
+21:30 The percentage is more than 20% of the initial discount.
+21:40 If the percentage is more than 20% of the initial discount, then the percentage is more than 20% of the initial discount.
+21:51 Now, the percentage is more than 20% of the initial discount.
+22:01 The number of perchage is given 10 reward points.
+22:21 The number of perchage is given 10 reward points.
+22:31 The percentage is more than 20% of the initial discount.
+22:41 The percentage is more than 20% of the initial discount.
+22:51 The percentage is more than 20% of the initial discount.
+23:01 Now, the percentage is more than 20% of the initial discount.
+23:11 The percentage is more than 20% of the initial discount.
+23:21 Now, the percentage is more than 20% of the initial discount.
+23:31 Now, the percentage is more than 20% of the initial discount.
+23:41 Now, the percentage is more than 20% of the initial discount.
+23:51 The percentage is more than 20% of the initial discount.
+24:01 The percentage is more than 20% of the initial discount.
+24:11 The percentage is more than 20% of the initial discount.
+24:21 The percentage is less than 100.
+24:31 If you have less than 100, then you can get the discount of the initial discount.
+24:51 Now, the percentage is more than 20% of the initial discount.
+25:21 The percentage is more than 20% of the initial discount.
+25:31 The percentage is more than 20% of the initial discount.
+25:41 Now, the percentage is more than 20% of the initial discount.
+25:51 Now, the percentage is more than 20% of the initial discount.
+26:01 Now, the percentage is more than 20% of the initial discount.
+26:11 Now, the percentage is more than 20% of the initial discount.
+26:21 Now, the percentage is more than 20% of the initial discount.
+26:31 Now, the percentage is more than 20% of the initial discount.
+26:41 Now, the percentage is more than 20% of the initial discount.
+26:51 Now, the percentage is more than 20% of the initial discount.
+27:01 Now, the percentage is more than 20% of the initial discount.
+27:11 Now, the percentage is more than 20% of the initial discount.
+27:21 Now, the percentage is more than 20% of the initial discount.
+27:31 Now, the percentage is more than 20% of the initial discount.
+27:41 Now, the percentage is more than 20% of the initial discount.
+27:51 Now, the percentage is more than 20% of the initial discount.
+28:01 Now, the percentage is more than 20% of the initial discount.
+28:11 Now, the percentage is more than 20% of the initial discount.
+28:21 Now, the percentage is more than 20% of the initial discount.
+28:31 Now, the percentage is more than 20% of the initial discount.
+28:41 Now, the percentage is more than 20% of the initial discount.
+28:51 Now, the percentage is more than 20% of the initial discount.
+29:01 Now, the percentage is more than 20% of the initial discount.
+29:11 Now, the percentage is more than 20% of the initial discount.
+29:21 Now, the percentage is more than 20% of the initial discount.
+29:31 Now, the percentage is more than 20% of the initial discount.
+29:41 Now, the price is more than 20% of the initial discount.
+30:01 I am going to make another video, so if you see on your last facial expression..
+30:09 So, I will tell you what I will do in the input, what I will do in the input, what I will do in the input,
+30:26 I will show you a customer type, product type and value of order.
+30:41 So, I will show you a variable where you can see the value of the variable in the input,
+31:26 I have shown you a variable, I have shown you a variable where you can see the value of the variable in the input,
+31:41 I will show you a variable where you can see the value of order.
+31:56 So, what I will do is, I will show you a variable where you can see the value of the variable in the input,
+32:11 I will show you a variable where you can see the value of the variable in the input,
+32:26 I will show you a variable where you can see the value of the variable in the input,
+32:41 I will show you a variable where you can see the value of the variable in the input,
+33:02 I will show you a variable where you can see the value of the variable in the input,
+33:23 I will show you a variable where you can see the value of the variable in the input,
+33:38 I will show you a variable where you can see the value of order in the input,
+34:00 I will show you a variable where you can see the value of order in the input,
+34:21 I will show you a variable where you can see the value of order in the input,
+34:42 I will show you a variable where you can see the value of order in the input,
+35:03 I will show you a variable where you can see the value of order in the input,
+35:24 I will show you a variable where you can see the value of the variable in the input,
+35:45 I will show you a variable where you can see the value of order in the input,
+36:06 I will show you a variable where you can see the value of order in the input,
+36:27 I will show you a variable where you can see the value of order in the input,
+36:48 I will show you a variable where you can see the value of order in the input,
+37:09 I will show you a variable where you can see the value of order in the input,
+37:30 I will show you a variable where you can see the value of order in the input,
+37:51 I will show you a variable where you can see the value of order in the input,
+38:12 I will show you a variable where you can see the value of order in the input,
+38:33 I will show you a variable where you can see the value of order in the input,
+38:54 I will show you a variable where you can see the value of order in the input,
+39:15 I will show you a variable where you can see the value of order in the input,
+39:36 I will show you a variable where you can see the value of order in the input,
+39:57 I will show you a variable where you can see the value of order in the input,
+40:18 I will show you a variable where you can see the value of order in the input,
+40:39 I will show you a variable where you can see the value of order in the input,
+41:00 I will show you a variable where you can see the value of order in the input,
+41:21 I will show you a variable where you can see the value of order in the input,
+41:42 I will show you a variable where you can see the value of order in the input,
+42:03 I will show you a variable where you can see the value of order in the input,
+42:24 I will show you a variable where you can see the value of order in the input,
+42:45 I will show you a variable where you can see the value of order in the input,
+43:06 I will show you a variable where you can see the value of order in the input,
+43:27 I will show you a variable where you can see the value of order in the input,
+43:48 I will show you a variable where you can see the value of order in the input,
+44:09 I will show you a variable where you can see the value of order in the input,
+44:30 I will show you a variable where you can see the value of order in the input,
+44:51 I will show you a variable where you can see the value of order in the input,
+45:12 I will show you a variable where you can see the value of order in the input,
+45:33 I will show you a variable where you can see the value of order in the input,
+45:54 I will show you a variable where you can see the value of order in the input,
+46:15 I will show you a variable where you can see the value of order in the input,
+46:36 I will show you a variable where you can see the value of order in the input,
+46:57 I will show you a variable where you can see the value of order in the input,
+47:18 I will show you a variable where you can see the value of order in the input,
+47:39 I will show you a variable where you can see the value of order in the input,
+48:00 I will show you a variable where you can see the value of order in the input,
+48:21 I will show you a variable where you can see the value of order in the input,
+48:42 I will show you a variable where you can see the value of order in the input,
+49:03 I will show you a variable where you can see the value of order in the input,
+49:24 I will show you a variable where you can see the value of order in the input,
+49:45 I will show you a variable where you can see the value of order in the input,
+50:06 I will show you a variable where you can see the value of order in the input,
+50:27 I will show you a variable where you can see the value of order in the input,
+50:48 I will show you a variable where you can see the value of order in the input,
+51:09 I will show you a variable where you can see the value of order in the input,
+51:30 I will show you a variable where you can see the value of order in the input,
+51:51 I will show you a variable where you can see the value of order in the input,
+52:12 I will show you a variable where you can see the value of order in the input,
+52:33 I will show you a variable where you can see the value of order in the input,
+52:54 I will show you a variable where you can see the value of order in the input,
+53:15 I will show you a variable where you can see the value of order in the input,
+53:36 I will show you a variable where you can see the value of order in the input,
+53:57 I will show you a variable where you can see the value of order in the input,
+54:18 I will show you a variable where you can see the value of order in the input,
+54:39 I will show you a variable where you can see the value of order in the input,
+55:00 I will show you a variable where you can see the value of order in the input,
+55:21 I will show you a variable where you can see the value of order in the input,
+55:42 I will show you a variable where you can see the value of order in the input,
+56:03 I will show you a variable where you can see the value of order in the input,
+56:24 I will show you a variable where you can see the value of order in the input,
+56:45 I will show you a variable where you can see the value of order in the input,
+57:06 I will show you a variable where you can see the value of order in the input,
+57:27 I will show you a variable where you can see the value of order in the input,
+57:48 I will show you a variable where you can see the value of order in the input,
+58:09 I will show you a variable where you can see the value of order in the input,
+58:30 I will show you a variable where you can see the value of order in the input,
+58:51 I will show you a variable where you can see the value of order in the input,
+59:12 I will show you a variable where you can see the value of order in the input,
+59:33 I will show you a variable where you can see the value of order in the input,
+59:54 I will show you a variable where you can see the value of order in the input,
+60:15 I will show you a variable where you can see the value of order in the input,
+60:36 I will show you a variable where you can see the value of order in the input,
+60:57 I will show you a variable where you can see the value of order in the input,
+61:18 I will show you a variable where you can see the value of order in the input,
+61:39 I will show you a variable where you can see the value of order in the input,
+62:00 I will show you a variable where you can see the value of order in the input,
+62:21 I will show you a variable where you can see the value of order in the input,
+62:42 I will show you a variable where you can see the value of order in the input,
+63:03 I will show you a variable where you can see the value of order in the input,
+63:24 I will show you a variable where you can see the value of order in the input,
+63:45 I will show you a variable where you can see the value of order in the input,
+64:06 I will show you a variable where you can see the value of order in the input,
+64:27 I will show you a variable where you can see the value of order in the input,
+64:48 I will show you a variable where you can see the value of order in the input,
+65:09 I will show you a variable where you can see the value of order in the input,
+65:30 I will show you a variable where you can see the value of order in the input,
+65:51 I will show you a variable where you can see the value of order in the input,
+66:12 I will show you a variable where you can see the value of order in the input,
+66:33 I will show you a variable where you can see the value of order in the input,
+66:54 I will show you a variable where you can see the value of order in the input,
+67:15 I will show you a variable where you can see the value of order in the input,
+67:36 I will show you a variable where you can see the value of order in the input,
+67:57 I will show you a variable where you can see the value of order in the input,
+68:18 I will show you a variable where you can see the value of order in the input,
+68:39 I will show you a variable where you can see the value of order in the input,
+69:00 I will show you a variable where you can see the value of order in the input,
+69:21 I will show you a variable where you can see the value of order in the input,
+69:42 I will show you a variable where you can see the value of order in the input,
+70:03 I will show you a variable where you can see the value of order in the input,
+70:24 I will show you a variable where you can see the value of order in the input,
+70:45 I will show you a variable where you can see the value of order in the input,
+71:06 I will show you a variable where you can see the value of order in the input,
+71:27 I will show you a variable where you can see the value of order in the input,

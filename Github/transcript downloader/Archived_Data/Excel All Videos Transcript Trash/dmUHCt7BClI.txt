@@ -1,0 +1,926 @@
+0:00 Hello viewers, today we will talk about this recorded video.
+0:07 This is a foundation example.
+0:11 In this video, we are covering the foundation of the TV.
+0:20 This is the topic.
+0:23 In the last video, I covered the differentiation topic.
+0:27 I will talk about this in a few minutes.
+0:32 And we will cover all the details of this topic.
+0:40 And in this differentiation, I used to work in a farm.
+0:46 I have some problems in the basic integration.
+0:49 I am not a computer engineer, but an integration.
+0:53 So this is a very big reason.
+0:56 I can say that I am a rural topic.
+1:00 I am going to talk about CA foundation.
+1:03 Let us introduce the variety.
+1:10 Let us start.
+1:11 Let us talk about the form.
+1:13 The integration is like this.
+1:17 In the transition, we write the integration in D.
+1:21 And in this, we write X to the power N.
+1:25 And in this, we write DX.
+1:27 This is the entry.
+1:29 Now we have to do this.
+1:31 The formula is power of N plus 1.
+1:33 We will divide it by N.
+1:36 So, from the very point of view, we have to explain this.
+1:41 When we do integration X to the power N, we will divide it by N plus 1.
+1:48 And what we will do in integration is a plus constant.
+1:52 If we write plus C, then we will write minus C, then we will write plus K, then we will write minus K, then N.
+1:57 We will write something constant and write it.
+2:00 If we write a constant in 4 options, then it is better option.
+2:06 If we give the answer without constant, then it is fine.
+2:11 But if we give the answer, then it is equal to plus C.
+2:15 Now we will divide it by the form.
+2:23 The number 2 is, if we call it integration of X.
+2:28 So, this formula is not just a formal example of a fund.
+2:33 I will give the definition after that.
+2:36 It was a definition of X, but integration of X will be X, then it is X, then it is Y.
+2:40 If we have the answer, then it is equal to plus C.
+2:43 As I am doing integration in the constant, you would have to do a different thing.
+2:51 When we would do a different thing, then we would have to get a constant difference.
+2:56 But when we do integration of the constant, then the integration of the constant is constant and integral.
+3:07 If I say, the integration of the integration is 5, then the integration of the integration is 5.
+3:15 You are constant, you are not given a variable.
+3:18 If we do a different thing, then it is 0, then we will call it integration of 5.
+3:22 You can also call it as a definite, plus C, plus C.
+3:26 What can happen in the option?
+3:29 How do we call it?
+3:31 I said that in this one-take class, we would have to revise the words.
+3:36 We will call it as deep.
+3:39 I will give you a little bit of time to see the results.
+3:46 I have written the formula.
+3:49 The formula is very basic.
+3:51 If you have a little bit of time, then it will be time-match integration of the vertex.
+3:56 If we had a difference of the vertex, then it would be 1 by 2.
+4:00 If we have a little bit of time, then it would be time-match integration of the vertex.
+4:04 If we had a difference of the vertex, then it would be 1 by 2.
+4:07 If we have a red plane, then it would be like a log-labor, then it would be like a log-labor, then it would be integration of the vertex.
+4:14 5, 3, x to the power, then we would have a little bit of time.
+4:21 If we have a problem in the case, then it would be like this, that we have to click on the icon.
+4:25 It would not be possible.
+4:27 So, we have forgotten about this.
+4:29 Then we would have ignored it.
+4:32 Or if we have forgotten about this, then it would be like this.
+4:35 If you say that everything is going to be okay, then you can understand that x to the power,
+4:39 we can write 1 by 2, then it would be a root x.
+4:42 If I write this as x to the power, then it would be 1 by 2.
+4:45 So, this will be 1 by 2 plus 1 power, divided by 1 by 2.
+4:54 So, this will be the final x power, 1 by 2 plus 1, will be 3 by 2.
+5:00 And, it would be 1 by 2 plus 1, then it would be 2 by 3, x to the power, 2 by 3, x to the power of 3.
+5:10 How can we get the answer from this?
+5:12 We can write this as a root.
+5:14 If we remember directly, then it is here.
+5:18 If we come to the next case, then we write this as a form of integration of the vertex.
+5:28 So, e to the power x is a difference in the size of e to the power x.
+5:31 e to the power x is a integration of the vertex.
+5:35 And again, a little bit over here.
+5:40 So, we can write this as a integration of a to the power x.
+5:53 e to the power x is a integration of the a to the power x.
+5:57 So, if we write the differentiation, we will write it as 8 to the power x, 8 to the power x into log x.
+6:04 Here, upon log x, in case we do not have anything, we will write it as 10 to the power x.
+6:10 Because, we do not talk about it much.
+6:12 Because, the amount of integration of 1 by a, the differentiation will be reduced.
+6:21 The difference between log x and the differentiation of 1 by x, 1 by x will be integrated.
+6:29 So, as I will show you, the integration of log x is to be充.
+6:36 So, what will be the integration of log x?
+6:38 I will write it as a fill, x log x is minus 6.
+6:42 You can also write it as a direct formula.
+6:44 But, if we write it as a tag in this video, we will not talk about it later.
+6:54 Because, we do not have any other formula to solve the problem.
+7:00 These are some other basic formula, which I have told you in the video.
+7:05 So, we can solve the problem.
+7:12 Let us come to the question.
+7:14 So, we try to solve some questions.
+7:18 As I said that if you have any question, then it is given in the third part.
+7:25 Suppose, there is a question, 1 by a, minus, power a, plus, power a.
+7:34 So, as we used to do in differentiation, what do we do in differentiation?
+7:41 Let us do different parts.
+7:43 In integration, this rule will also follow.
+7:47 But, as I said that, in differentiation, the rule we used to follow,
+7:51 we would also follow the same rule in integration.
+7:54 So, this must be understood that all the things are in this.
+7:57 There are some plus and minus things.
+8:00 Where common pattern, common pattern, and the pattern, I will explain.
+8:06 Now, what do you think?
+8:08 1 by x integration will be log x?
+8:10 1 by x integration will be log x?
+8:12 minus e to the power of x integration?
+8:14 If e to the power of x, plus 2 to the power of x is the same.
+8:17 You can understand that e to the power of x is the same.
+8:20 e to the power of x integration will be the same.
+8:23 e to the power of x, upon log x, ok.
+8:29 This question, how can we make a question?
+8:33 Then, plus and minus, we will do the same thing in the same pattern.
+8:37 If I talk about integration of 7 routines.
+8:42 So, in this, there is a constant variable.
+8:47 So, what is the constant variable?
+8:49 As we used to do in differentiation, we used to remove the constant.
+8:52 Variable part of the part of the part of the part of the part of the part.
+8:55 So, we can also do the same thing here.
+8:58 What we will do?
+8:59 We will remove the constant.
+9:01 And we will do the integration variable part of the part.
+9:03 So, this is also a different type of difference.
+9:05 It is exactly copy-or-one.
+9:07 It is a different type of difference.
+9:09 It will be the same.
+9:10 But, x to the power, 1 by 2, that is the root s.
+9:13 You have to be very careful of integration.
+9:15 You have to be careful of integration.
+9:16 2 by 3, x to the power.
+9:18 Finally, you can write it.
+9:21 7 is here, 2 is here, 7 is here.
+9:23 14, 14 by 3, and x power.
+9:30 So, here, we do the same thing in the pattern.
+9:33 We do the same thing in the same pattern.
+9:36 And we will do the rest in the pattern.
+9:40 In this integration, in the Monday,
+9:44 a little advance,
+9:47 a definite integral,
+9:50 I have seen this question from this.
+9:53 You have to take this question as an example.
+10:01 And, after that,
+10:03 if you want to do integration,
+10:06 then it is very fast and fast.
+10:09 But, the first thing is,
+10:12 what is the new thing?
+10:14 If something is missing,
+10:15 then it is given value.
+10:17 So, it is a limit.
+10:20 It is a limit of integral.
+10:22 If you write 0, it is given as a lower limit.
+10:24 If you write 0,
+10:25 then it is not a rule that the upper limit is the value of the upper limit.
+10:28 It is a fixed limit.
+10:30 So, it can be the lower limit,
+10:33 the lower limit.
+10:36 Now, when you want to solve the question,
+10:39 then I will tell you how to solve the question.
+10:42 How to solve the question?
+10:45 Why should you do this?
+10:47 I am giving you a simple suggestion.
+10:50 It is more easy than your work.
+10:53 It depends on how to solve the question.
+10:57 But, I am saying that,
+11:00 the first thing you do is to take a limit and get it out.
+11:03 Do not worry.
+11:06 If you want to solve it,
+11:08 then you have to do integration.
+11:11 So, you have to do this with the help of the child.
+11:14 This integration is different.
+11:17 So, what happens here?
+11:19 There will be 3x and 3x.
+11:21 This integration will be x.
+11:23 So,
+11:25 7th integration is not going to be left out by pure constants.
+11:30 And,
+11:31 where we have applied integration,
+11:33 we have to do 3x and 3x.
+11:35 x is square by 2.
+11:38 x is square by 2.
+11:40 plus 7th integration is 7th.
+11:43 7th integration is 6th.
+11:47 7th integration is 5x.
+11:49 2th integration is 1th integration.
+11:51 That is x.
+11:52 Integrations.
+11:54 The integration is 0 to 7th integration.
+11:56 Now, the answer is 0.
+11:58 The complete answer is 0.
+12:00 So, you have to do the same thing.
+12:03 After the answer is 0,
+12:06 you have to make a bracket.
+12:08 And, the limit is 0 to 1.
+12:11 Write it here.
+12:13 And, the limit is 0.
+12:14 Do not change the place.
+12:16 But, I will get it.
+12:19 Now,
+12:21 make a bracket.
+12:23 I will explain you a simple and simple way.
+12:26 When you make a bracket,
+12:29 first,
+12:32 the whole x place is 1.
+12:35 The whole x place is 1.
+12:37 And, the whole x place is 1.
+12:40 Now, what will you do?
+12:44 3x2.
+12:46 Write this x place as 1.
+12:50 10.
+12:51 7 into.
+12:52 The whole x place is 1.
+12:54 So, what to do?
+12:55 Where x is 1.
+12:56 The whole x place is 1.
+12:58 Write the limit.
+13:00 Then, the answer is 0 to 1.
+13:03 And, where x is 1.
+13:06 Where x is 1.
+13:07 T by 2.
+13:08 0 to x is 1.
+13:10 10.
+13:13 Write the whole x place as 1.
+13:19 The whole x place is 3x2.
+13:22 That is 1 into 1.
+13:25 That is 0.
+13:28 That is 0.
+13:31 So, the whole x place is 3x2.
+13:34 You can take the answer.
+13:37 E plus 14.
+13:40 The whole x place is 1.
+13:43 So, how to do this?
+13:45 You can use the limit.
+13:47 I have asked you how to do this.
+13:50 You can use the limit.
+13:52 You can use the limit on the side.
+13:54 You can do this integration.
+13:57 You can do this integration.
+13:59 How to do this?
+14:01 You can use the limit on the other side.
+14:05 Now, it is done.
+14:08 The common difference is that
+14:11 if you are constant,
+14:14 you can do different things.
+14:17 You can do integration in constant.
+14:20 If you have a variable in your constant,
+14:23 you can take the constant out of the space
+14:26 and you can do different things.
+14:30 So, you can do this step.
+14:34 If you have a term in your heart,
+14:37 you can do it in different ways.
+14:40 Now, let us take a small step.
+14:43 Let us take a small step.
+14:46 The difference in integration is now
+14:49 how to do product?
+14:52 How to do product?
+14:54 When you have a product,
+14:57 how to do product?
+14:59 When you have a product,
+15:02 how to do this?
+15:04 You can do this.
+15:06 When you have a product,
+15:08 how to do product?
+15:11 You can do this.
+15:14 You can do this.
+15:17 You can do this.
+15:20 You can do this.
+15:23 Now, you can do this.
+15:26 I am saying that you and I will have a variable
+15:29 in the X terms.
+15:31 You can do this.
+15:34 I am using X1X1.
+15:37 If both of you have given here,
+15:42 what will you do?
+15:45 It is not a multiplication between both.
+15:47 Why should both of you have to do the cast?
+15:49 It is not a matter of the two.
+15:52 If both of you have to do the same,
+15:54 then you will do the product.
+15:56 As you have written,
+15:58 1 is the power of X, 2 is the power of X,
+16:00 2 is the power of X.
+16:02 So, what is the need of the product?
+16:05 You will get the 2.
+16:06 You will get 5 and you will get 1 question.
+16:08 You will get 1 formula number.
+16:10 So, to start the product,
+16:12 you have to remember that
+16:14 the two things that are given
+16:16 are the different cast.
+16:18 First of all,
+16:20 the thing is
+16:22 that
+16:24 the constant is the right thing.
+16:26 The constant will be the constant.
+16:28 Now, how do you do this definition?
+16:31 First, you have to copy the function.
+16:33 Now if you copy the integration,
+16:34 now how does it work?
+16:35 Now if weodie into essentially
+16:37 the function that is the independent function.
+16:38 I did not want to do it.
+16:40 This means
+16:41 the particular thing that you did
+16:43 is if we have to do something like that like this.
+16:45 This is the goal.
+16:47 Let us do something like that.
+16:48 This is the 🐬 ornament for easier application.
+16:49 Let's explain why whatever
+16:52 there is in there is a R of
+17:02 So, the first part of X1 is not yet integration, but it is not yet.
+17:12 Once X1 has been copied and once X1 has different session.
+17:19 So, once again you have to integrate one more time,
+17:54 so, it is very easy to understand, you have to understand it in this way.
+18:01 Now, the thing that is related to Gauss,
+18:05 when you will give the product to both of you,
+18:08 like E to the power X into X, like log X,
+18:14 so, we will take one first function of X1,
+18:18 one second, so, in your mind, the X1 which is written in the front,
+18:22 what do you think?
+18:25 Or, take X1 X1 X2, because the product is written,
+18:29 this is the reason that it is not like this.
+18:33 It is not like this.
+18:34 You will have to do this in this,
+18:36 that both of you will have to decide one thing,
+18:41 which is the first function,
+18:42 which is the second,
+18:43 which is the first,
+18:44 which is the second,
+18:45 which is the second,
+18:46 which is the second,
+18:47 which is the second,
+18:48 which is the third,
+18:49 which is the third,
+18:50 which is the third term,
+18:51 which is number 8,
+18:52 which is the third term,
+18:53 which is number 8,
+18:54 which is number 8,
+18:55 which is the second term,
+18:57 which is the third term,
+18:58 which is the fourth term,
+18:59 which is the third term
+19:01 called as the second term,
+19:02 called the second term,
+19:03 which is number 8,
+19:05 called the second term,
+19:06 that is number 8,
+19:07 called the third term,
+19:08 which is number 8,
+19:09 title C,
+19:10 title LCT,
+19:13 a fifth term,
+19:14 then,
+19:14 the third term,
+19:15 the third term,
+19:16 and then,
+19:17 the third term,
+19:18 So, we have three things, l, a and e.
+19:28 These three things will be given to two groups.
+19:32 So, the first name of this i-late word is,
+19:37 we will take first function, then we will take second function,
+19:41 if you remember the rule,
+19:44 we will ask you one question,
+19:48 suppose we have given an empty question of,
+19:53 so, first we will see, which one is the x-into log?
+19:57 This is the log, and then the algebra,
+20:02 So, this is algebra, and this log.
+20:05 One question, I have written the log,
+20:09 but i-late told me that we have to take first and second,
+20:12 and then we will take second, then we will take third,
+20:14 then we will take first and second log.
+20:16 So, question will be given to the third,
+20:20 suppose we will write first and second,
+20:24 first log is copy paste,
+20:27 second integration,
+20:30 x-integration, then we will take second function,
+20:34 we will consider the second integration,
+20:37 minus,
+20:38 minus,
+20:39 suppose we will be transferring first,
+20:41 that is the transition,
+20:43 how will we obtain?
+20:45 Paper currency difference,
+20:47 for example automatic,
+20:49 when you have...
+20:52 when you looking at your background,
+20:56 your background is also present,
+20:59 then you have to take the book,
+22:03 There is a log x into x square by 2 minus 1 by 2 into x square integration.
+22:21 So, finally you will get the answer which you will see in this form, you can get the answer x square by 2 into log x minus 1.
+22:39 So, you can get the answer in this form, you can get the answer x square by 2 into log x minus 1.
+22:49 How to write this?
+22:53 I will give you an indication.
+22:59 Now, if you do integration in this form and show the product in question, then I had told you that you will approve the log x square integration.
+23:16 So, if you write log x into 1 into 1, then you can write log x into 1 into 1 into 1 into 1 constant in algebra.
+24:08 How to write this?
+24:11 How to write this?
+24:14 1 integration will go into x square by 1.
+24:18 The difference between log x and 1 is 1 by 2.
+24:22 1 integration will go into x and the difference between log x and 1 is the same.
+24:40 So, you can write x and x square by 1.
+24:47 And this is the difference between log x and 1 into 1 into 1.
+24:54 You can write this as an answer here.
+25:00 This product is also limited in question, first you start the product and answer it.
+25:12 I want to cover another question in this question.
+25:15 This is a e to the power x into it.
+25:17 I will show you the e to the power x into it.
+25:24 When we talk about algebra and exponent, you can see that algebra and exponent has come later in the later version.
+25:36 We will take algebra first and second function.
+25:41 So, if algebra has a first function, then you should write this in the right way.
+25:44 It is not a problem.
+25:46 You should write the same thing in the right way.
+25:49 You should write the same thing in the right way.
+25:52 And you should write the same thing in the right way.
+25:55 So, you should write the same thing in the right way.
+25:59 Now, what to do is, the product is called x as it is.
+26:04 The first function is the differentiation.
+26:10 The second function is the integration.
+26:12 What is the difference between the two?
+26:17 What is the difference?
+26:20 x is e to the power x into the integration.
+26:25 e to the power x into the power x into the integration symbol.
+26:29 x is the differentiation of one.
+26:32 e to the power x into the integration symbol.
+26:36 So, the thing is that, now, everyone has come to know that, if the differentiation is not clear,
+26:42 then when you talk about the differentiation, then you will be able to write it.
+26:47 So, first you have to be strong in your differentiation.
+26:51 You see, one into e to the power x is the square, is it the only e to the power x?
+26:57 What do you have to do in the equation?
+26:59 We have to write the equation, the x into the power x minus e to the power x into the power x.
+27:05 So, the equation is commonly written, the product is called a fanda.
+27:13 If you have a plus minus, the fanda is called fanda.
+27:17 The difference between the two is that, in the differentiation, the product is also called fanda.
+27:27 In the differentiation, the division is called fanda.
+27:30 There is no logic in integration.
+27:33 There is no division concept in this region.
+27:37 There is no logic in the division.
+27:40 There is no division in the division.
+27:43 There is no logic in the division.
+27:45 There is no IT in the division.
+27:47 There is no IT in the division.
+27:49 There is no division in the division.
+27:51 There is a new variety here, which is called fanda.
+27:54 It is called substitution.
+27:56 How will you see the substitution?
+27:59 There is a question.
+28:01 I will explain it in detail.
+28:03 As soon as you get a question, you will understand it.
+28:07 As soon as you get to know that, you will understand the variety.
+28:13 So, if I have a question, integration,
+28:16 fanda is called fanda.
+28:20 I am a product logic in the field of fanda.
+28:25 But, no, we have to find the expert here.
+28:27 There is no logic in the product.
+28:29 There is no logic in the product.
+28:31 How will we know?
+28:33 This is the only thing.
+28:35 We have to find the things we need to work on.
+28:39 How will we know the variety?
+28:42 We need to work on fanda.
+28:44 We need to work on fanda.
+28:46 We need to find the fanda.
+28:48 We need to find the fanda.
+28:50 What do we do?
+28:53 We need to find the fanda.
+28:54 You don't have to find two things in this question.
+28:57 Look, there is an access.
+28:58 You will have to find it.
+29:00 You will have to find it in every question.
+29:03 So, access square is two x to the differentiation.
+29:08 You will not have two things.
+29:10 One, there is a value.
+29:12 The difference is something.
+29:14 The second is the value.
+29:16 The difference is something.
+29:18 It will be the same.
+29:20 And the differentiation is also visible.
+29:22 It is possible that the differentiation is not visible.
+29:25 The variable part is visible.
+29:27 We do this for this.
+29:30 Let the x square be t.
+29:32 Let it be t vation, t vation.
+29:36 Now, we will define the equation.
+29:40 The FNAs will define again y to the deformation of our on the right side.
+29:45 Let us define the D y scale.
+29:53 Arrange your term as DT v…
+30:26 and this is the entire system of the data.
+30:33 So, if the entire system of the entire system is converted into the form of the data, then
+30:39 like e to the power x dx, e to the power x, e to the power t, d t will be e to the power
+30:44 t. And finally, if you write the actual answer in the t, then the value of the
+30:51 power is given in this question 장
+31:37 So, if you have a division, then you have to tell everyone.
+31:39 So, take 5 plus log x and a square of t.
+31:43 Because if you take 5 plus log x, then you take 5 plus log x and a square of t.
+31:51 So, if I take 5 plus log x and a square of t.
+31:55 If I take 5 plus log x and a square of t.
+32:01 So, what will be the difference of 5 plus log x?
+32:07 The difference of 5 is 0.
+32:11 The difference of log x is 1 by x.
+32:13 t is the difference of d divided by x.
+32:15 So, you can see that 1 by x is x lower.
+32:19 Now, if you take only log x, then it is also 1 by x.
+32:23 Yes, it is exactly.
+32:25 But, it will be easier for you to take 5 plus log x.
+32:29 So, you can see that 1 by x is equal to d t.
+32:35 1 by x is equal to d t.
+32:39 So, you can see here, I am giving you a design.
+32:41 1 by x is d t.
+32:43 1 by x is equal to d x.
+32:45 And, the one I have marked on the top is, the entire t will be questioned.
+32:49 The intuition of t is the power 3.
+32:51 This is the power 5 plus log x.
+32:53 This power 3 will be the power 3.
+32:55 And, this is the second design of 1 by x is d x.
+32:58 So, this is the first design of the first design.
+33:04 Now, the intuition is very easy.
+33:09 What is the intuition?
+33:11 It is the power 3 to the power 4 by x.
+33:15 If it is the power 3 to the power 3, then you have to do the intuition of the power 4 by x.
+33:19 And, the final answer, the final answer, you have to take 5 plus log x in the next section.
+33:27 Power 4, 4 divided by 4.
+33:31 You can apply it.
+33:33 And, you can apply it.
+33:35 So, when you are asking questions like this, you have to find them in the question.
+33:40 This is like a multi-pission.
+33:42 This is like a division.
+33:44 But, you will not be able to see the definition.
+33:46 Here, you will see the question.
+33:48 This is a product question.
+33:50 We will decide which function is the first function, which function is the first and the second.
+33:55 But, some question.
+33:57 The product is like a division, but the product.
+34:00 The product is like a division, but the product is secondary.
+34:04 You can solve questions like this.
+34:06 Like, I will tell you another question.
+34:09 The answer is, you will see the answer is 1 plus x.
+34:13 Very simple.
+34:14 But, there is no need to turn the value up to d t.
+34:20 If you are going to get a t, then you will be able to turn it up to d t.
+34:23 And, you must understand that the division is not at all the same.
+34:28 You cannot talk about division.
+34:30 You can see this.
+34:32 If I take this 1 plus x.
+34:34 You will say, if you take this 1 plus x.
+34:36 Then it will become a 2 plus 1.
+34:38 But, I have told you that it is a little easy to show.
+34:40 I am trying to explain more.
+34:42 If I take this 1 plus x.
+34:44 Then, our work will be more easy.
+34:46 If you take this 1 plus x.
+34:48 Then, it will not be a problem.
+34:49 But, it will be more easy.
+34:52 Now, what to do?
+34:55 Let us work on it.
+34:58 What to do?
+34:59 Take 1 plus x.
+35:00 Then, take t.
+35:01 1 plus x.
+35:03 Then, the difference between 1 and 1 is 0.
+35:05 The difference between x.
+35:07 The difference between t.
+35:09 The difference between t.
+35:11 So, the difference between 2 and x.
+35:15 The difference between 2 and x.
+35:17 Now, look at the two x.
+35:19 You are seeing this.
+35:21 I will show you the two x.
+35:23 This is the two x.
+35:25 This is the two x.
+35:27 This is the entire number of integration of the whole.
+35:35 1 by 1.
+35:37 The whole 1 plus x.
+35:39 The difference between 2 and x.
+35:41 The whole 1 plus x.
+35:43 The difference between 2 and x.
+35:45 The x, dx and the upper one.
+35:49 The 1 by x.
+35:53 The integration of 1 by 2.
+35:55 What will happen to the 1 by 2?
+35:57 Lock the.
+35:58 You can understand the difference between 1 and 1.
+36:01 You will get the log of the 1.
+36:03 The log of the 1.
+36:07 The log of the 1.
+36:09 The log of the 1.
+36:11 The log of the 1.
+36:13 This isfor the 15 galaxy.
+36:19 I will explain this pattern from the very beginning.
+36:21 Here you can analyze into the depends of board and is doing officers integration.
+36:29 I am showing you the base information of 75?
+36:34 Please just consider the 0.
+36:36 Plus CO 1.
+36:39 Now if this power is not 13, then it can expand.
+36:48 If there was 4x plus 5 power 2, then we would have taken a plus b to this.
+36:55 We would have expanded it, then we would have integrated it to 3 parts.
+36:59 If there was 4x plus 5 power 3, then we would have taken a plus b to form the whole queue.
+37:08 A plus b to the whole queue is 1, 2 plus b, 3, a, b into A plus b.
+37:12 And then we would have taken a different step after that.
+37:16 When the power is 13, then it will not expand.
+37:19 So in this case, we would have taken a different step in the same way.
+37:24 You would have taken a 4x plus 5 power 2 for a little bit.
+37:31 You would have taken a 4x plus 5 power 2 from the x.
+37:35 And if this x is the power of the x, then the x power of the power is not 13.
+37:39 That you will become the integration of x to the power of 13.
+37:43 So, as we have done, integration of x to the power is not 13.
+37:47 So, we would have taken x to the power n plus 1 upon n plus 1.
+37:51 So, this is exactly the same.
+37:53 This is the 4x plus 5 power 2.
+37:55 So, x to the power of 13 will be 4x plus 5 power 13 plus 1 upon 13 plus 1.
+38:04 And then, you had said in your differentiation that if you want to do a massage, then you have to say sorry.
+38:09 Yes, exactly here.
+38:11 So, in the same way, you have to talk about the relationship between the two.
+38:18 So, you should say sorry if you want to do a massage.
+38:21 So, you should not do a massage.
+38:23 You have to do a massage.
+38:26 You have to do a massage.
+38:29 So, here, if you want to do a massage, then say sorry.
+38:35 So, what is the difference?
+38:37 We used to say sorry here, we used to say in the same way, d by d x of halana.
+38:41 Even in the integration, if you want to say sorry, then you have to say 1 upon n plus 1.
+38:45 So, d by d x of halana, then what is the difference?
+38:49 So, if you do not do a precession, if you say sorry in the difference, then you would have to differentiate.
+38:57 So, you should finally meet 4x plus 5.
+39:07 So, power 14 divided by 14 or into 1 upon 1 upon 4x plus 5, the difference 4x is 4.
+39:18 So, power 15 divided by 14 into 3.
+39:30 Now, one thing to do is, you have to practice the pattern of the pattern, the proportion of the pattern.
+39:41 So, when we are in the same way, we have to differentiate from the same way, then we have to differentiate from the same way.
+39:51 We have to do a constant.
+39:54 If we are in the same way, then we cannot apply the pattern.
+40:01 If you do not differentiate from the same way, then you will not be able to say sorry in the same way.
+40:08 So, you should be able to do a constant in the integration.
+40:12 Now, you can apply this pattern.
+40:14 If you have made a question for you, then I will take a text, integrate it, apologize, say sorry in the same way.
+40:23 But if you have made a variable, then you will not be able to identify the pattern.
+40:33 And then it can be, it will be a T-sortitude and it will be made, then it will be a pattern.
+40:40 Now, we will come to a pattern, but one is very simple, but very good pattern.
+40:48 In the integration, we will have to show it, in the popular example.
+40:54 The integration of, as I said, is x plus 2 upon x plus 1.
+41:00 I said that this can be a limited question, this can be a limited question.
+41:06 Just keep in mind that if you are limited, then first you have to limit.
+41:11 After you limit, what do you do?
+41:14 After you limit, you have to do a proper integration and then you apply a limited answer.
+41:22 In this question, there is no division in the division.
+41:25 I am not able to differentiate the entire structure, nor I am able to differentiate the numerator code, nor I am able to differentiate the denominator.
+41:35 So, this is not the question of substituting.
+41:38 This is not the question of product.
+41:40 What do you have to do here?
+41:44 In this, we write x plus 1 below.
+41:46 So, if we write x plus 1 below, then we have to do 2 over x plus 2.
+41:50 We have to break 2.
+41:52 If we do something like this, then we have to get x plus 1 above.
+41:56 We have to get x plus 1 above and x plus 1 below.
+42:00 That means, we should understand that the value below, the value in the denominator,
+42:06 we have to generate the same value in the denominator.
+42:10 Now, if you break 2 parts of this, x plus 1 above x plus,
+42:22 x x x plus 1, x x plus 1, boulders are all over.
+42:25 I will tell you about the color.
+42:27 This x plus 1 above is above.
+42:29 And below is x plus 1 above.
+42:33 So, the remaining one above is above, 5, plus, station.
+42:37 So, the remaining one above is above and below is x plus 1.
+42:40 So, we have to get all.
+42:46 Now, we have to break 2 parts of this.
+42:48 And we see that the first part of this, x plus 1 above x plus 1,
+42:52 and the second part of this, then the 1 above x plus 1 above x plus 1 above x plus 1.
+43:02 Now, we have to integrate 2 parts of this.
+43:05 So, first integration is the integration of 1.
+43:08 It is not zero.
+43:10 1.1 is the differentiation of 1.1.
+43:12 What is the integration of 1?
+43:14 And what we will do in 1 by x plus 1 is to get a little bit of x.
+43:20 We will also learn that.
+43:22 But, we will get x.
+43:24 Add it.
+43:26 If you want to understand how we will integrate 1.
+43:28 Then, please register my regular class.
+43:30 If you see my regular class video,
+43:32 then you can register my regular class video.
+43:35 And, look,
+43:37 even I have never had this kind of relationship with me.
+43:40 But, let's find out what I am saying.
+43:43 Even I have never had this kind of relationship with me.
+43:45 Sir, if we need to get a little bit of a problem,
+43:47 then we will give it a small amount.
+43:49 So, the person who is already a child,
+43:52 is not a child.
+43:54 He is not a child of a family.
+43:56 And he is a child.
+43:58 He is a child.
+44:03 He is a child.
+44:04 He has the habit of doing this.
+44:06 Yes, this is difficult.
+44:08 But, I can do it.
+44:10 And, I have time to study.
+44:12 Do it.
+44:14 I can do it.
+44:16 This challenge is in my life.
+44:18 I can do it.
+44:19 I can do it.
+44:21 I can do it.
+44:23 I can make this teacher.
+44:25 I will teach you a big brother.
+44:27 I will teach you a big brother.
+44:29 I will teach you a big brother.
+44:35 But, there is nothing.
+44:38 I will take a good care of an nation.
+44:48 Pass it is correct.
+44:52 1 by x plus 1.
+44:54 What was meant by X plus 1?
+44:57 1 by this integration is called log-in.
+45:00 We will call x, xx plus 1.
+45:03 We are calling x, xx plus 1, sorry we have to call it x.
+45:06 We will call it x, but we will call it x.
+45:09 I mean, divide x of x plus 1 upon the lower part.
+45:12 This x is already here.
+45:14 This is the log of x.
+45:17 So, where did the lower part go?
+45:20 Where did you write something?
+45:22 This is the reason.
+45:24 This x plus 1 difference is 1.
+45:26 1 is the difference of 1 and 1 is the difference of 0.
+45:28 So, the child is not writing 1.
+45:30 Now, the answer is finished.
+45:32 This pattern will be remembered.
+45:35 So, there is a very popular pattern.
+45:40 We can use direct direct, in the correct direction.
+45:44 In the correct direction, we can use direct direct.
+45:47 In the correct direction, if we have to write this in the correct direction,
+45:53 we can write a format.
+45:56 If we have to write a bracket, we can write two things.
+45:59 A fx or fdest.
+46:02 fx means that if we have to write a normal function,
+46:05 or fdest means that the function of the differentiation is different.
+46:11 So, if you write a to the correct direction,
+46:14 fx or fdest is not written,
+46:17 which is the plus curve connection.
+46:20 So, you can write a direct direct answer, e to the power x into fx.
+46:25 And this is the standard result of the correct direction.
+46:30 This question has come to an example,
+46:33 which I am telling you.
+46:35 It is a equation, e to the power x.
+46:38 And in the bracket, x plus 1 by 2.
+46:41 This is the equation.
+46:43 If you look at it from the God,
+46:45 this is the same format, which I have explained to you.
+46:48 How is the format?
+46:49 Integration e to the power x.
+46:51 If I write this root x to fx,
+46:54 then what will happen if the root x is different?
+46:57 fdest is going to be the same.
+47:00 fdest is going to be the same.
+47:04 Yes?
+47:06 It will happen. e to the power x, fx plus fdest.
+47:12 So, what will be the answer?
+47:16 What will happen? e to the power x into fx.
+47:19 That is, you will be able to recognize your answer in this particular question.
+47:23 e to the power x into 2.
+47:27 We will not see the pattern, e to the power x.
+47:30 And in the bracket, fx plus fdest is going to be the same.
+47:34 Yes, they can be the sequence.
+47:36 You can write fdest first and then the fx again.
+47:38 You can confuse them.
+47:40 You can write a picture in the e to the power.
+47:43 You have to recognize the pattern.
+47:45 I said that the meaning of the pattern is that
+47:48 Here is the question, here is the purpose.
+47:52 This is the reason video.
+47:54 You are very beneficial to yourself.
+47:57 If you think of it as a human,
+47:59 yes, I have to learn it.
+48:01 I have to do it.
+48:02 In a minute, the origin of the origin is all weave.
+48:06 But in this case,
+48:08 I will give you the exact number of the origin.
+48:12 Here is another pattern.
+48:16 Here, I will teach you a little bit of the question.
+48:20 I will tell you a short cut.
+48:22 Because the whole assumption is the same.
+48:25 You have an exam.
+48:27 So, the next pattern is that you can understand it by looking at it.
+48:31 If such a pattern is a question, we can answer it.
+48:34 I am writing a little bit of the question.
+48:37 This question is integration or
+48:40 it is 0 to 2 if a root x.
+48:44 And here here, the root x plus root over 2.
+48:48 This question is integration
+48:53 0 to 5
+48:55 x square
+48:58 each x square plus
+49:01 5 minus x square dx.
+49:06 This is the first question.
+49:09 Integration of 2 to 7
+49:13 x to the power 5 by 2
+49:17 x to the power 5 by 2
+49:20 plus 9 minus x power 5 by 2.
+49:26 Now, you can see the whole question in the whole question.
+49:30 I am explaining all of you.
+49:32 See, there is a root here.
+49:35 So, it is the same.
+49:38 Here, x square is the same.
+49:41 Here, x square is the same.
+49:44 This pattern is good.
+49:45 If there is a 5 by 2, then here is a 5 by 2.
+49:48 Here is a 5 by 2.
+49:49 So, this pattern is good.
+49:52 The second question is that you have to know it.
+49:55 There is a limit from 0 to 2.
+49:58 You can add 2 to 2.
+50:01 Look, here is 2.
+50:03 If you add 5 or 0, then it is 5.
+50:06 Here, it is 5.
+50:08 So, you can add 7 or 2 to 9.
+50:11 But if you understand this pattern, then you can add 2 to 2.
+50:15 The answer is that you can go further.
+50:18 What to do?
+50:20 Answer.
+50:21 What to do?
+50:22 You can do the upper limit minus lower limit divided by 2.
+50:25 The first answer is the answer.
+50:27 Look, the upper limit is 5.
+50:29 The lower limit is 5.
+50:30 The 5 minus 0 by 2.
+50:31 Look, 5 by 2.
+50:32 This is the limit 7.
+50:35 7 minus 2.
+50:37 The upper limit is the lower limit.
+50:39 The lower limit is the lower limit.
+50:41 The lower limit is the lower limit.
+50:44 The answer is that the lower limit is the lower limit divided by 2.
+50:49 You can do it.
+50:51 This is the answer.
+50:53 The pattern is good.
+50:56 You can see that the pattern is very fast.
+51:03 If I tell you the answer, then I will tell you the answer.
+51:10 If I tell you the answer, then I will tell you the answer.
+51:12 The answer is 3 to 11.
+51:13 You can get the answer in the form of the answer.
+51:16 The answer is 11 minus 3.
+51:19 The upper limit is the lower limit.
+51:21 The answer is 11 minus 3.
+51:24 The thought is 8 to 18.
+51:26 There should be a pattern.
+51:30 The pattern is going away, so just learnt the question.
+51:32 reib the answer 6.
+51:42 Open the answer.
+51:45 Allāh Heállum, So..
+51:48 I will explain what the points are on the answer.
+52:22 There are some films in it, some films are on flop
+52:26 Not to mention it
+52:28 So the dance that is in the training
+52:32 I don't know how many songs in the movie
+52:36 But I have never been popular
+52:40 There was a song in the same step
+52:44 in the same song
+52:46 Which one is you?
+52:52 Not really
+52:54 So maybe the next character understood it
+52:58 Then they listened it
+53:00 The first name of this song
+53:02 Had never been Run
+53:06 But when a child who has appeared
+53:10 phones came out
+53:12 It is a guy who understood well
+53:44 You should not integrate the normal pattern.
+53:48 What to do?
+53:50 First, understand this pattern.
+53:52 When there is a lower limit and upper limit in any question,
+53:57 see the same value and sign opposite.
+54:03 Both are negative and positive.
+54:06 No need to be negative or positive.
+54:11 You should try to describe the pattern in the script.
+54:17 The one I am telling you is to try to extract the same pattern.
+54:22 In this case, you should check the function of even function.
+54:28 Now you should check the function of even or function.
+54:32 The class was told to check the function of even or function.
+54:40 If he Joe the machine and no blows off his machine,
+54:45 then change the function of Joe and Jeppe
+55:04 ため all top wise and positive,
+56:38 So, if you have to solve the two times of 0 to a, then you have to solve the two times of 0 to a and then you have to solve the two times of 0 to a.
+57:23 So, if you have to solve the two times of 0 to a, then you have to solve the two times of 0 to a and then you have to solve the two times of 0 to a.
+57:41 So, if you have to solve the two times of 0, then you have to solve the two times of 0 to a.
+58:00 In the last section, if you are not able to integrate this question, what is the option of answering the question?
+58:13 Which option is the answer?
+58:16 Because the difference between the integration and the integration is the same.
+58:20 If you are not able to integrate the question, then you can try to differentiate the answer.
+58:25 In the last section, I am covering it on the same topic.
+58:28 Suppose a question came to e to the power x 2 minus x, hold your hand by 1 minus s.
+58:35 Now you are not understanding that this product is a multiplication fund,
+58:40 and the other fund is a T substitute fund,
+58:43 e to the power x is given, and e to the power x into fx plus f dash x can be obtained.
+58:48 But I am not able to recognize fx and f dash x.
+58:51 If I am able to integrate this question in this way, then I am giving you an option of the last step.
+59:00 e to the power x upon 1 minus s.
+59:03 I am talking about the answer.
+59:05 I will not talk about the option of e to the power x.
+59:09 Let us look at the difference between the answer and the answer.
+59:14 I am going to understand this.
+59:17 I will show you the difference between the answer and the answer.
+59:21 e to the power x upon 1 minus s.
+59:24 Now you will have to consider the difference between the division fund.
+59:28 If the division fund does not come to me, then I will not be able to understand it.
+59:31 I will not talk about this in the next part.
+59:34 1 minus x is the answer.
+59:37 e to the power x minus e to the power x is the answer.
+59:41 1 minus x is the answer.
+59:44 1 minus x is the answer.
+59:47 1 minus x is the answer.
+59:50 Now we will look at the difference between the two.
+59:55 1 minus x is the answer.
+59:59 e to the power x is the answer.
+60:02 1 minus x is the answer.
+60:06 1 minus x is the answer.
+60:11 You have to consider the difference between the two.
+60:15 1 minus x is the answer.
+60:18 1 minus x is the answer.
+60:24 1 minus x is the answer.
+60:27 Now you will see the difference between the two.
+60:31 1 plus 1 minus x is the answer.
+60:38 1 minus x is the answer.
+60:42 You can see that you have to consider the difference between the two.
+60:51 We will try to consider the difference between the two.
+60:57 If the difference is not the same, it is easy to consider.
+61:02 Please consider the difference between the two.
+61:07 You should consider the difference between the two.
+61:12 This is the end of the video.
+61:15 Stay tuned with more video.

@@ -1,0 +1,1235 @@
+0:00 Hello students,Sją Foundation January,2020 toressing this carpenter
+0:13 ranking 2017 revision video and观众's creation of the management of this chapter
+0:21 December frenz downstream press number 7 starts
+0:26 and we will make more videos for this, the next part will be regression.
+0:30 So now the correlation, you will understand about this,
+0:35 that when two data are in relation with each other,
+0:38 you know relation means, they are affected directly and directly.
+0:44 So, there is some correlation between them,
+0:47 co-word means that obviously, two or more data will be talked about,
+0:51 two data should be the minimum, single individual data will not be able to be co-word.
+0:55 Now, as we say, it is time to understand,
+0:59 now it is time to understand,
+1:01 that how much more time will be spent in the market,
+1:04 will increase the demand of the woolen cloth or jackets.
+1:08 So, if the price increases, then the demand of woolen cloth or jackets is also increasing.
+1:13 Both are increasing, if both are increasing,
+1:15 then we will say that these are the positive correlation.
+1:18 You can also say that,
+1:20 the more the price increases,
+1:22 the demand of the stock will be less in the market.
+1:24 This is inversely proportional,
+1:26 or both the data is negative correlation.
+1:29 Sometimes, some cases may happen,
+1:32 one of the data does not affect the other,
+1:34 directly or indirectly,
+1:35 then we will say that there is no correlation between them.
+1:38 So, we will say that the correlation between the three types of correlation is,
+1:41 positive correlation,
+1:42 negative correlation and no correlation.
+1:45 Positive correlation is the maximum,
+1:47 two data can be affected by 100 percent,
+1:49 or the negative correlation is also a two data,
+1:52 and the other is 100 percent,
+1:54 opposite, or it can be affected by the inverse.
+1:56 100 percent means,
+1:58 if I am saying that the maximum of correlation can be affected,
+2:02 then the maximum of correlation can be affected by the maximum.
+2:05 The minimum of correlation can be affected by the minimum.
+2:08 If you solve a question,
+2:10 if you have a more than 100 percent,
+2:12 then you should understand that the demand is wrong.
+2:14 The question is,
+2:15 is it in English or is it in the form of a wrong?
+2:17 And if the answer is less than 100 percent,
+2:21 then zero answer can be,
+2:23 even the exact plus one can be,
+2:25 even the minus one can be.
+2:27 Now, there are correlation,
+2:29 the first question is,
+2:31 if someone will give a case,
+2:32 then what is the correlation between these two?
+2:35 Like,
+2:36 what is the correlation between the price and demand?
+2:39 So, it is very much to be in economics,
+2:41 it is very much to be affected,
+2:43 it is not to be considered as a normal scene of the demand.
+2:46 If the price increases,
+2:48 then the reason for the demand is,
+2:50 because of that,
+2:52 some particular product consumption is reduced.
+2:55 So, we call it,
+2:57 the demand is reduced from the price and demand.
+2:59 So, if the price is increasing,
+3:01 if the second is reduced,
+3:02 then we will say that,
+3:03 these two figures are also in the negative correlation.
+3:07 So,
+3:09 many questions can be made,
+3:11 the exam will set up,
+3:13 how will you give a question,
+3:14 you should ask the question,
+3:15 which one should be given,
+3:16 which one is the correlation,
+3:18 or the positive one,
+3:20 negative one,
+3:22 or the no correlation,
+3:28 as a question is written,
+3:30 the temperature of environment
+3:33 and power consumption,
+3:34 which one is the correlation?
+3:36 So, if the heat increases,
+3:38 then,
+3:39 if you go to such a cooler,
+3:41 then generally,
+3:42 the heat in our house is much more,
+3:46 then,
+3:48 electricity consumption increases,
+3:50 now, you all are at home,
+3:52 now, in my office,
+3:54 now,
+3:55 we all are in the cooler,
+3:57 we all are in the cooler,
+3:59 we all are in the cooler,
+4:00 then, comparatively,
+4:01 the heat of the heat,
+4:03 electricity consumption is done,
+4:05 in the cold,
+4:07 we can have such a situation in our mind.
+4:10 The main thing you have to learn in this chapter,
+4:13 is that,
+4:15 a graph is a question,
+4:18 if,
+4:19 if,
+4:20 there are two data,
+4:22 plot them in any graph,
+4:24 and if,
+4:26 plot them in one straight line,
+4:29 all data,
+4:31 if,
+4:32 there is a point,
+4:33 and,
+4:34 you can see the graph,
+4:35 how is it?
+4:36 If,
+4:37 at the District,
+4:39 if there is one more column,
+4:40 why is there that same column?
+4:42 Or that vice?
+4:43 whether
+4:45 if this column,
+4:46 if the second column,
+4:49 I will explain that again,
+4:51 where ?
+4:52 if we will select alpha,
+4:53 and then we will
+4:55 get alpha,
+4:56 还有 alpha,
+4:58 alpha,
+4:59 alpha,
+5:00 alpha,
+5:01 ask for alpha,
+5:02 alpha,
+5:04 alpha,
+5:05 This is called as B, this is called as 100% positive correlation.
+5:10 As the name of R plus 1, you have come to the exam, I am happy.
+5:14 I will try to cover all the things that are coming to the exam,
+5:25 I have come to the exam, I can come, it is very important,
+5:29 it is less important, it is more important, I do not matter,
+5:33 I am covering the topic, if there is 100 Yx and I have a table,
+5:39 if I have a table, I have a table, I have a table,
+5:44 if I plot all the data and all the data,
+5:47 if I am getting a straight line, but I am getting downward,
+5:51 I am increasing the number of Yx, what is the value of Y?
+5:55 What was in this graph, if the X was increasing, Y was also increasing.
+5:59 What is in this graph, if the X is increasing, Y is also increasing,
+6:03 the inverse proposal, because of all the data is exactly a line,
+6:07 then R equal to minus 1, so 1 is equal to plus 1 and 1 is equal to minus 1.
+6:16 Now, here you have to understand that if we also plot the data
+6:31 between 100 Yx, we know that they have been raised in random way,
+6:38 1 is equal to the symmetrical distribution,
+6:42 1 is equal to the distributed every layer,
+6:47 we will get this type of word,
+6:50 see the X and Y that you have plotted in the graph paper,
+6:53 and if we are getting data like this,
+6:55 so if we are getting data like this, then we do not know,
+6:59 if we are getting data like this, then we do not know,
+7:03 if we are getting the X and Y, then we are getting the random,
+7:07 and if we do not know, how the data will be distributed,
+7:13 then we will call this R equal to 0,
+7:18 which will be R equal to 0,
+7:21 or there is no correlation between X and Y,
+7:26 so the first question is the graph,
+7:28 the first question is,
+7:31 theoretical link will give a sentence,
+7:34 there are two factors to explain,
+7:36 between which relation is there,
+7:38 in the option you have to read the theoretical link,
+7:40 and when you are writing it,
+7:41 the second question is the same,
+7:43 the graph has not been given till today,
+7:45 the graph explained that on increasing X,
+7:50 if Y is also increasing in the same ratio,
+7:55 both are getting the same ratio,
+7:57 then the positive relation is perfectly positive,
+8:00 if one is increasing, the second is the negative relation,
+8:03 then you will make a sentence from somewhere,
+8:06 which will be understood,
+8:08 how to talk about the graph,
+8:10 three are coming to the exam,
+8:12 now after that,
+8:14 I will start with this chapter,
+8:17 there is one thing in this chapter,
+8:21 there is a lot of things,
+8:23 there is a car laparation coefficient of correlation,
+8:25 so car laparation coefficient of correlation
+8:28 is a formula,
+8:30 this is a very frequent relation,
+8:34 R is equal to covariance between X and Y,
+8:39 look, when we read the measure of central tendency
+8:42 and dispersion,
+8:43 there was variance,
+8:45 because there were no variance,
+8:47 there was only variance,
+8:50 whether it was X or Y,
+8:52 generally X was given,
+8:54 so when there was only variance,
+8:56 we used to say variance of that variable,
+8:59 here we will get two variables in this chapter,
+9:02 so covariance means,
+9:05 we get two different variants,
+9:07 divided by root over of,
+9:09 variance of X into root over of variance of Y,
+9:14 this is your formula,
+9:17 this formula is very difficult,
+9:20 remember,
+9:22 in this formula,
+9:24 we can write one more way,
+9:27 R is equal to,
+9:29 covariance of X Y divided by,
+9:32 root over of variance of X,
+9:35 root over of variance of X,
+9:38 root over of variance of X,
+9:42 we used to say sigma X,
+9:45 standard deviation of X,
+9:47 and root over of variance of Y,
+9:50 we can say standard deviation of Y,
+9:53 it is not the old thing,
+9:55 how it happened,
+9:57 variance of X is equal to square,
+9:59 so who will have to stop variance,
+10:01 standard deviation will come,
+10:03 so in this way,
+10:05 you can understand that,
+10:07 covariance is given in two ways,
+10:10 now what happens in this,
+10:12 many questions will be given to you,
+10:15 and variance will be given,
+10:18 variance will be given,
+10:20 and we will get R,
+10:22 sometimes, you will get variance of X,
+10:25 standard deviation of X,
+10:27 and standard deviation of Y,
+10:29 this is the formula,
+10:31 do not confuse,
+10:33 people who do not study,
+10:35 confuse,
+10:37 confuse,
+10:39 this was standard deviation,
+10:40 it was the variance,
+10:42 and in many cases,
+10:44 it can happen,
+10:45 children will be given R,
+10:47 you will get covariance of X,
+10:49 you will get variance,
+10:50 sigma X,
+10:51 sigma Y will be given,
+10:52 total 4 things,
+10:54 you will get R,
+10:56 you will get 3,
+10:57 you will get 4,
+10:58 okay,
+11:00 so I have not done this question,
+11:02 but I have told you that,
+11:04 this is a question,
+11:06 you can come,
+11:07 and you have to pay attention,
+11:08 this is the value of R,
+11:09 plus 1,
+11:10 it cannot be more than R,
+11:11 it cannot be less,
+11:12 it can be 0,
+11:13 okay,
+11:15 now,
+11:18 I will tell you another question,
+11:21 yes,
+11:22 it is very simple,
+11:24 but I have told you that,
+11:26 it has come very quickly,
+11:28 this is a question,
+11:29 it has come very quickly,
+11:31 it has come very quickly,
+11:32 it is coefficient of determination,
+11:37 so, coefficient of determination,
+11:42 coefficient of determination,
+11:44 this is nothing,
+11:46 if this question is asked,
+11:47 then the fined coefficient of determination,
+11:50 so, the R,
+11:52 let us take it,
+11:53 we are talking about the coefficient of correlation,
+11:55 which is written above here,
+11:57 this R,
+11:58 what will R do to this,
+12:00 to square,
+12:01 to square its R,
+12:03 just do this,
+12:05 tell me one thing,
+12:07 if R is positive,
+12:08 then its positive will come from its square,
+12:10 but if R is negative,
+12:12 then its positive will come from its square,
+12:13 then anything that it does,
+12:15 it will come from its square,
+12:16 and how will that be?
+12:17 That it will be positive for you,
+12:20 okay,
+12:21 so,
+12:22 we should alsoir a positive term,
+12:25 if i will get the coefficient of determination,
+12:29 then the equal,
+12:31 we should also identify there another,
+12:32 it is OK.
+12:34 we should have even,
+12:38 we should increase in 1,
+12:40 less and 4 deputy you want,
+12:41 Let us take a correct question, R v R will be called coefficient of determination.
+12:46 1 is coefficient of non-determination.
+12:48 1 is coefficient of non-determination.
+12:53 1 is coefficient of non-determination.
+13:04 So coefficient of non-determination is 1 minus R square.
+13:17 People are confused in this.
+13:19 Sir, I forgot that 1 minus R square is 1 minus R square.
+13:24 And the loser will put both options in one answer and the option in one minus R square.
+13:32 And the option in one minus R square is the one to be called as coefficient of determination.
+13:39 1 is coefficient of determination.
+13:42 It is always positive or 0.
+13:46 Similarly, you can understand that coefficient of non-determination is also 0.
+13:55 If R value is positive or negative, R square is positive.
+14:02 R value cannot be a big one.
+14:05 And you know that it is a property of a mass that if R value is small than R square, then it becomes smaller than R square.
+14:12 That is, it cannot be big than R square.
+14:15 R square will always be small than R square.
+14:19 And if R square is small than R square, then I will do 1 minus R square.
+14:26 If R value is plus 1, then it becomes equal to plus 1.
+14:31 If R value is minus, then it becomes equal to minus 1.
+14:35 So in that case, it becomes equal to 1 minus 1.
+14:37 So remember that if it is coefficient of determination or non-determination.
+14:43 Whether it is positive or 0 or it is the same for both.
+14:50 Now, aside from this, I am giving you a question.
+14:55 No, this means that you have to keep a name in mind.
+14:58 The coefficient of determination is the same.
+15:03 It has been for so many years that I have kept a name in mind.
+15:07 I will give you this R square.
+15:08 As I have said, you understand that this coefficient of determination is going to be left behind.
+15:13 So the coefficient of determination is that it is the ratio of two things.
+15:17 Remember the direct direct, one is the explained variance divided by total variance.
+15:30 So explain variance divided by total, it is the ratio of this R square not R.
+15:37 R square is the ratio of the total variance.
+15:44 If you ask me again, I will write the total variance in the total variance.
+15:52 I have told you that the total variance is here.
+15:55 The explanation of this coefficient is that it is the one minus unexplained variance.
+16:04 One minus unexplained variance.
+16:07 So explain variance is the same.
+16:09 One minus unexplained variance.
+16:12 A bit of explain variance or unexplained variance.
+16:15 What happens?
+16:16 I will tell you this.
+16:17 I will show you this video.
+16:19 If you are in this generation, all the genes are in this generation.
+16:24 This is not the need to be very worried about any of these things.
+16:30 Everything is available.
+16:31 In the Internet, you can put in the cycle of A and A in the age of A.
+16:38 But this work will be done after your exam.
+16:41 If my Salam is here, do not waste time with the rest of the euro.
+16:45 It is fine.
+16:46 If you have a problem, you can see it.
+16:48 Now what is this?
+16:51 I have a question.
+16:53 I have a question.
+16:54 I have given you a question.
+16:55 I am asking you.
+16:56 R square equal to 1 minus 500 by 300 is not possible.
+17:04 Yes or no?
+17:05 True or false?
+17:06 This is possible.
+17:07 True?
+17:08 This is true.
+17:09 This is true.
+17:10 This is true.
+17:11 And it is not possible.
+17:12 So tell me, what is the false?
+17:16 So the first thing is that here R square, you know what people will say?
+17:20 300 minus 500 by 300.
+17:23 This is the R square of R square of R square minus 200 by 300.
+17:28 This means R square is negative.
+17:30 And you understand this very well that if R square is negative.
+17:35 If R square is negative.
+17:38 So you think of a number of square, will it be negative?
+17:43 Or if R is positive, then it will be positive.
+17:48 And if R is negative, then it will be positive.
+17:52 This means that R square is positive.
+17:55 In every case, it is positive.
+17:56 It cannot be negative.
+17:58 This means that this given C in is not possible.
+18:06 So let us go.
+18:07 Carlapiersen coefficient of correlation is given in the form of numerical question.
+18:11 So Carlapiersen coefficient of correlation is formula.
+18:15 R is equal to n into summation xy minus summation x into summation y divided by,
+18:23 whole divided by, and now you will have two things in the root here.
+18:28 Whole divided by root over.
+18:33 E greater root over n into summation x square minus summation x square whole square.
+18:41 E greater root over n into summation y square minus summation y square whole square.
+19:03 Okay, these are two things.
+19:05 So here you will have R equal to n into summation xy minus summation x into summation y divided by,
+19:13 whole divided by root over.
+19:14 This is a whole group x square and this is a whole one y square.
+19:19 Sometimes you want to make two brackets in the root of both the root and the root of the root.
+19:25 Now the question comes, the exam radiimate value is given very often.
+19:32 Summation xy will give you a radiimate value, summation x summation, and all radiimate value will give you a rupee.
+19:38 So in that case you have to do that, that you have to put the value and answer.
+19:43 This is the formula made by the short cut method called formula.
+19:47 R is equal to, which I have written, n into summation xy minus summation x into summation y divided by,
+19:55 whole root over.
+19:57 Same, same, same, same, which I am writing at the top, n into summation x square minus summation x square will do this.
+20:04 And the root will become, n into summation y square minus summation y square whole square.
+20:12 Now what happens is, I have written the same formula.
+20:15 The formula above is the direct method called direct method.
+20:19 If you write both the short cut and what is the meaning of this?
+20:25 In short cut method, you will find where 1 to 1 D will be where Y will be D.
+20:30 This formula, as you will see in this formula, is your short cut method.
+20:34 If you have a question, summation dX dy is dX, then you have to write the k-val summation x.
+20:43 If k-val summation x is the sum, then the above formula is summation dX, where dI and dx dy are the deviation of x.
+20:51 D y-val summation of y, which you used to be in the mean, dx means here, deviation of x, x-sum of x,
+21:01 and x is equivalent to d x.
+21:24 Now based on the words that the distributed values of expensive world can all put out,
+21:27 will be called as K.R.
+21:29 As I will not give you a question, I will tell you in full, I have a question,
+21:33 look at this, this is the size of summation dX dy by radii my value,
+21:38 I have given it in the size of 2, w1, 6, this is the size of summation dX by value,
+21:45 so summation dX by value is equal to 40,
+21:48 in the size of summation dY by value,
+21:52 so summation dY by value is equal to 0.5 by 1, 0.8 by 1,
+21:59 and summation dX square is equal to 0.5 by 1,
+22:10 and summation dX square is equal to 1475.
+22:17 So, summation dY square is ready made,
+22:22 I have given it in the size of 3, 4, 6,
+22:26 and so n value is mentioned in the question,
+22:30 I have told you that n is the observation of such a 8.
+22:36 And now, you will say, this is the reason,
+22:39 this is the summation dX square,
+22:43 this is the summation dX square,
+22:45 this is also given,
+22:47 this is summation dX and this is summation dY,
+22:52 already dY, you see, this is the same,
+22:55 47 or 1, 0.8 by the summation dX and summation dY.
+23:01 Okay, this is already in the size of dY.
+23:05 So, just to calculate all the values,
+23:08 you will be able to answer it.
+23:11 Now, let us see that,
+23:20 a question,
+23:23 you will give you the right table,
+23:25 X table and Y table.
+23:29 And this will be given in data,
+23:32 suppose, all these are not given in data,
+23:34 you will get the right table,
+23:37 so, first, you will have to encounter,
+23:40 1, 2, 3, 4, 5, 6,
+23:43 here, 2, 3, 4, 5, 6.
+23:47 So, what will be n equal to,
+23:49 this will be 6.
+23:52 And what will you do?
+23:54 You will have to sum all the X table data,
+23:57 the summation will be x,
+23:59 and if you sum all Y table data,
+24:02 the summation will be y.
+24:05 Now, what will you do?
+24:07 You will multiply the X and Y.
+24:10 Then, you will make x square,
+24:13 and you will make y square.
+24:16 So, the data will be multiplied by the X and Y.
+24:19 The data will be multiplied by the summation x,
+24:22 then, the data in the X table will be multiplied by the X.
+24:27 So, this will be the summation x square.
+24:32 And, the data in the Y table will be multiplied,
+24:35 and if you will multiply it,
+24:37 you will get the value of the summation y.
+24:41 And, then, the n is the same.
+24:43 What will you do with the value of the whole?
+24:45 The summation x, Y, the summation x, Y, the summation x,
+24:48 and the summation y.
+24:50 This will be in the formula.
+24:53 If you will calculate in the formula,
+24:55 you will not get the r value.
+24:57 This is also a righty example.
+24:59 This is very popular,
+25:01 and it is very rare.
+25:03 We have a formula, r.
+25:07 This is the data given in the rated B.
+25:09 And, the formula has been answered by the righty example.
+25:13 This is the summation of x minus x bar into y minus y bar.
+25:16 I have a question,
+25:18 what is the value of the sum x minus x bar into y minus y bar?
+25:23 So, the sum x minus x bar into y minus y bar,
+25:26 what is the number of the sum?
+25:28 This is the number of the sum x minus x bar.
+25:36 Meaning, this is the deviation of x from its mean.
+25:41 Y minus y bar is the deviation of y from its mean.
+25:45 In the sum of the sum of the deviation of the data,
+25:54 sum of the deviation of the data from their mean.
+25:59 Now, we have multiplication.
+26:01 Sum of the product of the deviation of the data from their mean.
+26:07 So, this sum is a sigma of the,
+26:10 sum of the product of the,
+26:11 I mean, the sum of the,
+26:14 product of the data,
+26:16 product of the data from their mean.
+26:21 This is the summation x minus x bar into y minus y bar divided by n into summation.
+26:30 This is the direct,
+26:32 n into sigma x into sigma y.
+26:35 So, this is the value of the direct,
+26:38 direct, direct value.
+26:39 You will see the data from the data.
+26:41 As a question, I am going to tell you in this.
+26:43 Sum of the product of the deviation of x and y series from their mean is 122.
+26:48 So, here you will see 122.
+26:50 What value is this?
+26:51 This is the complete.
+26:53 Now, there is a question here.
+26:56 For the 15 pair of absorption,
+26:59 so, n is 15.
+27:00 This is the number of n.
+27:02 And then sigma x and sigma y,
+27:05 the standardization of x is 3.01.
+27:09 And standardization of y is 3.03.
+27:11 You will see the value here and here.
+27:13 You can calculate and see the value of r.
+27:16 You can calculate positive.
+27:17 Positive is the value of r.
+27:19 Negative is the value of r.
+27:21 Negative is the value of r.
+27:23 It depends on the question.
+27:25 But, yes, the value of r.
+27:27 It is less than the value of r.
+27:28 I mean, the value of r.
+27:30 It is less than the value of r.
+27:31 Now, after this,
+27:33 you will understand the value of r.
+27:35 It is very simple.
+27:37 The value of r.
+27:38 It is very simple.
+27:39 The covariance we were talking about,
+27:42 the covariance we were talking about,
+27:45 we have written here,
+27:47 we have written here,
+27:49 the covariance we used here,
+27:51 this is covariance xy.
+27:52 This is also a formula,
+27:54 the covariance xy.
+27:55 So, I will tell you this screen.
+27:57 I have kept something there.
+27:58 I will understand it there.
+27:59 So, a formula is covariance
+28:01 and between x and y.
+28:03 That means,
+28:04 you will give the table of x and y.
+28:05 And, you will tell us that,
+28:06 it is covariance.
+28:07 So, covariance between x and y
+28:09 is,
+28:10 this is the solution.
+28:12 The solution is,
+28:14 x minus x bar
+28:17 into y minus y bar
+28:19 upon n.
+28:21 This is the solution.
+28:22 The solution is x minus x bar
+28:23 into y minus y bar upon n.
+28:26 And,
+28:27 this is a formula,
+28:28 covariance xy.
+28:31 The covariance between x and y
+28:33 is a formula.
+28:38 Sommation of xy upon n
+28:41 minus summation of x upon n
+28:44 into summation of y upon n.
+28:49 So, summation of x upon n
+28:52 into summation of y upon n
+28:54 is formula,
+28:55 give you there.
+28:58 If you have to take the covariance,
+29:05 then the better formula is always
+29:07 remember,
+29:08 this is the solution.
+29:09 In the case of question,
+29:10 you have to apply formula
+29:12 on the basis of demand.
+29:14 But, if you have given the table of x
+29:16 and y table,
+29:17 and you have to say,
+29:18 covariance,
+29:19 then you will say,
+29:20 you will not give the formula
+29:21 in my case.
+29:22 Because,
+29:23 you already have given the table of y table.
+29:25 Now,
+29:26 if you have given the table of y table,
+29:28 then the sum of x table
+29:30 will be sum,
+29:31 summation of y table,
+29:33 summation of y
+29:34 will have to be given,
+29:35 you have to make a table of y table,
+29:36 what is x into y?
+29:37 So, the data of x and y
+29:39 will be given,
+29:40 you have to multiply them,
+29:41 and write,
+29:42 this summation of xy will be given.
+29:43 The data of y table will be given,
+29:45 then you have to keep the value
+29:46 and answer it,
+29:47 there is no need to be given,
+29:48 there is no need to be given,
+29:49 then it comes in the exam,
+29:51 covariance question is also in the exam.
+29:53 Now,
+29:55 what happens after this?
+29:57 For you,
+29:58 a big importance is a fund,
+30:01 rank correlation is sufficient.
+30:04 So, rank correlation is the same,
+30:09 rank correlation is the same,
+30:11 the formula of this,
+30:13 generally, we are doing capital R
+30:15 as well.
+30:16 So, this is not a correlation,
+30:18 now you are doing a small R
+30:20 as well as capital R,
+30:21 but in general,
+30:22 this small R is fixed
+30:24 in every book,
+30:26 for a car or a Pearson.
+30:28 So, this is the formula of this,
+30:31 for Pearson.
+30:33 Capital R is the 1 minus 6,
+30:35 summation of d square,
+30:38 upon n into n square minus 1,
+30:41 formula is the same,
+30:43 and the reason is,
+30:45 that in this,
+30:47 n will be the same,
+30:49 that the data will be given,
+30:53 the amount of data will be given,
+30:54 the amount of correlation will be given,
+30:57 summation d square,
+30:59 d for the difference,
+31:01 this is how much time it will come,
+31:03 and the difference is,
+31:05 the difference between the two ranks,
+31:07 this is what we understand,
+31:09 as I am making a question in the demo,
+31:11 this is made in a story,
+31:14 in the question,
+31:15 this story is made in two judge,
+31:17 that 5, 10 or 12,
+31:19 8, 10 people,
+31:21 this is a competition,
+31:23 they give them a rank,
+31:25 like a singing competition,
+31:27 10 singers,
+31:28 so, the first one is the song,
+31:30 so, it can be a song,
+31:32 the first one,
+31:34 I will give it first rank,
+31:36 the second one,
+31:38 it can be a song,
+31:40 this is the rank 10,
+31:42 that is, the position is given,
+31:44 so,
+31:45 the second one,
+31:47 the mentality,
+31:49 the thought of the two,
+31:51 the taste of the two,
+31:53 the personality of the other judge,
+31:55 is the same,
+31:57 so, the negative relation of the two,
+31:59 the one judge says,
+32:01 the song is very good,
+32:03 I will give it first rank,
+32:05 the second one,
+32:07 but, I understand that the taste of the two judge,
+32:09 is the same,
+32:11 it is very different,
+32:13 the song, the song,
+32:15 is not a very good song,
+32:17 but,
+32:19 the song is chosen,
+32:21 so, I will say,
+32:22 it is very good,
+32:23 I will say,
+32:24 it is the same,
+32:26 so, the same thing is here,
+32:28 now, what happens is,
+32:30 you will see one and a half,
+32:33 I will give you a demo,
+32:35 actually, one of the rank of one,
+32:37 and one will be given,
+32:39 okay,
+32:40 we are not always giving the rank,
+32:42 I will explain to you,
+32:44 how I can be confused,
+32:46 so, if the rank is given,
+32:48 it means,
+32:49 one, two, three, four, five.
+32:51 that means, one judge said,
+32:53 this is the first singer,
+32:55 I will give the first number,
+32:56 this is the second one,
+32:57 this is the second rank,
+32:59 this is the third rank,
+33:01 so, he gave the line,
+33:06 the second one,
+33:08 the one that he is speaking,
+33:10 you gave the first,
+33:11 I will give the second,
+33:13 you gave the second,
+33:15 I will give the third rank,
+33:17 So, we have to know that both the judge's thoughts are similar to the opposite.
+33:24 So, what will happen here?
+33:27 This is the difference of the rank.
+33:32 So, if you will take the difference, how will you say?
+33:36 The difference can be 1 minus 2, 2 minus 1,
+33:40 so, the difference will be 2 minus 2, 2 minus 3,
+33:45 2 minus 3, 2 minus 3, 2 minus 4, 4 minus 5,
+33:49 2 minus 5, 4 minus 4, 2 minus 5.
+33:52 Now, the difference is, if you take x minus y,
+33:56 then it will be like this, if y minus x, then it will be 2 minus 1.
+34:00 So, if you do not understand that you are rank of x minus rank of file or rank of y minus rank of x.
+34:06 Because of, we do not need d in the form,
+34:10 we need d square in the form.
+34:13 And when we need d square in the form,
+34:17 we need d square in the form.
+34:20 So, minus 1 square 1 will be 1,
+34:22 minus 1 square will be 1 again,
+34:24 2 square 4 will be 1,
+34:27 minus 1 square 1 will be 1,
+34:30 and then 1 square 1 will be 1.
+34:35 So, you can understand that,
+34:38 our summation d square is,
+34:42 the sum of the sum of the d square will be,
+34:45 your 4th, 6th, 8th.
+34:47 And this particular question,
+34:48 n is equal to 5,
+34:50 5th data is 1, 2, 3, 4, 5th.
+34:53 So, what we will do is,
+34:54 the value of summation d square and n value is in the form.
+34:58 So, when we will be in the form,
+35:00 then we will get r is equal to,
+35:02 1 minus 6 times of summation d square upon,
+35:06 n into n square,
+35:07 minus 1, then 5 into,
+35:09 5 square minus 1,
+35:11 5 into 5 square minus 1.
+35:14 So, this is the r is equal to,
+35:19 calculation after this,
+35:23 you can see that,
+35:25 the calculation is 1 minus,
+35:31 48,
+35:35 5 into 24.
+35:38 You will calculate,
+35:40 you will get,
+35:42 so this becomes,
+35:43 p is equal to 1 minus,
+35:45 48, 24,
+35:47 2 by 5,
+35:49 3 by 5,
+35:51 1 square,
+35:53 this will be the rank of your rank correlation.
+35:56 3 by 5 is,
+35:57 obviously, positive,
+35:59 and 0.6 is the answer,
+36:01 so r is equal to 0.6,
+36:04 so this will be the same,
+36:06 I have said that,
+36:08 there is no correlation,
+36:10 answer is equal to 0.6,
+36:13 So, for this,
+36:15 if you have a question for a little bit,
+36:18 then this is the only thing,
+36:20 you can give r to this,
+36:22 n is given,
+36:24 how much is the student,
+36:26 how much is the data,
+36:28 you will get,
+36:30 summation d square,
+36:32 r will be given,
+36:34 d summation d square is,
+36:36 n will be given,
+36:38 so, n will be given,
+36:40 you have to keep the option,
+36:42 to see,
+36:44 which is equal to r,
+36:46 you will get,
+36:48 you will get,
+36:50 n is given,
+36:52 you will get,
+36:54 you will get,
+36:56 you will get,
+36:58 you will get,
+37:00 you will get,
+37:02 you can understand,
+37:04 this r is equal to,
+37:06 how much is it?
+37:08 Now, what is the next,
+37:10 let me show you,
+37:12 that,
+37:14 in the case of a very rare,
+37:16 the question is,
+37:18 I have come once or twice in the past,
+37:20 but I have tried to cover all the things,
+37:22 that,
+37:24 you will get a question,
+37:26 this line is given,
+37:28 in this example,
+37:30 this question is told,
+37:32 if two judges have given some participants,
+37:36 and if they are in the wrong,
+37:38 exactly opposite order,
+37:40 exactly opposite order,
+37:42 like one judges,
+37:44 1, 2, 3, 4, 5,
+37:46 the second judges,
+37:48 5, 4, 3, 2, 1,
+37:50 I have a question,
+37:52 if, in the summer,
+37:54 I will tell you,
+37:56 in this question,
+37:58 what will be the rank,
+38:00 if, in the case of two judges,
+38:02 just opposite,
+38:04 1, 2, 3, 4, 5,
+38:06 5, 4, 3, 2, 1,
+38:08 without the answer,
+38:10 you will get,
+38:12 because,
+38:14 if two judges have given the same order,
+38:16 one judges have given the same order,
+38:18 1, 2, 3, 4, 5,
+38:20 the second judges have given the same order,
+38:22 5 people have given the same order,
+38:24 2 judges have given the same order,
+38:26 1, 2, 3, 4, 5, 6,
+38:28 1, 8, 10.
+38:30 So, in this situation,
+38:32 the rank that you have,
+38:34 it will be yours,
+38:36 what will be the one,
+38:38 plus 1,
+38:41 r equal to,
+38:43 plus 1.
+38:45 In this, I am trying to find a new question,
+38:47 something different.
+38:49 Yes, like a question,
+38:51 I am telling you,
+38:52 a question is written,
+38:53 the answer is amma ji, lika, the coefficient of rank correlation of the marks obtained
+38:59 by 10 students to n to the area chalo 10, in English in English an economist was found
+39:06 to be 0.5, that is rank correlation the area has 0.5, so e b the area has 10, so 2 subject
+39:13 marks of rank correlation the area 0.5. It was later discovered that the difference
+39:19 in the rank of the 2 subject obtained by 1 student was wrongly taken as 3, d, d square
+39:26 no, difference of the rank is said, square is not said, so wrongly taken as 3, 3 was wrong,
+39:33 instead of 7, it should have been taken as 7, but what was taken as wrong, so it was said
+39:40 that the data will be on the surface, so what is the new rank? So, first of all, the
+39:45 data is calculated, r equal to form 1 minus 6 summation d square upon n into n square
+39:54 minus 1, you have r the area 0.5, 1 minus 6 times of summation d square, I do not know,
+40:04 divided by n is known 10 into 10 square minus 1, here when you calculate summation d square,
+40:10 so if you calculate 6 into summation d square upon 990 is equal to 1 minus 0.5, what
+40:21 will we do? 0.5 will be shifted to the right side, so this is how to make this, summation
+40:30 d square equal to 1 minus 0.5, 0.5 is 1 by 2, 0.5 means half, into 990, so this is
+40:40 990, this will be divided by 6, here divided by 6, so in this summation d square, you
+40:51 will get this, in this summation d square, you will get this calculation, if I calculate
+40:57 summation d square, I calculate 3 by 3, so 3 times here 3, 3, 0, and 2 will be cut, so
+41:04 this will be 2 by 3, 2, 3, 0, and the distance will be 300, the distance will be 1 by 1, 165,
+41:11 this will be 165 by 2, that is, this will be the value of 8, 2.5, it will be 2.5, you have
+41:24 a calculator, you can do more than me, I am not even able to calculate, I am not able to calculate
+41:30 this, now summation d square is a mistake, because what was the value in this, we had made
+41:36 d by 3 by the cost of this, when it was necessary, 7, so you will correct this summation
+41:43 d square, you will see correct summation d square, so how will you correct d square, how
+41:49 will you correct 82.5, how will you correct, what will you do, will you minus the wrong
+42:23 value, so this will be correct, summation d square will be, this will be your 82 by
+42:30 40, you will get the d, so this will be 122.5, you have to correct, 122.5, now this
+42:48 here, also the norm is the model, when I is expecting this is limit time, pulse time
+42:52 time is 1 at the moment, this right, this wrong measure changes hor nadzieję of dislocation,
+43:02 they don't even get numeric values, your right measure can be generated, this will eventually
+43:09 reflect on generalleigh vessel, they want impossible values, if where if you apply h portion
+43:15 n is equal to n, n is equal to n, n is equal to 10, so here r is equal to 1 minus 6,
+43:29 summation d square of 122.5 divided by 10 into 10 square minus 1. And this way
+43:37 you can say Escort clearly by��니다 and pattern. lot z takes
+43:42 statistics are all over here and such therefore the
+43:45 gramophone memory
+43:48 can be directed by all these factors.
+43:51 Therefore, here theahlenobil releasing is then
+43:56 seen particularly geographical one of a number of
+43:57 6, 0 perbye will see the soon
+44:01 fall from the
+44:02 yesterday
+44:03 Dinody
+44:06 The important thing is that first we cover the same thing.
+44:13 The least important thing is that you do not know the least important thing.
+44:20 I will leave this in the same exam.
+44:22 But the regular classes of our excel-institute,
+44:26 the existing students of our excel-institute,
+44:29 they also know that in regular class,
+44:33 every topic I have made is the most important thing.
+44:37 I have also made the most important thing.
+44:40 I have also made the repeated-ranking question in regular class.
+44:44 So, students, please keep this revision class as a revision class.
+44:48 If you want to have a regular class,
+44:55 then you will not get it.
+44:57 If you want a revision class, then you will have to keep it in the same class.
+45:00 And the regular is the regular.
+45:02 So, we say that the most important thing is that the regular class is a very good class.
+45:08 Then you will get a very good revision class.
+45:11 You will get a very good revision class.
+45:14 And you will get a very good number.
+45:17 So, this is a little difficult.
+45:19 Let's take a look at the next one.
+45:21 Let's move on to another topic.
+45:25 As I said, these are very three things that we have
+45:28 with coefficient of correlation.
+45:30 The least of the ones that are on the right side of the exam
+45:34 is the coefficient of concurrent deviation.
+45:37 The coefficient of concurrent deviation,
+45:39 but I am doing it here, it is very less exam-in-the-art.
+45:42 So, this is the coefficient of concurrent deviation.
+45:49 The coefficient of concurrent deviation.
+45:53 So, coefficient of concurrent deviation is
+45:57 that of small r-legged carlap-year sun,
+46:01 capital r-legged, rank correlation coefficient.
+46:04 What is this for?
+46:06 Generally, we do this for the ICAI study material.
+46:09 You can represent this as Rc.
+46:12 So, if you represent Rc, then this will be Rc is equal to
+46:15 plus minus root over of
+46:18 plus minus 2c minus n upon n.
+46:22 Now, what is the key to this?
+46:25 I will explain everything.
+46:27 Keep the patient in mind.
+46:29 Plus, when is the minus?
+46:31 Let's understand this.
+46:32 This is the first thing that if the calculation of the bracket
+46:35 of the calculation of the bracket of the bracket of the bracket of the bracket
+46:38 is minus 2c.
+46:40 If this is negative, then we have to take the negative here.
+46:43 If this is the positive of the root,
+46:45 the increases would come down.
+46:47 But the time we write to application by recursive expression
+46:50 is also negative and,
+46:52 if some calculation for missing
+46:57 is positive,
+46:59 we will take also positive
+47:02 even if it is negative.
+47:05 If we write to which question claim that positive occur,
+47:10 then we expected positive as positive to happen.
+47:14 positive. What is positive? This is a two-seam analysis if it is negative, then it is
+47:20 negative, then it is a false answer negative.
+47:23 It is very important to remember that this particular, this is a topic in which
+47:29 there is a small and a small gap, the ones that were still there, here I am writing
+47:36 that we will give the data in the table, then it was not a small gap, this particular topic
+47:46 is not very important, that if one of the capital N, if one of the capital N, then it will
+47:51 not be a small gap. Why it will come? This is the point, that is, in total table,
+47:56 there are 10 data in the table, then in question, in formula, in question, in the time formula,
+48:01 you will not get a guarantee, it is written. The first topic was such that the data
+48:07 was given, so many were written, now you do not understand this thing from a big point of view,
+48:12 that what happens is, we make questions, what happens in your mind, what happens in the
+48:19 time, what happens in the time, what happens in the time of N, then what happens in this,
+48:23 as if you give an example of a data in the table, then
+48:29 so x or y, suppose you will give 5, 7, 4, 3, 9, 8, 10, suppose, I do not know,
+48:38 I have given random data, and why I am going to give, suppose 12, 15, 9, 14, 17, 21, 30,
+48:53 so you can say, these two data are given, coefficient of concurrent division,
+49:00 so how does it take, how does it take, you have to check the x's concurrent,
+49:07 and check the y's concurrent, it means, it has to compare to that data,
+49:13 how much time it has increased or less, tell us in the comments,
+49:17 if I have a first data x, then I can say that x value is bigger,
+49:21 not the first data, you cannot compare it, or it is bigger,
+49:26 comparison is, next data is, 5 has 7, so you can say,
+49:32 this data has increased, you have given 3, 7 has 4,
+49:36 if it has 4, then minus it, in this you have seen the number,
+49:41 how much less, how much is it, it means,
+49:43 it is less, it is less, it is less, it is less, it means,
+49:47 now see, the next 3 is written, so, it has increased from 4 to 3,
+49:51 if one value is less, then minus it, if it is bigger, then plus it,
+49:55 3 to 9, it has increased, plus it,
+49:59 9 to 8, it has increased, minus it,
+50:03 8 to 10, it has increased, plus it,
+50:06 same if we do this for Y, then you can see,
+50:09 first value is 12, now how do I say, this is bigger,
+50:12 12, then I do not know, that it is bigger,
+50:15 next data is 12 to 15, 12 to 15,
+50:18 I mean, how much number is, it has increased,
+50:20 it has increased, plus it,
+50:21 15 to 9, minus it,
+50:23 9 to 14, it has increased,
+50:25 so this is plus,
+50:26 14 to 17, it has increased,
+50:28 17 to 21, it has increased,
+50:30 13 to 13, it has increased,
+50:31 now, in the next big scale,
+50:34 how much time, it has increased in the list,
+50:36 how much time, it has increased in the list,
+50:39 these two data are matching,
+50:41 the trend is matching,
+50:44 first time, it is not a comparison,
+50:47 and see, the first cross, this is the reason,
+50:49 that how much data will be given,
+50:51 to get it less, in the formula,
+50:53 in this particular question,
+50:55 I say, how much is capital,
+50:56 then you say, 1, 2, 3, 4, 5, 6, 7, capital,
+51:00 but how much small is,
+51:02 I will ask, so you say,
+51:03 small is, right,
+51:04 it will be 600,
+51:06 because first data is not a comparison,
+51:08 now,
+51:09 2 plus, it means,
+51:12 it is the right, it means,
+51:14 that x is also a bigger,
+51:16 2 minus, it means,
+51:17 it is right,
+51:18 it means, it is also a bigger,
+51:19 1 minus, 1 plus, it means,
+51:21 this is the trend of 2 plus,
+51:23 2 plus,
+51:24 it is not a trend,
+51:26 this is the trend of 2 plus,
+51:28 yes, this is the same,
+51:30 see, how,
+51:32 we will take out the sum,
+51:34 4 times,
+51:35 4 times,
+51:36 the trend of x and y,
+51:38 or x and y are both 7,
+51:40 or x and y are less,
+51:42 this is how many times,
+51:44 it is so wrong,
+51:46 so, capital,
+51:47 small is,
+51:48 we have to understand,
+51:49 we have to keep value in the formula,
+51:51 we have to calculate,
+51:53 see, how it will come,
+51:55 so, the formula,
+51:56 rc is equal to,
+51:57 see,
+51:58 plus minus,
+51:59 root over,
+52:00 plus minus,
+52:01 here,
+52:02 2c minus,
+52:03 we will see,
+52:04 the positive negative,
+52:05 the problem will also be solved,
+52:07 minus root over,
+52:08 plus minus,
+52:09 say,
+52:10 2c minus n,
+52:11 what will happen,
+52:12 2 into,
+52:13 see,
+52:14 say,
+52:15 here,
+52:16 4 is,
+52:17 c,
+52:18 value 4,
+52:19 minus n,
+52:20 value 6,
+52:21 hold by 6,
+52:22 this will happen,
+52:24 okay,
+52:25 so, here,
+52:28 rc will come,
+52:29 your rc is equal to,
+52:30 plus minus,
+52:32 then,
+52:33 root will come,
+52:34 plus minus,
+52:36 say,
+52:37 2 into 4,
+52:38 how much,
+52:39 8 minus 6,
+52:40 8 minus 6,
+52:41 2 by 6,
+52:42 see,
+52:43 this is positive,
+52:44 this is 2 by 6,
+52:45 means,
+52:46 1 by 3,
+52:47 1 by 3 is positive,
+52:48 here,
+52:49 we will have a positive sign,
+52:50 and here,
+52:51 we will have a positive sign,
+52:52 so,
+52:53 the final answer,
+52:54 this will be,
+52:55 rc equal to,
+52:56 positive,
+52:57 root over,
+52:58 1 by 3,
+52:59 you will depend on,
+53:00 you will depend on,
+53:01 you will get,
+53:02 this is the problem,
+53:03 so,
+53:04 the coefficient of concurrent deviation,
+53:06 we can make the question,
+53:08 the coefficient of the exam,
+53:10 the coefficient of concurrent deviation is very less,
+53:12 but,
+53:13 the one that came,
+53:14 is very clear,
+53:15 you can see it,
+53:17 see,
+53:18 what happens,
+53:19 what happens,
+53:20 what happens,
+53:21 the capital is keeping in mind,
+53:22 for some time,
+53:23 what will you do,
+53:24 in the question,
+53:25 you will get,
+53:27 rc will be given,
+53:28 you will get,
+53:29 rc will be given,
+53:30 you will get,
+53:31 you will get,
+53:32 What will you tell?
+53:34 What will you tell?
+53:36 You will tell in question
+53:38 that the number of pairs of data is in table
+53:42 If table is not given in table
+53:44 table, how many pairs are there in table
+53:48 and the option will be given
+53:50 So, people do the same mistake
+53:52 They take the option to choose the value of n
+53:55 and say, Sir, I am not answering
+53:57 I am not doing this mistake
+53:59 So, you understand that if you ask in question
+54:02 the number of pairs of data is given
+54:04 So, the number of pairs of data is given
+54:06 So, the capital is in question
+54:08 So, if the capital is in question
+54:09 then the option has given the value of the capital in 4 options
+54:12 So, if the small n is given here
+54:14 then the set is given here
+54:16 What do you want to do?
+54:18 The capital is given in the same option
+54:20 as the option is given in 11
+54:21 then you keep 10
+54:23 in the same place, it is small n
+54:25 If the set is given in 10
+54:27 then the option is given in 11
+54:29 I have a question
+54:31 You are reaching there
+54:33 I have a question
+54:34 You are very good
+54:35 You are getting understood
+54:37 One last variety
+54:39 Important variety
+54:40 Covered in 4-5 minutes
+54:42 that there is a very popular variety
+54:46 I have a question
+54:48 I have seen many times
+54:49 that
+54:53 you will say in question
+54:56 If the coefficient of correlation
+54:59 between x and y
+55:00 you will say that x or y is the difference
+55:03 So, you will say x or y is the difference
+55:05 of correlation
+55:06 x or y is the difference of correlation
+55:10 0.6
+55:12 x or y is the difference of correlation
+55:16 0.6
+55:17 Sorry
+55:26 So, x and y is the difference of correlation
+55:30 of the coefficient of correlation
+55:33 and you will say that
+55:34 the difference of correlation between u and v
+55:37 is not a question
+55:41 where
+55:43 Now, given you some condition
+55:46 that x and u
+55:48 are the difference of correlation
+55:52 then you will see
+55:53 x is equal to
+55:54 x minus 3 by 2
+55:56 u or x is the difference of correlation
+55:59 and v is equal to
+56:02 y minus 2 by 3
+56:05 v or y is the difference of correlation
+56:10 Now, given you some condition
+56:13 x or u is the difference of correlation
+56:17 and v and y is the difference of correlation
+56:20 and u or v is the difference of correlation
+56:23 So, you do not have to do anything
+56:25 you have to do very simple
+56:27 short-cutting
+56:29 means u is equal to
+56:30 you can write this
+56:32 in the lower two
+56:33 you can write this
+56:34 1 by 2 times of x
+56:36 minus 3 by 2
+56:37 and you can write v
+56:39 you can write v
+56:40 you can write 1 by 3 times of y
+56:42 minus 2 by 3
+56:44 this will happen
+56:45 So, you will see
+56:47 that
+56:50 x is times of coefficient
+56:52 very often
+56:54 x is equal to
+56:55 the value class
+57:16 coefficient v positive is, so answer is positive, answer is exactly the same question
+57:28 given. If plus 0.6 is given, then plus 0.6 answer is, if minus 0.6 is given, then
+57:35 minus 0.6 answer is given. So, if x or y, sir, sir, if x or y, if the beach, if
+57:43 is given, then minus 0.6 is also, yes minus 0.6. That is, the answer is the same, the
+57:50 question given is the same copy paste. So, sir, if in any question, if in any question,
+57:57 x coefficient is negative and y coefficient is negative, then both are negative.
+58:03 So, the answer is the same, the question given, positive is given, then also
+58:11 if the answer is positive, then 0.6. If the question is negative, then also
+58:14 answer is negative, then 0.6. And now, the third thing is, if x is
+58:20 positive and y is negative, then x is positive and y is negative, and y is
+58:24 the same, x is positive and y is positive. If something happens, then yes,
+58:30 then here, answer is given in the question, value is the same, sin changes,
+58:37 like the question is given in 0.6, positive. So, answer is also 0.6, but positive
+58:44 is negative. Minus 0.6. So, if minus 0.6 is given, then answer is
+58:52 plus 0.6. So, in this way, you understand, I will make a note that
+58:59 coefficient of x and coefficient of y or answer. So, you guys may, if coefficient
+59:16 of x is positive, coefficient of y is positive. So, answer is positive,
+59:21 if you say, answer is same as given, if you say positive, then positive,
+59:28 answer is negative, then negative answer is negative answer. And value is the
+59:33 thing that is left, sin changes. If both are negative, then also the same answer is
+59:39 same. If there is one positive, there is one negative, there is one positive,
+59:46 there is one negative, then answer is, what will be the same change of given?
+59:53 Value change is not sin reverse, it is a change of, whose sin is given,
+60:01 given value? So, given value, if plus 0.75, then answer is minus 0.75.
+60:08 That is, there will be no difference in value. What is the difference in the
+60:12 difference in the difference? So, today we have talked about correlation in this whole
+60:17 revision. In the next video, we will see this chapter's regression topics.
+60:24 Take questions.

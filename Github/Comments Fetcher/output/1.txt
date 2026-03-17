@@ -1,0 +1,270 @@
+{
+  "video_analyses": [
+    {
+      "video_id": "T43753AfaKY",
+      "comments_count": 1350,
+      "one_phrase_review": "Viewers are overwhelmingly positive and grateful for the simple, effective exercises to fix 'neck humps' (dowager's hump), with many reporting immediate relief, though some express insecurity about the condition and confusion about frequency/reps.",
+      "repetitive_questions": [
+        "How many times a day should I do these exercises?",
+        "How many repetitions for each exercise?",
+        "How long does it take to see results/get rid of the hump?",
+        "Can I do these exercises if I have a specific medical condition (scoliosis, fusion, arthritis, vertigo)?",
+        "Is it normal to feel pain/dizziness/tingling while doing these?",
+        "Do I have to do all three exercises or just one?",
+        "Can I do this while sitting?",
+        "Will this work if the hump is genetic/hereditary?",
+        "Is it safe for pregnant women/children/seniors?"
+      ],
+      "pain_points": [
+        "Neck hump / Buffalo hump / Dowager's hump insecurity",
+        "Neck and shoulder pain/stiffness",
+        "Headaches/Migraines",
+        "Poor posture from computer/phone use (Tech neck)",
+        "Self-consciousness (hiding neck with hair/clothes)",
+        "Dizziness/Vertigo during exercises",
+        "Numbness/tingling in arms/hands during exercises",
+        "Difficulty raising arms due to shoulder injuries"
+      ],
+      "exact_quote_examples": [
+        "I really wanted to cut my hair short until I realised I had a neck hump that made me so self concious.",
+        "How many times a day should I be doing them please?",
+        "I’ve been in horrible neck pain for 4 days, nothing was helping... I tried your first excessive and my neck is almost pain free.",
+        "I can say with guarantee that these exercises work. I tried 2 weeks twice a day and my neck hump is already almost gone.",
+        "Is it normal that my neck hurts when I do the exercises?"
+      ],
+      "other_insights": "There is a massive demand for 'fix it' content related to posture and aesthetics. The term 'Buffalo Hump' triggers both humor and insecurity. Many users are discovering they have this issue solely because of the YouTube recommendation algorithm. There is a strong desire for modifications for those with limited mobility or injuries."
+    },
+    {
+        "video_id": "BMNgSDEwp24",
+        "comments_count": 300,
+        "one_phrase_review": "A polarizing topic where many users swear by the pain-relief benefits of floor sleeping, while others find it impossible or painful, with frequent debates about back vs. side sleeping.",
+        "repetitive_questions": [
+            "What if I am a side sleeper?",
+            "Do I need a pillow for my head?",
+            "What if I have a specific condition (scoliosis, sciatica, sleep apnea)?",
+            "How do you deal with bugs/dust/cold on the floor?",
+            "Can I use a yoga mat or thin mattress instead of the bare floor?",
+            "What if I have a big butt/glutes (affecting alignment)?",
+            "Is there scientific proof/studies for this?"
+        ],
+        "pain_points": [
+            "Lower back pain from soft mattresses",
+            "Stiffness upon waking",
+            "Inability to fall asleep on back",
+            "Hip/shoulder pain when sleeping on the floor (side sleepers)",
+            "Cost of expensive mattresses that don't work",
+            "Social stigma/partner disapproval of floor sleeping"
+        ],
+        "exact_quote_examples": [
+            "I tried sleeping on the floor and it felt really nice and comfortable but i just couldnt fall asleep",
+            "I sleep on 3/4\" of cardboard. Ive noticed my huge improvement in sleep. Also, no back pain.",
+            "What if you're a side sleeper?",
+            "I’ve been sleeping on the floor every night for about a week now, and it's no exaggeration to say my mood and energy levels have improved significantly.",
+            "My hip bones, back bones, kidneys ect.. always sore from mattress thick"
+        ],
+        "other_insights": "Users are very interested in 'ancestral' or 'natural' living habits. There is a lot of skepticism about modern mattresses causing back pain. The creator's physical appearance (long neck) is a frequent distraction/topic of jokes in the comments."
+    },
+    {
+        "video_id": "VJD67Yjgt1M",
+        "comments_count": 550,
+        "one_phrase_review": "A highly engaged audience seeking solutions for 'hunchback' (kyphosis) and 'anterior pelvic tilt', often asking for specific timelines for recovery and compatibility with gym workouts.",
+        "repetitive_questions": [
+            "How many days/months will it take to fix this?",
+            "Can I do push-ups/gym workouts while correcting this?",
+            "How many times a day should I do these exercises?",
+            "Can this increase my height?",
+            "Is this effective for [specific age] (e.g., 14, 25, 40)?",
+            "Can I use a posture belt/corrector?",
+            "Can girls do these exercises?"
+        ],
+        "pain_points": [
+            "Hunchback / Kyphosis",
+            "Anterior Pelvic Tilt (APT)",
+            "Lower back pain",
+            "Looking 'ugly' or lacking confidence due to posture",
+            "Stomach sticking out due to posture",
+            "Pain while sitting/standing for long periods"
+        ],
+        "exact_quote_examples": [
+            "Sir kitne din me thik ho jayega",
+            "Can we do push ups ? While doing these exercise ...",
+            "I am 17 years old and I have this problem too..is i am late for this exercise?",
+            "Sir kya Anterior Pelvic tilt se height Kam ho jati h kya ?",
+            "Posture sahi hone ke baad shoulder and chest deadlift workout kar sakte hai na ?"
+        ],
+        "other_insights": "The audience is predominantly young Indian males concerned about aesthetics (height, gym performance) and social confidence. There is a language barrier issue where some users request English and others request Hindi. 'Push-ups' are a major concern—users are afraid to stop them."
+    },
+    {
+        "video_id": "WPznkcqemo8",
+        "comments_count": 450,
+        "one_phrase_review": "Devotional and grateful audience seeking spiritual and practical advice on sleep quality, with specific interest in the esoteric aspects like sleeping direction and pre-sleep rituals.",
+        "repetitive_questions": [
+            "Which direction should I sleep if I live in [Country/Hemisphere]?",
+            "What is the name of the background music?",
+            "How do I determine North in my room?",
+            "Can I take a shower after dinner/lunch?",
+            "How to wake up without an alarm?",
+            "What if I have a snoring partner?"
+        ],
+        "pain_points": [
+            "Insomnia / Poor sleep quality",
+            "Waking up tired/feeling 'ugly'",
+            "Anxiety/Mind chatter before bed",
+            "Difficulty waking up early",
+            "Fear of death (triggered by the 'deathbed' tip)"
+        ],
+        "exact_quote_examples": [
+            "I dont get the north/south position of the head thing",
+            "I have been waking up feeling awful . Tired , sore , stiff and still sleepy",
+            "Just before going to sleep think that you are laying on your deathbed",
+            "What is the title of the instrumental used in this video?",
+            "If I sleep in california san diego should I not sleep with my head to the north?"
+        ],
+        "other_insights": "The audience is deeply connected to the creator (Sadhguru) and treats the advice as gospel. The 'North direction' rule causes significant confusion regarding geography. The background music is a major engagement driver."
+    },
+    {
+        "video_id": "d9QwwbKZUmc",
+        "comments_count": 350,
+        "one_phrase_review": "Users suffering from severe sciatica and back pain express immense gratitude for immediate relief, though some find the poses too difficult due to their pain levels.",
+        "repetitive_questions": [
+            "Can I do this during pregnancy?",
+            "Can I do this during periods?",
+            "How many times a day should I practice?",
+            "Is this safe for [specific condition] (slip disc, L4-L5 issues)?",
+            "Can you make a video for [specific ailment] (cervical, weight loss, knee pain)?",
+            "Do I breathe in or out during the poses?"
+        ],
+        "pain_points": [
+            "Sciatica pain (leg/hip/back)",
+            "Lower back pain / Stiffness",
+            "Slip disc / Herniated disc",
+            "Inability to bend or move due to pain",
+            "Pain from long sitting hours",
+            "Emotional release (crying during hip openers)"
+        ],
+        "exact_quote_examples": [
+            "I’m currently pregnant and I feel so good after this practice.",
+            "These are impossible to do for those who suffering from sciatica .The one who will try he will be more hearted",
+            "While practicing the asanas, especially during the hip stretches, tears came out — it seems I was holding a lot of emotional pain there",
+            "I have been suffering from L5 S1 disc bulge for more than a year. Now practicing these yoga regularly and feel comfortable.",
+            "Can you please make a video on yoga to do in perids"
+        ],
+        "other_insights": "The emotional connection to pain (hip openers releasing emotions) is a strong theme. The instructor's soothing voice and the aesthetic of the video are highly praised. There is a demand for Hindi versions of the content."
+    },
+    {
+        "video_id": "9TgINKV9PfQ",
+        "comments_count": 600,
+        "one_phrase_review": "A desperate audience seeking a timeline for fixing Anterior Pelvic Tilt (APT), often linking it to height increase and gym performance.",
+        "repetitive_questions": [
+            "How many days/months to fix this?",
+            "Will fixing APT increase my height?",
+            "Can I do running/gym/pushups with this condition?",
+            "Do I have to do all the exercises or just some?",
+            "Is this safe for [Age] (e.g., 14, 25, 60)?",
+            "Can I use a posture belt?",
+            "How many reps/sets?"
+        ],
+        "pain_points": [
+            "Anterior Pelvic Tilt (APT) / 'Kamar me gadda'",
+            "Stomach sticking out / Butt sticking out",
+            "Lower back pain",
+            "Height insecurity",
+            "Social embarrassment / Body image issues",
+            "Confusion about gym vs. corrective exercise"
+        ],
+        "exact_quote_examples": [
+            "Sir kitne din me pelvic tilt sahi ho jayega",
+            "Sir kya anterior pelvic tilt correction se 3-4cm permanent height increase ho skti hai?",
+            "Sir kya isse hip fat g reduce ho skta hai",
+            "Sir khana khane se pehle karni hai excercise ya bad me",
+            "Sir meri age 17 yers hai meri kamar mai ik gehri line aa gyi hai to isse thik kese kre plees bataye"
+        ],
+        "other_insights": "The audience equates APT with looking 'fat' (stomach out) or 'short'. There is a massive misconception that fixing APT will result in significant height gain. The audience prefers direct, time-bound promises (e.g., 'Fix in 30 days')."
+    },
+    {
+        "video_id": "KQ5pZMQUt6s",
+        "comments_count": 350,
+        "one_phrase_review": "Devotees of Baba Ramdev report relief from cervical and spondylitis pain through his yoga techniques, though some seek specific medical advice for complex spinal issues.",
+        "repetitive_questions": [
+            "How many times to repeat each asana?",
+            "Can this cure [specific condition] (vertigo, dizziness, slip disc)?",
+            "What is the remedy for [specific symptom] (giddiness, numbness)?",
+            "Is there an Ayurvedic medicine/oil for this?",
+            "Can I do this during pregnancy?"
+        ],
+        "pain_points": [
+            "Cervical Spondylitis / Neck Pain",
+            "Vertigo / Dizziness / Giddiness",
+            "Numbness in hands/arms",
+            "Lower back pain",
+            "Stiffness",
+            "Ankylosing Spondylitis"
+        ],
+        "exact_quote_examples": [
+            "It relief my very bad upper back pain 1 time use also seem what a relief.",
+            "Sir meri beti 7years h oska scolysis h 30 degree.oski konsa yoga karna h.",
+            "mujhe chakar ata h or eski vajh h right me gardan ka jatka laga tha eska upay kya h",
+            "Cervical ka tabletya koi course ya koi oil hai guruji",
+            "Baba Jitna yoga Karte Ho Itna Kamar ka dard badhta jata hai"
+        ],
+        "other_insights": "The audience trusts the creator as a spiritual and medical authority ('Baba ji'). Vertigo/dizziness is a major co-symptom mentioned alongside neck pain. There is a mix of gratitude and desperation for chronic conditions."
+    },
+    {
+        "video_id": "DIqNzoZRYxs",
+        "comments_count": 120,
+        "one_phrase_review": "Viewers with shoulder pain (frozen shoulder, rotator cuff injury) find immense value in the sleeping position tips, often realizing they've been sleeping 'wrong' for years.",
+        "repetitive_questions": [
+            "What if I have pain in BOTH shoulders?",
+            "How do I sleep if I can't sleep on my back?",
+            "What if I am a side sleeper?",
+            "What kind of pillow/mattress topper is best?",
+            "Does this work for [specific injury] (broken clavicle, impingement)?",
+            "How to stop the arm from going numb?"
+        ],
+        "pain_points": [
+            "Frozen shoulder",
+            "Rotator cuff injury/tear",
+            "Shoulder impingement",
+            "Pain interrupting sleep / Insomnia",
+            "Numbness/Dead arm upon waking",
+            "Broad shoulders making side sleeping difficult"
+        ],
+        "exact_quote_examples": [
+            "What if BOTH shoulders are frozen, any tips?",
+            "I'm 6'2\" with Broad Shoulders... I can't sleep in my back, as my throat closes up.",
+            "I had impingement in BOTH shoulders and would wake up with both arms above my head.",
+            "I have a FROZEN SHOULDER diagnosed 3 months back. Didn't have good sleep until I figured out my convenience",
+            "The holding the pillow thing won't work. As soon as you fall asleep you'll let go of the pillow"
+        ],
+        "other_insights": "The 'hug a pillow' technique is widely validated by the comments. Users with bilateral (both shoulders) pain feel left out and desperate for a solution. Sleep quality is the primary metric of success here."
+    },
+    {
+        "video_id": "HZxe54cd6jM",
+        "comments_count": 80,
+        "one_phrase_review": "A localized Indian audience seeking specific medical consultations, clinic addresses, and costs for physiotherapy treatments for back pain and disc issues.",
+        "repetitive_questions": [
+            "Where is your clinic/What is your address?",
+            "What is your phone number?",
+            "How much does the treatment cost?",
+            "How many days will the treatment take?",
+            "Can [specific condition] (L4-L5, slip disc) be cured by physiotherapy?",
+            "Can I use the machine at home?"
+        ],
+        "pain_points": [
+            "L4-L5 / L5-S1 Disc problems",
+            "Sciatica / Leg pain / Numbness",
+            "Back pain from driving/standing",
+            "Failed surgeries",
+            "Inability to walk/stand"
+        ],
+        "exact_quote_examples": [
+            "Sir Aap Kaha ke Physiotherapist hai Please reply",
+            "फिजियोथैरेपी में L4 L5 का कितना खर्चा आता है",
+            "Sir mai 20 saal ka hu mera 2 saal se dard kr rahe hai please help me sir",
+            "Machine se physio kitane din tak karvaen",
+            "Sir mujhe L5 S1 main disc problem h or mere pairon m sunna h kya m thik ho sakta hu ?"
+        ],
+        "other_insights": "This audience is looking for a service provider rather than DIY advice. They are price-sensitive and location-dependent. There is high anxiety regarding slipped discs and nerve pain (sciatica)."
+    }
+  ]
+}

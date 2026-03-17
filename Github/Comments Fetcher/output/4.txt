@@ -1,0 +1,320 @@
+{
+  "video_analyses": [
+    {
+      "video_id": "-Qxmc4E7IwA",
+      "comments_count": 482,
+      "one_phrase_review": "Viewers are desperate for relief from back and neck pain caused by sleeping positions, with many realizing their stomach sleeping habit is the culprit, though they find the multiple-pillow setup impractical for restless sleepers.",
+      "repetitive_questions": [
+        "What is the best sleeping position for sciatica/lower back pain?",
+        "How do I stop sleeping on my stomach if it's the only way I can fall asleep?",
+        "What do I do if I move/toss and turn all night and the pillows fall out?",
+        "What is the link for the specific pillow mentioned?",
+        "Is sleeping without a pillow better?",
+        "What about sleeping on the floor?",
+        "How do I position my arms/shoulders when side sleeping to avoid numbness/pain?"
+      ],
+      "pain_points": [
+        "Lower back pain (L4, L5, S1)",
+        "Neck stiffness and pain upon waking",
+        "Sciatica radiating down legs",
+        "Shoulder pain/numbness when side sleeping",
+        "Hip pain from side sleeping",
+        "Inability to stay in one position all night (tossing and turning)",
+        "Acid reflux/GERD requiring elevated sleeping position"
+      ],
+      "exact_quote_examples": [
+        "I’m a stomach sleeper and have the best sleep but it’s not good for my spine",
+        "The problem is I do all these at night before bed but I flip here and there during sleep and all the pillows are kicked away.",
+        "I have been having upper back pain while sleeping on my side. What is causing that?",
+        "I am 24 it’s so cooked",
+        "We're Muslims and In Islam you're advised to sleep on your Right side... and It is strictly prohibited to sleep on stomach"
+      ],
+      "other_insights": "There is a massive segment of 'young' viewers (teens to late 20s) complaining about 'old person' back pain. A significant portion of the audience mentions Islamic teachings regarding sleeping on the right side. Many users are asking for specific product recommendations (pillows/mattresses) because links are broken or missing."
+    },
+    {
+        "video_id": "XKrMfEoONho",
+        "comments_count": 498,
+        "one_phrase_review": "A highly grateful audience suffering from excruciating, life-altering sciatica pain finds immediate relief in the specific sleeping and waking tips, though many are desperate for a permanent cure.",
+        "repetitive_questions": [
+            "Is sciatica curable permanently?",
+            "How long does it take to recover?",
+            "Is heat or ice better for sciatica?",
+            "Can I do these exercises if I have a herniated disc (L4/L5/S1)?",
+            "What if sleeping on my stomach is the only position that gives relief?",
+            "How do I get up if I am sleeping on the floor?",
+            "What mattress is best for sciatica?"
+        ],
+        "pain_points": [
+            "Excruciating pain radiating from buttock to foot",
+            "Inability to walk, sit, or stand for long periods",
+            "Numbness and tingling in legs/feet",
+            "Pain so severe it causes crying/depression",
+            "Waking up in agony",
+            "Difficulty getting out of bed",
+            "Pain in the front of the thigh (femoral nerve issues)"
+        ],
+        "exact_quote_examples": [
+            "I have never known anything like this pain. The only thing that comes close is when a dentist is drilling for root canal work",
+            "I’m 23 and have been suffering for years. My sciatica is irritated and in flamed now and I can barely stand",
+            "Sleeping on my stomach with a pillow under my hips is instant relief.",
+            "This guy has helped me so much over the past few years BUT that technique for getting out of bed made my eyes water.",
+            "I’m ready to sleep on concrete. Sciatica has flared up and giving me h... at night."
+        ],
+        "other_insights": "There is a strong debate in the comments about whether stomach sleeping helps or hurts, with many claiming it is the *only* way they get relief despite the doctor's advice. Many users mention specific disc issues (L4-L5, L5-S1). There is a high volume of desperation and mental health impact mentioned due to chronic pain."
+    },
+    {
+      "video_id": "OTktJvum7cs",
+      "comments_count": 495,
+      "one_phrase_review": "Viewers love the humor and 'no-nonsense' advice about ditching thick pillows to fix hunchback posture, though many struggle to actually sleep without one.",
+      "repetitive_questions": [
+        "What if I sleep on my side?",
+        "Does sleeping without a pillow actually fix the hunchback?",
+        "What about people with acid reflux/GERD who need elevation?",
+        "What kind of pillow do you recommend if I can't go pillowless?",
+        "Is it okay to sleep on my stomach?",
+        "How long does it take to see results?"
+      ],
+      "pain_points": [
+        "Neck hump / Dowager's hump",
+        "Forward head posture / Text neck",
+        "Neck stiffness and headaches upon waking",
+        "Self-consciousness about appearance (looking like a 'goblin' or 'hunchback')",
+        "Discomfort when trying to sleep flat/without a pillow"
+      ],
+      "exact_quote_examples": [
+        "I swear I have a real pillow.",
+        "I started sleeping without pillows a while ago and went from always waking up with a head ache to never waking up with a headache",
+        "I can't believe how hunchback my neck looks, and NOBODY fcking told me about it",
+        "Pain sucks...life shouldn’t",
+        "And now you’ve got the ultimate hunchback position. Congratulations."
+      ],
+      "other_insights": "The creator's humor (using a blanket as a pillow, the 'congratulations' sarcasm) is a major engagement driver. A lot of younger viewers (teens) are worried about their posture due to gaming/phone use. Many users are skeptical that he actually owns a real pillow."
+    },
+    {
+      "video_id": "Z6pBDazQOnk",
+      "comments_count": 487,
+      "one_phrase_review": "A Hindi-speaking audience seeking urgent medical consultation for severe L4-L5/S1 slip disc and sciatica issues, often sharing specific MRI details and asking for direct contact.",
+      "repetitive_questions": [
+        "Sir apna contact number/WhatsApp number dijiye (Please give your contact number)",
+        "Where is your clinic/hospital located?",
+        "Can L4-L5/S1 disc bulge be cured without surgery?",
+        "Is walking/running allowed with sciatica?",
+        "What is the difference between acute and chronic pain exercises?",
+        "How long will it take to recover?",
+        "Can I send you my MRI report?"
+      ],
+      "pain_points": [
+        "L4-L5, L5-S1 Disc Bulge/Herniation",
+        "Radiating pain from lower back to legs (Sciatica)",
+        "Numbness/Tingling in legs and feet",
+        "Inability to walk or stand for long periods",
+        "Foot drop",
+        "Burning sensation in legs",
+        "Pain while sitting"
+      ],
+      "exact_quote_examples": [
+        "Sir mujhe L4 L5 me slip disk hai 1year ho gya me ek school student hu Dr. Me Mujhe surgery ke advice di h",
+        "Sir apka clinic loction",
+        "Sir mere left leg mein aage aur piche dono side buttec mein pain hota hai",
+        "Sir please help me 🙏 mujhe 2 sal se ek per me dard h or m bhot dwa kha chuka hu",
+        "Sir kya ye puri tarah thik ho skta hai ?"
+      ],
+      "other_insights": "The audience is primarily from India and Pakistan, using Hinglish. There is a high demand for online consultation and direct doctor interaction. Many users are posting detailed MRI findings hoping for a specific diagnosis in the comments. There is a strong fear of surgery."
+    },
+    {
+      "video_id": "Mp7U5RXndOE",
+      "comments_count": 381,
+      "one_phrase_review": "Viewers deeply respect Dr. Hansaji's wisdom, frequently validating her advice with religious (Islamic) parallels regarding right-side sleeping, though some are confused about conflicting advice regarding left vs. right side sleeping.",
+      "repetitive_questions": [
+        "Is sleeping on the left or right side better? (Confusion due to conflicting info)",
+        "What about sleeping directions (North, South, East, West)?",
+        "What is the best position for digestion/acid reflux?",
+        "How many hours of sleep is ideal?",
+        "What about sleeping on the stomach?",
+        "Can you make a video on [specific ailment like tinnitus, weight gain, anxiety]?"
+      ],
+      "pain_points": [
+        "Insomnia / Sleeplessness",
+        "Acid reflux / Digestion issues at night",
+        "Back pain",
+        "Snoring",
+        "Anxiety/Stress affecting sleep",
+        "Leg pain/Restless legs"
+      ],
+      "exact_quote_examples": [
+        "Prophet Muhammad peace be upon him tells his umma to sleep on the right side.",
+        "I sleep in right side always ❤ really wanted to become sanayshi fully by heart",
+        "sadhguru said not to sleep on the left side.",
+        "During COVID it was advised to sleep on abdomen as it provides max Oxygen for lungs",
+        "Mam I don't have proper sleep wt can I do"
+      ],
+      "other_insights": "A massive portion of the comments mention that sleeping on the right side is a Sunnah (practice) in Islam, creating a strong cross-cultural agreement. There is confusion because modern western medicine often recommends left-side sleeping for digestion/heart, while she recommends right-side (or viewers are interpreting it that way), leading to questions. Viewers view her as a mother/guru figure."
+    },
+    {
+      "video_id": "yghNB3z0Ulw",
+      "comments": [
+        "VIEWER GIVEAWAY - Want a copy of my popular 90 Day Beaxst PPL program?..."
+      ],
+      "comments_count": 196,
+      "one_phrase_review": "Fitness enthusiasts appreciate the anatomical breakdown of rounded shoulders and the practical fixes, while frequently commenting on Jesse's appearance and role as the 'test subject'.",
+      "repetitive_questions": [
+        "How often should I do these exercises (daily/weekly)?",
+        "Will this help with forward head posture/nerve impingement?",
+        "Can I do these if I have a specific injury (e.g., separated shoulder, scoliosis)?",
+        "What about strengthening the upper pecs?",
+        "Do posture corrector straps work?",
+        "Why isn't Jesse ripped after all these years?"
+      ],
+      "pain_points": [
+        "Rounded shoulders / Upper crossed syndrome",
+        "Shoulder impingement / Pain",
+        "Tight pecs (Pec minor)",
+        "Upper back knots/pain (Rhomboids)",
+        "Desk job posture issues",
+        "Clicking/grinding in shoulders"
+      ],
+      "exact_quote_examples": [
+        "Holy Crap, Ive had shoulder issues for about 9 months now... Finally figured out Why my shoulders are messed up",
+        "I sleep on my side and i think thats the problem.",
+        "Jesse looks like Eminem in that beard",
+        "I wasted a lot of time stretching and then 2 weeks later I'd have back pain again. Finally tried strength training and it's made a huge difference.",
+        "My pec minor is insanely tight I think, been pulling my shoulders forwards for years"
+      ],
+      "other_insights": "There is a running gag/community theme regarding 'Jesse' (the assistant) and his physique/role in the videos. Viewers appreciate the 'no-BS' anatomical explanations. Many users are realizing their 'shoulder pain' is actually a posture/rounded shoulder issue."
+    },
+    {
+      "video_id": "hhcNk4w4yEA",
+      "comments_count": 361,
+      "one_phrase_review": "A young, Hindi-speaking audience resonates with the creator's 'Desi' style and humor while seeking solutions for confidence issues related to bad posture and being 'skinny'.",
+      "repetitive_questions": [
+        "Height ruk to nahi jayegi? (Will this stop my height growth?)",
+        "Din me kitni baar karna hai? (How many times a day should I do this?)",
+        "Weight gain kaise kare? (How to gain weight?)",
+        "Knock knees/Bow legs ke liye video banao (Make a video for knock knees)",
+        "Kab karna hai? (When should I do this?)",
+        "Phone number/Contact details?"
+      ],
+      "pain_points": [
+        "Hunchback / Kubad",
+        "Lack of confidence due to posture",
+        "Being too skinny / Chest not visible",
+        "Neck pain from phone use",
+        "Anterior Pelvic Tilt",
+        "Fear of medical rejection (Army/Police) due to posture"
+      ],
+      "exact_quote_examples": [
+        "Bhai log merko ghamandi kehte he lekin me sunta nahi hu",
+        "Iski vajah se main MP police mein fail Ho Gaya medical mein",
+        "Bhai 2 ment back pain hone laga",
+        "Bhaiya 16 saal walo ke liye weight gain ke liye patle se body",
+        "Khare ho chaure me, Batho to chaure me, Chalo to chaure me"
+      ],
+      "other_insights": "The audience loves the 'Desi' (rural/local) dialect and 'Bawal' (awesome) attitude. There is a significant concern among young viewers about height growth stopping due to exercise. Many are aspiring for Army/Police jobs and need posture correction for medical tests."
+    },
+    {
+      "video_id": "ekLJMzJWZU4",
+      "comments_count": 196,
+      "one_phrase_review": "Viewers are ecstatic about the immediate relief this short 5-minute routine provides for stiff necks and tension headaches, often returning to it daily.",
+      "repetitive_questions": [
+        "Can I do this sitting in a chair/at work?",
+        "Do you have a video for shoulder pain/upper back?",
+        "Is it normal for my neck to crack/pop?",
+        "Can I do this with specific conditions (spondylitis, injury)?",
+        "What yoga mat are you using?"
+      ],
+      "pain_points": [
+        "Stiff neck / Waking up with a 'kink'",
+        "Tension headaches / Migraines",
+        "Upper back/Shoulder tension from desk work",
+        "TMJ / Jaw tension",
+        "Stress/Anxiety held in the neck"
+      ],
+      "exact_quote_examples": [
+        "I've been having continuous neck pain recently and I decided to do this video, and wow does my neck feel amazing!!",
+        "i woke up with a really tense neck on the left side and this immediately helped me feel better.",
+        "Best 5 minute release ever!!",
+        "My whole spine cracked when I did the traction stretch.",
+        "I do this sequence almost every day to help with migraines"
+      ],
+      "other_insights": "The '5-minute' aspect is a huge selling point; people love that it's quick and effective. Many users use this specifically for migraines and 'tech neck'. The 'traction' stretch is frequently mentioned as a favorite."
+    },
+    {
+      "video_id": "OcgA9RxZZkE",
+      "comments_count": 50,
+      "one_phrase_review": "Side sleepers with shoulder pain are finding relief through specific pillow positioning tips, though many struggle with multiple injuries (rotator cuff, arthritis) complicating comfort.",
+      "repetitive_questions": [
+        "What if I have pain in BOTH shoulders?",
+        "What is the best position for hip pain?",
+        "How do I stop rolling onto my bad side?",
+        "What specific pillow do you recommend?",
+        "Can I use a wedge pillow?"
+      ],
+      "pain_points": [
+        "Rotator cuff tears/injuries",
+        "Shoulder impingement",
+        "Pain when lying on the side",
+        "Numbness in arms/hands",
+        "Frozen shoulder",
+        "Neck stiffness from pillow height"
+      ],
+      "exact_quote_examples": [
+        "I sleep on my side and i think thats the problem. There's no space for my shoulders to go.",
+        "What is the best position if U have pain in both shoulders",
+        "Tried the double pillow made groove for side sleepers last night…seemed to help.",
+        "I have torn tendon in both shoulders, when I lie on my back my shoulder blades are sore",
+        "My both shoulders have mild arthritis. I'm a belly sleeper,I've to learn how to sleep side or back.."
+      ],
+      "other_insights": "A lot of users have bilateral (both sides) shoulder issues, making side sleeping impossible on either side, which is a specific edge case to address. The 'canal' or 'groove' created with two pillows for the arm is a specific tip that viewers are validating."
+    },
+    {
+      "video_id": "goU3KhjqnqE",
+      "comments_count": 35,
+      "one_phrase_review": "Viewers with frozen shoulder are seeking relief and clarification on heat vs. cold therapy, while requesting English subtitles for broader understanding.",
+      "repetitive_questions": [
+        "Should I use hot or cold packs? (Confusion exists)",
+        "Can you add English subtitles?",
+        "What exercises are good for leg/hamstring mobility?",
+        "How can I contact you/Where is your clinic?",
+        "Can I do pushups with cervical lordosis/slip disc?"
+      ],
+      "pain_points": [
+        "Frozen shoulder (Adhesive Capsulitis)",
+        "Severe shoulder pain restricting movement",
+        "Pain radiating to arm/neck",
+        "Inability to lift heavy objects",
+        "Pain worsening in winter",
+        "Post-surgery stiffness"
+      ],
+      "exact_quote_examples": [
+        "Winter me icebag use kar skte hai?",
+        "Experienced severe pain in shoulder and arm after following this video.",
+        "I wish u had subtiles at least",
+        "Sir pillow ka batai k kon sa lena",
+        "Sir, shoulder mai armpit k pas pain hai back ki tara le jane mai pain hota hai"
+      ],
+      "other_insights": "There is a specific request for post-replacement surgery exercises. Some users reported increased pain after exercises, indicating a need for safety warnings or modifications. The language barrier (Hindi vs English) is a recurring theme."
+    },
+    {
+      "video_id": "tyhEW-Nnly4",
+      "comments_count": 12,
+      "one_phrase_review": "A small set of comments focused on pregnancy-related concerns, specifically regarding ultrasound visibility, sleeping positions, and normal delivery tips.",
+      "repetitive_questions": [
+        "What should I do for a normal delivery?",
+        "Why is the baby not visible in ultrasound at 50 days despite positive HCG?",
+        "Can you explain varicocele?"
+      ],
+      "pain_points": [
+        "Stomach pain at night/after eating",
+        "Discomfort sleeping on the left side",
+        "Anxiety about pregnancy viability (empty sac/no heartbeat)",
+        "Complications from fibroid surgery"
+      ],
+      "exact_quote_examples": [
+        "Ma'am normal delivery k liye mujhe kya karna chahiye",
+        "Mam mere pet mein night mein pain hota h zyada tar din mein thk rehta h",
+        "bachhaa nahi dikh rahahey... dr aaap bataaiye kyaa karnaa chaahiye"
+      ],
+      "other_insights": "This video seems to attract very specific medical queries regarding early pregnancy complications and delivery preparation."
+    }
+  ]
+}

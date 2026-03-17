@@ -1,0 +1,2251 @@
+0:00 So, you had to do that.
+0:02 And, the one that I did a compilation of,
+0:06 I did a compilation of,
+0:08 So, I did an audit of I.S. control and I.S. audit.
+0:12 These two major areas, I did a combination of them.
+0:14 Now, starting areas,
+0:16 I have to do that today.
+0:18 Listen.
+0:20 Here, first of all,
+0:21 Page number 2,
+0:22 What is the information system?
+0:24 What is the information system?
+0:26 What is the system?
+0:27 What is the meaning of the information system?
+0:30 What is the problem in the information system?
+0:32 What are the steps?
+0:33 We have to know that
+0:34 The characteristics of the information system and the components of the component of the component.
+0:38 Now, we have to read the area here.
+0:41 We have to read the area regarding the information system.
+0:43 Because, if we look at the name of the chapter,
+0:45 The name of the chapter,
+0:46 Information system and its components.
+0:49 So, the main topic,
+0:50 The main topic in the sense,
+0:52 The theme of this,
+0:53 We have to read the example point of view,
+0:54 The topic is read,
+0:55 The more relevant areas,
+0:57 But,
+0:58 The information system has to read about it.
+1:00 The components are the six components.
+1:04 First, the people,
+1:06 Next to the hardware software,
+1:08 One of the people,
+1:10 One hardware software.
+1:11 Now, we have given all the information.
+1:13 The third, the data resource.
+1:16 The data resource,
+1:18 After the data resource,
+1:20 Now, we have to work on networking and communication systems.
+1:23 This way, the entire group of people,
+1:25 The data resource has come,
+1:26 Networking, communication systems,
+1:27 Fourth,
+1:28 Here, part is given.
+1:29 And,
+1:30 People, data, network.
+1:33 This is the four-five component in the component.
+1:35 This four-five component is different here.
+1:37 Here, we have discussed.
+1:38 This has been discussed in the hardware.
+1:40 We will read about the hardware.
+1:41 Okay?
+1:42 Yes.
+1:43 Next to it, we have software.
+1:45 That is software.
+1:46 We will read about software.
+1:47 In software, we have the operating system.
+1:48 Operating software.
+1:49 Application software.
+1:50 Data resource.
+1:51 Data resource.
+1:52 We have to read the database management system.
+1:54 This is the complete version of the entire group.
+1:56 A component.
+1:57 A component.
+1:58 Networking and communication systems.
+1:59 This is the component.
+2:01 We have already read the same component.
+2:03 We have read it from page number 19.
+2:05 So, the first one is the software.
+2:07 The first one is the main topic.
+2:09 But, here,
+2:10 You have to understand about the information system.
+2:12 And, about the information system,
+2:14 We read chapter number five.
+2:17 I had told you that
+2:19 What is the meaning of the information system?
+2:21 And, what we have to read here?
+2:23 You see.
+2:24 So, whenever we say the information system,
+2:26 Information system consists of two words.
+2:30 We have two words.
+2:32 We have two words.
+2:33 One is the information system.
+2:35 The meaning of the information is,
+2:37 When data is processed.
+2:40 When data is processed.
+2:42 In a meaningful way.
+2:44 In a meaningful way.
+2:46 When we process the data in a meaningful way.
+2:49 It gives rise to information.
+2:51 It gives rise to information.
+2:53 And, it produces rise to
+2:55 And, it produces information.
+2:57 So, here, data, data, when process.
+3:01 So, the data is processed.
+3:03 What is the information?
+3:05 So, data is the raw material.
+3:08 The other raw facts and information.
+3:10 The meaning is the thing.
+3:12 The meaning of it.
+3:13 You remember it.
+3:15 When we said,
+3:17 That, it is the raw material.
+3:20 It is the individual.
+3:23 It is the data.
+3:24 It is not a meaning.
+3:26 I will say, it is the people.
+3:27 I will say, it is 64.
+3:29 I will say, it is 78.
+3:32 These are data.
+3:33 These are the raw facts.
+3:34 That individually does not carry any sense.
+3:37 That individually does not carry any meaning.
+3:41 But, when number of similar data is arranged logically.
+3:44 Or, being processed.
+3:45 Here, students are their data.
+3:47 Marks are their data.
+3:49 Subject is their data.
+3:51 Class is their data.
+3:53 But, I made a tabular form.
+3:55 All the subjects are their subjects.
+3:57 All the marks are arranged logically.
+3:59 And, I understood that,
+4:00 What is the number of these subjects in this subject?
+4:03 Now, that provided information.
+4:05 So, when data arranged in a logical way,
+4:07 That provided the information.
+4:09 Now, what is the system?
+4:10 I read about the system.
+4:12 I said about the system.
+4:13 Nothing but, a collection of a set of elements.
+4:16 Collection of elements.
+4:17 And, set of components.
+4:18 Which are, which are interrelated with each other.
+4:21 Interrelated with each other.
+4:23 Which are related to each other.
+4:25 Which are related to each other.
+4:27 And, they are having a common objective.
+4:30 And, every system has a common objective.
+4:33 A common goal.
+4:34 What will they say?
+4:35 System.
+4:36 So, in the community, what will they say about the information system?
+4:38 Any such system.
+4:40 Any such system.
+4:41 They are working to convert data into information.
+4:44 Or, they are working to provide information to them.
+4:47 The rich college information system.
+4:50 They are working to convert information.
+4:51 So, basically, we were told that
+4:54 Information system is not a manual.
+4:57 It is not a manual.
+4:58 Yes, sorry, computer is not a manual.
+5:00 It is a manual.
+5:01 But, in today's rate,
+5:02 Which information system is going to talk about?
+5:05 CBI-S.
+5:06 What is CBI-S?
+5:07 What is CBI-S?
+5:08 Computer-based information system.
+5:10 Computer-Adharith-Suchna-Panali.
+5:12 So, what we are discussing here today.
+5:14 And, what we are going to discuss here today?
+5:16 CBI-S.
+5:17 Computer-based information system.
+5:19 Computer-Adharith-Suchna-Panali.
+5:22 But, if any information system is talking about,
+5:25 You will come here.
+5:26 Any information system.
+5:28 Take some input.
+5:29 Any system, which has input,
+5:31 is the work of processing it.
+5:33 It is the logic set in the system.
+5:35 Any provided output.
+5:38 In the same way, there are some controls and feedback.
+5:42 In the same way, there is some feedback.
+5:44 The feedback is produced here.
+5:46 And, also provide some feedback.
+5:47 And, also, maintain some controls.
+5:49 And, also, maintain some controls.
+5:52 This is part of any system.
+5:54 Okay?
+5:55 So, what we have just said.
+5:57 What we have said here.
+5:59 What we have defined before the information system.
+6:02 What is the information?
+6:03 Data.
+6:04 When we process the system,
+6:05 There is some information in the system.
+6:07 And, I said that the system is very common.
+6:09 We can use it.
+6:11 It is set up, element, set up, component.
+6:13 Which are interrelated with each other.
+6:15 And, having a common objective or having a common goal.
+6:17 So, this is the system.
+6:19 Okay?
+6:20 Here, we will explain.
+6:21 The model is given here.
+6:23 You both study here.
+6:24 Inform the system.
+6:25 You both read the property.
+6:26 Okay?
+6:27 And, keep reading the property.
+6:28 Which you have to highlight.
+6:29 Which you have to train here.
+6:30 You will have to train the property.
+6:32 Listen.
+6:33 First of all, we should able to distinguish between data and information.
+6:36 First of all, we should be able to distinguish data and information.
+6:38 Data is raw effects.
+6:40 And, can take the form of a number of statements.
+6:43 Such as a date or a measurement.
+6:45 Quantity is done.
+6:47 Turn.
+6:48 KG is meter.
+6:49 Letter is also a data.
+6:51 It is necessary for business to ensure data has been processed.
+6:54 So, that they are meaningful.
+6:56 We have to ensure that the data is being processed.
+6:59 So, that it is meaningful.
+7:01 This requires a process that is used to produce information which involves collecting data.
+7:06 And, then, subjecting them to the transformation process in order to create information.
+7:11 In order to create information.
+7:13 So, we have said that you have to use a process.
+7:15 You have to use a process.
+7:17 You have to collect the data.
+7:19 And, you have to transform it.
+7:21 You have to convert it.
+7:23 So, you can create information.
+7:25 Some example of information includes aggregating which summarizes data.
+7:28 By such means, as taking a average value of a group of numbers,
+7:32 sorting organized data so that items are placed with a particular order,
+7:35 So, you have organized a lot of data.
+7:37 You have not organized it.
+7:39 This is all information.
+7:41 Where data is properly sorted, you have arranged it properly.
+7:44 And, the meaningful meaning is generated there.
+7:47 What will be the information?
+7:49 Now, come to system.
+7:50 The system can be defined as a group of mutually related,
+7:54 which is defined as a defined boundary.
+7:57 Working on reaching a common goal by taking input and producing output,
+8:02 in an organized transformation process.
+8:05 This is the process.
+8:07 In the system, we have said that,
+8:09 Not every system is a single goal.
+8:11 And, often, system contains several subsystems with sub-gold.
+8:14 All contributing to, all contributing to meet the overall system goal.
+8:19 Every system has a goal.
+8:21 But, every subsystem has a single goal.
+8:24 Every system can have a different goal.
+8:26 But, all of them work for a common goal.
+8:30 For example, the finance, operation and marketing area of the organization
+8:34 should all have goals which together helps to achieve the overall corporate objective.
+8:39 The organization has its own system.
+8:41 So, it is a goal.
+8:42 There are many functions in it, which are in its own subsystem.
+8:45 The financial ones are our goal, HR ones are our goal,
+8:47 Polluxons are our goal.
+8:48 But, all of them work for the ultimate corporate objective.
+8:53 In system, data take an input for a process that creates information as an output
+8:59 to monitor the performance of the system.
+9:01 Some kind of feedback is required in addition,
+9:03 Control must be there to correct any problem
+9:06 and ensure that the system fulfills its purpose.
+9:09 So, just a minute, I will tell you here.
+9:11 Every system takes some input in the form of data,
+9:16 process it at the logic, provide output in the form of information,
+9:20 also have some feedback mechanism and also exercise control.
+9:23 So, if there is any error or any mistake,
+9:26 then what should be done in the system?
+9:28 Control should be done.
+9:29 So, what is the next step?
+9:30 There are 5 components of the generic system,
+9:33 input, process, output, feedback and control.
+9:37 So, any system has a 5 components.
+9:40 What is the next step?
+9:41 We have input, process, output, feedback and control.
+9:44 What is the next step?
+9:45 In the next step, we have a new area,
+9:47 Next step, we have an information system.
+9:49 Now, what is the information system?
+9:51 Information system, combination of people, hardware, software,
+9:55 communication device and network and data resource,
+9:58 that process, that process,
+10:00 that can be storing, retiving,
+10:02 transforming information data,
+10:03 for a specific purpose.
+10:05 So, in the end, we talk about the information system.
+10:08 So, information system consists of hardware,
+10:11 irconsistive software, irconsistive people,
+10:14 irconsistive data, and irconsistive network.
+10:18 Irconsistive data.
+10:20 Basically, this is the 5 components of the system.
+10:22 In fact, the 5 components of the information system are
+10:24 hardware, software, people, data and a network.
+10:28 This is a system of information system,
+10:32 and the system of information system is the reason,
+10:34 that the data is taken from the input,
+10:36 and process it properly,
+10:38 and generate information.
+10:40 So, we have to work on the system.
+10:42 The system needs input from the user,
+10:44 which will then process using technology device,
+10:47 and produce output that will be sent to the another user,
+10:50 or another system, and a feedback method that controls the operation.
+10:54 So, this instruction will be used to create a command,
+10:57 input will be used to calculate it,
+11:00 and then reporting it.
+11:01 And then, the output will generate the work,
+11:03 and then, what will be the feedback control?
+11:05 In general, any information system
+11:08 aims to support operation, management and decision making.
+11:12 Any information system is created,
+11:14 which is our day-to-day operation,
+11:16 and we work on decision making.
+11:18 The main aim and purpose of information system
+11:21 is to convert data into information.
+11:23 And what is the name of the information?
+11:24 To convert data into information.
+11:27 Any information system has main aim,
+11:29 but what is the main aim?
+11:30 To convert data into information,
+11:32 which is useful and meaningful.
+11:34 An information system depends upon the resources,
+11:37 hardware, software, data, network.
+11:40 So, what is the major 5 component?
+11:42 hardware, software, people, data, network.
+11:45 What is the main aim?
+11:46 hardware, software, people, data, network.
+11:49 So, we have to study about this 5 component.
+11:51 Now, see, the information system consists of the following steps.
+11:54 One is the input, one is the process, and the other is output.
+11:57 But, all these things are not available,
+11:58 and you will not be able to do anything.
+12:00 And, we will be able to do this, and we will be able to discuss again that points also.
+12:02 So, what is the input?
+12:03 What is the output? What is the process?
+12:04 What is the self-reading?
+12:06 I am not reading it here.
+12:08 Next, let us talk about the important question.
+12:10 IMP, and you can talk about this question.
+12:12 The question that is given in the back is,
+12:14 Important characteristic of cbis.
+12:16 Underneath,
+12:17 Important characteristic of cbis.
+12:19 Important characteristic of cbis.
+12:22 Now, see, in the back, see,
+12:25 See, see, see,
+12:26 The first question is, what does the information system model consist of?
+12:29 So, what is the input, process, output, first question answer.
+12:33 Second question, see,
+12:34 Discuss, Important characteristic of a computer-based information system.
+12:37 A computer-based information system,
+12:39 What is the important component of the system?
+12:41 Which we are also studying,
+12:42 Which is relevant question,
+12:43 Example point of view,
+12:44 Characteristics of computer-based information system,
+12:47 And, we can say,
+12:48 Characteristics of cbis.
+12:50 What we have done is,
+12:51 What is the importance of cbis?
+12:53 What is the importance of cbis?
+12:54 A computer-based information system,
+12:56 What is the importance of the computer?
+12:58 Okay, this question is given.
+12:59 And, this is the point,
+13:01 All system work for predetermined objective.
+13:03 And, system is designed and developed accordingly.
+13:06 Any system,
+13:07 A predetermined objective for a computer-based information system,
+13:10 Pre-determined objective for a computer-based information system,
+13:12 And, that is the most designed,
+13:14 That is the most developed one.
+13:15 Any system,
+13:16 A predetermined objective for a computer-based information system,
+13:19 What we can say is,
+13:20 This is the first question.
+13:21 Second,
+13:22 In general,
+13:23 This system has several inter-drelated inter-dependent components.
+13:26 And,
+13:27 All system,
+13:28 All system can function in isolation.
+13:30 It depends upon other subsystems for its input.
+13:32 Okay?
+13:33 Now, we can say,
+13:34 Any system,
+13:35 It consists of number of,
+13:36 Number of,
+13:37 And, several inter-dependent and inter-related components.
+13:41 Like,
+13:42 We will talk about the information system.
+13:44 What is the component?
+13:45 Hardware,
+13:46 Hardware is not integrated with you.
+13:48 Hardware is not integrated with you.
+13:49 Hardware is not integrated with you.
+13:50 Is there any work without software?
+13:51 Is there any work without hardware?
+13:54 Is there any work without hardware?
+13:56 What is the data?
+13:57 What is the process?
+13:58 And,
+13:59 Same network is also required,
+14:00 So that,
+14:01 What can we exchange through the information?
+14:02 So,
+14:03 Do we have any information system?
+14:05 Different components,
+14:07 And,
+14:08 What all components are integrated with you?
+14:09 Interrelated and inter-dependent.
+14:11 This is another one.
+14:12 Third.
+14:13 If one subsystem and component fail,
+14:15 In most of the cases,
+14:16 The whole system does not work.
+14:18 However,
+14:19 It depends on how the subsystems are integrated.
+14:22 Normally,
+14:23 It seems that,
+14:24 If a subsystem or component is failure, then the system of normally is completely covered.
+14:32 If the hardware failure is completed, the entire information system will not work.
+14:35 If I am a software failure, the entire system will be covered.
+14:37 Even if we are always like this, there is no need.
+14:40 It will depend on the interrelated components that are lying in the case of the person in which way they are lying.
+14:45 So, this is the case of the person in which way they are lying.
+14:47 So, this is the case of the person in which they are lying.
+14:49 The way subsystem work is also another subsystem, each co-addict interaction.
+14:55 So, how do we get two components in the app?
+14:58 What do we say in the interaction?
+14:59 The whole system does not... sorry.
+15:01 We have also said that the different subsystems interact with each other to achieve the goal of the system.
+15:05 These components interact with each other.
+15:07 To achieve this goal, to achieve the central goal of the system.
+15:11 To achieve the central goal of the system, to achieve the work done by individual subsystems,
+15:16 it is integrated to achieve the central goal of the system.
+15:19 The goal of individual subsystems is given lower priority than the goal of the entire system.
+15:25 So, individual subsystems can also be their goal.
+15:27 But when we consider the system, individual subsystems have less priority than goal.
+15:32 And we have less priority than goal.
+15:35 And what will be the main priority?
+15:37 The entire system will be over.
+15:39 But if we don't get a copy, I am writing this system.
+15:41 This is the question of the exam point.
+15:43 So, I am writing this system, which I am making.
+15:46 This is the whole system, which I am making.
+15:52 Okay?
+15:53 Recorder.
+15:54 Recorder, all system.
+15:57 Recorder, all system work for, all system work for pre-retermined objectives.
+16:09 All system work for pre-retarmine of your tips.
+16:16 All system work for pre-retarmine objective.
+16:20 The system is completely complete.
+16:23 The first is system H, a system H, a system H, a system H, a system H, a system H,
+16:31 a system H, a system H, a system H, a system H, a system H, a system H, a system H,
+16:44 a system H, a system H, a system H of inter-related and inter-dependent component.
+16:47 The system's components are very…
+16:49 inter-related, inter-dependent components.
+16:53 This is the way component, weak and middle clothes subsystem.
+17:00 The way component or vacuum-rich or subsystem works, the way a component or subsystem works
+17:10 with another, with another, each called as interaction, each called as interaction, each
+17:19 called as interaction, each called as interaction, Agriko, Isimirikhika, different component
+17:26 interact with each other, different component interact with each other, different component
+17:33 interact with each other, to achieve the goal of the situation, to achieve the goal of
+17:41 the system, different subsystem interact with each other, different component interact
+17:46 with each other to achieve the goal of the system.
+17:47 First of all, if I keep on speaking, you know the work done by individual component
+17:55 The work done by interviewer component, next point, the work done by variance component.
+18:05 The work done by individual component is integrated to achieve the central goal of the
+18:13 system.
+18:15 The work done by individual component is integrated to achieve the central goal..
+18:22 to achieve the central goal, to achieve the central goal, the goal of individual component,
+18:29 the goal of individual component, the goal of individual component is given low priority,
+18:37 given low priority is given low priority the goal of individual system, your individual
+18:45 components sorry is given low priority then goal of whole system then the goal of whole
+18:51 system your goal of entire system the goal of whole system or entire system the goal of
+18:59 entire system your whole system okay or Akri Pandit Khega, if one if one subsystem or
+19:06 component if one subsystem or component fails if one subsystem or component fails if one
+19:18 subsystem or component fails because generally generally the whole system does not work generally
+19:30 the whole system does not work the whole system does not work Akri Khega however however
+19:38 it is not always so, Hamisa Asabaga is not here however it is not to always so, Hamisa
+19:47 Asabaga is not here it depends upon it depends upon it depends upon it depends upon inter relationship
+19:59 among different component it depends upon inter relationship between different component
+20:08 Interrelationship among different components.
+20:15 It depends on the interest.
+20:17 If you think that you can do something, what will happen?
+20:21 If you look at the situation here, the basic feature of the system is the same.
+20:26 And the last two points are different.
+20:30 The sub system is a component of a system.
+20:37 It is a component of a system.
+20:40 It is a whole body system.
+20:43 It is a respiratory system, digestive system, circulatory system.
+20:48 But all are work for the common beauty of the entire system.
+21:18 The sub system is a system of the human body.
+21:25 It is a system of the human body.
+21:32 It is a system of the human body.
+21:38 For the return mind, obviously, a system consists of number of several interdependent and
+21:56 intercomponent.
+21:57 In the way the sub system is called as interaction.
+22:01 Different subsystems are interact with each other to achieve the goal.
+22:04 Work done by individual subsystems integrate with the to achieve the center goal.
+22:08 In the last, normally, it happens that if one component fails, the whole system does not work.
+22:12 But it is always not so.
+22:14 It depends upon how the different components are integrated with each other.
+22:18 So, this is your five points.
+22:20 So, this is your function of the system.
+22:22 Let us come to components.
+22:24 Now, in components, as I have told you,
+22:26 the components are 5 components.
+22:30 You can do this with 4 components.
+22:32 You can do this with 4 components.
+22:34 You can do this with the complete procedure.
+22:36 Let me start with 1 by 1.
+22:38 Next, components of information system.
+22:41 So, as I have already said, we can divide the components into 4 categories.
+22:45 First of all, people,
+22:47 then the computer system,
+22:49 computer system,
+22:52 then the data resource.
+22:55 And then the network.
+22:57 Then the network.
+22:59 So, the 4 components of the information system,
+23:01 and the computer system,
+23:03 then the hardware and software.
+23:05 So, you can say 5 or 4,
+23:07 if you can say,
+23:09 if you can do 5 or 5 data of the hardware,
+23:12 or the computer system,
+23:14 or the computer system,
+23:16 then we have to study 5.
+23:18 We have to study 4.
+23:20 The computer system,
+23:22 then the hardware and software.
+23:24 So, we have to study 5.
+23:27 We have to study 5.
+23:29 And then the hardware and software.
+23:32 We have to study 5.
+23:35 And then the hardware and software.
+23:37 Now, people are not asking for anything.
+23:39 Like the users and operators.
+23:41 People are the most important element.
+23:43 In most CVIS,
+23:45 IAS personnel including all the people who manage, run, program and maintain the system.
+23:50 All of them are the people who manage the system.
+23:55 All of them are the people who operate the system.
+23:56 System operator, programmer, system, IAS personnel, user.
+24:01 What happened?
+24:02 We have been taught this for years.
+24:05 Now we have the hardware software that is available for you.
+24:07 Now, the next point is computer system.
+24:09 Computer system will be hardware and software.
+24:11 Now, what is hardware?
+24:12 What will be the software?
+24:13 Now, what will be the hardware?
+24:15 You see, what is the hardware divided into four parts?
+24:17 Input device, processing device, data storage device and next to it.
+24:21 And output device.
+24:22 Then, software is in the software.
+24:24 There is a operating system, an operating software and an application software.
+24:28 What is the area of the entire software?
+24:32 The third is the data resource.
+24:34 The entire database is the concept of the entire database.
+24:36 These are the three pages.
+24:37 And the four of us have already read.
+24:39 It is a networking company.
+24:41 Let us do this.
+24:42 Networking and the company has already called it a fourth point.
+24:45 This is the fourth point.
+24:47 The network is already called, this is its fourth component.
+24:50 Now, there are four components.
+24:53 What is the fourth component?
+24:55 People, computer system, data, and then network.
+24:59 And the hardware is in the system.
+25:01 The hardware is software.
+25:02 The hardware is in the software.
+25:04 The hardware is divided into four categories.
+25:06 Input device, processing device, storage device and output device.
+25:09 Let us start.
+25:10 Let us talk about the hardware.
+25:12 I have given you the whole task.
+25:14 Let us start.
+25:15 In hardware, the information system, hardware is the part of the information system.
+25:19 That you can touch the physical component of the technology.
+25:22 Like, the computer, keyboard, hardware, hardware, hardware, hardware, hardware,
+25:27 That you can see, that we can get tangible components.
+25:31 What can we say?
+25:32 We can say tangible components.
+25:34 What is the software?
+25:35 Software is a set of instructions.
+25:37 That tell the hardware what to do.
+25:40 Software, what is software is a set of instructions.
+25:43 That tell the hardware what to do.
+25:45 Software is not tangible.
+25:47 It cannot be touched.
+25:48 When programmer creates software, what they are really doing is simply typing out the list of instructions.
+25:54 That tell the hardware what to execute.
+25:56 Like, I said, if I make a, a prepare a cup of coffee.
+26:01 So prepare a cup of coffee.
+26:02 Now, what are the set of activities?
+26:04 There are being given here.
+26:05 First, you have to do this.
+26:06 Then you have to do this.
+26:07 Then you have to do this.
+26:08 Then you have to prepare a cup of coffee.
+26:09 So, the software is not something.
+26:11 We have to do it with the computer.
+26:14 The hardware we have to do is a set of instructions.
+26:18 Let us give the computer to the computer.
+26:19 Through the computer, what to do?
+26:21 We have to do the programming to execute the programming.
+26:23 But, the set of instructions tell the hardware what to do.
+26:29 There are several categories of software.
+26:31 The two important categories are operating software and an applicant software.
+26:35 You can find all of them.
+26:36 Operating software which is used for hardware and applicant software which does something useful.
+26:42 Operating software which makes the hardware useful and applications software which makes,
+26:47 which does something useful.
+26:49 Like accounting.
+26:50 Tell you, what is that application software?
+26:52 What is the Windows operating system?
+26:54 So Windows is used for hardware.
+26:56 Windows is not used for hardware.
+26:58 And application is used for some useful.
+27:01 Application is used for some useful.
+27:03 So, you have to say, operating system that makes the hardware useful,
+27:06 application software which does something useful.
+27:10 Now, the operating system is an example of Microsoft.
+27:13 Microsoft Windows, Linux, Unix, Android, IOS, all these operating systems.
+27:18 When applications are available, Microsoft Excel, Adop, Microsoft Powerpoint,
+27:23 all these things.
+27:25 Application software, tele, plug-in, eRPL, all these applications will be available.
+27:28 Now, come to hardware.
+27:30 Now, look at the hardware.
+27:32 Let's make a hardware for a company.
+27:34 Let's make a hardware for a company.
+27:36 We are going to work here.
+27:38 Now, the copy is available.
+27:40 And the hardware is divided in a degree.
+27:43 Let's make a company for a company.
+27:45 Let's divide the hardware in four parts.
+27:47 Let's divide the hardware in four parts.
+27:49 Now, input device, input device, echo gap processing device, processing device,
+27:59 echo gap storage device, storage device or a output device, output device,
+28:07 four part of the data.
+28:09 Echo gap, input processing storage device.
+28:12 Now, input device, example, keyboard, mouse, scanner, microphone, microphone.
+28:23 So, microphone, sound-based input, scanner image-based input, mouse-hoge-pointing-based input,
+28:29 keyboard-hoge-king-based input, text-based.
+28:32 Keyboard mouse, scanner, microphone.
+28:35 This is all studied.
+28:36 I will show you from the beginning.
+28:39 Processing method is your control unit that is CU, ALU, arithmetic logic unit and a register.
+28:46 And a register.
+28:48 Processing device is your control unit that is CU.
+28:51 Next to you, ALU, ALU.
+28:55 Here, your arithmetic logic unit and a register.
+28:59 Now, let's make a storage device.
+29:03 Actually, storage device is further, storage device is further divided by four sections.
+29:10 Let's divide it by four sections.
+29:12 Let's make an internal memory, internal memory,
+29:16 an primary memory, an primary memory, an secondary memory,
+29:22 secondary memory and an virtual memory.
+29:26 And an virtual memory.
+29:29 So in the storage device, your 4 are in internal memory, primary memory, secondary memory and virtual memory.
+29:37 There are 2 internal memory, one is in register and one is in cache memory.
+29:43 CACH, there are 2 internal memory, one is in register and one is in cache memory.
+29:48 There are 2 in primary memory, one is in RAM and one is in ROM.
+29:52 You know that in second, you are in hard disk, USB device, many are in it.
+29:56 And virtual memory.
+30:00 Okay, in internal memory, register and cache memory are 2, CACH.
+30:04 In primary memory, RAM ROM is in secondary and hard disk, USB device is in it.
+30:09 And virtual memory is in it.
+30:11 And in output devices, you can make a list like here.
+30:15 Here CRT, cathode, U, LCD, printer, all these are output devices.
+30:24 CRT, LCD, printer, all these are output devices.
+30:28 Input, processing, storage, output.
+30:32 So, you can see that all these are output devices.
+30:36 Okay, this is the whole thing, the hardware is in the hardware device.
+30:39 In the hardware device, the whole thing is in the hardware device.
+30:42 Okay, this is the whole thing, the whole thing is in the hardware device.
+30:45 And here, I am going to show you the whole thing.
+30:48 Now, you know, first of all, input.
+30:51 First of all, input.
+30:53 First of all, input.
+30:56 After input, the whole thing is the CPU processor.
+31:01 Because, you know, CPU.
+31:03 This whole thing is the processing work.
+31:05 So, if you look carefully at CPU, there are 4 components inside the CPU.
+31:10 There are 4 components inside the CPU.
+31:12 Okay.
+31:13 One is controlled unit and one is arithmetic logic unit.
+31:18 One is register and one is cache memory.
+31:23 This is the whole part of CPU.
+31:25 This is the whole processor.
+31:27 You know, the microprocessor, the Intel company, which is the processing company.
+31:31 You will get 4 components inside the CPU.
+31:33 And then, output.
+31:35 And this is the connection.
+31:37 With your primary memory, the RAM is running.
+31:41 Primary memory.
+31:48 And then, the second memory is running.
+31:59 Second memory.
+32:01 Okay, this is the RAM of primary memory.
+32:09 Here, it is the disk.
+32:11 This is the whole diagram.
+32:13 Now, you understand.
+32:15 Input is your input, all the inputs are different,
+32:18 and the inputs are different,
+32:20 and the processing is different.
+32:22 So, this is the CPU,
+32:24 the processor is EOGA processor,
+32:26 which is called MicroProscer,
+32:28 the processor,
+32:30 MicroProscer,
+32:32 Control Unit,
+32:33 EditMDG logic Unit,
+32:34 Register,
+32:35 and a Cash Memory,
+32:36 and EOGA output.
+32:45 This is the primary memory,
+32:47 and this is secondary memory.
+32:49 This is the way it will work.
+32:51 I will explain it in a moment,
+32:53 and I will do this diagram.
+32:55 I will have to explain it to you.
+32:57 We have to refer this diagram frequently.
+32:59 Now, come to next one.
+33:01 Now, let's start from here.
+33:03 I have to explain it to you.
+33:05 Hardware is the tangible power computer system,
+33:08 something we can touch and see.
+33:10 It consists of devices that perform the function of input processing data storage,
+33:14 and output activity.
+33:15 Now, in hardware architecture,
+33:17 we will talk about input device,
+33:18 and input device,
+33:19 which is used to give data or instruction to the computer.
+33:22 Keyboard helps to provide text-based input,
+33:25 mouse helps to provide menu-based,
+33:27 or selection-based input,
+33:29 scanner and webcam helps to provide image-based input,
+33:32 and microphone helps to provide voice-based input.
+33:36 So, keyboard-based, text-based, mouse-based,
+33:39 selection-based, scanner-based,
+33:41 image-based,
+33:42 or microphone-based voice-based.
+33:43 So, if we use different devices to output,
+33:46 keyboard-based, text-based,
+33:48 but we don't have to explain it.
+33:49 The mouse-based, pointing-based,
+33:51 or selection-based, scanner-based, image-based,
+33:53 or microphone-based, mic helps to provide voice-based input.
+33:57 Now, let's come to the next one.
+33:59 Processing-based.
+34:01 Now, let's look at the processing-device.
+34:03 This is considered,
+34:04 what is this?
+34:06 Silicon chips.
+34:07 That consists of millions of registers.
+34:10 Transistors.
+34:11 There are many registers here.
+34:13 The data that is processed,
+34:14 is used on the electric signal,
+34:16 0, 1,
+34:17 where 0 represents the off
+34:19 and 1 represents on.
+34:21 So, how does the computer process?
+34:23 0, 1.
+34:24 It is processed by the binary,
+34:25 and it is processed by the electric signal.
+34:27 And the off means 0,
+34:29 1 means 1.
+34:31 We used to think that the binary is processed,
+34:33 0, 1 is understood.
+34:34 What is the meaning of 0?
+34:35 0 means off, 1 means on.
+34:37 Now, let's see,
+34:38 there is a switch,
+34:39 and the 0 is written on the side.
+34:41 When the one-point is on,
+34:42 0 is on,
+34:43 0 is off.
+34:44 And the computer is understood by the two things.
+34:46 The one that gives instructions,
+34:48 what does the binary do?
+34:50 It is understood by the same way.
+34:51 And where is the complete task?
+34:52 It is in CPU.
+34:54 Okay? Read it.
+34:55 It includes computer chips,
+34:57 that contains CPU,
+34:58 and main memory.
+35:00 The CPU,
+35:01 the microposter,
+35:02 is the actual hardware,
+35:03 that interprets and executes the program,
+35:05 instruction,
+35:06 and coordinate,
+35:07 how all other hardware devices work together.
+35:10 The CPU is beat on a small flake of silicon,
+35:13 and contain equivalent of several million transistors.
+35:16 We can think of transistor as switch,
+35:19 which could either on or off,
+35:21 taking a value of 1 or 0,
+35:23 the processor or CPU,
+35:24 is like the brain of the computer,
+35:26 the main function of CPU,
+35:28 is to execute the program stored in the memory.
+35:31 So, what is the memory stored?
+35:32 Memory, memory,
+35:33 we have a consequence,
+35:34 we are doing this for the primary memory.
+35:35 So, no data is available in your process.
+35:37 It is available in our primary memory.
+35:39 And the primary memory,
+35:41 the data load,
+35:42 what does CPU do to process it?
+35:44 Okay?
+35:45 Now, see what is happening.
+35:46 The most important thing is,
+35:47 control unit.
+35:48 So, control unit,
+35:49 the CPU,
+35:50 what will it do?
+35:51 It will control the flow of the data and the instruction.
+35:53 First of all,
+35:54 there will be a primary memory,
+35:56 in the RAM memory,
+35:57 in the RAM,
+35:58 in the CPU,
+35:59 in the CPU,
+36:00 in the CPU,
+36:01 in the CPU,
+36:02 in the CPU,
+36:03 in the CPU,
+36:04 where is the memory stored?
+36:05 in the HD,
+36:06 now, see,
+36:07 the primary memory,
+36:08 this is the volatile nature.
+36:09 Primary memory,
+36:10 volatile nature.
+36:11 If there is any information
+36:12 in the primary memory,
+36:13 under execution,
+36:14 if the power of flow is up,
+36:16 the data will be removed.
+36:17 The data will be removed.
+36:18 The data will be removed.
+36:19 The data will not be recovered.
+36:20 Because,
+36:21 where was the primary memory?
+36:22 So, people say,
+36:23 what should we do?
+36:24 We should control and
+36:25 save it.
+36:26 So, what is there in the HD?
+36:27 Save it.
+36:28 Okay?
+36:29 So, control unit,
+36:30 control,
+36:31 the flow of the data
+36:32 and the instruction
+36:33 to and from memory.
+36:35 So, the data,
+36:36 the data, the data,
+36:37 the memory is coming in.
+36:38 And the data memory is coming in.
+36:39 It is coming in.
+36:40 We will work on the whole thing
+36:41 to maintain it.
+36:42 It interprets the instruction
+36:43 and controls,
+36:44 which starts to be executed
+36:46 and when.
+36:47 So, which task,
+36:48 when will it be executed?
+36:49 When will it be executed?
+36:50 When will it be executed?
+36:51 This is the whole control
+36:52 and control unit.
+36:53 The name is in the name of the unit.
+36:54 The whole control and work
+36:56 will be done here.
+36:57 Next, go to ALU.
+36:58 ALTRAGALOGIN.
+36:59 What is the actual calculation?
+37:00 ALU.
+37:01 It is the actual calculation
+37:03 of ALU.
+37:04 It is the arithmetic data.
+37:05 It is the plus, minus,
+37:06 multiplication,
+37:07 plus, minus,
+37:08 multiplication, division,
+37:09 all this.
+37:10 And the logical is,
+37:11 greater than, equal to,
+37:12 or less than.
+37:13 So,
+37:14 I was writing the flow chart
+37:15 and I knew that
+37:16 there will be a theory
+37:18 where you will write,
+37:19 the whole thing will have to be given
+37:20 to the symbol.
+37:21 Plus, minus, multiplication, division,
+37:22 or,
+37:23 greater than, equal to, less than.
+37:24 This symbol has a variety
+37:26 where we use it.
+37:27 We will use it up to,
+37:28 or then,
+37:29 or,
+37:30 we don't have to do this.
+37:31 Because,
+37:32 we don't use it.
+37:33 The ALU is,
+37:34 or,
+37:35 it is the logical or,
+37:36 the arithmetic calculation,
+37:37 or, the logical.
+37:38 It is the correctness of arithmetic,
+37:39 like, addition,
+37:40 subtraction, multiplication,
+37:41 and logical comparison.
+37:42 Like, equal to,
+37:43 greater than, and less than.
+37:44 Now,
+37:45 in the next one,
+37:46 the next one is the register.
+37:47 Now,
+37:48 if you look at this,
+37:49 you can see the register here.
+37:51 You can see it here.
+37:52 The entire processor is in,
+37:53 what is the component?
+37:55 The register.
+37:56 The register is
+37:57 a memory component,
+37:59 which is the inside of the CPU.
+38:00 So,
+38:01 this is the internal memory to CPU.
+38:02 What I have said is,
+38:03 internal memory to CPU.
+38:05 So, this is the register,
+38:07 which we can see,
+38:08 the number of things from the primary memory.
+38:10 The number of things from the primary memory,
+38:12 it is the process of getting it.
+38:13 The intermediate data,
+38:14 the intermediate storage,
+38:16 which we need to store,
+38:17 because,
+38:18 the Alu is performing,
+38:19 then,
+38:20 it will be stored here,
+38:21 and will be given the Alu,
+38:22 it will be performed here.
+38:24 Then,
+38:25 the register will be given
+38:26 in the primary memory.
+38:27 And, the register is,
+38:28 The register is 4th.
+38:30 What happened?
+38:31 Accumulator, address register, address register, data register, storage register and miscellaneous.
+38:39 Let me take a look at the register.
+38:46 The register is 4th.
+38:49 Accumulator, address register, storage register and address register.
+38:54 I told you that the first point of the first point of the first point is the run total.
+38:59 I told you that the system is the first step.
+39:03 What is the call of the night?
+39:06 Accumulator is the memory of the system.
+39:11 The system is the memory of the system.
+39:15 The system is the memory of the system.
+39:19 He makes the story with a press and display which is a chest upstair.
+39:23 This type of register is stored in the intermediate result.
+39:27 I will give you the intermediate result.
+39:30 So, if you are doing a long calculation,
+39:32 you have the intermediate result.
+39:34 If you say 1 lakh, then you will say 50,000.
+39:36 So, total is 1.5 lakh.
+39:38 Then you say 50,000.
+39:40 So, 2 lakhs are not final result.
+39:42 They are not final result.
+39:44 So, they are intermediate result.
+39:46 So, they are stored somewhere.
+39:48 Which register is the accumulator?
+39:50 What will be the name of that register?
+39:52 The intermediate result of the processing
+39:55 and keep running total of arithmetic value.
+39:58 Running total of arithmetic value.
+40:00 So, the data is being added.
+40:02 The running total of the running total will be stored somewhere.
+40:04 The accumulator will be stored somewhere.
+40:06 Now, the register is stored in this type of register.
+40:09 Store memory address.
+40:11 I will give you the store memory address.
+40:13 This memory address will be stored.
+40:15 The CPU will tell you where the memory is.
+40:18 Where the file is stored?
+40:20 This is the file location.
+40:22 This is the file location.
+40:23 This is the data.
+40:24 So, the memory location is stored somewhere.
+40:26 Which register is the address register?
+40:28 A data register.
+40:29 They can temporarily store data.
+40:31 There is being sent to or coming from the system memory.
+40:34 So, the system memory is coming from the system memory.
+40:36 The system memory is coming from the system memory.
+40:38 This is going to the process memory in the system memory.
+40:41 It will be stored somewhere.
+40:42 Data register or the storage register.
+40:45 And a miscellaneous.
+40:50 Hmm letting me pass...
+41:04 Okay Sir will call here...
+41:07 It will be your store...
+41:08 As there are any other registers like this,
+41:11 like many other registers,
+41:14 which are given by the Furthermore子 working platform.
+41:16 Now, let's see the rest of the area.
+41:20 What is the rest of the area?
+41:23 Accumulator, address register, data register, storage register and all.
+41:28 Let's see the rest of the area.
+41:31 The rest of the area is the same as the rest of the area.
+41:38 Now, the rest of the area is the storage register and all.
+41:43 Let's see the rest of the area.
+41:45 Let's see the rest of the area.
+41:47 I told you that in the storage device, the 4th of the area is the storage device.
+41:51 The diagram we just made here.
+41:53 In the storage device, we have a 4th of the area.
+41:56 A internal memory, primary memory, secondary memory, and a virtual memory.
+41:59 So, what is the internal memory?
+42:01 What is the register and the cache?
+42:03 We have already read the register and we read about the cache memory.
+42:06 What is the cache memory?
+42:08 The cache memory is a component that is inside the CPU.
+42:11 Actually, the register is very high speed memory.
+42:14 The RAM is not high speed.
+42:17 The register is high speed memory.
+42:19 But the RAM is data from RAM to the RAM.
+42:22 The CPU that is very fast.
+42:26 The CPU process is very fast.
+42:28 But the data will come here, then the process will come.
+42:32 Then it will give it.
+42:33 So, what is the gap?
+42:35 So, the data is very fast.
+42:38 And the data is slow.
+42:41 Because the RAM is not very fast.
+42:43 So, we store the memory in the cache memory.
+42:46 What is the cache?
+42:47 The data or the CPU that is attached to it repeatedly.
+42:52 It keeps its copy safe.
+42:55 Because it will take time to come here.
+42:57 So, it keeps its copy safe.
+42:59 It provides immediately.
+43:00 It gives you the speed of your computer.
+43:02 So, the cache memory works in the storage.
+43:05 It works in the storage.
+43:06 It works in the storage.
+43:07 It works in the storage.
+43:08 It works in the storage.
+43:09 How?
+43:10 Because it is in the storage.
+43:11 And what is the data that is being stored repeatedly?
+43:14 Who is the primary memory?
+43:15 The CPU that is being stored repeatedly in the storage.
+43:18 It keeps its copy safe.
+43:20 If it is stored repeatedly, it will take time to come here.
+43:23 So, it provides its own pass.
+43:25 The CPU that is being stored repeatedly.
+43:27 What is the key?
+43:28 We call it cache memory.
+43:30 The CPU is a C-H-H.
+43:31 It is called cache C-H-H.
+43:34 It is called cache C-H.
+43:35 It is called cache C-H-H.
+43:36 It is called cache C-H-H.
+43:37 There is a huge speed difference between the speed of the register and the primary memory.
+43:41 This result in the slow processing of data.
+43:44 As RAM provide data to CPU for processing at a low speed.
+43:48 So, the RAM is there, right?
+43:50 The CPU that will provide data to the CPU will provide a lot of data.
+43:53 Next, see, the speed difference and the gap.
+43:56 The cache memory can be used.
+43:58 The cache memory is similar, smaller size and faster memory.
+44:02 This memory is stored the copy of the data which is most frequently used from the main memory location.
+44:08 So, the data that you make frequently from main memory location.
+44:12 The data that you make frequently from main memory location.
+44:17 You will make sure that such a processor can access it faster than its access from the main memory.
+44:54 The cache memory is compatible.
+44:56 Next, we will talk about the next concept.
+44:58 The primary memory is in the primary memory.
+45:00 The RAM and RAM are known as RAM.
+45:03 It is a versatile memory.
+45:05 The RAM is read-only memory.
+45:07 What is the full form of RAM?
+45:08 The RAM is accessed and RAM is read-only memory.
+45:11 But the RAM is small and small.
+45:13 The RAM is very small.
+45:15 The main feature of the data is the data from the main memory location.
+45:19 The RAM is not a RAM, but the RAM is not a RAM.
+45:23 The RAM is a non-vera-tary memory.
+45:33 The RAM is read-write memory.
+45:37 The RAM is not a ROM, but the RAM is not a ROM.
+45:41 See, the difference between the RAM and the RAM is not a ROM.
+45:45 The RAM is not a ROM, but the RAM is not a ROM, but the RAM is not a ROM, but the RAM is not a ROM.
+45:53 The information can be read as you like.
+45:55 But here, these are used to store small amount of information.
+45:58 For CPU, for quick reference, the information can be read, not modified.
+46:02 Generally, used by a manufacturer to store data and program, which are used repeatedly by the system.
+46:09 In case of that instruction, they keep it in the ROM.
+46:12 The manufacturer, who uses the computer repeatedly, uses it repeatedly.
+46:15 Read-only memory.
+46:16 In case of booting process, the computer needs to be used in the ROM.
+46:23 The RAM is used in the ROM.
+46:24 So, RAM and ROM are in the RAM.
+46:27 If there is a data here, and if the system is closed, the data will be removed.
+46:31 But, there is no data in ROM.
+46:33 The data will be removed.
+46:34 The RAM is read-only.
+46:36 We can read-write here.
+46:38 You can also change the RAM.
+46:41 You can change it.
+46:43 But, you can't change the RAM.
+46:46 You can't change it.
+46:47 So, these are the references.
+46:49 This is the non-volatile.
+46:50 This is read-write.
+46:52 And this is read-only.
+46:53 In the next one, you will see the primary memory.
+46:56 Now, after the second memory, you will know the second memory.
+46:58 You will know the hardware-disc-dvd-cd.
+47:00 Which will be the permanent-rich tool.
+47:02 It will be the optical-media, the magnetic media, magnetic tape, optical devices, or magnetic devices.
+47:08 But, you will know it.
+47:11 The virtual memory.
+47:13 What is the virtual memory?
+47:15 What is the virtual memory?
+47:16 Let's explain it.
+47:17 Listen.
+47:18 But, what is the virtual memory?
+47:20 What is the virtual memory?
+47:22 What is the virtual memory?
+47:23 What is the virtual memory?
+47:24 The operating system is the operating system.
+47:27 The operating system is the operating system.
+47:29 This small RAM also processes a bigger program.
+47:36 This is a bigger program.
+47:39 This operating system has a feature.
+47:43 What does it do?
+47:45 The hardware that is used by a small space is allocated.
+47:52 And it uses it on the RAM.
+47:56 It allocates a small space from the hardware to a huge RAM.
+48:02 If a person is a program, a person is a software.
+48:05 Now, the software is the software of the 12GB.
+48:08 Our RAM is the 2GB RAM.
+48:11 Now, the process will not be done.
+48:13 What is the function of the operating system?
+48:16 The operating system is the function of the Windows.
+48:19 This is the feature of Windows.
+48:22 This feature is the Windows of the software.
+48:24 This is the feature of Windows of the software of Microsoft.
+48:27 The software that is used to divide the software into two.
+48:30 And the RAM can load as much as the RAM.
+48:34 And the rest can be stored in a temporary place.
+48:38 Then, the RAM will be empty after processing.
+48:42 Then, it will float back.
+48:44 And it will process the entire program.
+48:48 This feature of the Microsoft Windows,
+48:51 whereby it can perform and execute a program with small size RAM.
+48:57 It can execute a bigger program with a small size RAM.
+49:01 It can execute a small size RAM with a bigger program.
+49:05 So, this is not an actual memory, but this is an imaginary memory.
+49:09 So, what we did was an actual memory.
+49:12 This is not an actual memory.
+49:14 But, we feel that the additional memory has come from somewhere.
+49:18 The actual memory has come.
+49:20 But, actually, what happened?
+49:22 We have to work it as an adjustment.
+49:24 And we have to make a memory as such.
+49:26 What we did was an actual memory.
+49:28 Okay? Read it.
+49:29 Read it.
+49:30 Virtual memory is not an actual memory, but an imaginary memory area.
+49:33 Supported by some operating system.
+49:35 This supports some operating system like Windows.
+49:38 This is a memory technique which helps to execute big size programs with small size available RAM.
+49:44 A big program also executes size RAM with it.
+49:48 If a computer lacks RAM,
+49:51 if a computer lacks RAM,
+49:53 it needs to perform a task.
+49:55 Windows uses a huge virtual memory to compensate.
+49:58 So, the Windows uses a virtual memory to compensate for it.
+50:01 If a virtual memory is a combination of a computer RAM with temporary space on the hard disk,
+50:06 then the virtual memory will use a temporary space with the computer RAM.
+50:11 When RAM runs low, when RAM will be less,
+50:15 virtual memory moves the data from RAM to a space called as Paging File.
+50:20 Because, what file does it call as Paging File?
+50:22 So, Paging File will move the data from the hard disk to the hard disk.
+50:26 Moving data to and from the Paging File,
+50:29 free of RAM, this RAM is free.
+50:32 And, we are working on our work.
+50:34 So, virtual memory is an allocation of space of hard disk to help RAM.
+50:39 So, we can call it a temporary space of hard disk which allows you to allocate the time of hard disk to help RAM.
+50:45 What will we call it? Virtual memory.
+50:48 Thank you.
+50:49 Thank you.
+50:50 I have heard a story about this.
+50:51 This is a comparable.
+50:52 So, we will allocate the hard disk space of hard disk to help RAM.
+50:56 What do we call this memory?
+50:58 Actually, we support this operating system.
+51:00 For example, what has been done?
+51:02 Read it carefully.
+51:07 After a break, we will talk about software.
+51:09 Okay.
+51:10 7-10 is available, 7-10 is available,
+51:12 and 1 is virtual memory.
+51:13 And 1 is ticker, 1 is available.
+51:16 Virtual memory.
+51:19 Yes.
+51:20 No.
+51:22 It is not there now.
+51:23 We have not seen the IT syllabus in that sense that you have to ask about RAM in the middle of RAM.
+51:28 So, we have no chance.
+51:30 No, it was before.
+51:31 Your question was exactly the same.
+51:33 The first IT syllabus was before.
+51:35 But now, the view point of the syllabus,
+51:38 the nature of RAM, the elementary knowledge of RAM,
+51:42 we have to know some of its people.
+51:44 So, we have to go.
+51:45 But, if we read it, we will do everything.
+51:48 But, let me tell you the point of the example.
+51:51 Next, operating system.
+51:54 Operating system.
+51:56 What is operating system?
+51:58 We call it system software.
+51:59 What is it called?
+52:00 System software.
+52:01 The system that makes the whole system functional.
+52:04 The system is usable.
+52:07 It makes the hardware usable.
+52:09 Okay.
+52:10 So, operating system is set up program that manage computer hardware.
+52:14 And overall, operation of computer.
+52:16 Under it, manage hardware.
+52:19 And overall, operation.
+52:21 Work as a work of managing the overall operation of the system.
+52:24 Operating system provides an interface to user.
+52:27 For working on computer.
+52:29 And using computer application.
+52:31 Application program requires operating system.
+52:34 Which provides a platform for executing application.
+52:37 I mean, tell you software.
+52:38 Can you actually, without operating system,
+52:41 work on it?
+52:42 No.
+52:43 So, any application program is required to execute.
+52:45 But, you need an operating platform.
+52:47 And, in the end, this is the end of the platform.
+52:49 This is the end of the platform.
+52:51 This is the end of the platform.
+52:52 If you don't support the end of the platform.
+52:55 You need a platform.
+52:57 I would have explained it in the end.
+52:59 First, hardware.
+53:00 Then, operating system.
+53:01 Then, application system.
+53:03 Okay.
+53:04 Operating system.
+53:05 Operating system.
+53:06 Actress.
+53:07 Executives for computer system.
+53:08 That will provide wide range of function.
+53:10 Some prominent operating system.
+53:11 Windows 7, Windows 8, Linux, Unix, Android.
+53:13 And, you know, this is the end of the platform.
+53:15 Now, look.
+53:16 Here, take a look at the next.
+53:17 Take a look at the functions of operating system.
+53:19 This is the example.
+53:20 You can find any four function of operating system.
+53:23 You can find any five function of operating system.
+53:26 What is the function of operating system?
+53:28 So, we will use it properly.
+53:29 So, you can take a look at the simultaneous app.
+53:32 And, you can get a simultaneous app.
+53:34 And, you can get a function.
+53:36 I will note it.
+53:38 Here, you can find the function of operating system.
+53:41 Functions of operating system.
+53:43 Here, you can write.
+53:45 You can find the file management.
+53:48 A memory management.
+53:50 Memory management.
+53:52 This is the task management.
+53:56 Next is security management.
+54:00 Security management.
+54:02 This is four points.
+54:03 File management.
+54:04 Memory management.
+54:05 Task management.
+54:06 Security management.
+54:07 Next, you can find any two points.
+54:09 Here, click Hardware Independence.
+54:12 Hardware Independence.
+54:15 Hardware Independence.
+54:17 And, next is Performing Hardware Function.
+54:20 Performing Hardware Function.
+54:23 Performing Hardware Function.
+54:26 Performing Hardware Function.
+54:28 Hardware Independence.
+54:29 And, this is the second function of performing hardware.
+54:31 Then, click the next button.
+54:33 So, use your interface.
+54:35 Use your interface.
+54:38 Use your interface.
+54:40 And, in the end, you can see the network capability.
+54:44 Network capability.
+54:46 Network capability.
+54:48 Network capability.
+54:52 Use your interface.
+54:55 Or, again, networking capability.
+54:57 Okay?
+54:58 I have grouped the point.
+54:59 Here, you can find four points.
+55:01 File management.
+55:02 Memory management.
+55:03 Task management.
+55:04 Security management.
+55:05 Next, two points.
+55:06 Hardware Independence.
+55:07 Or, again, performing hardware function.
+55:09 Here, user interface.
+55:10 Or, again, networking capability.
+55:12 What is the third function of operating system?
+55:15 Okay.
+55:16 So, this is the second function.
+55:17 Sustainable file management.
+55:18 Read it.
+55:19 The last point is file management.
+55:20 Operating system does efficient file management.
+55:22 By allowing the user to give appropriate name to the file.
+55:26 An appropriate folder.
+55:28 And, directory for file.
+55:30 Now, you can see the system in the windows.
+55:32 You can also name the folder.
+55:34 File, write, click, rename.
+55:36 And, you can name the file.
+55:38 It is created.
+55:39 And, in the file, in the folder, in the folder, in the directory.
+55:42 This is a complete management.
+55:44 It does efficient allocation of space for file storage.
+55:47 And, allow multi-sharing for the same file.
+55:50 So, here, you can manage the file in the folder.
+55:54 This is the complete management work.
+55:56 Now, you can system the operating.
+55:57 What is the point of the file management?
+55:59 Memory management.
+56:00 The virtual memory.
+56:01 The same will be the complete.
+56:03 Operating system provides efficient memory management.
+56:05 By providing required memory space for the file and program.
+56:09 To be executed.
+56:10 And, reclaim the space.
+56:11 The file and program are closed.
+56:13 So, you can say about the virtual memory.
+56:15 Where is the thing?
+56:16 Operating system also provides virtual memory.
+56:18 By creating an area of hard disk.
+56:21 To supplement the memory capacity of RAM.
+56:23 In this way, operating system augment.
+56:26 Orgman method is additional.
+56:27 So, this is the additional thing.
+56:29 Memory by creating a virtual RAM.
+56:32 So, the memory management.
+56:34 If the memory is less, then it is also managed.
+56:36 For the hard disk, the temporary space is compensated for RAM.
+56:40 It is allocated.
+56:41 And, it is managed to manage the memory.
+56:43 What is the management?
+56:44 Memory management.
+56:45 What is the next concept?
+56:46 What is the next concept?
+56:47 What is the next concept?
+56:48 Now, we have task management.
+56:50 Read the task management.
+56:51 Read the task management.
+56:52 The next system is the many task simultaneously.
+56:54 You can see many tasks simultaneously.
+56:56 This is the window.
+56:57 You open a multiple task.
+57:00 There is also a file of MSXL.
+57:02 MSWD file.
+57:03 There is also a page of an internet.
+57:05 You can also go to YouTube.
+57:06 You can listen to songs.
+57:07 You can also go to the VRC player.
+57:10 You can click on management Fil整 file here.
+57:13 You can mày-rice- and folks-
+57:16 smoke some elements from the camera.
+57:26 Also, you can obtain other Some of them
+57:30 or other places.
+57:30 So, the next process is the RAM AC.
+57:32 Suppose you will get...
+57:35 The next process is DSyou Water Boo Investigator.
+58:39 File management, Memory management, Task management, Security management.
+58:43 But once again, File management, Task, File, Task memory and Security.
+58:50 So, you have got 4 points here. File, Memory, Task and Security.
+58:54 Next.
+58:55 So, we will talk about hardware independence.
+58:57 How do you know that the operating system is not with hardware.
+59:01 How do you know that hardware is not with hardware.
+59:03 Now, you will do any hardware.
+59:05 Android.
+59:07 Android is making MII here.
+59:10 It is making hardware. It is supporting that too.
+59:12 Here, the manager is making Lenovo.
+59:15 It is supporting mobile.
+59:16 Here, Samsung is making mobile.
+59:18 It is supporting that too.
+59:19 So, hardware is independent with hardware.
+59:21 The operating system is also working in hardware set.
+59:25 So, to run an operating system,
+59:27 a particular hardware set needs the same configuration of hardware.
+59:31 So, hardware is independent with hardware platform.
+59:35 It is independent with hardware platform.
+59:37 MII is the main thing here.
+59:39 What did he do? He made his phone,
+59:41 He made his hardware, his motherboard, his sister.
+59:43 He then customized the Android.
+59:45 Some other companies have customized the Android.
+59:49 So, Android will support everyone.
+59:51 In Android, this particular hardware will run.
+59:54 This is not necessary.
+59:55 There is a product hardware independence.
+59:57 It is a product.
+59:59 The operating system provides the application program interface.
+60:01 We used the API, the API, the API.
+60:03 We used the API App.
+60:05 We used the application program interface.
+60:07 We used the cloud.
+60:09 We didn't use cloud.
+60:11 The system has a 3 of the services in it.
+60:13 The example of the 3 of them were that.
+60:15 We used it with the eAT.
+60:17 The email service is the API.
+60:19 The API is the service, the TEAM is the testing service.
+60:21 The API was used around the API.
+60:23 We used the API.
+60:24 We used to give an example of the Excel.
+60:26 We have a website where a Google map is connected to the API.
+60:30 As I told you, the API for connecting different types of hardware.
+60:35 The other hardware is provided by the API.
+60:38 The operating system provides internal code for writing program to configure any hardware.
+60:47 So, it provides code to configure any hardware.
+60:50 In other companies, hardware also uses a operating system.
+60:54 Because the operating system is different with hardware.
+60:57 For operating system, a particular setup is not necessary.
+61:01 It provides internal code, which is the same hardware.
+61:03 You can set all the codes and work with that hardware.
+61:06 That is called hardware independence.
+61:08 I have explained this one to you.
+61:10 I have explained this one to you.
+61:11 Hardware independence.
+61:12 Next, what is the performing hardware function?
+61:15 If you want to join a printer with any computer,
+61:19 then what is the use of the printer for connecting the plug?
+61:22 What is the use of it?
+61:24 You are operating system, the device or printer will be used there.
+61:28 You can control, panel and complete it.
+61:31 You can write it and then you can add it.
+61:34 You can customize it for a CD.
+61:37 You can connect it to a test, then you can connect the printer to the hardware.
+61:40 You can connect the hardware to the printer.
+61:43 It is not.
+61:44 So, for joining, the necessary configuration is called operating system.
+61:50 Windows support the necessary configuration to connect multiple devices.
+61:57 Operating system helps in performing hardware tasks such as
+62:01 obtaining input from keyboard, mouse, access the data from a disk,
+62:05 display output on the monitor, operating system,
+62:08 an intermediate between application program and hardware.
+62:13 dale SATA,
+62:38 Hardware is 2 points. Hardware function is hardware independence.
+62:41 Hardware independence and a performing hardware function.
+62:44 Hardware independence and a performing hardware function.
+62:49 Next, next 2 points.
+62:51 User interface.
+62:53 The interface you get today,
+62:55 the interface you get,
+62:57 which is the operating system you see.
+62:59 I will tell you in the class of this.
+63:01 CUI versus GUI.
+63:03 Character user interface versus graphical user interface.
+63:06 MSDOS is the character user interface which is the command-based.
+63:10 Now, we have to type the command-type.
+63:12 The window you see is GUI.
+63:15 You have a picture of a GUI.
+63:17 Click the XG-Gray.
+63:19 Click a Swap to get a simple setup.
+63:21 Click a simple setup to get a simple setup.
+63:24 Click a simple setup to get a simple setup.
+63:27 Click a simple setup to get a simple setup.
+63:29 This is the graphical interface.
+63:31 This is the application.
+63:34 The user interface for working on the computer previously is used to provide command-based interface.
+63:44 This is the text command given to computer to execute activity.
+63:49 Nowadays, operating system provides graphical interface,
+63:52 which provides icon and menu for executing activity on the computer in a user-friendly manner.
+63:59 This is the main menu of this computer.
+64:02 We have explained the graphical interface.
+64:04 What is the required quality of the computer?
+64:05 The netrock is the ability.
+64:07 If you have to connect to a computer for your network,
+64:10 then you have to connect to a computer for your network.
+64:13 Click the icon.
+64:15 You can connect to a computer for your network.
+64:19 Click the necessary code for the network.
+64:22 Click the necessary code for your network.
+64:54 What is the point of the four levels?
+64:57 File, task, memory and security.
+65:00 What is the four levels?
+65:02 What is the point of the four levels?
+65:03 File, task, memory and security.
+65:07 The hardware is called performing hardware function, hardware independence.
+65:12 It is available in the database, user interface and network app.
+65:15 User interface and network app.
+65:18 Now, we are talking about application software.
+65:21 So, we have three questions for application.
+65:23 Three questions for application.
+65:25 We will make a summary of that.
+65:27 Then we will come up.
+65:29 We will compile the application.
+65:31 It will be easy to compile.
+65:33 Actually, there are three areas.
+65:35 One is, types.
+65:37 One is, types.
+65:39 One is, advantage.
+65:41 And one is, disadvantage.
+65:43 And one is, disadvantage.
+65:45 One is, disadvantage.
+65:47 And one is, disadvantage.
+65:49 There are three applications.
+65:51 One is, types.
+65:53 And one is,
+65:55 application suit.
+65:57 SUIT.
+65:59 We have a meeting with suit.
+66:01 We have a class.
+66:02 We have a class.
+66:03 We have a meeting with suit.
+66:04 SUIT means,
+66:05 Set up software.
+66:06 Yes.
+66:07 Bunch of software.
+66:08 MS Office.
+66:09 It is an application suit.
+66:10 That consists of number of software.
+66:12 MS Excel.
+66:13 MS Powerpoint.
+66:14 It is an application suit.
+66:16 One is, enterprise software.
+66:18 Enterprise software.
+66:20 ERP.
+66:21 How does ERP software have?
+66:22 Enterprise software.
+66:23 If we cover a module.
+66:25 Next is, enterprise infrastructure software.
+66:28 Enterprise infrastructure software.
+66:31 Information work software.
+66:35 One is, content access software.
+66:41 Content access software.
+66:44 One is, educational software.
+66:47 Educational software.
+66:50 And one is, media development software.
+66:53 Media development software.
+66:55 It is, like, software types.
+66:57 Applications suit.
+66:59 Enterprise software.
+67:00 Enterprise infrastructure software.
+67:02 Information work software.
+67:05 Content access software.
+67:07 Educational software.
+67:08 And one is, media development software.
+67:11 Now, we have to find the advantage point.
+67:14 Three points.
+67:16 Address user needs.
+67:18 Address user needs.
+67:21 Address user needs.
+67:24 Less threat from virus.
+67:29 Less threat from virus.
+67:31 Or a regular update.
+67:33 Regular updates.
+67:36 Regular updates.
+67:39 Disadvantedly,
+67:42 Development each costly.
+67:44 Two points.
+67:45 Development each costly.
+67:46 And the other is,
+67:48 Infection from Malware.
+67:54 Infection from Malware.
+67:58 Infection from Malware.
+68:02 Address user needs.
+68:04 Less threat from virus.
+68:05 Regular update.
+68:08 Development each costly.
+68:10 Infection from Malware.
+68:15 Infection from Malware.
+68:20 Now, we have to find out.
+68:21 We have to find out.
+68:22 We have to find out.
+68:23 We have to find out.
+68:24 We have to find out.
+68:25 We have to find out.
+68:26 And we will remember.
+68:27 Applications suit.
+68:28 What happened?
+68:29 Disadvantedly,
+68:30 Applications software.
+68:31 Yes.
+68:32 Next.
+68:33 Next.
+68:34 Multi-placation bundle together.
+68:37 MS Office.
+68:38 MS Word.
+68:39 XSAP Powerpoint.
+68:40 Enterprise software.
+68:42 This type of software helps to manage enterprise resources.
+68:45 Highlight.
+68:46 Helps to manage enterprise resources.
+68:48 Or what software do we manage to manage to enterprise resources?
+68:50 ERP,
+68:52 Readable.
+68:53 Like SAP Mneka.
+68:54 Enterprise infrastructure software.
+68:56 The Deach provide capability required to support enterprise general function.
+69:01 général function.
+69:02 You can expert enterprise-toolers upwards.
+69:05 Email Server.
+69:06 Security-softater.
+69:07 Email router.
+69:08 Security-softater.
+69:09 Complication.
+69:10 Enterprise control voll how to manage ac successfully.
+69:14 Security which membries to fully convey SS or SSZ system,
+69:22 the emails are invented by designs.
+69:23 Email sound.
+69:26 Adderator.
+69:57 For the author, it is a CAD software.
+70:01 This is the information work.
+70:03 In which a professional does work.
+70:06 CAD is the CAD.
+70:08 This is your work.
+70:10 A content access software.
+70:12 I can access a PDF file.
+70:15 So, it is the editor.
+70:18 To access a PDF software.
+70:21 What is the content access software?
+70:24 If you don't have a media player in your system.
+70:27 Will there be a music file?
+70:29 If there is no media player in your system.
+70:32 Will there be a music file?
+70:34 If you want to go to music file, you can use a video media player or VLC or real player.
+70:38 You can use a content access.
+70:41 There is no content of a file without it.
+70:44 The next software is called a content access software.
+70:47 You can use it.
+70:48 Next software is called as online CD.
+70:51 You can use the media development as you develop the video editing software.
+70:57 You can use the video editing software.
+71:00 You can use the video editing software.
+71:02 You can use the video editing software.
+71:05 Now, now, your application suite.
+71:08 Enter by infrastructure software.
+71:11 Information worker software.
+71:13 Content access software.
+71:15 Educational software.
+71:16 And then, the media development software.
+71:18 Read your level.
+71:20 Now, look at the heading.
+71:23 The heading is connected with the meaning heading.
+71:26 Now, look at the heading.
+71:28 The meaning is hidden in the heading.
+71:43 I am here.
+71:45 I am here.
+71:46 The heading is connected with the meaning heading.
+71:48 Now, look at the heading.
+71:50 Addressing user's needs.
+71:52 Now, you know, what is used for the application?
+71:55 The key benefit of application software.
+71:57 It helps to meet the exact needs of the user.
+72:00 Because, they are designed for specific needs of user.
+72:03 The application is used to complete user's needs.
+72:06 Let's thread from virus.
+72:08 Actually, look at this point.
+72:10 And this point is in the disadvantage.
+72:13 Disadvantage is an infection from malware.
+72:16 And in the advantage, it is less thread from virus.
+72:20 What difference does it have?
+72:22 Read it.
+72:28 What is explained in this context?
+72:30 First, understand.
+72:43 It is very important for the tongue-watering system.
+72:48 Definitely he is the CDC that is trained in testing data.
+73:07 So they take care of this.
+73:11 But the application is online shareable.
+73:14 You can download the internet separately.
+73:16 Really.
+73:17 We will keep the information there.
+73:20 There will be a malware infection.
+73:22 There will be more chances.
+73:24 So, there is an advantage.
+73:26 And a disadvantage.
+73:28 And a regular update.
+73:30 License application software gets regular updates from the developer for security region.
+73:34 Further, developer also regularly updates to correct any problem that may arise from time to time.
+74:09 So, what will happen?
+74:10 Addressing user need less threat from virus and regular updates.
+74:13 Next, we will study on the dessert.
+74:15 Developing a costlier.
+74:17 But the software will develop.
+74:18 You will not be able to study.
+74:19 What will happen?
+74:20 Developing application software designed to meet specific requirement can prove to be costly for user or organization.
+74:25 If you are doing a company or selling it, you will be able to do it.
+74:29 But if you are able to make it yourself, you will be able to study.
+74:32 So, develop a costlier.
+74:33 So, there are two points.
+74:34 A development costlier and an infection from malware.
+74:36 But if you are able to understand it, what will happen in the types?
+74:40 Applications suit, enterprise software, enterprise infrastructure software, information worker software,
+74:46 content access software, educational or a media development.
+74:49 Advantage is, address user need less threat from virus, regular updates.
+74:54 This point will be here.
+74:55 Infection from malware or a development costlier.
+74:58 This point is in two points.
+74:59 You can combine these two points.
+75:00 Or any other area.
+75:02 This is the process.
+75:03 You can do this.
+75:06 You can do this.
+75:08 You can do this.
+75:09 These two points.
+75:10 The time is less than the chance.
+75:12 This is the chance.
+75:13 This is the chance.
+75:14 Advantage is.
+75:18 Now, the next question is,
+75:20 What is the application area of computer based application?
+75:24 Where are the applications used?
+75:27 Where are the areas used?
+75:29 I am not sure about this.
+75:31 We are not using it.
+75:32 We are using it in other functions.
+75:34 Whether it is marketing, finance, HR, production, or inventory management.
+75:39 Whether it is the customer relationship management.
+75:41 Whether it is the supply chain management.
+75:43 Attendance system, payroll, financial, etc.
+75:46 All these things.
+75:47 No such area is saved.
+75:48 Where are we?
+75:49 We are doing a doctor analysis.
+75:50 We are doing a computer engineer.
+75:52 He is a engineer.
+75:53 He is doing a computer engineer.
+75:54 He is doing a C.A.
+75:55 He is doing a computer engineer.
+75:56 He is doing a computer engineer.
+75:58 There is no other option.
+75:59 There is no other option.
+76:00 Where the computer is not used.
+76:01 So, the business's main function.
+76:02 We are using all the functions.
+76:04 So, the computer based information system is used.
+76:07 The market is in the whole area.
+76:08 Now, we have divided five areas.
+76:10 Finance, marketing, production, HR, and inventory management.
+76:14 We are writing all the things in the main area.
+76:16 What will be the title?
+76:19 Application area of computer based application.
+76:25 First reading.
+76:26 First reading.
+76:56 Second reading.
+77:26 Next reading.
+77:56 Third reading.
+77:58 Second reading.
+77:59 Fourthım section.
+78:00 ThirdDS.
+78:01 ThirdDS.
+78:02 ThirdDS.
+78:03 Fourth working somebody.
+78:07 FourthDS.
+78:08 Thanks.
+78:09 This is my blessed book.
+78:11 Amazing.
+78:12 I can write rápido itself.
+78:14 In this topic, it's not too specific in our ten matters.
+78:15 It is not too specific.
+78:19 After reading the article,
+78:20 We were going to do a разр 58 wort in the computer which were in the呀
+78:23 At the computer, the misternote on the tema我說 얘기를.
+78:25 We have to compare the 4 components.
+78:28 Because the people, people used to say that there was a line in this.
+78:31 Next is the computer system.
+78:33 And the hardware in the computer system is software.
+78:36 There are 4 types of hardware, input device, processing device, storage device, output device.
+78:42 And the software in software is operating system application.
+78:46 One question is, function of operating system, three questions are made in application.
+78:50 Types, advantage and disadvantage.
+78:52 Let's talk about data resources.
+78:55 Now let's talk about data resources.
+78:57 The most important thing is data.
+79:00 You already know all the data.
+79:03 Data, the raw facts.
+79:05 You don't have any context.
+79:07 You have to do a contextual version.
+79:09 You will have to do information.
+79:11 Next is database.
+79:13 One of your concepts is data.
+79:15 One concept regarding database.
+79:17 One concept regarding database management system.
+79:20 What is the database and what is the DBMS?
+79:23 DBMS is a model.
+79:26 We have 4 models.
+79:29 The database model, network database model, relational database model, object or database model.
+79:36 This is a complete area.
+79:38 What is the database?
+79:40 We will arrange the data.
+79:44 So that it can be arranged in a system.
+79:47 So that it can be easily accessed.
+79:50 What is the database?
+79:52 To manage the database, the system that we will use.
+79:55 If anyone is going to add data, delete it, and access it.
+79:58 What is the DBMS?
+80:00 But the DBMS area.
+80:02 Let's talk about the details.
+80:05 Let's take page number 17.
+80:07 Let's read it.
+80:08 Some related concepts about database.
+80:10 The data warehouse.
+80:13 The data warehouse.
+80:16 The benefit of the data warehouse.
+80:19 So let's read it.
+80:21 It is interesting to read it.
+80:24 We will talk about DBMS.
+80:27 Next is some related concepts regarding database.
+80:30 The first is big data.
+80:33 What is the big data?
+80:36 The huge data is generated with a banking system.
+80:41 It is telecom.
+80:43 What is there?
+80:44 There is no small data here.
+80:46 In every second and even fraction of second.
+80:50 Thousands of transactions are generated.
+80:52 So you think, will there be any small data in DBMS?
+80:57 So the data is stored there.
+81:00 There is not being stored.
+81:02 We will talk about database.
+81:05 Then we will talk about big data.
+81:07 And that is the data warehouse.
+81:09 What is the data warehouse?
+81:11 Very good.
+81:12 This is a new buzzword.
+81:15 That has been capturing the attention of business later.
+81:19 The term refers to massively large data.
+81:23 Massively large data.
+81:25 It is a huge data.
+81:27 We can talk about it.
+81:28 That is...
+81:29 Sorry.
+81:44 Massively large data.
+81:46 Large data set.
+81:47 That conventional database tool do not have the processing power to analyze them.
+81:52 The traditional DBMS does not have the power to analyze them.
+81:59 For example,
+82:05 Walmart, most process over million customer transaction every hour.
+82:11 Walmart is a retail store.
+82:14 It uses more than 10 lakhs of stores in a hour.
+82:18 The storage and analyzing data is beyond the power of traditional DBMS tool.
+82:23 So the data is not only about the small data, but also about the best tool and technique to analyze the large data.
+82:34 It is a problem that government and business alike are trying to solve.
+82:38 So, the data is trying to manage the government.
+82:41 We are trying to make a system of the system of the system.
+82:44 The digital data could fall down to
+82:55 Each yarn plate is allowing the database to create a Abracadabra system.
+83:05 The system without analysis information used,
+83:07 the system would be manipulated
+83:12 network set, they will not be able to go into the system again and again, they will not be able to support
+83:18 them, then they will be able to build a capacity, now they will be able to build a system,
+83:21 yes or no?
+83:22 Okay, this is an interesting space to explore from a career perspective, since everything is
+83:27 nothing more than data, in fact, you and I are also nothing more than data point in
+83:32 database on various companies, so you are also a company's database, we are also a company's
+83:37 database, you are also a data, we are also a data, every one of you is a data, yes or no?
+83:41 So we are also a type of, in the site of Institute, in the database, you are a data point,
+83:45 we are a data point, we are a member of a data point, you are a student of a data point,
+83:49 understand? When you become a member, your data base will be in student set, you will be in the
+83:53 database of a member of a student, so we all are so far a point of the data,
+83:56 okay, for a bank, we are a customer, we are a data point, understand very well,
+83:59 or for a company, you are a data point, so you and I have said,
+84:03 you and I are nothing more than a data point in the database on various companies,
+84:06 but I have said, I have come in big data, I mean huge data, massively huge data,
+84:10 that is called a data, okay, now it is a warehouse, a organization has begun to
+84:15 utilize database, as a center piece of their operation, they need to fully understand and
+84:20 leverage the data, they are collecting, has become more and more apparent,
+84:24 now when the data is organized, the data is managed, in such a way,
+84:30 this big data is to be used, to store it, this is now more and more,
+84:36 means it is going to be re-vented, however, directly analyzing the data,
+84:40 that is needed for day to day operation, is not a good idea, we do not want to
+84:45 text the operation of the company more than we need to further,
+84:49 organization also want to analyze data in a historical sense, how does the data
+85:24 load it into the data warehouse for storage and analyze analysis, however,
+85:30 the execution of this concept is not that simple, data warehouse is now
+85:34 something that is in the database, what do you do from there, collect data,
+85:38 upload data in the warehouse and analyze it, analyze it there,
+85:42 otherwise it is not so easy to execute, a data warehouse should be designed so that
+85:47 it will be the following criteria, so data that will be designed,
+85:51 what will be the following criteria, it use non-appressional data,
+85:55 the data is time variant and the data is standardized,
+85:58 what will be the third point, it use non-appressional data,
+86:01 it is time variant and it will be standardized,
+86:04 okay, let's do this,
+86:06 let's do this,
+86:09 now look, there are two primary schools of thought when designing data warehouse,
+86:15 so let's design data warehouse, let's do two third couple,
+86:18 one is the bottom of approach and the top of the approach,
+86:21 one is the bottom of and the top of the top of the bottom,
+86:24 bottom of the bottom of the bottom, start by creating small data warehouse,
+86:27 now let's create a small data warehouse,
+86:30 what do you call the data mat,
+86:32 what do you call it, data mat,
+86:34 to solve specific business problems,
+86:36 as these data mat are created, they can be combined into a larger data warehouse,
+86:41 the third call is the bottom of the approach,
+86:43 so first you will create a small data mat,
+86:45 then you will combine it into a large data warehouse,
+86:48 it will be added to top down,
+86:50 they suggest that we should start by creating a enterprise Y database,
+86:54 enterprise Y data warehouse,
+86:56 and then specific business needs are identified,
+86:58 that create a small data mat from the data warehouse,
+87:01 so that's the way,
+87:02 then create a mat and combine it into a data warehouse,
+87:04 and then create a mat and then create a mat in a small detail,
+87:07 then you will not be able to do it in a small detail,
+87:09 then you will have top down, then you will have bottom up,
+87:11 there is a little data, so in the bottom up,
+87:14 you will have a different data mat, then you will combine it into a data warehouse,
+87:17 this is what bottom up, and in the top down,
+87:20 enterprise Y data is being prepared,
+87:22 then you will have a specific data mat,
+87:24 this is the top down,
+87:25 there is a little data,
+87:26 if you don't have a lot of questions,
+87:28 then what was the question,
+87:29 we have come from here,
+87:31 the data was being asked,
+87:32 just look at the questions,
+87:33 let me remove the 80,
+87:41 Data warehouse should be designed to meet the following criteria.
+87:46 And, let's say, this is the issue.
+87:48 Now, the question was asked.
+87:50 It used non-oppression data.
+87:51 It is time-varied, it is standard.
+87:53 If you have a concept of study, you can write it comfortably.
+87:56 It will not be a problem if you have a problem.
+87:58 If you have a problem, it is not a problem.
+88:00 So, if you have a number of these, you can write it in both of them.
+88:04 What are the two primary schools of thought for designing data warehouse?
+88:07 This can be done.
+88:09 Actually, the data warehouse is a topic, you can do it on your own.
+88:11 You can do it on your own.
+88:13 You can do it on your own.
+88:14 I will study it on your own.
+88:17 Okay?
+88:18 One is a design criteria.
+88:19 One is a benefit and two is a primary school of thought.
+88:22 These are the two three questions.
+88:24 Data warehouse is a topic.
+88:26 It is a relevant topic.
+88:28 Sorry.
+88:32 Bottom-up, top-down.
+88:34 Both are done.
+88:35 Next, go.
+88:36 Benefits.
+88:37 I will not be able to prepare the notes for this.
+88:40 The organization finds data warehouse quite beneficial for several reasons.
+88:45 First, the process of developing a data warehouse,
+88:48 force an organization to better understand the data.
+88:52 There is currently collecting and equally important what data is not being collected.
+88:57 So, if you develop the data warehouse here,
+89:00 then the organization is a bit difficult for this.
+89:03 The organization is trying to understand the data.
+89:06 The organization is collecting data.
+89:09 The organization is not collecting data.
+89:12 It is also trying to understand the importance of the data.
+89:14 Okay?
+89:15 Second, the data warehouse provides a centralized view of all data being collected across enterprise.
+89:20 Provided means for determining the data that is inconsistent.
+89:23 So, this is a centralized view that is collecting data.
+89:26 And you can also see the data in which it is inconsistent.
+89:30 Next,
+89:32 The organization has all data identified as consistent.
+89:35 An organization can generate one version of the truth.
+89:38 This is important when the company wants to report consistent statistics about itself.
+89:42 Such as revenue or number of employees.
+89:45 So, if the data is consistent here,
+89:48 then the organization can take a fact from it.
+89:50 It can be found that truth can identify you.
+89:53 Oh, that is necessary.
+89:55 When you are doing a study-tics or a report or a report,
+89:59 then what is necessary to draw from it?
+90:01 By having a data warehouse,
+90:03 Snapshot of data can be taken over time.
+90:05 Discreate historical decoder data,
+90:07 which allow for analysis of the trends.
+90:09 What will happen?
+90:10 There was a snapshot of the past year.
+90:13 There was a figure of the first month of the year.
+90:15 So, the trend that we can train,
+90:17 we can see that we have been training for the past five months.
+90:19 Our sales is increasing.
+90:20 The profit is so high.
+90:22 Our revenue is increasing.
+90:23 We can analyze the data.
+90:25 Okay?
+90:26 A data warehouse provided tool to combine data,
+90:29 which can provide new information and analysis.
+90:31 So, this is a tool to combine data,
+90:33 which will get all the information and you can play a new decision on it.
+90:38 Okay?
+90:39 I will do it.
+90:40 I will show you with a header.
+90:41 Now, please apply it.
+90:42 This will be the first item.
+90:44 Data warehouse benefits.
+90:47 Okay?
+90:49 Look.
+90:51 First, understand data.
+90:54 First, understand data.
+90:56 First, understand data.
+90:58 First, understand data.
+91:01 Okay.
+91:02 Data warehouse forces a compel in organization.
+91:07 Compel.
+91:08 Data warehouse compel in organization.
+91:11 Data warehouse compel in organization.
+91:15 To better understand data.
+91:19 To better understand data.
+91:23 To better understand data.
+91:26 Which are currently collected.
+91:33 Which are currently collected.
+91:42 Which are currently collected.
+91:45 And the data which is not collected.
+91:48 And the data which is not collected.
+91:50 So, the data which is currently collected.
+92:00 And which is not collected.
+92:02 So, the data which is currently collected.
+92:05 Second, see.
+92:06 Centralize view of data.
+92:08 Second, mind guiding.
+92:09 Centralize view of data.
+92:11 I will write it in my language.
+92:13 Centralize view of data.
+92:18 Okay?
+92:36 Data warehouse provides.
+92:39 was recognized.
+92:41 You should now write this.
+92:43 Provide a means for identifying inconsistent data and provide a means for identifying inconsistent
+92:52 data.
+92:53 Provide a means for identifying inconsistent data.
+92:57 Okay.
+92:58 Second.
+92:59 This is the echo.
+93:01 Two identified tooth.
+93:04 Second third guiding though, identify tooth to identify tooth as a crow.
+93:10 Two identified tooth or effects both of them.
+93:14 Okay.
+93:15 Once consistent data identified, once consistent data are identified, once consistent data identified,
+93:31 organization can generate, organization can generate a tooth.
+93:46 Regarding, regarding, regarding a set of effects.
+93:51 Regarding a set of effects.
+93:54 You can find out about the truth about it.
+93:56 This is the truth.
+93:58 It is a matter of the past.
+94:00 It is a matter of the past.
+94:02 Okay.
+94:03 Let me show you.
+94:08 Help in analysis of trends.
+94:10 Help in analysis of trends.
+94:12 Head in.
+94:14 Help in analysis of trends.
+94:16 To learn about trends.
+94:18 Help in analysis of trends.
+94:21 By using data base.
+94:25 Sorry, by using data warehouse.
+94:27 By using data warehouse.
+94:29 By using data warehouse.
+94:38 Data can be, data can be understand at a glance.
+94:44 Data can be understand at a glance.
+94:49 Data can be understand at a glance.
+94:51 Data can be understood at a glance,
+94:54 it can be understood at a glance.
+94:56 cing at a glance.
+94:58 s Create a historical record of data
+95:03 щrests write in analysis of trends.
+95:16 It helps in analysis of trends.
+95:18 It helps in helping in analysis of trends.
+95:21 It helps in analysis of trends.
+95:23 And finally,
+95:25 provide new information.
+95:28 Provide new information,
+95:30 oblique knowledge for analysis.
+95:33 Provide new knowledge,
+95:35 oblique information for analysis.
+95:38 But, information is first,
+95:40 Okay, let's go.
+95:42 Data warehouse, provide tools,
+95:44 data warehouse, provide tools,
+95:47 data warehouse, provide tools,
+95:51 to combine data,
+95:53 data warehouse provide tools to combine data.
+95:58 That can provide,
+96:03 that can provide new information and knowledge,
+96:09 that can provide new information and knowledge,
+96:16 and analysis,
+96:19 and analysis,
+96:22 and analysis.
+96:25 And analysis, first of all.
+96:27 The one that you have seen in the video,
+96:29 is the one that I am talking about.
+96:31 The data mining.
+96:33 I have done some of the data mining in the class.
+96:36 What was the one that I said?
+96:38 What was the data mining?
+96:40 Extend,
+96:41 knowledge.
+96:42 Out of the huge data,
+96:44 knowledge, analysis,
+96:45 and the mining,
+96:46 there are some important resources.
+96:48 Out of data,
+96:49 to extract knowledge,
+96:51 to extract knowledge,
+96:52 then you will get a warehouse.
+96:54 Then you will get an analytical tool,
+96:56 and to get the data,
+96:58 you will get an knowledge,
+97:00 to extract knowledge,
+97:02 to get the data mining.
+97:04 The process of analyzing data,
+97:06 you will get the process of analyzing data.
+97:08 The process of analyzing data,
+97:10 to find previously unknown trains,
+97:13 that trains were not known.
+97:15 That is why,
+97:17 this consumer has been standing on the most important point.
+97:19 He has given us the most important information,
+97:21 that we never knew about it.
+97:23 He has never analyzed about this train.
+97:25 He will not know about this,
+97:27 who is the data mining.
+97:28 Patent and association to make a decision.
+97:31 Generally, data mining is accomplished through automated means,
+97:35 against extremely large data set,
+97:37 such a data warehouse.
+97:39 So, my example of data mining include,
+97:41 analysis of sales from the large grocery chain,
+97:44 might determine that,
+97:45 milkych perched more frequently,
+97:47 the day after it rains in the city,
+97:49 with a population of less than 50,
+97:51 the people who know that,
+97:52 they know that,
+97:53 that, that,
+97:54 that, that, that, that,
+97:56 that, that, that, that,
+97:57 that, that, that,
+97:58 that, that, that, that,
+97:59 that, that, that, that,
+98:00 that, that, that, that,
+98:03 that, that,
+98:04 that, that, that,
+98:09 to get aligned within
+98:10 a property that we see.
+98:12 Through this.
+98:14 We have priorities where we need to
+98:24 to make trouble with similar runs.
+98:25 A specific place when it is raw,
+98:27 we need to,
+98:28 and making the most successful major league player, which is able to do well,
+98:33 which is a good league player. So, you can do this like this,
+98:38 you can do this like this. What is this data mining?
+98:41 But in some cases, the data mining project is begun with a hypothetical result in mine.
+98:46 First of all, it is a result in the demand that it can happen.
+98:49 For example, in a grocery chain, there is already some idea that buying
+98:54 a patent change after it rains, it has an idea that if it rains,
+98:58 then it becomes a bit of a purchasing patent change, it becomes a demand from some people.
+99:01 Some people have less demand, and it is not something that is unworthy.
+99:04 And one to get a deeper understanding of the exact same thing,
+99:07 what is happening? What is the demand of the society?
+99:10 Or what is the demand of the society?
+99:12 If I come here to the heat, or the weather is cold,
+99:16 then we see that it is changing in the buying patent.
+99:19 We know that if it happens, then the buying patent is changing.
+99:23 So, it is changing in a way, and how much it is changing, or how much it is changing,
+99:26 then if you want to find out, you can use the data mining tools.
+99:30 So, in a generally what is happening, in other case, there is no pre-supposition end.
+99:34 The data mining program is done against the large data set to find the patent.
+99:38 Or you can just keep some high-public in the demand,
+99:41 and analyze it. Or you can just keep some in the demand,
+99:44 and analyze it, and you can't analyze it.
+99:46 You can see it.
+99:48 You can see it in two different ways.
+99:49 But in this diagram, you can see it in the summary.
+99:53 In this diagram, you can see it in the summary.
+100:04 So, the data mining steps are given here.
+100:07 The steps of the data mining are given,
+100:09 which are given here by the different data sets.
+100:12 You can see the data set to find the data warehouse.
+100:15 The data warehouse also has some data mining, and you can calculate the patent.
+100:18 Then you can calculate the patent and then you can calculate the knowledge.
+100:21 This knowledge is used in your dictionary.
+100:23 This knowledge is used in the dictionary.
+100:25 So, you can see the IT tools that are helping you to manage it.
+100:28 You can use the data warehouse to process the huge data.
+100:30 Then you can use the data mining, which you get in your interpretation,
+100:34 and you can get the knowledge in your dictionary.
+100:37 You can see the data in your dictionary.
+100:39 I have a small area.
+100:41 I will show you the example of this.
+100:44 The data is in the summary.
+100:46 The data base model is 514 or 15.
+100:50 This is the two areas.
+100:52 And an advantage or disadvantage.
+100:54 This means that it is only 3-4% of the risk.
+100:56 I was not able to get the evening class in the evening.
+100:59 I will not get the evening class in the evening.
+101:01 I gave the evening class off at the morning.
+101:04 I will arrange the evening class in the last class.
+101:08 Okay?
+101:09 Yes.
